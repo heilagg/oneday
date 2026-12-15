@@ -46,8 +46,11 @@ async function callApi<T>(body: SimulatorRequest): Promise<{ data: T } | { error
   }
 }
 
-/** Moves focus to the new heading so keyboard and screen reader users follow the story. */
-const focusOnMount = (element: HTMLElement | null) => element?.focus();
+/** Scrolls to the new heading and focuses it, so phone and screen reader users follow the story. */
+const focusOnMount = (element: HTMLElement | null) => {
+  element?.focus({ preventScroll: true });
+  element?.scrollIntoView({ block: "start" });
+};
 
 export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sample }: Props) {
   const [phase, setPhase] = useState<Phase>("intro");
@@ -156,7 +159,7 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
             {career.icon} {career.title}, {t.situation.toLowerCase()} {sceneIndex + 1} {t.of} {day.scenes.length}
           </p>
           <p className="font-display mt-4 text-4xl font-bold sm:text-6xl">{DAY_TIMES[sceneIndex]}</p>
-          <h2 ref={focusOnMount} tabIndex={-1} className="mt-3 text-2xl font-extrabold outline-none sm:text-3xl">
+          <h2 ref={focusOnMount} tabIndex={-1} className="mt-3 scroll-mt-48 text-2xl font-extrabold outline-none sm:text-3xl">
             {scene.title}
           </h2>
           <p className="mt-3 max-w-2xl text-lg leading-relaxed">{scene.situation}</p>
@@ -178,7 +181,7 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
             </div>
           ) : (
             <div className="rise mt-6 rounded-2xl bg-white p-5">
-              <h3 ref={focusOnMount} tabIndex={-1} className="outline-none">
+              <h3 ref={focusOnMount} tabIndex={-1} className="scroll-mt-24 outline-none">
                 <span className="text-sm font-medium text-muted">{t.yourChoice}</span>
                 <span className="block text-lg font-bold">{option.text}</span>
               </h3>
@@ -189,7 +192,7 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
                   <button
                     key={feeling}
                     onClick={() => rateScene(feeling)}
-                    className="cursor-pointer rounded-xl border-2 border-line px-1 py-3 text-sm font-semibold hover:border-brand hover:bg-mist sm:text-base"
+                    className="cursor-pointer rounded-xl border-2 border-line px-0 py-3 text-xs font-semibold hover:border-brand hover:bg-mist sm:text-base"
                   >
                     <span aria-hidden className="mb-1 block text-3xl">{FEELING_ICONS[feeling]}</span>
                     {t[feeling]}
@@ -213,7 +216,7 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
           <p className="font-medium">
             {career.icon} {career.title}
           </p>
-          <h2 ref={focusOnMount} tabIndex={-1} className="mt-2 outline-none">
+          <h2 ref={focusOnMount} tabIndex={-1} className="mt-2 scroll-mt-24 outline-none">
             <span className="block text-lg font-medium">{t.verdictTitle}</span>
             <span className="mt-1 block text-3xl font-extrabold sm:text-5xl">{t.match[level]}</span>
           </h2>
