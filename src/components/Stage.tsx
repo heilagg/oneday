@@ -11,8 +11,7 @@ type Props = {
   lang: Lang;
   careerId: string;
   stage: StageInfo;
-  /** greet: before the day; stroll: the AI is writing; play: the current scene. */
-  mode: "greet" | "stroll" | "play";
+  /** Without a scene the hero just greets the player. */
   scene?: Scene;
   sceneIndex: number;
   talking: "hero" | "visitor" | null;
@@ -24,7 +23,7 @@ const toClock = (minutes: number) =>
   `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
 
 /** The animated picture above the text. It is decoration: the text tells the same story. */
-export function Stage({ lang, careerId, stage, mode, scene, sceneIndex, talking, cheering }: Props) {
+export function Stage({ lang, careerId, stage, scene, sceneIndex, talking, cheering }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const clockRef = useRef<HTMLParagraphElement>(null);
   const [engine, setEngine] = useState<StageEngine | null>(null);
@@ -32,6 +31,7 @@ export function Stage({ lang, careerId, stage, mode, scene, sceneIndex, talking,
   const reducedMotion = useReducedMotion();
 
   const place = stage.places.find(({ id }) => id === scene?.place) ?? stage.places[0];
+  const isPlaying = Boolean(scene);
   const visitorId = scene?.visitor?.id ?? null;
 
   useEffect(() => {
@@ -49,10 +49,9 @@ export function Stage({ lang, careerId, stage, mode, scene, sceneIndex, talking,
   useEffect(() => {
     if (!engine) return;
     const time = toMinutes(DAY_TIMES[sceneIndex]);
-    if (mode === "stroll") void engine.stroll();
-    else if (mode === "play") void engine.play({ career: careerId, place, visitor: visitorId, time });
+    if (isPlaying) void engine.play({ career: careerId, place, visitor: visitorId, time });
     else void engine.greet({ career: careerId, place, visitor: null, time });
-  }, [engine, mode, careerId, place, visitorId, sceneIndex]);
+  }, [engine, isPlaying, careerId, place, visitorId, sceneIndex]);
 
   useEffect(() => engine?.talk(talking), [engine, talking]);
   useEffect(() => {

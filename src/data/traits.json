@@ -1,0 +1,114 @@
+{
+  "attention": {
+    "icon": "🔍",
+    "name": { "en": "Attention to detail", "ru": "Внимательность", "kk": "Зейінділік" },
+    "strength": {
+      "en": "You notice small things that others miss, and you check before you act.",
+      "ru": "Ты замечаешь мелочи, которые другие пропускают, и проверяешь, прежде чем действовать.",
+      "kk": "Сен басқалар байқамайтын ұсақ нәрселерді көресің және әрекет етпес бұрын тексересің."
+    },
+    "grow": {
+      "en": "Attention to detail: before you hand in any work, reread it once looking only for mistakes.",
+      "ru": "Внимательность: прежде чем сдать любую работу, перечитай её один раз, ища только ошибки.",
+      "kk": "Зейінділік: кез келген жұмысты тапсырмас бұрын оны тек қате іздеп, бір рет қайта оқып шық."
+    }
+  },
+  "analysis": {
+    "icon": "🧩",
+    "name": { "en": "Analytical thinking", "ru": "Аналитика", "kk": "Талдау" },
+    "strength": {
+      "en": "You look for facts and connect them before you draw a conclusion.",
+      "ru": "Ты ищешь факты и связываешь их между собой, прежде чем делать вывод.",
+      "kk": "Сен қорытынды жасамас бұрын дерек іздеп, оларды бір-бірімен байланыстырасың."
+    },
+    "grow": {
+      "en": "Analytical thinking: when you hear a claim, ask what proves it and what else could explain it.",
+      "ru": "Аналитика: когда слышишь утверждение, спроси себя, чем оно доказано и как ещё это можно объяснить.",
+      "kk": "Талдау: бір тұжырым естісең, оны не дәлелдейтінін және тағы қалай түсіндіруге болатынын ойлан."
+    }
+  },
+  "empathy": {
+    "icon": "💛",
+    "name": { "en": "Empathy", "ru": "Эмпатия", "kk": "Эмпатия" },
+    "strength": {
+      "en": "You see the person behind the problem and take their feelings seriously.",
+      "ru": "За проблемой ты видишь человека и всерьёз относишься к его чувствам.",
+      "kk": "Сен мәселенің артындағы адамды көресің және оның сезімін елеусіз қалдырмайсың."
+    },
+    "grow": {
+      "en": "Empathy: in your next conversation, ask one more question about how the person feels before you give advice.",
+      "ru": "Эмпатия: в следующем разговоре задай ещё один вопрос о том, что человек чувствует, и только потом советуй.",
+      "kk": "Эмпатия: келесі әңгімеде кеңес бермес бұрын адамның не сезіп тұрғаны туралы тағы бір сұрақ қой."
+    }
+  },
+  "communication": {
+    "icon": "💬",
+    "name": { "en": "Communication", "ru": "Коммуникация", "kk": "Қарым-қатынас" },
+    "strength": {
+      "en": "You talk things through, explain clearly and are not afraid to ask.",
+      "ru": "Ты умеешь договариваться, понятно объясняешь и не боишься спрашивать.",
+      "kk": "Сен адамдармен келісе аласың, түсінікті айтасың және сұрақ қоюдан қорықпайсың."
+    },
+    "grow": {
+      "en": "Communication: explain a hard school topic to someone younger. If they understand it, so do you.",
+      "ru": "Коммуникация: объясни сложную школьную тему кому-то младше. Если тебя поняли, значит, получилось.",
+      "kk": "Қарым-қатынас: мектептегі қиын тақырыпты өзіңнен кіші біреуге түсіндіріп көр. Ол түсінсе, демек қолыңнан келді."
+    }
+  },
+  "resilience": {
+    "icon": "🌊",
+    "name": { "en": "Resilience", "ru": "Стрессоустойчивость", "kk": "Стреске төзімділік" },
+    "strength": {
+      "en": "You keep going when things are tense and know that rest matters too.",
+      "ru": "В напряжённый момент ты продолжаешь действовать и помнишь, что отдых тоже важен.",
+      "kk": "Қысылтаяң сәтте сен тоқтап қалмайсың және демалыстың да маңызды екенін білесің."
+    },
+    "grow": {
+      "en": "Resilience: find one thing that calms you down in five minutes, such as a walk or slow breathing, and use it before a test.",
+      "ru": "Стрессоустойчивость: найди то, что успокаивает тебя за пять минут, например прогулку или медленное дыхание, и попробуй это перед контрольной.",
+      "kk": "Стреске төзімділік: сені бес минутта тыныштандыратын нәрсені тап, мысалы серуен немесе баяу тыныс алу, және оны бақылау жұмысының алдында қолданып көр."
+    }
+  },
+  "responsibility": {
+    "icon": "🤝",
+    "name": { "en": "Responsibility", "ru": "Ответственность", "kk": "Жауапкершілік" },
+    "strength": {
+      "en": "You finish what you start and think about who depends on your work.",
+      "ru": "Ты доводишь дело до конца и думаешь о тех, кто зависит от твоей работы.",
+      "kk": "Сен бастаған ісіңді аяғына жеткізесің және жұмысыңа сенім артқан адамдарды ойлайсың."
+    },
+    "grow": {
+      "en": "Responsibility: take one regular task at home or at school for a month and do it without reminders.",
+      "ru": "Ответственность: возьми на месяц одно постоянное дело дома или в школе и выполняй его без напоминаний.",
+      "kk": "Жауапкершілік: үйде немесе мектепте бір тұрақты істі бір айға мойныңа алып, оны ешкім ескертпей-ақ орындап жүр."
+    }
+  },
+  "decisiveness": {
+    "icon": "⚡",
+    "name": { "en": "Decisiveness", "ru": "Решительность", "kk": "Шешімділік" },
+    "strength": {
+      "en": "You can make a decision even when there is little time and not everything is clear.",
+      "ru": "Ты принимаешь решение, даже когда мало времени и не всё ясно.",
+      "kk": "Уақыт аз, бәрі анық болмаса да, сен шешім қабылдай аласың."
+    },
+    "grow": {
+      "en": "Decisiveness: give yourself two minutes for small choices and do not go back to them.",
+      "ru": "Решительность: на мелкие решения давай себе две минуты и больше к ним не возвращайся.",
+      "kk": "Шешімділік: ұсақ шешімдерге өзіңе екі минут бер де, оларға қайта оралма."
+    }
+  },
+  "creativity": {
+    "icon": "🎨",
+    "name": { "en": "Creativity", "ru": "Творчество", "kk": "Шығармашылық" },
+    "strength": {
+      "en": "You look for an unusual way out when the usual one does not work.",
+      "ru": "Ты ищешь необычный выход, когда привычный не работает.",
+      "kk": "Үйреншікті жол көмектеспесе, сен ерекше шешім іздейсің."
+    },
+    "grow": {
+      "en": "Creativity: for any task, write down five solutions, even silly ones, before you choose.",
+      "ru": "Творчество: для любой задачи запиши пять решений, даже нелепых, и только потом выбирай.",
+      "kk": "Шығармашылық: кез келген тапсырмаға бес шешім жаз, тіпті күлкілісі де болсын, содан кейін ғана таңда."
+    }
+  }
+}

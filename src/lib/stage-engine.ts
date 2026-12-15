@@ -98,21 +98,6 @@ export class StageEngine {
     await this.tween(400, (p) => (this.curtain = 1 - p));
   }
 
-  /** Walks around while the AI is writing. */
-  async stroll() {
-    this.reset();
-    if (this.reducedMotion) return;
-    this.hero.alpha = 1;
-    for (;;) {
-      await this.walk(this.hero, 1080);
-      this.hero.pose = HERO.wave;
-      await this.wait(900);
-      await this.walk(this.hero, 450);
-      this.hero.pose = HERO.wave;
-      await this.wait(900);
-    }
-  }
-
   async play(scene: StageScene) {
     const firstScene = this.scene?.time === scene.time;
     if (!(await this.open(scene))) return;

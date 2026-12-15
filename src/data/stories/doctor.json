@@ -1,0 +1,351 @@
+{
+  "keyTraits": ["attention", "analysis", "empathy", "responsibility"],
+  "match": {
+    "strong": {
+      "en": "A doctor's work seems close to you. It means looking for clues, thinking about people and answering for the result, and today that suited you. Studying medicine takes many years and asks for a lot of patience, but it is worth serious consideration.",
+      "ru": "Похоже, работа врача тебе близка. В ней нужно искать подсказки, думать о людях и отвечать за результат, и сегодня тебе это подошло. Учиться на врача долго, и терпения понадобится много, но эту профессию стоит рассмотреть всерьёз.",
+      "kk": "Дәрігердің жұмысы саған жақын сияқты. Мұнда белгілерді іздеп, адамдарды ойлап, нәтижеге жауап беру керек, бүгін бұл саған сай келді. Дәрігер болу үшін ұзақ оқу керек, көп шыдам да қажет, бірақ бұл мамандықты шындап қарастырған жөн."
+    },
+    "partial": {
+      "en": "Some parts of a doctor's day suit you and some raise doubts. That is normal: medicine is also laboratories, research, pharmacy and public health, where there are fewer patients or fewer urgent decisions. Try to understand which moments felt like yours.",
+      "ru": "Что-то в дне врача тебе подходит, а что-то вызывает сомнения. Это нормально: медицина - это ещё и лаборатории, исследования, фармация, общественное здоровье, где меньше пациентов или срочных решений. Попробуй понять, какие моменты были по-настоящему твоими.",
+      "kk": "Дәрігер күнінің бір бөлігі саған сай, ал бір бөлігі күмән тудырады. Бұл қалыпты жағдай: медицинада зертхана, зерттеу, фармация және қоғамдық денсаулық сияқты бағыттар да бар, оларда науқас не шұғыл шешім азырақ. Қай сәттер саған шынымен жақын болғанын ойланып көр."
+    },
+    "weak": {
+      "en": "A doctor's day probably does not feel like yours, and that is a useful discovery. It is better to learn this in a few minutes than in the third year of medical school. Look at your strengths below: they will help in another career.",
+      "ru": "Скорее всего, день врача - не твоё, и это полезное открытие. Лучше узнать об этом за несколько минут, чем на третьем курсе медицинского. Посмотри на свои сильные стороны ниже: они пригодятся в другой профессии.",
+      "kk": "Дәрігердің күні саған онша сай емес сияқты, бұл да пайдалы жаңалық. Мұны медицина университетінің үшінші курсында емес, бірнеше минутта білген жақсы. Төмендегі мықты жақтарыңа қара: олар басқа мамандықта керек болады."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen biology and chemistry: this is the UNT pair for medicine. Khan Academy has free lessons on both.",
+      "ru": "Подтяни биологию и химию: это пара предметов ЕНТ для медицины. Бесплатные уроки по обоим предметам есть на Khan Academy.",
+      "kk": "Биология мен химияны күшейт: бұл - медицинаға арналған ҰБТ пәндерінің жұбы. Khan Academy сайтында екеуі бойынша да тегін сабақтар бар."
+    },
+    {
+      "en": "Read \"Complications\" by Atul Gawande: a surgeon honestly describes doubts, mistakes and difficult decisions.",
+      "ru": "Почитай книгу Атула Гаванде «Тяжёлый случай»: хирург честно рассказывает о сомнениях, ошибках и трудных решениях.",
+      "kk": "Атул Гаванденің «Complications» (орысша «Тяжёлый случай») кітабын оқып көр: хирург күмәні, қателіктері және қиын шешімдері туралы ашық айтады."
+    },
+    {
+      "en": "Take a first aid course and see how you feel when someone needs your help.",
+      "ru": "Пройди курс первой помощи и посмотри, что ты чувствуешь, когда кому-то нужна твоя помощь.",
+      "kk": "Алғашқы көмек курсынан өтіп, біреуге көмегің керек болғанда өзіңді қалай сезінетініңді байқап көр."
+    }
+  ],
+  "stories": [
+    {
+      "id": "cough",
+      "title": { "en": "A cough that won't go away", "ru": "Кашель, который не проходит", "kk": "Басылмай қойған жөтел" },
+      "summary": {
+        "en": "An ordinary appointment, a strange X-ray and a patient who wants to go home.",
+        "ru": "Обычный приём, странный снимок и пациентка, которая хочет домой.",
+        "kk": "Кәдімгі қабылдау, түсініксіз сурет және үйіне қайтқысы келетін науқас."
+      },
+      "scenes": [
+        {
+          "title": { "en": "The first patient", "ru": "Первая пациентка", "kk": "Алғашқы науқас" },
+          "place": "office",
+          "situation": {
+            "en": "Morning appointments at a clinic in Almaty. Aisha apa, 72, comes in. She has been coughing for three weeks, but she is more worried that her grandson is home alone. You have 15 minutes for the visit, and there is a queue outside the door.",
+            "ru": "Утренний приём в клинике Алматы. Заходит Айша апа, ей 72 года. Она кашляет уже третью неделю, но больше переживает, что внук остался дома один. На приём есть 15 минут, а за дверью очередь.",
+            "kk": "Алматыдағы емханада таңғы қабылдау. 72 жастағы Айша апа кірді. Үш аптадан бері жөтеледі, бірақ оны немересінің үйде жалғыз қалғаны көбірек алаңдатады. Қабылдауға 15 минут бар, ал есік алдында кезек тұр."
+          },
+          "visitor": {
+            "id": "grandmother",
+            "name": { "en": "Aisha apa, patient", "ru": "Айша апа, пациентка", "kk": "Айша апа, науқас" },
+            "line": {
+              "en": "Oh, it's nothing, doctor, just a cold. Write me a syrup and I'll go.",
+              "ru": "Да ерунда это, доктор, просто простуда. Выпишите мне сироп, и я пойду.",
+              "kk": "Түк те емес, дәрігер, жай суық тиген ғой. Сироп жазып беріңіз де, мен кетейін."
+            }
+          },
+          "options": [
+            {
+              "text": { "en": "Ask more: when it started and what else is wrong", "ru": "Расспросить: когда всё началось и что ещё беспокоит", "kk": "Қашан басталғанын, тағы не мазалайтынын сұрау" },
+              "feedback": {
+                "en": "Aisha apa remembers that she gets tired quickly and has lost weight. The visit takes ten minutes longer and the queue is unhappy, but now this does not look like a simple cold. You send her for an X-ray.",
+                "ru": "Айша апа вспоминает, что быстро устаёт и похудела. Приём затягивается на десять минут, очередь недовольна, зато теперь ясно: на обычную простуду это не похоже. Ты направляешь её на снимок.",
+                "kk": "Айша апа тез шаршайтынын, арықтап кеткенін есіне алды. Қабылдау он минутқа созылды, кезектегілер наразы, бірақ бұл жай суық тиюге ұқсамайтыны белгілі болды. Сен оны рентгенге жібересің."
+              },
+              "fact": {
+                "en": "A doctor gets many clues from conversation, before any tests. Asking questions is as much a tool here as a stethoscope.",
+                "ru": "Много подсказок врач получает из разговора, ещё до анализов. Умение спрашивать здесь такой же инструмент, как стетоскоп.",
+                "kk": "Дәрігер көп белгіні талдау нәтижесіне дейін, әңгіме кезінде-ақ біледі. Мұнда сұрай білу - стетоскоп сияқты құрал."
+              },
+              "traits": ["attention", "communication"]
+            },
+            {
+              "text": { "en": "Listen to her lungs and take her temperature right away", "ru": "Сразу послушать лёгкие и измерить температуру", "kk": "Бірден өкпесін тыңдап, қызуын өлшеу" },
+              "feedback": {
+                "en": "Breathing on the left side sounds weaker. That is a clue, and you send her for an X-ray. She mentions how tired she is only at the door, almost by accident.",
+                "ru": "Слева дыхание слышно хуже. Это зацепка, и ты направляешь её на снимок. О сильной усталости она упоминает только в дверях, почти случайно.",
+                "kk": "Сол жақтан тыныс алуы нашар естіледі. Бұл - маңызды белгі, сен оны рентгенге жібересің. Қатты шаршайтынын ол тек есік алдында, кездейсоқ айтып қалды."
+              },
+              "fact": {
+                "en": "An examination takes minutes, but learning to hear the difference between sounds takes years of practice.",
+                "ru": "Осмотр занимает минуты, а учиться слышать разницу между звуками приходится годами.",
+                "kk": "Тексеру бірнеше минут алады, ал дыбыстардың айырмасын ести білуге жылдар бойы үйренеді."
+              },
+              "traits": ["analysis"]
+            },
+            {
+              "text": { "en": "Prescribe a syrup and invite her back in a week", "ru": "Выписать сироп и позвать на приём через неделю", "kk": "Сироп жазып беріп, бір аптадан кейін қайта шақыру" },
+              "feedback": {
+                "en": "The queue starts moving faster. But at the door Aisha apa coughs so hard that she has to sit down. You come back to the examination and send her for an X-ray.",
+                "ru": "Очередь идёт быстрее. Но у двери Айша апа закашливается так, что ей приходится сесть. Ты возвращаешься к осмотру и направляешь её на снимок.",
+                "kk": "Кезек тезірек жылжи бастады. Бірақ есік алдында Айша апа қатты жөтеліп, отыруға мәжбүр болды. Сен қайта тексеріп, оны рентгенге жібересің."
+              },
+              "fact": {
+                "en": "Doctors get tired of queues, and the temptation to solve everything quickly appears every day. People rarely say this out loud.",
+                "ru": "Врачи устают от очередей, и соблазн решить всё быстро появляется каждый день. Вслух об этом говорят редко.",
+                "kk": "Дәрігерлер кезектен шаршайды, бәрін тез шеше салғысы келетін сәт күн сайын болады. Бұл туралы ашық айта бермейді."
+              },
+              "traits": ["decisiveness"]
+            }
+          ]
+        },
+        {
+          "title": { "en": "A spot on the X-ray", "ru": "Пятно на снимке", "kk": "Суреттегі дақ" },
+          "place": "xray",
+          "situation": {
+            "en": "Aisha apa's X-ray is ready. There is a light spot on the lung. It looks like inflammation, but the edge is blurred and you cannot be sure. Nurse Daniyar is waiting for what to write in her record.",
+            "ru": "Снимок Айши апы готов. На лёгком видно светлое пятно. Похоже на воспаление, но край размыт, и уверенности нет. Медбрат Данияр ждёт, что записать в карту.",
+            "kk": "Айша апаның суреті дайын. Өкпесінде ақшыл дақ көрінеді. Қабынуға ұқсайды, бірақ шеті бұлыңғыр, сондықтан нақты айту қиын. Мейіргер Данияр картаға не жазатынын күтіп тұр."
+          },
+          "visitor": {
+            "id": "nurse",
+            "name": { "en": "Daniyar, nurse", "ru": "Данияр, медбрат", "kk": "Данияр, мейіргер" },
+            "line": {
+              "en": "Shall we write pneumonia? Or leave a question mark for now?",
+              "ru": "Пишем пневмонию? Или пока ставим знак вопроса?",
+              "kk": "Пневмония деп жазамыз ба? Әлде әзірге сұрақ белгісін қоямыз ба?"
+            }
+          },
+          "options": [
+            {
+              "text": { "en": "Call a radiologist and look at the picture together", "ru": "Позвать рентгенолога и посмотреть снимок вместе", "kk": "Рентгенологты шақырып, суретті бірге қарау" },
+              "feedback": {
+                "en": "The radiologist leaves her own work and finds an old scar next to the fresh inflammation. It takes twenty minutes, but now you can trust the diagnosis more.",
+                "ru": "Рентгенолог отрывается от своей работы и находит рядом со свежим воспалением старый рубец. Уходит двадцать минут, зато диагнозу теперь больше доверия.",
+                "kk": "Рентгенолог өз жұмысын қоя тұрып, жаңа қабынудың жанынан ескі тыртық тапты. Жиырма минут кетті, бірақ енді диагнозға сенім артты."
+              },
+              "fact": {
+                "en": "Asking colleagues for advice is a normal part of the job, not a sign of weakness. Difficult cases are often discussed by a whole group of doctors.",
+                "ru": "Советоваться с коллегами - обычная часть работы, а не признак слабости. Сложные случаи часто разбирает целая группа врачей.",
+                "kk": "Әріптестермен ақылдасу - жұмыстың қалыпты бөлігі, әлсіздік емес. Күрделі жағдайларды көбіне бірнеше дәрігер бірге талдайды."
+              },
+              "traits": ["communication", "attention"]
+            },
+            {
+              "text": { "en": "Order a blood test and find last year's X-ray", "ru": "Назначить анализ крови и найти прошлогодний снимок", "kk": "Қан талдауын тағайындап, былтырғы суретті табу" },
+              "feedback": {
+                "en": "There was no spot on last year's picture, so it is new. The blood test also points to inflammation, but you have to wait for it until lunch.",
+                "ru": "На прошлогоднем снимке пятна не было, значит, оно новое. Анализ крови тоже говорит о воспалении, но ждать его приходится до обеда.",
+                "kk": "Былтырғы суретте дақ жоқ екен, демек ол жаңадан пайда болған. Қан талдауы да қабынуды көрсетті, бірақ оны түске дейін күтуге тура келді."
+              },
+              "fact": {
+                "en": "A diagnosis is often put together like a puzzle. Living with uncertainty while pieces are missing is hard even for experienced doctors.",
+                "ru": "Диагноз часто складывается как пазл. Жить с неопределённостью, пока не хватает деталей, трудно даже опытным врачам.",
+                "kk": "Диагноз көбіне пазл сияқты құралады. Бөлшектері жетпей тұрғанда белгісіздікке шыдау тәжірибелі дәрігерге де оңай емес."
+              },
+              "traits": ["analysis", "attention"]
+            },
+            {
+              "text": { "en": "Write pneumonia and start treatment now", "ru": "Записать пневмонию и начать лечение сейчас", "kk": "Пневмония деп жазып, емді қазір бастау" },
+              "feedback": {
+                "en": "Treatment starts early, and for an older person that is a plus. An hour later the radiologist notices a detail that has to be checked separately.",
+                "ru": "Лечение начинается рано, и для пожилого человека это плюс. Через час рентгенолог замечает деталь, которую нужно проверить отдельно.",
+                "kk": "Ем ерте басталды, егде адам үшін бұл жақсы. Бір сағаттан кейін рентгенолог бөлек тексеруді қажет ететін бір нәрсені байқады."
+              },
+              "fact": {
+                "en": "Sometimes a doctor has to act before everything is clear. The hardest part is knowing when it is possible to wait.",
+                "ru": "Иногда врачу приходится действовать до полной ясности. Сложнее всего понять, когда подождать можно, а когда нельзя.",
+                "kk": "Кейде дәрігер бәрі анықталмай тұрып әрекет етуге мәжбүр. Ең қиыны - қашан күтуге болатынын, қашан болмайтынын түсіну."
+              },
+              "traits": ["decisiveness", "resilience"]
+            }
+          ]
+        },
+        {
+          "title": { "en": "A mountain of records", "ru": "Гора записей", "kk": "Толып жатқан жазбалар" },
+          "place": "office",
+          "situation": {
+            "en": "Aisha apa is now in a hospital ward. Twenty minutes are left for lunch, and there are eight unfinished records on the screen. In Aisha apa's record the \"allergies\" field is empty.",
+            "ru": "Айшу апу положили в палату. На обед остаётся двадцать минут, а на экране восемь незаполненных карт. В карте Айши апы пустует графа «аллергия».",
+            "kk": "Айша апаны палатаға жатқызды. Түскі асқа жиырма минут қалды, ал экранда толтырылмаған сегіз карта тұр. Айша апаның картасында «аллергия» деген жол бос."
+          },
+          "options": [
+            {
+              "text": { "en": "Find out about the allergy first, then fill in the rest", "ru": "Сначала узнать про аллергию, потом заполнить остальное", "kk": "Алдымен аллергиясын анықтап, қалғанын кейін толтыру" },
+              "feedback": {
+                "en": "Daniyar asks Aisha apa and calls back: one antibiotic once gave her a rash. The note gets into her record in time. Lunch turns into tea on the go.",
+                "ru": "Данияр спрашивает Айшу апу и перезванивает: от одного антибиотика у неё была сыпь. Запись попадает в карту вовремя. Обед превращается в чай на ходу.",
+                "kk": "Данияр Айша ападан сұрап, қайта хабарласты: бір антибиотиктен денесіне бөртпе шыққан екен. Жазба картаға дер кезінде түсті. Түскі астың орнына жүріп бара жатып шай іштің."
+              },
+              "fact": {
+                "en": "Boring checks of small details protect patients every day, although nobody makes TV series about them.",
+                "ru": "Скучная проверка мелочей каждый день защищает пациентов, хотя сериалов о ней не снимают.",
+                "kk": "Ұсақ-түйекті тексеру қызықсыз көрінеді, бірақ ол науқастарды күн сайын қорғайды. Ол туралы сериал түсірілмейді."
+              },
+              "traits": ["attention", "responsibility"]
+            },
+            {
+              "text": { "en": "Make a template so records take less time", "ru": "Сделать шаблон, чтобы карты заполнялись быстрее", "kk": "Карталар тезірек толтырылуы үшін үлгі жасау" },
+              "feedback": {
+                "en": "Half an hour later the records are ready, and tomorrow will be easier. But a template cannot fill in the allergy field: Daniyar notices that it is empty.",
+                "ru": "Через полчаса карты готовы, и завтра будет проще. Но графу про аллергию шаблон не заполнит: пустое место замечает Данияр.",
+                "kk": "Жарты сағатта карталар дайын болды, ертең де жеңілірек болады. Бірақ аллергия туралы жолды үлгі толтыра алмайды: бос тұрғанын Данияр байқады."
+              },
+              "fact": {
+                "en": "Records take more of a doctor's time than people think. Colleagues are grateful to those who can make this work simpler.",
+                "ru": "Записи отнимают у врача больше времени, чем кажется со стороны. Тем, кто умеет упростить эту работу, коллеги благодарны.",
+                "kk": "Жазба жұмысы дәрігердің сырттан көрінгеннен көбірек уақытын алады. Оны жеңілдете алатын адамға әріптестері риза болады."
+              },
+              "traits": ["creativity", "analysis"]
+            },
+            {
+              "text": { "en": "Have lunch and rest, finish the records in the evening", "ru": "Пообедать и передохнуть, а карты закончить вечером", "kk": "Тамақтанып, демалып алу, карталарды кешке бітіру" },
+              "feedback": {
+                "en": "Your head is clear, and it is easier to work after the break. But the ward calls to ask about the allergy, and you have to look for the answer in a hurry.",
+                "ru": "Голова отдыхает, и после перерыва работать легче. Но из палаты звонят с вопросом про аллергию, и ответ приходится искать в спешке.",
+                "kk": "Басың демалып, үзілістен кейін жұмыс істеу жеңілдеді. Бірақ палатадан аллергиясы туралы сұрап қоңырау шалды, жауабын асығыс іздеуге тура келді."
+              },
+              "fact": {
+                "en": "Burnout among doctors is a real problem, and taking breaks is a skill too. The question is what can wait and what cannot.",
+                "ru": "Выгорание у врачей - настоящая проблема, и делать паузы тоже нужно уметь. Вопрос в том, что может подождать, а что нет.",
+                "kk": "Дәрігерлердің шаршап, күйзеліске түсуі - шынайы мәселе, сондықтан үзіліс жасай білу де керек. Мәселе - нені кейінге қалдыруға болатынында."
+              },
+              "traits": ["resilience"]
+            }
+          ]
+        },
+        {
+          "title": { "en": "\"I want to go home\"", "ru": "«Хочу домой»", "kk": "«Үйге қайтқым келеді»" },
+          "place": "ward",
+          "situation": {
+            "en": "In the ward Aisha apa has already packed her bag. She wants to go home: her grandson is alone, and the hospital scares her. Treatment has only just started, and leaving now is risky.",
+            "ru": "В палате Айша апа уже собрала сумку. Она хочет домой: внук один, а в больнице ей страшно. Лечение только началось, и уходить сейчас рискованно.",
+            "kk": "Палатада Айша апа сөмкесін жинап қойыпты. Ол үйіне қайтқысы келеді: немересі жалғыз, ал ауруханада оған қорқынышты. Ем енді ғана басталды, қазір кету қауіпті."
+          },
+          "visitor": {
+            "id": "grandmother",
+            "name": { "en": "Aisha apa, patient", "ru": "Айша апа, пациентка", "kk": "Айша апа, науқас" },
+            "line": {
+              "en": "Let me go, doctor. At home even the walls heal.",
+              "ru": "Отпустите меня, доктор. Дома и стены лечат.",
+              "kk": "Мені жіберіңізші, дәрігер. Өз үйімде тезірек жазылып кетемін ғой."
+            }
+          },
+          "options": [
+            {
+              "text": { "en": "Ask her what frightens her the most", "ru": "Спросить, что её пугает больше всего", "kk": "Оны ең қатты не қорқытатынын сұрау" },
+              "feedback": {
+                "en": "Her husband once went to hospital and never came back. Aisha apa cries, then agrees to stay at least until morning. The talk takes half an hour while other patients wait.",
+                "ru": "Её муж однажды попал в больницу и не вернулся. Айша апа плачет, а потом соглашается остаться хотя бы до утра. Разговор занимает полчаса, и другие пациенты ждут.",
+                "kk": "Күйеуі бірде ауруханаға түсіп, үйге қайтпаған екен. Айша апа жылап алды да, кем дегенде таңға дейін қалуға келісті. Әңгіме жарты сағатқа созылды, басқа науқастар күтіп қалды."
+              },
+              "fact": {
+                "en": "Behind a refusal there is often fear, not stubbornness. Such conversations touch the doctor too, and you have to learn to live with that feeling.",
+                "ru": "За отказом часто стоит страх, а не упрямство. Такие разговоры трогают и врача, и с этим чувством нужно учиться жить.",
+                "kk": "Бас тартудың артында көбіне қыңырлық емес, қорқыныш жатады. Мұндай әңгіме дәрігерге де әсер етеді, сол сезіммен өмір сүруді үйрену керек."
+              },
+              "traits": ["empathy", "communication"]
+            },
+            {
+              "text": { "en": "Show her the X-ray and explain the risk in simple words", "ru": "Показать снимок и простыми словами объяснить риск", "kk": "Суретті көрсетіп, қауіпті қарапайым тілмен түсіндіру" },
+              "feedback": {
+                "en": "Aisha apa studies the picture for a long time and asks precise questions. Now she understands why she needs treatment and stays, but she still worries about her grandson.",
+                "ru": "Айша апа долго смотрит на снимок и задаёт точные вопросы. Теперь она понимает, зачем нужно лечение, и остаётся, но тревога за внука никуда не уходит.",
+                "kk": "Айша апа суретке ұзақ қарап, нақты сұрақтар қойды. Енді емнің не үшін керек екенін түсініп, қалуға келісті, бірақ немересіне алаңдауы басылған жоқ."
+              },
+              "fact": {
+                "en": "An adult patient can usually refuse treatment, so a doctor convinces rather than orders. Explaining hard things simply is daily work.",
+                "ru": "Взрослый пациент обычно может отказаться от лечения, поэтому врач убеждает, а не приказывает. Просто объяснять сложное приходится каждый день.",
+                "kk": "Ересек науқас әдетте емнен бас тарта алады, сондықтан дәрігер бұйырмайды, сендіреді. Күрделі нәрсені қарапайым түсіндіру - күнделікті жұмыс."
+              },
+              "traits": ["communication", "analysis"]
+            },
+            {
+              "text": { "en": "Call her daughter and find someone to stay with the boy", "ru": "Позвонить дочери и найти, кто побудет с внуком", "kk": "Қызына қоңырау шалып, немересіне қарайтын адам табу" },
+              "feedback": {
+                "en": "Her daughter leaves work early and picks up the boy. Aisha apa takes her things out of the bag at once. She never mentions how scared she is.",
+                "ru": "Дочь отпрашивается с работы и забирает мальчика. Айша апа сразу достаёт вещи из сумки. О том, как ей страшно, она так и не говорит.",
+                "kk": "Қызы жұмысынан сұранып, баланы алып кетті. Айша апа заттарын сөмкесінен бірден шығарды. Бірақ қатты қорқып жүргенін айтпай қалды."
+              },
+              "fact": {
+                "en": "Sometimes solving an everyday problem helps more than long explanations. Doctors think not only about the illness but also about the life around it.",
+                "ru": "Иногда решить бытовую проблему полезнее долгих объяснений. Врач думает не только о болезни, но и о жизни вокруг неё.",
+                "kk": "Кейде тұрмыстық мәселені шешу ұзақ түсіндіруден пайдалырақ. Дәрігер тек ауруды емес, науқастың өмірін де ойлайды."
+              },
+              "traits": ["creativity", "empathy"]
+            }
+          ]
+        },
+        {
+          "title": { "en": "End of the shift", "ru": "Конец смены", "kk": "Ауысымның соңы" },
+          "place": "office",
+          "situation": {
+            "en": "Your shift is over. Aisha apa's temperature is going down. Daniyar is staying for the night, and he needs to know everything important about the patients. At home they are waiting for you with dinner.",
+            "ru": "Смена закончилась. Температура у Айши апы снижается. Данияр остаётся на ночь, и ему нужно знать всё важное о пациентах. А дома тебя ждут к ужину.",
+            "kk": "Ауысым бітті. Айша апаның қызуы түсіп келеді. Данияр түнге қалады, оған науқастар туралы маңызды нәрсенің бәрін білу керек. Ал үйде сені кешкі асқа күтіп отыр."
+          },
+          "visitor": {
+            "id": "nurse",
+            "name": { "en": "Daniyar, nurse", "ru": "Данияр, медбрат", "kk": "Данияр, мейіргер" },
+            "line": {
+              "en": "Will you tell me in short? Or leave the notes, I'll figure it out.",
+              "ru": "Расскажете коротко? Или оставьте записи, я разберусь.",
+              "kk": "Қысқаша айтып бересіз бе? Әлде жазбаларды қалдырыңыз, өзім түсініп аламын."
+            }
+          },
+          "options": [
+            {
+              "text": { "en": "Go through every patient together with Daniyar", "ru": "Пройтись по каждому пациенту вместе с Данияром", "kk": "Әр науқасты Даниярмен бірге талқылап шығу" },
+              "feedback": {
+                "en": "It takes forty minutes and dinner gets cold. But Daniyar asks about Aisha apa's allergy again, and together you correct a mistake in the notes.",
+                "ru": "Уходит сорок минут, и ужин остывает. Зато Данияр переспрашивает про аллергию Айши апы, и вы вместе исправляете неточность в записях.",
+                "kk": "Қырық минут кетті, кешкі ас суып қалды. Есесіне Данияр Айша апаның аллергиясын қайта сұрап, екеуің жазбадағы қатені түзеттіңдер."
+              },
+              "fact": {
+                "en": "Handing over a shift is one of the riskiest moments of the day: this is when important details get lost.",
+                "ru": "Передача смены - один из самых рискованных моментов дня: именно тогда теряются важные детали.",
+                "kk": "Ауысым тапсыру - күннің ең қауіпті сәттерінің бірі: маңызды мәліметтер дәл сол кезде жоғалып кетеді."
+              },
+              "traits": ["responsibility", "communication"]
+            },
+            {
+              "text": { "en": "Write a short list: who, what matters, when to call", "ru": "Написать короткий список: кто, что важно, когда звонить", "kk": "Қысқа тізім жазу: кім, не маңызды, қашан қоңырау шалу керек" },
+              "feedback": {
+                "en": "The list fits on one page, and Daniyar is glad. At night he calls once, with a question that was not on the list.",
+                "ru": "Список помещается на одну страницу, и Данияр рад. Ночью он звонит один раз, с вопросом, которого в списке не было.",
+                "kk": "Тізім бір бетке сыйды, Данияр риза. Түнде ол бір рет қоңырау шалды: тізімде жоқ бір сұрақ шығыпты."
+              },
+              "fact": {
+                "en": "Many hospitals have ready-made schemes for handing over a shift. They work like a pilot's checklist: nothing depends on memory alone.",
+                "ru": "Во многих больницах есть готовые схемы для передачи смены. Они работают как чек-лист у лётчиков: не всё держится на памяти.",
+                "kk": "Көптеген ауруханада ауысым тапсырудың дайын үлгісі бар. Ол ұшқыштардың тексеру парағына ұқсайды: бәрі тек есте сақтауға сүйенбейді."
+              },
+              "traits": ["analysis", "attention"]
+            },
+            {
+              "text": { "en": "Say goodnight to Aisha apa and leave the notes to Daniyar", "ru": "Зайти попрощаться к Айше апе, а записи оставить Данияру", "kk": "Айша апамен қоштасып, жазбаларды Даниярға қалдыру" },
+              "feedback": {
+                "en": "Aisha apa smiles and falls asleep more calmly. Daniyar works through the notes on his own and calls you at home twice.",
+                "ru": "Айша апа улыбается и засыпает спокойнее. Данияр разбирается в записях сам и дважды звонит тебе домой.",
+                "kk": "Айша апа жымиып, тынышырақ ұйықтап кетті. Данияр жазбаларды өзі қарап, саған үйге екі рет қоңырау шалды."
+              },
+              "fact": {
+                "en": "A doctor's work rarely ends exactly on time: thoughts about patients go home with you.",
+                "ru": "Работа врача редко заканчивается ровно по часам: мысли о пациентах уходят домой вместе с тобой.",
+                "kk": "Дәрігердің жұмысы сағат соққанда бітіп қалмайды: науқастар туралы ой үйге дейін бірге барады."
+              },
+              "traits": ["empathy"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 import type { Localized } from "@/i18n";
 import stagesJson from "@/data/stages.json";
 
-/** `hint` explains the picture to the LLM, `name` is shown to the player. */
-export type Place = { id: string; hint: string; name: Localized; desk?: boolean; outdoors?: boolean };
-export type Stage = { places: Place[]; visitors: { id: string; hint: string }[] };
+/** Ids are the names of the pictures in public/stage/<career>. */
+export type Place = { id: string; name: Localized; desk?: boolean; outdoors?: boolean };
+export type Stage = { places: Place[]; visitors: string[] };
 
 const stages: Record<string, Stage> = stagesJson;
 

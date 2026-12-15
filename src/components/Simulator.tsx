@@ -3,54 +3,36 @@
 import Link from "next/link";
 import { useCallback, useState, type ReactNode } from "react";
 import type { Dictionary, Lang } from "@/i18n";
-import type { Sample } from "@/lib/sample";
-import { getStage } from "@/lib/stages";
-import { useReducedMotion } from "@/lib/use-reduced-motion";
 import {
   DAY_TIMES,
   FEELINGS,
-  getLevel,
+  getResult,
+  type CareerStories,
   type Choice,
-  type Day,
   type Feeling,
-  type SimulatorError,
-  type SimulatorRequest,
-  type Verdict,
+  type Story,
+  type TraitTexts,
 } from "@/lib/simulator";
+import { getStage } from "@/lib/stages";
+import { useReducedMotion } from "@/lib/use-reduced-motion";
 import { Stage } from "./Stage";
 import { TypedText } from "./TypedText";
 
-type CareerInfo = { id: string; icon: string; title: string };
 type Props = {
   lang: Lang;
   t: Dictionary["sim"];
-  career: CareerInfo;
-  /** The example day always belongs to the programmer career. */
-  sampleCareer: CareerInfo;
-  sample: Sample;
+  career: { id: string; icon: string; title: string };
+  /** Missing while the stories of this career are not written yet. */
+  stories: CareerStories | null;
+  traits: TraitTexts;
 };
 /** What is being typed in the current scene. Answers appear after the text, at "choose". */
 type Step = "situation" | "line" | "choose";
-type Phase = "intro" | "loading-day" | "scene" | "loading-verdict" | "verdict";
 
 const FEELING_ICONS: Record<Feeling, string> = { liked: "😍", neutral: "🙂", disliked: "😴" };
 
 const primaryButton = "rounded-full bg-ink px-7 py-3.5 text-center text-lg font-bold text-white hover:bg-brand-dark";
 const secondaryButton = "rounded-full border-2 border-ink px-6 py-3 text-center font-bold hover:bg-mist";
-
-async function callApi<T>(body: SimulatorRequest): Promise<{ data: T } | { error: SimulatorError }> {
-  try {
-    const response = await fetch("/api/simulator", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
-    const json = await response.json();
-    return response.ok ? { data: json } : { error: json.error ?? "failed" };
-  } catch {
-    return { error: "failed" };
-  }
-}
 
 /** Focuses the new heading and scrolls to it, so phone and screen reader users follow the story. */
 const focusOnMount = (element: HTMLElement | null) => {
@@ -65,22 +47,18 @@ const revealOnMount = (element: HTMLElement | null) => {
   element?.scrollIntoView({ block: "nearest" });
 };
 
-export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sample }: Props) {
-  const [phase, setPhase] = useState<Phase>("intro");
-  const [isSample, setIsSample] = useState(false);
-  const [day, setDay] = useState<Day | null>(null);
-  const [sceneIndex, setSceneIndex] = useState(0);
+export function Simulator({ lang, t, career, stories, traits }: Props) {
+  // No story: the player is choosing one. All scenes answered: the day is over.
+  const [story, setStory] = useState<Story | null>(null);
+  const [choices, setChoices] = useState<Choice[]>([]);
   const [picked, setPicked] = useState<number | null>(null);
   const [step, setStep] = useState<Step>("situation");
   const [skipped, setSkipped] = useState(false);
   const [feedbackDone, setFeedbackDone] = useState(false);
-  const [choices, setChoices] = useState<Choice[]>([]);
-  const [verdict, setVerdict] = useState<Verdict | null>(null);
-  const [error, setError] = useState<SimulatorError | null>(null);
 
-  const career = isSample ? sampleCareer : selectedCareer;
   const stage = getStage(career.id);
-  const scene = day?.scenes[sceneIndex];
+  const sceneIndex = choices.length;
+  const scene = story?.scenes[sceneIndex];
   const instantText = useReducedMotion() || skipped;
 
   const hasLine = Boolean(scene?.visitor);
@@ -93,115 +71,51 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
   const finishLine = useCallback(() => setStep("choose"), []);
   const finishFeedback = useCallback(() => setFeedbackDone(true), []);
 
-  function openScene(index: number) {
-    setSceneIndex(index);
+  /** Opens the scene that follows the given choices. */
+  function openScene(newStory: Story | null, newChoices: Choice[]) {
+    setStory(newStory);
+    setChoices(newChoices);
     setPicked(null);
     setStep("situation");
     setSkipped(false);
     setFeedbackDone(false);
   }
 
-  function beginDay(newDay: Day, fromSample: boolean) {
-    setDay(newDay);
-    setIsSample(fromSample);
-    openScene(0);
-    setChoices([]);
-    setVerdict(null);
-    setError(null);
-    setPhase("scene");
-  }
-
-  async function startDay() {
-    setError(null);
-    setIsSample(false);
-    setPhase("loading-day");
-    const result = await callApi<Day>({ action: "day", careerId: selectedCareer.id, lang });
-    if ("error" in result) {
-      setError(result.error);
-      setPhase("intro");
-    } else {
-      beginDay(result.data, false);
-    }
-  }
-
-  async function finishDay(allChoices: Choice[]) {
-    setError(null);
-    if (isSample) {
-      setVerdict(sample.verdicts[getLevel(allChoices)]);
-      setPhase("verdict");
-      return;
-    }
-    setPhase("loading-verdict");
-    const result = await callApi<Verdict>({ action: "verdict", careerId: career.id, lang, choices: allChoices });
-    if ("error" in result) setError(result.error);
-    else setVerdict(result.data);
-    setPhase("verdict");
-  }
-
   function rateScene(feeling: Feeling) {
-    if (!day || !scene || picked === null) return;
-    const option = scene.options[picked];
-    const allChoices = [
-      ...choices,
-      // The API accepts limited lengths, so trim unusually long texts.
-      { title: scene.title.slice(0, 200), choice: option.text.slice(0, 500), fit: option.fit, feeling },
-    ];
-    setChoices(allChoices);
-
-    if (sceneIndex + 1 < day.scenes.length) {
-      openScene(sceneIndex + 1);
-    } else {
-      void finishDay(allChoices);
-    }
+    if (!scene || picked === null) return;
+    openScene(story, [...choices, { traits: scene.options[picked].traits, feeling }]);
   }
 
-  /** Keeps one stage alive in all phases of the day, so the characters move without restarts. */
+  const translationNote = t.translationNote && <p className="mt-3 text-sm text-muted">{t.translationNote}</p>;
+  const corners = stage ? "rounded-b-3xl" : "rounded-3xl";
+
+  /** Keeps one stage alive from the greeting to the last scene, so the characters move without restarts. */
   function withStage(panel: ReactNode) {
     const option = picked === null ? null : scene?.options[picked];
-    const isPlaying = phase === "scene";
     let talking: "hero" | "visitor" | null = null;
-    if (isPlaying && option && !feedbackDone) talking = "hero";
-    else if (isPlaying && !option && step === "line") talking = "visitor";
+    if (option && !feedbackDone) talking = "hero";
+    else if (scene && !option && step === "line") talking = "visitor";
 
     return (
       <div data-game className="scroll-mt-3">
         {stage && (
           <Stage
-            key={career.id}
             lang={lang}
             careerId={career.id}
             stage={stage}
-            mode={isPlaying ? "play" : phase === "intro" ? "greet" : "stroll"}
-            scene={isPlaying || phase === "loading-verdict" ? scene : undefined}
-            sceneIndex={isPlaying || phase === "loading-verdict" ? sceneIndex : 0}
+            scene={scene}
+            sceneIndex={sceneIndex}
             talking={talking}
-            cheering={isPlaying && feedbackDone && option?.fit === 2}
+            // Visitors are happy when they feel heard.
+            cheering={feedbackDone && Boolean(option?.traits.includes("empathy"))}
           />
         )}
         {panel}
       </div>
     );
   }
-  const corners = stage ? "rounded-b-3xl" : "rounded-3xl";
 
-  if (phase === "loading-day" || phase === "loading-verdict") {
-    return withStage(
-      <div
-        role="status"
-        className={`sky-1 flex flex-col items-center justify-center p-6 text-center ${corners} ${stage ? "min-h-48" : "min-h-96"}`}
-      >
-        {!stage && (
-          <span aria-hidden className="mb-6 animate-bounce text-6xl motion-reduce:animate-none">
-            {career.icon}
-          </span>
-        )}
-        <p className="text-2xl font-bold">{phase === "loading-day" ? t.loading : t.verdictLoading}</p>
-        <p className="mt-2">{t.loadingHint}</p>
-      </div>,
-    );
-  }
-
-  if (phase === "scene" && day && scene) {
+  if (story && scene) {
     const option = picked === null ? null : scene.options[picked];
 
     return withStage(
@@ -222,7 +136,7 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
 
           <div key={sceneIndex}>
             <p className="mt-4 font-medium">
-              {career.icon} {career.title}, {t.situation.toLowerCase()} {sceneIndex + 1} {t.of} {day.scenes.length}
+              {career.icon} {career.title}, {t.situation.toLowerCase()} {sceneIndex + 1} {t.of} {story.scenes.length}
               <span className="sr-only">, {DAY_TIMES[sceneIndex]}</span>
             </p>
             <h2 ref={focusOnMount} tabIndex={-1} className="mt-2 text-2xl font-extrabold outline-none sm:text-3xl">
@@ -268,7 +182,7 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
               <section
                 ref={revealOnMount}
                 tabIndex={-1}
-                className="rise mt-6 scroll-mb-4 rounded-2xl bg-white p-5 outline-none"
+                className="rise mt-6 scroll-mt-72 scroll-mb-4 sm:scroll-mt-4 rounded-2xl bg-white p-5 outline-none"
               >
                 <h3>
                   <span className="text-sm font-medium text-muted">{t.yourChoice}</span>
@@ -276,6 +190,10 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
                 </h3>
                 <p className="mt-3 text-lg leading-relaxed">
                   <TypedText text={option.feedback} instant={instantText} onDone={finishFeedback} />
+                </p>
+                <p className="mt-4 rounded-xl bg-sun-soft px-4 py-3 leading-relaxed">
+                  <span className="block font-bold">{t.fact}</span>
+                  {option.fact}
                 </p>
                 <p className="mt-6 font-bold">{t.feel}</p>
                 <div className="mt-3 grid grid-cols-3 gap-2">
@@ -294,23 +212,23 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
             )}
           </div>
         </article>
-        <p className="mt-3 text-sm text-muted">{isSample ? t.exampleBadge : t.aiBadge}</p>
+        {translationNote}
       </>,
     );
   }
 
-  if (phase === "verdict" && verdict) {
-    const level = getLevel(choices);
+  if (story && stories) {
+    const result = getResult(stories.keyTraits, story, choices);
 
     return (
       <div className="rise">
         <div className="sky-4 rounded-3xl p-5 sm:p-10">
           <p className="font-medium">
-            {career.icon} {career.title}
+            {career.icon} {career.title}: {story.title}
           </p>
           <h2 ref={focusOnMount} tabIndex={-1} className="mt-2 scroll-mt-24 outline-none">
             <span className="block text-lg font-medium">{t.verdictTitle}</span>
-            <span className="mt-1 block text-3xl font-extrabold sm:text-5xl">{t.match[level]}</span>
+            <span className="mt-1 block text-3xl font-extrabold sm:text-5xl">{t.match[result.level]}</span>
           </h2>
           <ol className="mt-6 flex flex-wrap gap-2">
             {choices.map((choice, i) => (
@@ -322,39 +240,46 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
           </ol>
         </div>
 
-        <div className="mt-8 max-w-2xl space-y-8 text-lg leading-relaxed">
-          <p>{verdict.explanation}</p>
-          <section>
-            <h3 className="text-xl font-bold">{t.strengths}</h3>
-            <ul className="mt-2 list-disc pl-5 marker:text-brand">
-              {verdict.strengths.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </section>
-          <section>
-            <h3 className="text-xl font-bold">{t.consider}</h3>
-            <p className="mt-2">{verdict.consider}</p>
-          </section>
-          <section className="rounded-2xl bg-sun-soft p-5">
-            <h3 className="text-xl font-bold">{t.next}</h3>
-            <p className="mt-2">{verdict.next}</p>
-          </section>
-          <p className="text-base text-muted">
-            {t.note} {isSample ? t.exampleBadge : t.aiBadge}.
-          </p>
-        </div>
+        <p className="mt-8 max-w-3xl text-lg leading-relaxed">{stories.match[result.level]}</p>
+
+        <section className="mt-8">
+          <h3 className="text-xl font-bold">{t.traits}</h3>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+            {result.strengths.map((trait) => (
+              <li key={trait} className="rounded-2xl border border-line p-5">
+                <span aria-hidden className="text-3xl">
+                  {traits[trait].icon}
+                </span>
+                <span className="mt-2 block text-lg font-bold">{traits[trait].name}</span>
+                <span className="mt-1 block leading-relaxed">{traits[trait].strength}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="mt-8 rounded-2xl bg-sun-soft p-5 text-lg leading-relaxed">
+          {result.grow && (
+            <>
+              <h3 className="text-xl font-bold">{t.grow}</h3>
+              <p className="mt-2 mb-6">{traits[result.grow].grow}</p>
+            </>
+          )}
+          <h3 className="text-xl font-bold">{t.explore}</h3>
+          <ul className="mt-2 list-disc space-y-2 pl-5 marker:text-brand">
+            {stories.explore.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+
+        <p className="mt-6 text-muted">{t.note}</p>
+        {translationNote}
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <Link href={`/${lang}/careers/${career.id}`} className={primaryButton}>
             {t.about}
           </Link>
-          <button
-            onClick={() => {
-              setIsSample(false);
-              setPhase("intro");
-            }}
-            className={`cursor-pointer ${secondaryButton}`}>
+          <button onClick={() => openScene(null, [])} className={`cursor-pointer ${secondaryButton}`}>
             {t.again}
           </button>
           <Link href={`/${lang}`} className={secondaryButton}>
@@ -365,41 +290,39 @@ export function Simulator({ lang, t, career: selectedCareer, sampleCareer, sampl
     );
   }
 
-  // Intro, also reached when the day or the verdict could not be generated.
-  const verdictFailed = phase === "verdict";
-
   return withStage(
-    <div className={`sky-0 p-5 sm:p-10 ${corners}`}>
-      <p className="font-medium">{t.label}</p>
-      <h1 className="mt-2 text-4xl font-extrabold tracking-tight sm:text-6xl">
-        {selectedCareer.title} <span aria-hidden>{selectedCareer.icon}</span>
-      </h1>
-      <p className="mt-4 max-w-xl text-lg leading-relaxed">{t.intro}</p>
+    <>
+      <div className={`sky-0 p-5 sm:p-10 ${corners}`}>
+        <p className="font-medium">{t.label}</p>
+        <h1 className="mt-2 text-4xl font-extrabold tracking-tight sm:text-6xl">
+          {career.title} <span aria-hidden>{career.icon}</span>
+        </h1>
+        <p className="mt-4 max-w-xl text-lg leading-relaxed">{stories ? t.intro : t.soonText}</p>
 
-      {error && (
-        <p role="alert" className="mt-6 max-w-xl rounded-2xl bg-white p-4 font-medium">
-          {t.errors[error]}
-        </p>
-      )}
-
-      <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-        {error !== "not_configured" && (
-          <button
-            onClick={() => (verdictFailed ? finishDay(choices) : startDay())}
-            className={`cursor-pointer ${primaryButton}`}
-          >
-            {error ? t.retry : t.start}
-          </button>
-        )}
-        {error && (
-          <button
-            onClick={() => beginDay(sample.day, true)}
-            className={`cursor-pointer ${error === "not_configured" ? primaryButton : secondaryButton}`}
-          >
-            {t.example}
-          </button>
+        {stories ? (
+          <>
+            <h2 className="mt-8 text-xl font-bold">{t.pickStory}</h2>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+              {stories.stories.map((item) => (
+                <li key={item.id}>
+                  <button
+                    onClick={() => openScene(item, [])}
+                    className="group h-full w-full cursor-pointer rounded-2xl border-2 border-transparent bg-white p-5 text-left hover:border-brand"
+                  >
+                    <span className="block text-xl font-bold group-hover:text-brand">{item.title} →</span>
+                    <span className="mt-1 block leading-relaxed">{item.summary}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : (
+          <Link href={`/${lang}`} className={`mt-8 inline-block ${primaryButton}`}>
+            {t.other}
+          </Link>
         )}
       </div>
-    </div>,
+      {translationNote}
+    </>,
   );
 }

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Simulator } from "@/components/Simulator";
-import { getI18n, type Lang } from "@/i18n";
-import { careers, getCareer, type Career } from "@/lib/data";
-import { getSample } from "@/lib/sample";
+import { getI18n } from "@/i18n";
+import { careers, getCareer } from "@/lib/data";
+import { getStories, getTraitTexts } from "@/lib/stories";
 
 type Props = PageProps<"/[lang]/simulator/[id]">;
 
@@ -20,22 +20,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return career ? { title: `${career.title[lang]}: ${t.sim.label}`, description: t.sim.intro } : {};
 }
 
-const toInfo = (career: Career, lang: Lang) => ({ id: career.id, icon: career.icon, title: career.title[lang] });
-
 export default async function SimulatorPage({ params }: Props) {
   const { lang: langParam, id } = await params;
   const { lang, t } = getI18n(langParam);
   const career = getCareer(id);
-  const sampleCareer = getCareer("programmer");
-  if (!career || !sampleCareer) notFound();
+  if (!career) notFound();
 
   return (
     <Simulator
       lang={lang}
       t={t.sim}
-      career={toInfo(career, lang)}
-      sampleCareer={toInfo(sampleCareer, lang)}
-      sample={getSample(lang)}
+      career={{ id, icon: career.icon, title: career.title[lang] }}
+      stories={getStories(id, lang)}
+      traits={getTraitTexts(lang)}
     />
   );
 }

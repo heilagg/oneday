@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getI18n, type Lang } from "@/i18n";
 import { careers } from "@/lib/data";
-import { getStage } from "@/lib/stages";
+import { hasStories } from "@/lib/stories";
 
 /** Career tiles. `section` decides where a tile leads. */
 export function CareerGrid({ lang, section }: { lang: Lang; section: "careers" | "simulator" }) {
@@ -20,9 +20,13 @@ export function CareerGrid({ lang, section }: { lang: Lang; section: "careers" |
             <span>
               <span className="block text-lg font-bold">{career.title[lang]}</span>
               <span className="mt-1 block text-muted">{career.summary[lang]}</span>
-              {getStage(career.id) && (
-                <span className="mt-2 inline-block rounded-full bg-sun px-3 py-1 text-sm font-semibold">
-                  <span aria-hidden>🎮</span> {t.sim.animated}
+              {section === "simulator" && (
+                <span
+                  className={`mt-2 inline-block rounded-full px-3 py-1 text-sm font-semibold ${
+                    hasStories(career.id) ? "bg-sun" : "bg-mist text-muted"
+                  }`}
+                >
+                  {hasStories(career.id) ? `🎮 ${t.sim.animated}` : t.sim.soon}
                 </span>
               )}
             </span>
