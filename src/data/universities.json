@@ -1,0 +1,266 @@
+[
+  {
+    "id": "kbtu", "country": "KZ", "website": "https://kbtu.edu.kz",
+    "name": { "en": "Kazakh-British Technical University (KBTU)", "ru": "Казахстанско-Британский технический университет (КБТУ)", "kk": "Қазақстан-Британ техникалық университеті (ҚБТУ)" },
+    "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
+    "about": {
+      "en": "A technical university in the centre of Almaty, known for IT, the energy sector and business. Many courses are taught in English.",
+      "ru": "Технический университет в центре Алматы, известный программами в IT, энергетике и бизнесе. Многие курсы идут на английском.",
+      "kk": "Алматының орталығындағы техникалық университет, IT, энергетика және бизнес бағдарламаларымен танымал. Көп курс ағылшын тілінде өтеді."
+    },
+    "demo": {
+      "tuition": { "en": "2,500,000 KZT", "ru": "2 500 000 ₸", "kk": "2 500 000 ₸" },
+      "score": { "en": "UNT: 90 of 140", "ru": "ЕНТ: 90 из 140", "kk": "ҰБТ: 140-тан 90" },
+      "deadline": { "en": "20 August", "ru": "20 августа", "kk": "20 тамыз" }
+    }
+  },
+  {
+    "id": "kaznu", "country": "KZ", "website": "https://farabi.university",
+    "name": { "en": "Al-Farabi Kazakh National University (KazNU)", "ru": "Казахский национальный университет им. аль-Фараби (КазНУ)", "kk": "Әл-Фараби атындағы Қазақ ұлттық университеті (ҚазҰУ)" },
+    "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
+    "about": {
+      "en": "One of the oldest and largest universities in the country, with its own campus town, KazGUgrad. You can study almost anything here, from law to medicine.",
+      "ru": "Один из старейших и крупнейших вузов страны со своим студенческим городком, КазГУградом. Здесь можно изучать почти всё, от права до медицины.",
+      "kk": "Елдегі ең көне әрі ірі университеттердің бірі, өзінің студенттік қалашығы бар - ҚазҰУ қалашығы. Мұнда құқықтан медицинаға дейін дерлік бәрін оқуға болады."
+    },
+    "demo": {
+      "tuition": { "en": "1,800,000 KZT", "ru": "1 800 000 ₸", "kk": "1 800 000 ₸" },
+      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" },
+      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+    }
+  },
+  {
+    "id": "nu", "country": "KZ", "website": "https://nu.edu.kz",
+    "name": { "en": "Nazarbayev University (NU)", "ru": "Назарбаев Университет (НУ)", "kk": "Назарбаев Университеті (НУ)" },
+    "city": { "en": "Astana", "ru": "Астана", "kk": "Астана" },
+    "about": {
+      "en": "A research university where all teaching is in English. It has its own admission rules: you need an English certificate and an exam such as NUET or SAT, so start preparing early.",
+      "ru": "Исследовательский университет, где всё обучение идёт на английском. Правила приёма свои: нужен сертификат по английскому и экзамен, например NUET или SAT, поэтому готовиться стоит заранее.",
+      "kk": "Барлық сабақ ағылшын тілінде өтетін зерттеу университеті. Қабылдау ережесі өзгеше: ағылшын тілі сертификаты және NUET немесе SAT сияқты емтихан керек, сондықтан дайындықты ерте баста."
+    },
+    "demo": {
+      "tuition": { "en": "6,000,000 KZT, many students have a grant", "ru": "6 000 000 ₸, многие учатся по гранту", "kk": "6 000 000 ₸, көп студент грантпен оқиды" },
+      "score": { "en": "IELTS 6.0 and SAT 1240", "ru": "IELTS 6.0 и SAT 1240", "kk": "IELTS 6.0 және SAT 1240" },
+      "deadline": { "en": "1 April", "ru": "1 апреля", "kk": "1 сәуір" }
+    }
+  },
+  {
+    "id": "aitu", "country": "KZ", "website": "https://astanait.edu.kz",
+    "name": { "en": "Astana IT University (AITU)", "ru": "Astana IT University (AITU)", "kk": "Astana IT University (AITU)" },
+    "city": { "en": "Astana", "ru": "Астана", "kk": "Астана" },
+    "about": {
+      "en": "A young university focused on IT: software, cybersecurity, data and digital media. Teaching is in English, with lots of projects and hackathons.",
+      "ru": "Молодой университет, посвящённый IT: разработка, кибербезопасность, данные и цифровые медиа. Обучение на английском, много проектов и хакатонов.",
+      "kk": "IT саласына бағытталған жас университет: бағдарламалық жасақтама, киберқауіпсіздік, деректер және цифрлық медиа. Оқу ағылшын тілінде, жобалар мен хакатондар көп."
+    },
+    "demo": {
+      "tuition": { "en": "2,200,000 KZT", "ru": "2 200 000 ₸", "kk": "2 200 000 ₸" },
+      "score": { "en": "UNT: 85 of 140", "ru": "ЕНТ: 85 из 140", "kk": "ҰБТ: 140-тан 85" },
+      "deadline": { "en": "20 August", "ru": "20 августа", "kk": "20 тамыз" }
+    }
+  },
+  {
+    "id": "satbayev", "country": "KZ", "website": "https://satbayev.university",
+    "name": { "en": "Satbayev University", "ru": "Satbayev University", "kk": "Satbayev University" },
+    "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
+    "about": {
+      "en": "A classic engineering school named after the geologist Kanysh Satbayev. Strong in construction, geology, mining and IT.",
+      "ru": "Классический инженерный вуз, названный в честь геолога Каныша Сатпаева. Сильные направления: строительство, геология, горное дело и IT.",
+      "kk": "Геолог Қаныш Сәтбаевтың есімімен аталған классикалық инженерлік университет. Мықты бағыттары: құрылыс, геология, тау-кен ісі және IT."
+    },
+    "demo": {
+      "tuition": { "en": "1,600,000 KZT", "ru": "1 600 000 ₸", "kk": "1 600 000 ₸" },
+      "score": { "en": "UNT: 70 of 140", "ru": "ЕНТ: 70 из 140", "kk": "ҰБТ: 140-тан 70" },
+      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+    }
+  },
+  {
+    "id": "metu", "country": "TR", "website": "https://www.metu.edu.tr",
+    "scholarshipUrl": "https://www.turkiyeburslari.gov.tr",
+    "name": { "en": "Middle East Technical University (METU)", "ru": "Ближневосточный технический университет (METU)", "kk": "Таяу Шығыс техникалық университеті (METU)" },
+    "city": { "en": "Ankara", "ru": "Анкара", "kk": "Анкара" },
+    "about": {
+      "en": "One of Turkey's best-known state universities, with teaching in English and a large green campus. Strong in engineering, economics and teacher education.",
+      "ru": "Один из самых известных государственных вузов Турции с обучением на английском и большим зелёным кампусом. Сильные направления: инженерия, экономика и педагогика.",
+      "kk": "Түркияның ең танымал мемлекеттік университеттерінің бірі, оқу ағылшын тілінде, кампусы үлкен әрі жасыл. Мықты бағыттары: инженерия, экономика және педагогика."
+    },
+    "demo": {
+      "tuition": { "en": "1,500 USD", "ru": "1 500 $", "kk": "1 500 $" },
+      "score": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" },
+      "deadline": { "en": "15 June", "ru": "15 июня", "kk": "15 маусым" }
+    },
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": {
+          "en": "Prepare for an English exam such as TOEFL iBT or IELTS. If your level is not enough when you enrol, you first study in the university's English preparatory school.",
+          "ru": "Готовься к экзамену по английскому, например TOEFL iBT или IELTS. Если при зачислении уровня не хватит, сначала учатся на подготовительном отделении английского при университете.",
+          "kk": "TOEFL iBT немесе IELTS сияқты ағылшын тілі емтиханына дайындал. Оқуға қабылданғанда деңгейің жетпесе, алдымен университеттің ағылшын тілі дайындық мектебінде оқисың."
+        },
+        "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
+      },
+      {
+        "type": "documents",
+        "text": {
+          "en": "Take an entrance exam the university accepts, such as SAT. Collect your passport, school certificate and grades, and have them translated into English or Turkish.",
+          "ru": "Сдай экзамен, который принимает университет, например SAT. Собери паспорт, аттестат и оценки и сделай перевод на английский или турецкий.",
+          "kk": "Университет қабылдайтын емтихан тапсыр, мысалы SAT. Паспортыңды, аттестатыңды және бағаларыңды жинап, ағылшын немесе түрік тіліне аударт."
+        },
+        "demoTiming": { "en": "December to March", "ru": "Декабрь - март", "kk": "Желтоқсан - наурыз" }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "Apply for Türkiye Bursları, the Turkish government scholarship. It can cover tuition, a dormitory, a monthly stipend and a year of Turkish language. It has its own online application.",
+          "ru": "Подай заявку на Türkiye Bursları, стипендию правительства Турции. Она может покрыть обучение, общежитие, ежемесячную стипендию и год изучения турецкого. Заявка подаётся отдельно, онлайн.",
+          "kk": "Түркия үкіметінің Türkiye Bursları шәкіртақысына өтініш бер. Ол оқу ақысын, жатақхананы, ай сайынғы шәкіртақыны және бір жылдық түрік тілі курсын қамтуы мүмкін. Өтініш бөлек, онлайн беріледі."
+        },
+        "demoTiming": { "en": "January to February", "ru": "Январь - февраль", "kk": "Қаңтар - ақпан" }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "Fill in the international student application on the university website and upload your exam results. Applications open once a year, for the autumn semester.",
+          "ru": "Заполни заявку для иностранных студентов на сайте университета и загрузи результаты экзаменов. Приём идёт раз в год, на осенний семестр.",
+          "kk": "Университет сайтында шетелдік студенттерге арналған өтінішті толтырып, емтихан нәтижелерін жүкте. Қабылдау жылына бір рет, күзгі семестрге жүреді."
+        },
+        "demoTiming": { "en": "May to June", "ru": "Май - июнь", "kk": "Мамыр - маусым" }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "With the acceptance letter, ask the Turkish consulate about a student visa. After arrival, get health insurance and apply for a student residence permit.",
+          "ru": "С письмом о зачислении обратись в консульство Турции за студенческой визой. После приезда оформи медстраховку и подай на студенческий вид на жительство.",
+          "kk": "Қабылдау хатымен Түркия консулдығына студенттік виза алуға жүгін. Келген соң медициналық сақтандыру жасатып, студенттік тұруға рұқсат алуға өтініш бер."
+        },
+        "demoTiming": { "en": "July to September", "ru": "Июль - сентябрь", "kk": "Шілде - қыркүйек" }
+      }
+    ]
+  },
+  {
+    "id": "yonsei", "country": "KR", "website": "https://www.yonsei.ac.kr",
+    "scholarshipUrl": "https://www.studyinkorea.go.kr",
+    "name": { "en": "Yonsei University", "ru": "Университет Ёнсе", "kk": "Ёнсе университеті" },
+    "city": { "en": "Seoul", "ru": "Сеул", "kk": "Сеул" },
+    "about": {
+      "en": "One of the three most prestigious universities in South Korea, right in a student district of Seoul. Most programmes are in Korean, some are in English.",
+      "ru": "Один из трёх самых престижных вузов Южной Кореи, в студенческом районе Сеула. Большинство программ на корейском, часть на английском.",
+      "kk": "Оңтүстік Кореядағы ең беделді үш университеттің бірі, Сеулдің студенттік ауданында орналасқан. Бағдарламалардың көбі корей тілінде, кейбірі ағылшын тілінде."
+    },
+    "demo": {
+      "tuition": { "en": "8,000 USD", "ru": "8 000 $", "kk": "8 000 $" },
+      "score": { "en": "TOPIK level 4 or IELTS 6.5", "ru": "TOPIK 4 уровня или IELTS 6.5", "kk": "TOPIK 4-деңгей немесе IELTS 6.5" },
+      "deadline": { "en": "15 May", "ru": "15 мая", "kk": "15 мамыр" }
+    },
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": {
+          "en": "Decide on the language of study. For Korean programmes prepare for TOPIK, for English ones take IELTS or TOEFL iBT.",
+          "ru": "Определись с языком обучения. Для программ на корейском готовься к TOPIK, для программ на английском сдавай IELTS или TOEFL iBT.",
+          "kk": "Қай тілде оқитыныңды шеш. Корей тіліндегі бағдарламалар үшін TOPIK-ке дайындал, ағылшын тіліндегілер үшін IELTS немесе TOEFL iBT тапсыр."
+        },
+        "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "Look at the Global Korea Scholarship (GKS), a Korean government grant for undergraduates under 25. You can apply through the Korean embassy or a partner university. Universities also have their own discounts for good grades.",
+          "ru": "Изучи Global Korea Scholarship (GKS), грант правительства Кореи для бакалавров младше 25 лет. Подать можно через посольство Кореи или вуз-партнёр. У университетов есть и свои скидки за хорошую учёбу.",
+          "kk": "Global Korea Scholarship (GKS) туралы біл: бұл 25 жасқа дейінгі бакалавр студенттеріне арналған Корея үкіметінің гранты. Корея елшілігі немесе серіктес университет арқылы өтініш беруге болады. Университеттердің жақсы оқығандарға арналған өз жеңілдіктері де бар."
+        },
+        "demoTiming": { "en": "September to October", "ru": "Сентябрь - октябрь", "kk": "Қыркүйек - қазан" }
+      },
+      {
+        "type": "documents",
+        "text": {
+          "en": "Collect your school certificate, grades, passport, documents about your parents, a personal statement and recommendations. Translate them and ask the university which ones need an apostille.",
+          "ru": "Собери аттестат, оценки, паспорт, документы о родителях, мотивационное письмо и рекомендации. Сделай переводы и уточни у вуза, на какие документы нужен апостиль.",
+          "kk": "Аттестатты, бағаларды, паспортты, ата-анаң туралы құжаттарды, мотивациялық хат пен ұсыныс хаттарды жина. Оларды аудартып, қай құжатқа апостиль керегін университеттен сұра."
+        },
+        "demoTiming": { "en": "January to April", "ru": "Январь - апрель", "kk": "Қаңтар - сәуір" }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "Apply online on the university's admissions page and pay the application fee. Some programmes invite you to an interview.",
+          "ru": "Подай онлайн-заявку на странице приёма университета и оплати сбор. На некоторые программы приглашают на собеседование.",
+          "kk": "Университеттің қабылдау бетінде онлайн өтініш беріп, алымын төле. Кейбір бағдарламалар сұхбатқа шақырады."
+        },
+        "demoTiming": { "en": "April to May", "ru": "Апрель - май", "kk": "Сәуір - мамыр" }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "With the certificate of admission, apply for a D-2 student visa. You will need proof that you can pay for your stay. After arrival, register for a residence card.",
+          "ru": "С сертификатом о зачислении подай на студенческую визу D-2. Понадобится подтверждение, что есть деньги на учёбу и жизнь. После приезда оформи карту резидента.",
+          "kk": "Қабылдау туралы сертификатпен D-2 студенттік визасына өтініш бер. Оқу мен тұруға қаражатың бар екенін растау керек. Келген соң резидент картасын рәсімде."
+        },
+        "demoTiming": { "en": "July to August", "ru": "Июль - август", "kk": "Шілде - тамыз" }
+      }
+    ]
+  },
+  {
+    "id": "charles", "country": "CZ", "website": "https://cuni.cz/UKEN-1.html",
+    "scholarshipUrl": "https://studyin.gov.cz",
+    "name": { "en": "Charles University", "ru": "Карлов университет", "kk": "Карл университеті" },
+    "city": { "en": "Prague", "ru": "Прага", "kk": "Прага" },
+    "about": {
+      "en": "Founded in 1348, it is one of the oldest universities in Europe. Programmes in Czech are free for everyone, including foreigners. Programmes in English are paid.",
+      "ru": "Основан в 1348 году, один из старейших университетов Европы. Программы на чешском бесплатны для всех, включая иностранцев. Программы на английском платные.",
+      "kk": "1348 жылы негізі қаланған, Еуропадағы ең көне университеттердің бірі. Чех тіліндегі бағдарламалар шетелдіктерді қоса барлығына тегін. Ағылшын тіліндегілер ақылы."
+    },
+    "demo": {
+      "tuition": { "en": "Czech: free. English: 6,000 EUR", "ru": "На чешском: бесплатно. На английском: 6 000 €", "kk": "Чех тілінде: тегін. Ағылшын тілінде: 6 000 €" },
+      "score": { "en": "Czech B2 and an entrance exam", "ru": "Чешский B2 и вступительный экзамен", "kk": "Чех тілі B2 және түсу емтиханы" },
+      "deadline": { "en": "28 February", "ru": "28 февраля", "kk": "28 ақпан" }
+    },
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": {
+          "en": "Choose the language. To study for free you need Czech, usually level B2 or higher. Many students from Kazakhstan first take a one-year preparatory course in Czechia.",
+          "ru": "Выбери язык. Для бесплатной учёбы нужен чешский, обычно уровня B2 или выше. Многие ребята из Казахстана сначала проходят годовые подготовительные курсы в Чехии.",
+          "kk": "Оқу тілін таңда. Тегін оқу үшін чех тілі керек, әдетте B2 немесе одан жоғары деңгей. Қазақстандық студенттердің көбі алдымен Чехияда бір жылдық дайындық курсынан өтеді."
+        },
+        "demoTiming": { "en": "12 to 18 months before you start", "ru": "За 12-18 месяцев до начала учёбы", "kk": "Оқу басталғанға дейін 12-18 ай бұрын" }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "Choose a faculty and send an online application. Each faculty has its own deadline, requirements and entrance exam, so read the faculty's own page.",
+          "ru": "Выбери факультет и отправь онлайн-заявку. У каждого факультета свои сроки, требования и вступительный экзамен, поэтому читай страницу именно своего факультета.",
+          "kk": "Факультет таңдап, онлайн өтініш жібер. Әр факультеттің өз мерзімі, талаптары және түсу емтиханы бар, сондықтан өз факультетіңнің бетін оқы."
+        },
+        "demoTiming": { "en": "November to February", "ru": "Ноябрь - февраль", "kk": "Қараша - ақпан" }
+      },
+      {
+        "type": "documents",
+        "text": {
+          "en": "Have your school certificate officially recognised in Czechia. This is called nostrification, and it can require a certified translation and extra exams. Start early.",
+          "ru": "Пройди официальное признание аттестата в Чехии. Это называется нострификация, для неё могут понадобиться заверенный перевод и дополнительные экзамены. Начинай заранее.",
+          "kk": "Аттестатыңды Чехияда ресми танытып ал. Бұл нострификация деп аталады, оған куәландырылған аударма мен қосымша емтихандар керек болуы мүмкін. Ерте баста."
+        },
+        "demoTiming": { "en": "March to June", "ru": "Март - июнь", "kk": "Наурыз - маусым" }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "Plan your living costs, because free tuition does not cover housing and food. After the first year, good students can ask the faculty about a merit scholarship.",
+          "ru": "Рассчитай расходы на жизнь: бесплатная учёба не включает жильё и еду. После первого курса можно узнать на факультете о стипендии за успехи.",
+          "kk": "Күнделікті шығыныңды есепте: тегін оқу тұрғын үй мен тамақты қамтымайды. Бірінші курстан кейін факультеттен үздік оқығандарға арналған шәкіртақы туралы сұрауға болады."
+        },
+        "demoTiming": { "en": "Any time before the visa", "ru": "В любое время до визы", "kk": "Визаға дейін кез келген уақытта" }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "Apply for a long-term study visa or residence permit at the Czech embassy. You will need the admission letter, proof of funds, housing and insurance. Processing can take a couple of months.",
+          "ru": "Подай в посольство Чехии на долгосрочную учебную визу или вид на жительство. Нужны письмо о зачислении, подтверждение денег, жильё и страховка. Рассмотрение может занять пару месяцев.",
+          "kk": "Чехия елшілігіне ұзақ мерзімді оқу визасына немесе тұруға рұқсатқа өтініш бер. Қабылдау хаты, қаражат туралы растама, тұрғын үй және сақтандыру керек. Қарау бірнеше айға созылуы мүмкін."
+        },
+        "demoTiming": { "en": "May to July", "ru": "Май - июль", "kk": "Мамыр - шілде" }
+      }
+    ]
+  }
+]

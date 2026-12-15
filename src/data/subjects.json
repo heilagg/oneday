@@ -1,0 +1,10 @@
+{
+  "math": { "en": "Mathematics", "ru": "Математика", "kk": "Математика" },
+  "physics": { "en": "Physics", "ru": "Физика", "kk": "Физика" },
+  "informatics": { "en": "Computer Science", "ru": "Информатика", "kk": "Информатика" },
+  "biology": { "en": "Biology", "ru": "Биология", "kk": "Биология" },
+  "chemistry": { "en": "Chemistry", "ru": "Химия", "kk": "Химия" },
+  "geography": { "en": "Geography", "ru": "География", "kk": "География" },
+  "world-history": { "en": "World History", "ru": "Всемирная история", "kk": "Дүниежүзі тарихы" },
+  "law-basics": { "en": "Fundamentals of Law", "ru": "Основы права", "kk": "Құқық негіздері" }
+}

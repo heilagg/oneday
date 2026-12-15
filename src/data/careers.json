@@ -1,0 +1,145 @@
+[
+  {
+    "id": "doctor",
+    "icon": "🩺",
+    "title": { "en": "Doctor", "ru": "Врач", "kk": "Дәрігер" },
+    "summary": {
+      "en": "Finds out why people feel unwell and helps them recover.",
+      "ru": "Выясняет, почему человеку плохо, и помогает ему поправиться.",
+      "kk": "Адамның неге ауырғанын анықтап, жазылуына көмектеседі."
+    },
+    "description": {
+      "en": "A doctor listens to the patient, examines them, orders tests and puts all the clues together to find the cause. Then they choose a treatment and explain it in a way the patient understands. The path is long: after university there is also residency training, and you keep learning all your life.",
+      "ru": "Врач слушает пациента, осматривает его, назначает анализы и складывает все подсказки вместе, чтобы найти причину. Затем подбирает лечение и объясняет его понятными словами. Путь долгий: после вуза нужна резидентура, а учиться приходится всю жизнь.",
+      "kk": "Дәрігер науқасты тыңдайды, қарап тексереді, талдау тағайындайды және барлық белгіні біріктіріп, аурудың себебін табады. Содан кейін ем таңдап, оны түсінікті тілмен түсіндіреді. Бұл ұзақ жол: университеттен кейін резидентура бар, ал оқу өмір бойы жалғасады."
+    },
+    "tasks": [
+      { "en": "Talk to patients and examine them", "ru": "Беседовать с пациентами и осматривать их", "kk": "Науқастармен сөйлесіп, оларды қарап тексеру" },
+      { "en": "Read test results and make a diagnosis", "ru": "Разбирать результаты анализов и ставить диагноз", "kk": "Талдау нәтижелерін оқып, диагноз қою" },
+      { "en": "Choose a treatment and check how it works", "ru": "Подбирать лечение и следить, помогает ли оно", "kk": "Ем таңдап, оның нәтижесін бақылау" },
+      { "en": "Keep medical records", "ru": "Вести медицинские записи", "kk": "Медициналық құжаттарды жүргізу" }
+    ],
+    "entSubjects": ["biology", "chemistry"],
+    "universityIds": ["kaznu", "nu", "charles"]
+  },
+  {
+    "id": "programmer",
+    "icon": "💻",
+    "title": { "en": "Programmer", "ru": "Программист", "kk": "Бағдарламашы" },
+    "summary": {
+      "en": "Builds the apps, websites and games we use every day.",
+      "ru": "Создаёт приложения, сайты и игры, которыми мы пользуемся каждый день.",
+      "kk": "Біз күн сайын қолданатын қосымшаларды, сайттар мен ойындарды жасайды."
+    },
+    "description": {
+      "en": "A programmer turns an idea into clear instructions for a computer. Writing code is only part of the job: a lot of time goes into understanding the problem, finding mistakes and discussing solutions with the team. Technology changes quickly, so curiosity matters more than knowing everything.",
+      "ru": "Программист превращает идею в понятные инструкции для компьютера. Писать код - только часть работы: много времени уходит на то, чтобы понять задачу, найти ошибки и обсудить решения с командой. Технологии быстро меняются, поэтому любопытство важнее, чем знать всё сразу.",
+      "kk": "Бағдарламашы идеяны компьютерге түсінікті нұсқауларға айналдырады. Код жазу - жұмыстың бір бөлігі ғана: мәселені түсінуге, қателерді табуға және шешімді командамен талқылауға көп уақыт кетеді. Технология тез өзгереді, сондықтан бәрін білуден гөрі қызығушылық маңызды."
+    },
+    "tasks": [
+      { "en": "Write code for new features", "ru": "Писать код для новых функций", "kk": "Жаңа функцияларға код жазу" },
+      { "en": "Find and fix bugs", "ru": "Искать и исправлять ошибки", "kk": "Қателерді тауып, түзету" },
+      { "en": "Review teammates' code", "ru": "Проверять код коллег", "kk": "Әріптестердің кодын тексеру" },
+      { "en": "Discuss with the team what to build next", "ru": "Обсуждать с командой, что делать дальше", "kk": "Әрі қарай не жасау керегін командамен талқылау" }
+    ],
+    "entSubjects": ["math", "informatics"],
+    "universityIds": ["kbtu", "aitu", "nu", "kaznu", "satbayev", "metu", "yonsei", "charles"]
+  },
+  {
+    "id": "civil-engineer",
+    "icon": "🏗️",
+    "title": { "en": "Civil engineer", "ru": "Инженер-строитель", "kk": "Құрылыс инженері" },
+    "summary": {
+      "en": "Makes sure buildings, roads and bridges are strong and safe.",
+      "ru": "Отвечает за то, чтобы дома, дороги и мосты были прочными и безопасными.",
+      "kk": "Үйлердің, жолдар мен көпірлердің берік әрі қауіпсіз болуына жауап береді."
+    },
+    "description": {
+      "en": "A civil engineer calculates how a structure will hold its weight, resist wind and survive earthquakes, which is especially important in Almaty. Part of the work happens at a computer with drawings and models, and part on the construction site, checking that everything is built as planned.",
+      "ru": "Инженер-строитель рассчитывает, как конструкция выдержит свой вес, ветер и землетрясение, что особенно важно в Алматы. Часть работы проходит за компьютером с чертежами и моделями, часть - на стройке, где нужно проверять, что всё делают по проекту.",
+      "kk": "Құрылыс инженері құрылыстың өз салмағын, желді және жер сілкінісін қалай көтеретінін есептейді, бұл әсіресе Алматы үшін маңызды. Жұмыстың бір бөлігі компьютерде сызбалармен және модельдермен өтеді, бір бөлігі құрылыс алаңында: бәрі жоба бойынша салынып жатқанын тексеру керек."
+    },
+    "tasks": [
+      { "en": "Calculate loads and choose materials", "ru": "Рассчитывать нагрузки и выбирать материалы", "kk": "Жүктемелерді есептеп, материал таңдау" },
+      { "en": "Prepare drawings and 3D models", "ru": "Готовить чертежи и 3D-модели", "kk": "Сызбалар мен 3D-модельдер дайындау" },
+      { "en": "Check quality and safety on site", "ru": "Проверять качество и безопасность на стройке", "kk": "Құрылыс алаңында сапа мен қауіпсіздікті тексеру" },
+      { "en": "Agree on deadlines and budget with contractors", "ru": "Согласовывать сроки и бюджет с подрядчиками", "kk": "Мердігерлермен мерзім мен бюджетті келісу" }
+    ],
+    "entSubjects": ["math", "physics"],
+    "universityIds": ["satbayev", "nu", "metu", "yonsei"]
+  },
+  {
+    "id": "teacher",
+    "icon": "📚",
+    "title": { "en": "Math teacher", "ru": "Учитель математики", "kk": "Математика мұғалімі" },
+    "summary": {
+      "en": "Explains difficult things simply and helps students believe in themselves.",
+      "ru": "Просто объясняет сложное и помогает ученикам поверить в себя.",
+      "kk": "Қиын нәрсені қарапайым түсіндіріп, оқушылардың өзіне сенуіне көмектеседі."
+    },
+    "description": {
+      "en": "A teacher plans lessons, explains topics in different ways and notices who is stuck. Lessons are only the visible part of the job: there is also preparation, checking work and talking with parents. It is a good fit for people who enjoy seeing others finally say \"I get it!\".",
+      "ru": "Учитель планирует уроки, объясняет тему разными способами и замечает, кто застрял. Уроки - только видимая часть работы: есть ещё подготовка, проверка заданий и разговоры с родителями. Подходит тем, кому приятно слышать от других «Я понял!».",
+      "kk": "Мұғалім сабақты жоспарлайды, тақырыпты әртүрлі жолмен түсіндіреді және кімнің қиналып отырғанын байқайды. Сабақ - жұмыстың көзге көрінетін бөлігі ғана: дайындық, тапсырма тексеру және ата-аналармен сөйлесу де бар. Басқалардың «Түсіндім!» дегенін естігенді ұнататындарға сай келеді."
+    },
+    "tasks": [
+      { "en": "Prepare and teach lessons", "ru": "Готовить и проводить уроки", "kk": "Сабақ дайындау және өткізу" },
+      { "en": "Check work and give useful feedback", "ru": "Проверять работы и давать полезные комментарии", "kk": "Жұмыстарды тексеріп, пайдалы пікір беру" },
+      { "en": "Support students who are falling behind", "ru": "Поддерживать отстающих учеников", "kk": "Үлгермей жүрген оқушыларға қолдау көрсету" },
+      { "en": "Talk with parents and colleagues", "ru": "Общаться с родителями и коллегами", "kk": "Ата-аналармен және әріптестермен сөйлесу" }
+    ],
+    "entSubjects": ["math", "physics"],
+    "entNote": {
+      "en": "This pair is for math teachers. Other school subjects have different pairs: for example, future biology teachers take Biology and Chemistry.",
+      "ru": "Эта пара для учителей математики. Для других школьных предметов пары другие: например, будущие учителя биологии сдают биологию и химию.",
+      "kk": "Бұл жұп математика мұғалімдеріне арналған. Басқа мектеп пәндерінде жұптар бөлек: мысалы, болашақ биология мұғалімдері биология мен химия тапсырады."
+    },
+    "universityIds": ["kaznu", "metu", "charles"]
+  },
+  {
+    "id": "lawyer",
+    "icon": "⚖️",
+    "title": { "en": "Lawyer", "ru": "Юрист", "kk": "Заңгер" },
+    "summary": {
+      "en": "Protects people's rights and helps solve disputes by law.",
+      "ru": "Защищает права людей и помогает решать споры по закону.",
+      "kk": "Адамдардың құқығын қорғап, дауларды заң бойынша шешуге көмектеседі."
+    },
+    "description": {
+      "en": "A lawyer explains what the law says about a situation and what can be done. Only some lawyers speak in court: many prepare contracts, advise companies or help people with documents. You read a lot, argue with evidence and pay attention to every word.",
+      "ru": "Юрист объясняет, что говорит закон о конкретной ситуации и что можно сделать. В суде выступают не все: многие готовят договоры, консультируют компании или помогают людям с документами. Нужно много читать, спорить с доказательствами в руках и следить за каждым словом.",
+      "kk": "Заңгер нақты жағдай туралы заңда не айтылғанын және не істеуге болатынын түсіндіреді. Сотта барлық заңгер сөйлемейді: көбі келісімшарт дайындайды, компанияларға кеңес береді немесе адамдарға құжат жағынан көмектеседі. Көп оқу, пікірді дәлелмен қорғау және әр сөзге мұқият болу керек."
+    },
+    "tasks": [
+      { "en": "Advise clients on their rights", "ru": "Консультировать клиентов об их правах", "kk": "Клиенттерге құқықтары туралы кеңес беру" },
+      { "en": "Write and check contracts", "ru": "Составлять и проверять договоры", "kk": "Келісімшарттарды жасау және тексеру" },
+      { "en": "Collect evidence and study laws", "ru": "Собирать доказательства и изучать законы", "kk": "Дәлел жинау және заңдарды зерттеу" },
+      { "en": "Represent clients in talks or in court", "ru": "Представлять клиентов на переговорах или в суде", "kk": "Келіссөзде немесе сотта клиенттің мүддесін қорғау" }
+    ],
+    "entSubjects": ["world-history", "law-basics"],
+    "universityIds": ["kaznu", "charles"]
+  },
+  {
+    "id": "economist",
+    "icon": "📈",
+    "title": { "en": "Economist", "ru": "Экономист", "kk": "Экономист" },
+    "summary": {
+      "en": "Uses numbers to help companies and countries make smart decisions.",
+      "ru": "С помощью цифр помогает компаниям и странам принимать разумные решения.",
+      "kk": "Сандар арқылы компаниялар мен елдерге дұрыс шешім қабылдауға көмектеседі."
+    },
+    "description": {
+      "en": "An economist studies how people and companies spend money and what may happen next. They collect data, look for patterns, build forecasts and explain what the numbers mean. Economists work in banks, companies, government and research.",
+      "ru": "Экономист изучает, как люди и компании тратят деньги и что может произойти дальше. Он собирает данные, ищет закономерности, строит прогнозы и объясняет, что значат цифры. Экономисты работают в банках, компаниях, госорганах и науке.",
+      "kk": "Экономист адамдар мен компаниялардың ақшаны қалай жұмсайтынын және әрі қарай не болуы мүмкін екенін зерттейді. Ол дерек жинап, заңдылықтарды іздейді, болжам жасайды және сандардың мәнін түсіндіреді. Экономистер банкте, компанияларда, мемлекеттік органдарда және ғылымда жұмыс істейді."
+    },
+    "tasks": [
+      { "en": "Collect and analyse data", "ru": "Собирать и анализировать данные", "kk": "Дерек жинау және талдау" },
+      { "en": "Make forecasts and budgets", "ru": "Составлять прогнозы и бюджеты", "kk": "Болжам мен бюджет жасау" },
+      { "en": "Compare options and their risks", "ru": "Сравнивать варианты и их риски", "kk": "Нұсқалар мен олардың тәуекелдерін салыстыру" },
+      { "en": "Present conclusions in simple words", "ru": "Простыми словами представлять выводы", "kk": "Қорытындыны қарапайым тілмен таныстыру" }
+    ],
+    "entSubjects": ["math", "geography"],
+    "universityIds": ["kbtu", "kaznu", "nu", "metu", "yonsei", "charles"]
+  }
+]
