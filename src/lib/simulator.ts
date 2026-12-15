@@ -1,6 +1,6 @@
 import type traitsJson from "@/data/traits.json";
 
-/** The parts of a day. A short story has one scene in each, a long one has many. */
+/** When the scenes of a short story start, unless a scene names its own time. */
 export const DAY_TIMES = ["08:00", "10:30", "13:00", "15:30", "18:00"] as const;
 
 export const FEELINGS = ["liked", "neutral", "disliked"] as const;
@@ -15,6 +15,8 @@ export type Condition = { if?: string; unless?: string };
 
 export type Option = {
   text: string;
+  /** What the visitor answers. */
+  reply?: string;
   /** What happened next. */
   feedback: string;
   /** An honest detail about the profession. Only wrong answers in tasks have none. */
@@ -25,6 +27,21 @@ export type Option = {
   sets?: string;
   /** Marks the answer of a small task. In ordinary scenes there are no right answers. */
   right?: boolean;
+  /** Tapping any of these items of the card (their numbers) chooses this option. */
+  items?: number[];
+};
+
+/** Something to pick up and read on the stage: separate cards, or one page with lines. */
+export type Card = {
+  look: "cards" | "page";
+  title?: string;
+  items: {
+    /** In cards, the part before the colon is the name on the card. */
+    text: string;
+    /** A character from stages.json, for example "doctor/driver". */
+    face?: string;
+    icon?: string;
+  }[];
 };
 
 /** A scene with a condition is skipped when the condition does not hold. */
@@ -34,8 +51,7 @@ export type Scene = Condition & {
   /** What an earlier choice has led to. */
   echoes?: (Condition & { text: string })[];
   situation: string;
-  /** A document to look at: a medical record, a list of patients. */
-  card?: string[];
+  card?: Card;
   options: Option[];
   /** Picture ids from stages.json. */
   place: string;
@@ -63,9 +79,6 @@ export type CareerStories = {
 export type TraitTexts = Record<Trait, { icon: string; name: string; strength: string; grow: string }>;
 
 export type Result = { level: Level; strengths: Trait[]; grow?: Trait };
-
-/** The part of the day as an index in DAY_TIMES. */
-export const getDayPart = (time: string) => DAY_TIMES.findLastIndex((start) => start <= time);
 
 export const isTask = (scene: Scene) => scene.options.some(({ right }) => right);
 

@@ -86,6 +86,11 @@
                 "ru": "Расспросить, что важнее всего: кто сюда придёт и зачем",
                 "kk": "Ең маңыздысы не екенін сұрау: мұнда кім, не үшін келеді"
               },
+              "reply": {
+                "en": "Who will come? Grandmothers with their grandchildren, I think. And students.",
+                "ru": "Кто придёт? Бабушки с внуками, наверное. И студенты.",
+                "kk": "Кім келеді? Немерелерін ерткен әжелер шығар. Студенттер де."
+              },
               "feedback": {
                 "en": "It turns out that grandmothers with grandchildren will come in the mornings and students in the evenings. The tree is more important than the glass. The conversation takes an hour and a half.",
                 "ru": "Оказывается, утром сюда придут бабушки с внуками, а вечером студенты. Дерево важнее стекла. Разговор занимает полтора часа.",
@@ -107,6 +112,11 @@
                 "ru": "Сделать при ней три быстрых эскиза",
                 "kk": "Көзінше үш жылдам эскиз сызу"
               },
+              "reply": {
+                "en": "The third one! It is hugging the tree!",
+                "ru": "Третий! Он же обнимает дерево!",
+                "kk": "Үшіншісі! Ол ағашты құшақтап тұр ғой!"
+              },
               "feedback": {
                 "en": "In the third one the building bends around the tree like a hug. Dinara claps her hands. You do not know yet whether such a wall can be built for this money.",
                 "ru": "На третьем здание огибает дерево, будто обнимает. Динара хлопает в ладоши. Можно ли построить такую стену за эти деньги, пока неизвестно.",
@@ -126,6 +136,11 @@
                 "en": "Honestly show what each wish costs",
                 "ru": "Честно показать, сколько стоит каждое желание",
                 "kk": "Әр тілектің қанша тұратынын ашық көрсету"
+              },
+              "reply": {
+                "en": "That much? Well... thank you for telling me now and not later.",
+                "ru": "Так дорого? Что ж... спасибо, что сказали сейчас, а не потом.",
+                "kk": "Сонша қымбат па? Жарайды... кейін емес, қазір айтқаныңызға рахмет."
               },
               "feedback": {
                 "en": "The glass wall eats almost a third of the budget. Dinara is upset, but she thanks you for the truth. The mood in the studio is cooler than in the morning.",
@@ -222,6 +237,118 @@
           ]
         },
         {
+          "time": "11:30",
+          "title": {
+            "en": "The door",
+            "ru": "Дверь",
+            "kk": "Есік"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "You check the ground floor for people in wheelchairs. The client has asked for at least 90 cm everywhere. One place on the plan will not let a person through. Find it.",
+            "ru": "Ты проверяешь первый этаж глазами человека на коляске. По заданию проход везде не уже 90 см. В одном месте на плане человек не проедет. Найди его.",
+            "kk": "Бірінші қабатты арбамен жүретін адамның көзімен тексеріп жатырсың. Тапсырма бойынша өтетін жер барлық жерде кемі 90 см. Жоспардағы бір жерден адам өте алмайды. Соны тап."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Plan of the ground floor",
+              "ru": "План первого этажа",
+              "kk": "Бірінші қабаттың жоспары"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Entrance: 1.2 m",
+                  "ru": "Вход: 1,2 м",
+                  "kk": "Кіреберіс: 1,2 м"
+                }
+              },
+              {
+                "text": {
+                  "en": "Between the bookshelves: 110 cm",
+                  "ru": "Между книжными полками: 110 см",
+                  "kk": "Кітап сөрелерінің арасы: 110 см"
+                }
+              },
+              {
+                "text": {
+                  "en": "Toilet door: 0.7 m",
+                  "ru": "Дверь в туалет: 0,7 м",
+                  "kk": "Дәретхана есігі: 0,7 м"
+                }
+              },
+              {
+                "text": {
+                  "en": "Way to the reading room: 95 cm",
+                  "ru": "Проход в читальный зал: 95 см",
+                  "kk": "Оқу залына өтетін жер: 95 см"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The entrance",
+                "ru": "Вход",
+                "kk": "Кіреберіс"
+              },
+              "feedback": {
+                "en": "1.2 metres is 120 centimetres, more than enough. Turn everything into centimetres and compare again.",
+                "ru": "1,2 метра - это 120 сантиметров, с запасом. Переведи всё в сантиметры и сравни ещё раз.",
+                "kk": "1,2 метр - 120 сантиметр, жетіп артылады. Бәрін сантиметрге айналдырып, қайта салыстыр."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The way between the shelves or to the reading room",
+                "ru": "Проход у полок или в читальный зал",
+                "kk": "Сөрелер арасы не оқу залына өтетін жер"
+              },
+              "feedback": {
+                "en": "It is tight, but a wheelchair will pass: more than 90. Check where the sizes are written in metres.",
+                "ru": "Тесновато, но коляска пройдёт: больше 90. Проверь места, где размер записан в метрах.",
+                "kk": "Тарлау, бірақ арба өтеді: 90-нан артық. Өлшемі метрмен жазылған жерлерді тексер."
+              },
+              "traits": [],
+              "items": [
+                1,
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "The toilet door: only 70 cm",
+                "ru": "Дверь в туалет: всего 70 см",
+                "kk": "Дәретхана есігі: небәрі 70 см"
+              },
+              "feedback": {
+                "en": "You widen the door and move the wall of the storeroom. Nobody at the opening will notice. One person will simply drive in, and it will be fine.",
+                "ru": "Ты расширяешь дверь и сдвигаешь стену кладовой. На открытии этого никто не заметит. Просто кто-то спокойно проедет, и всё.",
+                "kk": "Есікті кеңейтіп, қойманың қабырғасын жылжыттың. Ашылу салтанатында мұны ешкім байқамайды. Біреу жай ғана еркін өтіп кетеді, болды."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "Good architecture is often invisible: people notice a door only when they cannot go through it.",
+                "ru": "Хорошую архитектуру часто не видно: дверь замечают, только когда в неё нельзя пройти.",
+                "kk": "Жақсы сәулет көбіне көзге түспейді: адам есіктен өте алмағанда ғана оны байқайды."
+              }
+            }
+          ]
+        },
+        {
           "title": {
             "en": "Dust and a helmet",
             "ru": "Пыль и каска",
@@ -253,6 +380,11 @@
                 "ru": "Проверить, на что влияет стена, и настоять на переделке",
                 "kk": "Бұл қабырға неге әсер ететінін тексеріп, қайта қалауды талап ету"
               },
+              "reply": {
+                "en": "Two days of work for nothing. All right, we will take it down.",
+                "ru": "Два дня работы впустую. Ладно, ломаем.",
+                "kk": "Екі күндік жұмыс далаға кетті. Жарайды, бұзамыз."
+              },
               "feedback": {
                 "en": "Because of it the emergency exit would be too narrow. Marat swears quietly and gives the order. The team loses two days and does not say goodbye to you.",
                 "ru": "Из-за неё аварийный выход стал бы слишком узким. Марат тихо вздыхает и даёт команду. Бригада теряет два дня и с тобой не прощается.",
@@ -274,6 +406,11 @@
                 "ru": "Вместе поискать, как оставить стену и передвинуть дверь",
                 "kk": "Қабырғаны қалдырып, есікті жылжыту жолын бірге іздеу"
               },
+              "reply": {
+                "en": "And what if the door goes here, by the column?",
+                "ru": "А если дверь вот сюда, к колонне?",
+                "kk": "Ал есікті мына жаққа, бағанның жанына қойсақ ше?"
+              },
               "feedback": {
                 "en": "You draw on a piece of plasterboard. Marat offers a better place for the door than you do. The change has to be agreed with the fire engineer tomorrow.",
                 "ru": "Вы рисуете прямо на куске гипсокартона. Марат предлагает место для двери лучше твоего. Завтра изменение нужно согласовать с инженером по пожарной безопасности.",
@@ -294,6 +431,11 @@
                 "en": "Agree for now and recheck the drawings in the evening",
                 "ru": "Пока согласиться и вечером перепроверить чертежи",
                 "kk": "Әзірге келісіп, кешке сызбаларды қайта тексеру"
+              },
+              "reply": {
+                "en": "Now that is a proper conversation!",
+                "ru": "Вот это разговор!",
+                "kk": "Міне, бұл басқа әңгіме!"
               },
               "feedback": {
                 "en": "The work goes on, and everyone is in a good mood. In the evening you find that the emergency exit is too narrow. Now not only the wall but also a window has to be redone.",
@@ -343,6 +485,11 @@
                 "ru": "Показать тень: насколько жарче двор будет без дерева",
                 "kk": "Көлеңкені көрсету: ағашсыз аула қаншалықты ыстық болатынын"
               },
+              "reply": {
+                "en": "So red? I did not expect such a difference.",
+                "ru": "Такой красный? Не думала, что разница настолько большая.",
+                "kk": "Сонша қызыл ма? Айырмасы мұндай үлкен деп ойламаппын."
+              },
               "feedback": {
                 "en": "On the screen the yard becomes red without the tree. The officials look at each other. They agree to leave it, but ask you to find at least six parking places.",
                 "ru": "На экране двор без дерева становится красным. Сотрудники акимата переглядываются. Они согласны его оставить, но просят найти хотя бы шесть мест для машин.",
@@ -364,6 +511,11 @@
                 "ru": "Рассказать, как бабушка будет читать внуку под этим деревом",
                 "kk": "Осы ағаштың астында әже немересіне кітап оқитынын айтып беру"
               },
+              "reply": {
+                "en": "I used to read under a tree like that too.",
+                "ru": "Я в детстве тоже читала под таким деревом.",
+                "kk": "Мен де бала кезімде осындай ағаштың түбінде кітап оқитынмын."
+              },
               "feedback": {
                 "en": "It becomes quiet. One of the guests remembers the yard of his childhood. The tree stays, although a question about money is asked right after that.",
                 "ru": "Становится тихо. Один из гостей вспоминает двор своего детства. Дерево остаётся, хотя сразу после этого звучит вопрос о деньгах.",
@@ -384,6 +536,11 @@
                 "en": "Agree to six places, and fight for the tree alone",
                 "ru": "Сразу уступить шесть мест, но дерево отстоять",
                 "kk": "Алты орынды бірден беріп, бірақ ағашты қорғап қалу"
+              },
+              "reply": {
+                "en": "Good. The tree stays, and that is what matters.",
+                "ru": "Хорошо. Дерево остаётся, а это главное.",
+                "kk": "Жақсы. Ағаш қалады, ең бастысы сол."
               },
               "feedback": {
                 "en": "The deal is made in five minutes. The yard will be smaller than you dreamed. In the evening you think that you could have asked for more.",

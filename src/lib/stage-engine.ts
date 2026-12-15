@@ -6,9 +6,10 @@
  */
 const CELL = { width: 448, height: 480, foot: 476 };
 const WORLD = { width: 1536, height: 1024 };
-/** The line where feet stand, and the lowest visible line. */
+/** The line where feet stand. */
 const FLOOR = 890;
-const BOTTOM = 950;
+/** The lowest visible line. On wide screens the text panel covers the floor, so more of it is shown. */
+const BOTTOM = { tall: 950, wide: 1010 };
 
 const DOOR = { left: 95, right: 1440 };
 const SPOT = { hero: 545, visitor: 1030 };
@@ -30,7 +31,21 @@ export type StageScene = {
   time: number;
 };
 
-export type StageView = { onTime: (minutes: number) => void; onFail: () => void };
+/** Where the picture is on the screen, so that speech bubbles and buttons can follow it. */
+export type Camera = {
+  left: number;
+  top: number;
+  /** Screen pixels in one unit of the picture. */
+  zoom: number;
+  hero: number;
+  visitor: number;
+};
+
+export type StageView = {
+  onTime: (minutes: number) => void;
+  onCamera: (camera: Camera) => void;
+  onFail: () => void;
+};
 
 const images = new Map<string, Promise<HTMLImageElement>>();
 
@@ -72,6 +87,9 @@ export class StageEngine {
   private time = 0;
   private camera = WORLD.width / 2;
   private focus = WORLD.width / 2;
+  /** Where the player looks instead of following the characters: -1 is left, 1 is right. */
+  private side = 0;
+  private hurrying = false;
 
   constructor(
     private readonly canvas: HTMLCanvasElement,
@@ -141,6 +159,16 @@ export class StageEngine {
     this.settled = scene;
   }
 
+  /** Lets the player look around on narrow screens. */
+  look(side: number) {
+    this.side = side;
+  }
+
+  /** Everybody comes in at once, because the player is already reading their words. */
+  hurry() {
+    this.hurrying = true;
+  }
+
   /** Shows who is speaking right now. */
   talk(who: Who | null) {
     this.talking = who;
@@ -166,6 +194,8 @@ export class StageEngine {
     this.tweens.clear();
     this.scene = scene;
     this.settled = null;
+    this.hurrying = false;
+    this.side = 0;
     const visitorAlpha = this.visitor.alpha;
     let leaving: Promise<void> | null = null;
     if (stays && !visitorStays) leaving = this.tween(250, (p) => (this.visitor.alpha = visitorAlpha * (1 - p)));
@@ -214,7 +244,7 @@ export class StageEngine {
       let start: number | null = null;
       const step = (now: number) => {
         start ??= now;
-        const progress = Math.min(1, (now - start) / duration);
+        const progress = Math.min(1, (now - start) / (this.hurrying ? Math.min(duration, 200) : duration));
         update(progress);
         if (progress === 1) {
           this.tweens.delete(step);
@@ -250,7 +280,8 @@ export class StageEngine {
     if (!clientWidth || !this.background || !this.scene) return;
 
     const ratio = clientWidth / clientHeight;
-    const viewHeight = Math.min(WORLD.width / ratio, 780);
+    const bottom = ratio > 1.2 ? BOTTOM.wide : BOTTOM.tall;
+    const viewHeight = Math.min(WORLD.width / ratio, bottom);
     const viewWidth = viewHeight * ratio;
     // Sharp on any screen, but never bigger than the art itself.
     const scale = Math.min((clientWidth * devicePixelRatio) / viewWidth, 1);
@@ -260,15 +291,19 @@ export class StageEngine {
       canvas.height = height;
     }
 
-    this.camera += (this.focus - this.camera) * (this.reducedMotion ? 1 : 0.06);
-    const left = Math.max(0, Math.min(WORLD.width - viewWidth, this.camera - viewWidth / 2));
+    const edge = viewWidth / 2;
+    const focus = Math.max(edge, Math.min(WORLD.width - edge, this.side ? WORLD.width * this.side : this.focus));
+    this.camera += (focus - this.camera) * (this.reducedMotion ? 1 : 0.06);
+    const left = Math.max(0, Math.min(WORLD.width - viewWidth, this.camera - edge));
+    const top = bottom - viewHeight;
+    const zoom = clientWidth / viewWidth;
+    this.view.onCamera({ left, top, zoom, hero: this.hero.x, visitor: this.visitor.x });
 
-    context.setTransform(scale, 0, 0, scale, -Math.round(left * scale), -Math.round((BOTTOM - viewHeight) * scale));
+    context.setTransform(scale, 0, 0, scale, -Math.round(left * scale), -Math.round(top * scale));
     context.drawImage(this.background, 0, 0, WORLD.width, WORLD.height);
     if (this.scene.place.desk) this.drawFurniture(this.scene);
     this.drawActor(this.visitor, this.visitorPose());
     this.drawActor(this.hero, this.heroPose());
-    if (this.talking) this.drawBubble(this.talking === "hero" ? this.hero : this.visitor);
 
     const evening = Math.max(0, (this.time - 14 * 60) / (4 * 60)) * 0.2;
     if (evening) this.fill(`rgba(255, 140, 70, ${evening})`, 0, 0, WORLD.width, WORLD.height);
@@ -347,16 +382,6 @@ export class StageEngine {
     this.fill("#f6b777", 645, DESK_TOP, 265, 6);
     this.block("#ffffff", 832, DESK_TOP - 34, 28, 28);
     this.fill("#e8604c", 832, DESK_TOP - 22, 28, 7);
-  }
-
-  private drawBubble(actor: Actor) {
-    if (actor.walking || !actor.alpha) return;
-    const x = Math.round(actor.x) + (actor === this.hero ? 60 : -60);
-    const y = FLOOR - 548;
-    this.block("#ffffff", x - 48, y, 96, 46);
-    this.fill("#ffffff", x - 8, y + 44, 16, 14);
-    const active = this.blink(260, 3);
-    for (let i = 0; i < 3; i++) this.fill(i === active ? "#2857e0" : "#b9c6e8", x - 31 + i * 25, y + 17, 12, 12);
   }
 
   private fill(color: string, x: number, y: number, width: number, height: number) {

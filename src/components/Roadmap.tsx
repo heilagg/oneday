@@ -211,7 +211,7 @@ function Plan({ t, careerId, choice, today, tasks, checklist, bolashak, universi
         />
       </section>
 
-      <section className="sky-4 mt-12 rounded-3xl p-6 sm:p-8">
+      <section className="sky-dusk mt-12 rounded-3xl p-6 sm:p-8">
         <h2 className="text-2xl font-bold">{bolashak.title}</h2>
         <p className="mt-3 max-w-3xl text-lg leading-relaxed">{bolashak.text}</p>
         <a href={bolashak.link} target="_blank" rel="noreferrer" className="mt-2 inline-block py-2 font-bold underline">

@@ -86,6 +86,11 @@
                 "ru": "Расспросить: когда всё началось и что ещё беспокоит",
                 "kk": "Қашан басталғанын, тағы не мазалайтынын сұрау"
               },
+              "reply": {
+                "en": "Now that you ask... I get tired quickly. And my dresses have become loose.",
+                "ru": "Раз уж спросили... Устаю быстро. И платья велики стали.",
+                "kk": "Сұрап қалдыңыз ғой... Тез шаршаймын. Көйлектерім де кеңіп кетті."
+              },
               "feedback": {
                 "en": "Aisha apa remembers that she gets tired quickly and has lost weight. The visit takes ten minutes longer and the queue is unhappy, but now this does not look like a simple cold. You send her for an X-ray.",
                 "ru": "Айша апа вспоминает, что быстро устаёт и похудела. Приём затягивается на десять минут, очередь недовольна, зато теперь ясно: на обычную простуду это не похоже. Ты направляешь её на снимок.",
@@ -107,6 +112,11 @@
                 "ru": "Сразу послушать лёгкие и измерить температуру",
                 "kk": "Бірден өкпесін тыңдап, қызуын өлшеу"
               },
+              "reply": {
+                "en": "Oh, how cold it is! All right, I am breathing, I am breathing.",
+                "ru": "Ой, холодный какой! Ладно, дышу, дышу.",
+                "kk": "Ой, қандай суық! Жарайды, демалып жатырмын."
+              },
               "feedback": {
                 "en": "Breathing on the left side sounds weaker. That is a clue, and you send her for an X-ray. She mentions how tired she is only at the door, almost by accident.",
                 "ru": "Слева дыхание слышно хуже. Это зацепка, и ты направляешь её на снимок. О сильной усталости она упоминает только в дверях, почти случайно.",
@@ -126,6 +136,11 @@
                 "en": "Prescribe a syrup and invite her back in a week",
                 "ru": "Выписать сироп и позвать на приём через неделю",
                 "kk": "Сироп жазып беріп, бір аптадан кейін қайта шақыру"
+              },
+              "reply": {
+                "en": "There, that is good. Thank... khe-khe... thank you...",
+                "ru": "Вот и хорошо. Спаси... кхе-кхе... спасибо...",
+                "kk": "Міне, жақсы болды. Рах... кһе-кһе... рахмет..."
               },
               "feedback": {
                 "en": "The queue starts moving faster. But at the door Aisha apa coughs so hard that she has to sit down. You come back to the examination and send her for an X-ray.",
@@ -175,6 +190,11 @@
                 "ru": "Позвать рентгенолога и посмотреть снимок вместе",
                 "kk": "Рентгенологты шақырып, суретті бірге қарау"
               },
+              "reply": {
+                "en": "I will call the radiologist. Two pairs of eyes are better than one.",
+                "ru": "Зову рентгенолога. Две пары глаз лучше одной.",
+                "kk": "Рентгенологты шақырамын. Екі адамның көзі бір адамнан артық."
+              },
               "feedback": {
                 "en": "The radiologist leaves her own work and finds an old scar next to the fresh inflammation. It takes twenty minutes, but now you can trust the diagnosis more.",
                 "ru": "Рентгенолог отрывается от своей работы и находит рядом со свежим воспалением старый рубец. Уходит двадцать минут, зато диагнозу теперь больше доверия.",
@@ -196,6 +216,11 @@
                 "ru": "Назначить анализ крови и найти прошлогодний снимок",
                 "kk": "Қан талдауын тағайындап, былтырғы суретті табу"
               },
+              "reply": {
+                "en": "I will look for last year's image in the archive right now.",
+                "ru": "Сейчас поищу в архиве прошлогодний снимок.",
+                "kk": "Қазір архивтен былтырғы суретті іздеймін."
+              },
               "feedback": {
                 "en": "There was no spot on last year's picture, so it is new. The blood test also points to inflammation, but you have to wait for it until lunch.",
                 "ru": "На прошлогоднем снимке пятна не было, значит, оно новое. Анализ крови тоже говорит о воспалении, но ждать его приходится до обеда.",
@@ -216,6 +241,11 @@
                 "en": "Write pneumonia and start treatment now",
                 "ru": "Записать пневмонию и начать лечение сейчас",
                 "kk": "Пневмония деп жазып, емді қазір бастау"
+              },
+              "reply": {
+                "en": "Writing it down. I will start the medicine right away.",
+                "ru": "Записываю. Лекарство начну давать сразу.",
+                "kk": "Жазып жатырмын. Дәріні бірден бере бастаймын."
               },
               "feedback": {
                 "en": "Treatment starts early, and for an older person that is a plus. An hour later the radiologist notices a detail that has to be checked separately.",
@@ -343,6 +373,11 @@
                 "ru": "Спросить, что её пугает больше всего",
                 "kk": "Оны ең қатты не қорқытатынын сұрау"
               },
+              "reply": {
+                "en": "My husband also went in \"for a couple of days\"...",
+                "ru": "Мой муж тоже лёг «на пару дней»...",
+                "kk": "Менің күйеуім де «екі-үш күнге» деп жатқан еді..."
+              },
               "feedback": {
                 "en": "Her husband once went to hospital and never came back. Aisha apa cries, then agrees to stay at least until morning. The talk takes half an hour while other patients wait.",
                 "ru": "Её муж однажды попал в больницу и не вернулся. Айша апа плачет, а потом соглашается остаться хотя бы до утра. Разговор занимает полчаса, и другие пациенты ждут.",
@@ -364,6 +399,11 @@
                 "ru": "Показать снимок и простыми словами объяснить риск",
                 "kk": "Суретті көрсетіп, қауіпті қарапайым тілмен түсіндіру"
               },
+              "reply": {
+                "en": "So this white spot is it? And what happens if I do not treat it?",
+                "ru": "Вот это белое пятно и есть она? А если не лечить?",
+                "kk": "Мына ақ дақ сол ма? Ал емделмесе не болады?"
+              },
               "feedback": {
                 "en": "Aisha apa studies the picture for a long time and asks precise questions. Now she understands why she needs treatment and stays, but she still worries about her grandson.",
                 "ru": "Айша апа долго смотрит на снимок и задаёт точные вопросы. Теперь она понимает, зачем нужно лечение, и остаётся, но тревога за внука никуда не уходит.",
@@ -384,6 +424,11 @@
                 "en": "Call her daughter and find someone to stay with the boy",
                 "ru": "Позвонить дочери и найти, кто побудет с внуком",
                 "kk": "Қызына қоңырау шалып, немересіне қарайтын адам табу"
+              },
+              "reply": {
+                "en": "You have reached my daughter? Then I will unpack my bag.",
+                "ru": "Дозвонились до дочки? Тогда разбираю сумку.",
+                "kk": "Қызыма хабарласа алдыңыз ба? Онда сөмкемді шешейін."
               },
               "feedback": {
                 "en": "Her daughter leaves work early and picks up the boy. Aisha apa takes her things out of the bag at once. She never mentions how scared she is.",
@@ -434,6 +479,11 @@
                 "ru": "Пройтись по каждому пациенту вместе с Данияром",
                 "kk": "Әр науқасты Даниярмен бірге талқылап шығу"
               },
+              "reply": {
+                "en": "Wait, what about Aisha apa's allergy? It is not clear here.",
+                "ru": "Подождите, а что с аллергией у Айши апы? Тут неясно.",
+                "kk": "Тоқтаңызшы, Айша апаның аллергиясы ше? Мұнда түсініксіз."
+              },
               "feedback": {
                 "en": "It takes forty minutes and dinner gets cold. But Daniyar asks about Aisha apa's allergy again, and together you correct a mistake in the notes.",
                 "ru": "Уходит сорок минут, и ужин остывает. Зато Данияр переспрашивает про аллергию Айши апы, и вы вместе исправляете неточность в записях.",
@@ -455,6 +505,11 @@
                 "ru": "Написать короткий список: кто, что важно, когда звонить",
                 "kk": "Қысқа тізім жазу: кім, не маңызды, қашан қоңырау шалу керек"
               },
+              "reply": {
+                "en": "One page! I will frame it.",
+                "ru": "Одна страница! В рамку повешу.",
+                "kk": "Бір-ақ бет! Жақтауға салып қоямын."
+              },
               "feedback": {
                 "en": "The list fits on one page, and Daniyar is glad. At night he calls once, with a question that was not on the list.",
                 "ru": "Список помещается на одну страницу, и Данияр рад. Ночью он звонит один раз, с вопросом, которого в списке не было.",
@@ -475,6 +530,11 @@
                 "en": "Say goodnight to Aisha apa and leave the notes to Daniyar",
                 "ru": "Зайти попрощаться к Айше апе, а записи оставить Данияру",
                 "kk": "Айша апамен қоштасып, жазбаларды Даниярға қалдыру"
+              },
+              "reply": {
+                "en": "Go, she has been looking at the door all evening.",
+                "ru": "Идите, она весь вечер смотрит на дверь.",
+                "kk": "Барыңыз, ол кеш бойы есікке қарап отыр."
               },
               "feedback": {
                 "en": "Aisha apa smiles and falls asleep more calmly. Daniyar works through the notes on his own and calls you at home twice.",
@@ -541,6 +601,11 @@
                 "ru": "Дать ей своё задание: поговорить с пациентами четвёртой палаты и записать, что изменилось",
                 "kk": "Өзіне жеке тапсырма беру: төртінші палатадағы науқастармен сөйлесіп, не өзгергенін жазу"
               },
+              "reply": {
+                "en": "A real task? For me? I'm running!",
+                "ru": "Настоящее задание? Мне? Уже бегу!",
+                "kk": "Нағыз тапсырма ма? Маған ба? Жүгіріп бара жатырмын!"
+              },
               "feedback": {
                 "en": "Aliya opens the notebook so fast that she drops her pen. You will have to check everything after her, and there is no extra time for that today.",
                 "ru": "Алия открывает блокнот так быстро, что роняет ручку. Всё записанное придётся проверять, а лишнего времени на это сегодня нет.",
@@ -562,6 +627,11 @@
                 "en": "Ask her to stay close today, watch and ask questions",
                 "ru": "Попросить её сегодня быть рядом, смотреть и задавать вопросы",
                 "kk": "Бүгін қасыңда жүріп, бақылап, сұрақ қоюын өтіну"
+              },
+              "reply": {
+                "en": "Then the first question: why is everybody walking so fast?",
+                "ru": "Тогда первый вопрос: почему все так быстро ходят?",
+                "kk": "Онда бірінші сұрақ: неге бәрі сонша жылдам жүреді?"
               },
               "feedback": {
                 "en": "It is safer this way. Aliya nods and follows you one step behind. By the lift she has already asked six questions, and you did not know the answer to one of them.",
@@ -612,6 +682,11 @@
                 "ru": "Взять: где-нибудь найдётся двадцать минут",
                 "kk": "Алу: бір жерден жиырма минут табылар"
               },
+              "reply": {
+                "en": "Thank you. I will not forget this.",
+                "ru": "Спасибо. Я этого не забуду.",
+                "kk": "Рахмет. Мұныңызды ұмытпаймын."
+              },
               "feedback": {
                 "en": "Your colleagues breathe out with relief. The head looks at you with respect and a little pity. The folder is heavier than it seemed.",
                 "ru": "Коллеги с облегчением выдыхают. Заведующая смотрит с уважением и немного с сочувствием. Папка оказывается тяжелее, чем казалась.",
@@ -632,6 +707,11 @@
                 "en": "Agree, but ask who will cover the emergency room while you write",
                 "ru": "Согласиться, но спросить, кто прикроет приёмное, пока ты пишешь",
                 "kk": "Келісу, бірақ сен жазып жатқанда қабылдау бөлімін кім қарайтынын сұрау"
+              },
+              "reply": {
+                "en": "Hm. A fair question.",
+                "ru": "Хм. Справедливый вопрос.",
+                "kk": "Һм. Орынды сұрақ."
               },
               "feedback": {
                 "en": "There is a pause. Then Kamila Rustemovna promises to come down herself if you call. The report stays with you, but now you have a spare pair of hands.",
@@ -675,7 +755,10 @@
                 "ru": "Ей правда больно, и помощь она получит. Но за десять минут нога опасной не станет. Посмотри на список ещё раз: у кого время уходит?",
                 "kk": "Ол шынымен ауырып отыр, көмек те алады. Бірақ он минутта аяғы қауіпті болып кетпейді. Тізімге қайта қара: кімнің уақыты өтіп барады?"
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                0
+              ]
             },
             {
               "text": {
@@ -697,7 +780,10 @@
                 "analysis",
                 "attention"
               ],
-              "right": true
+              "right": true,
+              "items": [
+                1
+              ]
             },
             {
               "text": {
@@ -710,26 +796,41 @@
                 "ru": "Обморок во время спорта - серьёзный признак, и без проверки он домой не уйдёт. Но сейчас его состояние спокойное. Кому-то в списке хуже прямо в эту минуту.",
                 "kk": "Спорт кезінде талып қалу - елеулі белгі, ол тексерілмей үйіне қайтпайды. Бірақ қазір жағдайы тұрақты. Тізімде дәл осы минутта жағдайы нашар адам бар."
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                2
+              ]
             }
           ],
-          "card": [
-            {
-              "en": "Zhanna, 34: twisted her ankle on the stairs, cries and demands a doctor right now",
-              "ru": "Жанна, 34 года: подвернула ногу на лестнице, плачет и требует врача немедленно",
-              "kk": "Жанна, 34 жаста: баспалдақта аяғын қайырып алған, жылап, дәрігерді дереу талап етіп тұр"
-            },
-            {
-              "en": "Bolat, 56: pressure in the chest for forty minutes, pale, sweating, says \"it's nothing\"",
-              "ru": "Болат, 56 лет: сорок минут давит в груди, бледный, в поту, говорит «ерунда»",
-              "kk": "Болат, 56 жаста: қырық минуттан бері кеудесі қысады, өңі бозарған, терлеп тұр, «түк емес» дейді"
-            },
-            {
-              "en": "Sanzhar, 17: fainted at morning training, now feels well and looks at his phone",
-              "ru": "Санжар, 17 лет: упал в обморок на утренней тренировке, сейчас чувствует себя хорошо и смотрит в телефон",
-              "kk": "Санжар, 17 жаста: таңғы жаттығуда талып қалған, қазір өзін жақсы сезінеді, телефонына қарап отыр"
-            }
-          ]
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Zhanna, 34: twisted her ankle on the stairs, cries and demands a doctor right now",
+                  "ru": "Жанна, 34 года: подвернула ногу на лестнице, плачет и требует врача немедленно",
+                  "kk": "Жанна, 34 жаста: баспалдақта аяғын қайырып алған, жылап, дәрігерді дереу талап етіп тұр"
+                },
+                "face": "teacher/mother"
+              },
+              {
+                "text": {
+                  "en": "Bolat, 56: pressure in the chest for forty minutes, pale, sweating, says \"it's nothing\"",
+                  "ru": "Болат, 56 лет: сорок минут давит в груди, бледный, в поту, говорит «ерунда»",
+                  "kk": "Болат, 56 жаста: қырық минуттан бері кеудесі қысады, өңі бозарған, терлеп тұр, «түк емес» дейді"
+                },
+                "face": "doctor/driver"
+              },
+              {
+                "text": {
+                  "en": "Sanzhar, 17: fainted at morning training, now feels well and looks at his phone",
+                  "ru": "Санжар, 17 лет: упал в обморок на утренней тренировке, сейчас чувствует себя хорошо и смотрит в телефон",
+                  "kk": "Санжар, 17 жаста: таңғы жаттығуда талып қалған, қазір өзін жақсы сезінеді, телефонына қарап отыр"
+                },
+                "face": "doctor/athlete"
+              }
+            ]
+          }
         },
         {
           "time": "08:50",
@@ -764,6 +865,11 @@
                 "ru": "Взять ключи и попросить охранника переставить машину",
                 "kk": "Кілтін алып, күзетшіден көлігін орнынан жылжытуды сұрау"
               },
+              "reply": {
+                "en": "Be careful with the clutch, it is capricious. Well... go on, stick on your wires.",
+                "ru": "Только аккуратно, сцепление капризное. Ну... клейте свои провода.",
+                "kk": "Абайлаңыз, ілінісуі тентек. Ал... сымдарыңызды жапсыра беріңіз."
+              },
               "feedback": {
                 "en": "It takes one minute. Bolat aga gives away the keys, finally lies down and lets Daniyar work. His shoulders relax for the first time.",
                 "ru": "Это занимает одну минуту. Болат ага отдаёт ключи, наконец ложится и не мешает Данияру работать. Плечи у него впервые расслабляются.",
@@ -785,6 +891,11 @@
                 "en": "Say plainly: \"This may be your heart. You cannot drive now\"",
                 "ru": "Сказать прямо: «Это может быть сердце. За руль сейчас нельзя»",
                 "kk": "Тура айту: «Бұл жүрек болуы мүмкін. Қазір рөлге отыруға болмайды»"
+              },
+              "reply": {
+                "en": "My heart? But I only ate samsa...",
+                "ru": "Сердце? Я же только самсу съел...",
+                "kk": "Жүрек пе? Мен тек самса жедім ғой..."
               },
               "feedback": {
                 "en": "He becomes silent and lies down. His hand squeezes the edge of the sheet. In a minute he asks again about the car, but now very quietly.",
@@ -894,6 +1005,11 @@
                 "ru": "Сказать: «Это серьёзно, но вы пришли вовремя. Сделают всё возможное»",
                 "kk": "«Бұл ауыр жағдай, бірақ сіз дер кезінде келдіңіз. Қолдан келгеннің бәрін жасайды» деу"
               },
+              "reply": {
+                "en": "In time. All right. That means in time.",
+                "ru": "Вовремя. Ладно. Значит, вовремя.",
+                "kk": "Уақытында. Жарайды. Уақытында болғаны ғой."
+              },
               "feedback": {
                 "en": "He looks you straight in the eyes and nods. The doors of the lift close. Only now do you notice that your hand has stayed in the air.",
                 "ru": "Он смотрит прямо в глаза и кивает. Двери лифта закрываются. Только теперь ты замечаешь, что рука так и осталась в воздухе.",
@@ -914,6 +1030,11 @@
                 "en": "Ask whose number to call and write it on your palm",
                 "ru": "Спросить, кому позвонить, и записать номер на ладони",
                 "kk": "Кімге қоңырау шалу керегін сұрап, нөмірді алақанға жазып алу"
+              },
+              "reply": {
+                "en": "My daughter, Asel. She never misses a call.",
+                "ru": "Дочке, Асель. Она всегда берёт трубку.",
+                "kk": "Қызыма, Әселге. Ол телефонды әрқашан көтереді."
               },
               "feedback": {
                 "en": "\"My daughter, Asel.\" He dictates the number without a mistake and for some reason becomes calmer. You never answered his question, and he did not ask again.",
@@ -966,6 +1087,11 @@
                 "ru": "Закрыть дверь, присесть и спросить, как он на самом деле",
                 "kk": "Есікті жауып, қасына отырып, шын мәнінде қалай екенін сұрау"
               },
+              "reply": {
+                "en": "Really? Well... Not very, actually.",
+                "ru": "На самом деле? Ну... не очень, если честно.",
+                "kk": "Шынымен бе? Негізі... онша емес."
+              },
               "feedback": {
                 "en": "He keeps silent for a while, looking at the door. Then he puts his phone away into the bag. The coach knocks, and you ask him to wait.",
                 "ru": "Он какое-то время молчит и смотрит на дверь. Потом убирает телефон в сумку. Тренер стучит, и ты просишь его подождать.",
@@ -987,6 +1113,11 @@
                 "en": "Say at once: no certificate until the heart is checked",
                 "ru": "Сразу сказать: никакой справки, пока не проверим сердце",
                 "kk": "Бірден айту: жүрегін тексермейінше анықтама жоқ"
+              },
+              "reply": {
+                "en": "But the final is tomorrow! You don't understand!",
+                "ru": "Но финал же завтра! Вы не понимаете!",
+                "kk": "Финал ертең ғой! Сіз түсінбейсіз!"
               },
               "feedback": {
                 "en": "It is the right rule, and you explain it honestly. Sanzhar's face closes like a door. He answers the next questions with \"yes\", \"no\" and \"normal\".",
@@ -1039,6 +1170,11 @@
                 "ru": "Честно объяснить: подробностей тренер не узнает, а вот родители должны знать",
                 "kk": "Ашық түсіндіру: жаттықтырушы егжей-тегжейін білмейді, ал ата-анаң білуі керек"
               },
+              "reply": {
+                "en": "Mum will cry... All right. I will call her myself.",
+                "ru": "Мама расстроится... Ладно. Я ей сам позвоню.",
+                "kk": "Анам ренжиді... Жарайды. Өзім хабарласамын."
+              },
               "feedback": {
                 "en": "Sanzhar sighs for a long time and then dials his mother himself. He steps away to the window to talk. The ECG and blood tests are done in ten minutes.",
                 "ru": "Санжар долго вздыхает, а потом сам набирает маму. Поговорить он отходит к окну. ЭКГ и анализ крови делают за десять минут.",
@@ -1059,6 +1195,11 @@
                 "en": "Thank him for telling the truth and ask in detail about that time in autumn",
                 "ru": "Поблагодарить за правду и подробно расспросить про тот случай осенью",
                 "kk": "Шындықты айтқаны үшін рахмет айтып, күздегі жағдайды егжей-тегжейлі сұрау"
+              },
+              "reply": {
+                "en": "In autumn? I was running and suddenly it went dark.",
+                "ru": "Осенью? Бежал, и вдруг потемнело в глазах.",
+                "kk": "Күзде ме? Жүгіріп бара жатып, кенет көз алдым қарауытты."
               },
               "feedback": {
                 "en": "It happened during a sprint too. And his uncle \"had something with his heart\" when he was young. You underline this in the record twice and send him for an ECG and blood tests.",
@@ -1111,6 +1252,11 @@
                 "ru": "Спросить спокойно, без упрёка: «Сколько банок в день?»",
                 "kk": "Кінәламай, сабырмен сұрау: «Күніне неше банка?»"
               },
+              "reply": {
+                "en": "You are not going to shout at me?",
+                "ru": "А ругать не будете?",
+                "kk": "Ұрыспайсыз ба?"
+              },
               "feedback": {
                 "en": "\"Three,\" he says after a pause. \"Sometimes four.\" He is surprised that nobody scolds him. The ECG and blood tests are done in ten minutes.",
                 "ru": "«Три, - говорит он после паузы. - Иногда четыре». Он удивлён, что его не ругают. ЭКГ и анализ крови делают за десять минут.",
@@ -1131,6 +1277,11 @@
                 "en": "Not argue, do the ECG and blood tests and let them speak",
                 "ru": "Не спорить, сделать ЭКГ и анализ крови, пусть говорят они",
                 "kk": "Дауласпай, ЭКГ мен қан талдауын жасату, солар сөйлесін"
+              },
+              "reply": {
+                "en": "Do your tests. I am fine anyway.",
+                "ru": "Делайте свои анализы. Всё равно я в порядке.",
+                "kk": "Анализдеріңізді жасай беріңіз. Бәрібір жағдайым жақсы."
               },
               "feedback": {
                 "en": "Daniyar sticks on the sensors, Sanzhar looks at the ceiling. There will be facts. But what happened to him before today is still unknown to you.",
@@ -1174,7 +1325,10 @@
                 "ru": "Фамилия, первая буква имени, день и месяц совпадают. А теперь посмотри на год. Именно так результаты и путают.",
                 "kk": "Тегі, атының бірінші әрпі, күні мен айы бірдей. Енді жылына қара. Нәтижелер дәл осылай шатасады."
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                0
+              ]
             },
             {
               "text": {
@@ -1195,21 +1349,33 @@
               "traits": [
                 "attention"
               ],
-              "right": true
+              "right": true,
+              "items": [
+                1
+              ]
             }
           ],
-          "card": [
-            {
-              "en": "Tube 1: Omarov S., born 14.03.1990",
-              "ru": "Пробирка 1: Омаров С., дата рождения 14.03.1990",
-              "kk": "1-пробирка: Омаров С., туған күні 14.03.1990"
-            },
-            {
-              "en": "Tube 2: Omarov S., born 14.03.2009",
-              "ru": "Пробирка 2: Омаров С., дата рождения 14.03.2009",
-              "kk": "2-пробирка: Омаров С., туған күні 14.03.2009"
-            }
-          ]
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Tube 1: Omarov S., born 14.03.1990",
+                  "ru": "Пробирка 1: Омаров С., дата рождения 14.03.1990",
+                  "kk": "1-пробирка: Омаров С., туған күні 14.03.1990"
+                },
+                "icon": "🧪"
+              },
+              {
+                "text": {
+                  "en": "Tube 2: Omarov S., born 14.03.2009",
+                  "ru": "Пробирка 2: Омаров С., дата рождения 14.03.2009",
+                  "kk": "2-пробирка: Омаров С., туған күні 14.03.2009"
+                },
+                "icon": "🧪"
+              }
+            ]
+          }
         },
         {
           "time": "10:15",
@@ -1244,6 +1410,11 @@
                 "ru": "Измерить давление и показать ей цифру на экране",
                 "kk": "Қан қысымын өлшеп, экрандағы санды көрсету"
               },
+              "reply": {
+                "en": "That much? Your machine must be broken.",
+                "ru": "Сколько? Аппарат у вас, наверное, сломан.",
+                "kk": "Қанша? Аппаратыңыз бұзылған шығар."
+              },
               "feedback": {
                 "en": "The number is high, though she feels nothing. Aisha apa puts on her glasses and looks at the screen as if it had deceived her. The pills come back, with a note on the fridge.",
                 "ru": "Цифра высокая, хотя она ничего не чувствует. Айша апа надевает очки и смотрит на экран так, будто он её обманул. Таблетки возвращаются, вместе с запиской на холодильник.",
@@ -1265,6 +1436,11 @@
                 "ru": "Спросить, что именно ей не нравится в таблетках",
                 "kk": "Дәрінің несі ұнамайтынын сұрау"
               },
+              "reply": {
+                "en": "I am ashamed to say it... I get up five times a night because of them.",
+                "ru": "Стыдно сказать... Я из-за них ночью по пять раз встаю.",
+                "kk": "Айтуға ұят... Солардың кесірінен түнде бес рет тұрамын."
+              },
               "feedback": {
                 "en": "It turns out that she has to get up at night because of them, and she is ashamed to say it. You move the pill to the morning. A baursak is eaten, the queue outside the door grows.",
                 "ru": "Оказывается, из-за них приходится вставать ночью, а сказать об этом ей неловко. Приём переносится на утро. Баурсак съеден, очередь за дверью растёт.",
@@ -1284,6 +1460,11 @@
                 "en": "Say firmly: you can only stop pills together with a doctor",
                 "ru": "Твёрдо сказать: отменять таблетки можно только вместе с врачом",
                 "kk": "Нық айту: дәріні тек дәрігермен бірге тоқтатуға болады"
+              },
+              "reply": {
+                "en": "I understand, doctor. I promise.",
+                "ru": "Поняла, доктор. Обещаю.",
+                "kk": "Түсіндім, дәрігер. Уәде беремін."
               },
               "feedback": {
                 "en": "Aisha apa nods like a schoolgirl and promises. At the door she quietly says to Daniyar: \"So strict today.\" Will she really take them? You are not sure.",
@@ -1335,6 +1516,11 @@
                 "ru": "Рассказать ей о своём первом пациенте, которого не получается забыть",
                 "kk": "Өзіңнің ұмыта алмайтын алғашқы науқасың туралы айту"
               },
+              "reply": {
+                "en": "So it happens to you too?",
+                "ru": "Значит, у вас тоже так бывает?",
+                "kk": "Демек, сізде де солай бола ма?"
+              },
               "feedback": {
                 "en": "She listens and stops crying. You have not told this story for a long time, and it is a little harder than you expected. Ten minutes later you both go back to work.",
                 "ru": "Она слушает и перестаёт плакать. Эта история давно не звучала вслух, и рассказывать её труднее, чем ожидалось. Через десять минут пора возвращаться к работе.",
@@ -1355,6 +1541,11 @@
                 "en": "Give her water, be silent for a minute and offer to go and see a patient",
                 "ru": "Дать воды, минуту помолчать и предложить пойти к пациенту",
                 "kk": "Су беріп, бір минут үндемей тұрып, науқасқа баруды ұсыну"
+              },
+              "reply": {
+                "en": "Yes. Let's go. It is easier when there is something to do.",
+                "ru": "Да. Пойдёмте. Когда есть дело, легче.",
+                "kk": "Иә. Жүріңіз. Іс болғанда жеңілірек."
               },
               "feedback": {
                 "en": "She washes her face with cold water and nods. Work really does help. But the conversation has only been put off, and you both know it.",
@@ -1407,6 +1598,11 @@
                 "ru": "Похвалить её и сразу осмотреть Нину Петровну вместе",
                 "kk": "Оны мақтап, Нина Петровнаны бірден бірге қарап шығу"
               },
+              "reply": {
+                "en": "So I was right to write it down!",
+                "ru": "Значит, не зря я записала!",
+                "kk": "Демек, бекер жазбаппын!"
+              },
               "feedback": {
                 "en": "Aliya blushes with joy. You go to the window together: a full glass of water stands untouched on the table, and so does breakfast.",
                 "ru": "Алия краснеет от радости. Вы идёте к окну вместе: на тумбочке стоит полный стакан воды, нетронутый, и завтрак тоже.",
@@ -1427,6 +1623,11 @@
                 "en": "Ask Aliya what she herself would check first",
                 "ru": "Спросить Алию, что бы она сама проверила первым делом",
                 "kk": "Әлиядан өзі бірінші не тексерер еді деп сұрау"
+              },
+              "reply": {
+                "en": "Temperature, pressure... water! And what she takes!",
+                "ru": "Температура, давление... вода! И что она принимает!",
+                "kk": "Қызуы, қысымы... су! Және не ішіп жүргені!"
               },
               "feedback": {
                 "en": "She thinks for a minute and lists: temperature, blood pressure, water, medicines. The list is almost complete. You add one point and go to the window together.",
@@ -1479,6 +1680,11 @@
                 "ru": "Сказать: «В следующий раз мешай. Всегда» и вместе осмотреть пациентку",
                 "kk": "«Келесіде кедергі жаса. Әрқашан» деп, науқасты бірге қарау"
               },
+              "reply": {
+                "en": "Always? Even if you are busy? All right.",
+                "ru": "Всегда? Даже если вы заняты? Хорошо.",
+                "kk": "Әрқашан ба? Сіз бос болмасаңыз да ма? Жақсы."
+              },
               "feedback": {
                 "en": "Aliya writes the word \"always\" in her notebook and underlines it. Three hours have been lost. On the bedside table there is a full glass of water and untouched breakfast.",
                 "ru": "Алия записывает в блокнот слово «всегда» и подчёркивает. Три часа потеряно. На тумбочке полный стакан воды и нетронутый завтрак.",
@@ -1499,6 +1705,11 @@
                 "en": "First deal with the patient and talk to Aliya later",
                 "ru": "Сначала заняться пациенткой, а с Алией поговорить потом",
                 "kk": "Алдымен науқаспен айналысып, Әлиямен кейін сөйлесу"
+              },
+              "reply": {
+                "en": "I will hold the light. Just tell me what to do.",
+                "ru": "Я подержу фонарик. Только скажите, что делать.",
+                "kk": "Мен шамды ұстап тұрайын. Не істеу керегін айтсаңыз болды."
               },
               "feedback": {
                 "en": "You quickly look through everything: temperature, blood pressure, skin. On the bedside table there is a full glass of water and untouched breakfast. Aliya stands by the wall and does not know where to put her hands.",
@@ -1600,7 +1811,10 @@
                 "ru": "37,4 - это чуть выше нормы, капельнице она не мешает. Сравни две строки между собой: что ей нельзя и что ей собираются дать.",
                 "kk": "37,4 - нормадан сәл жоғары, тамшылатқышқа кедергі емес. Екі жолды өзара салыстыр: оған не болмайды және не бергелі жатыр."
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                2
+              ]
             },
             {
               "text": {
@@ -1622,7 +1836,11 @@
                 "attention",
                 "responsibility"
               ],
-              "right": true
+              "right": true,
+              "items": [
+                1,
+                3
+              ]
             },
             {
               "text": {
@@ -1635,31 +1853,50 @@
                 "ru": "Возраст значит, что дозу подбирают осторожнее, но антибиотики не запрещены. Посмотри ещё раз на строку про аллергию.",
                 "kk": "Жасына қарай мөлшерін мұқият таңдайды, бірақ антибиотикке тыйым жоқ. Аллергия туралы жолға қайта қара."
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                0
+              ]
             }
           ],
-          "card": [
-            {
-              "en": "Name: Nina Petrovna Sokolova, 81",
-              "ru": "Имя: Соколова Нина Петровна, 81 год",
-              "kk": "Аты-жөні: Соколова Нина Петровна, 81 жаста"
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Prescription",
+              "ru": "Назначение",
+              "kk": "Тағайындау парағы"
             },
-            {
-              "en": "Allergy: penicillin",
-              "ru": "Аллергия: пенициллин",
-              "kk": "Аллергия: пенициллин"
-            },
-            {
-              "en": "Temperature: 37.4",
-              "ru": "Температура: 37,4",
-              "kk": "Дене қызуы: 37,4"
-            },
-            {
-              "en": "Prescribed: amoxicillin (a penicillin antibiotic), drip",
-              "ru": "Назначено: амоксициллин (антибиотик из группы пенициллинов), капельница",
-              "kk": "Тағайындалды: амоксициллин (пенициллиндер тобындағы антибиотик), тамшылатқыш"
-            }
-          ]
+            "items": [
+              {
+                "text": {
+                  "en": "Name: Nina Petrovna Sokolova, 81",
+                  "ru": "Имя: Соколова Нина Петровна, 81 год",
+                  "kk": "Аты-жөні: Соколова Нина Петровна, 81 жаста"
+                }
+              },
+              {
+                "text": {
+                  "en": "Allergy: penicillin",
+                  "ru": "Аллергия: пенициллин",
+                  "kk": "Аллергия: пенициллин"
+                }
+              },
+              {
+                "text": {
+                  "en": "Temperature: 37.4",
+                  "ru": "Температура: 37,4",
+                  "kk": "Дене қызуы: 37,4"
+                }
+              },
+              {
+                "text": {
+                  "en": "Prescribed: amoxicillin (a penicillin antibiotic), drip",
+                  "ru": "Назначено: амоксициллин (антибиотик из группы пенициллинов), капельница",
+                  "kk": "Тағайындалды: амоксициллин (пенициллиндер тобындағы антибиотик), тамшылатқыш"
+                }
+              }
+            ]
+          }
         },
         {
           "time": "11:40",
@@ -1694,6 +1931,11 @@
                 "ru": "Оформить официально, но сначала позвонить Арману и предупредить",
                 "kk": "Ресми рәсімдеу, бірақ алдымен Арманға қоңырау шалып ескерту"
               },
+              "reply": {
+                "en": "Right. Call him, and I will prepare the form.",
+                "ru": "Правильно. Звоните, а я подготовлю бланк.",
+                "kk": "Дұрыс. Сіз хабарласыңыз, мен бланкіні дайындаймын."
+              },
               "feedback": {
                 "en": "Arman is silent for a long time in the phone and then says: \"Thank you for telling me yourself.\" It is unpleasant for both of you. But now the department will look for the reason.",
                 "ru": "Арман долго молчит в трубку, а потом говорит: «Спасибо, что от тебя узнаю, а не от других». Неприятно обоим. Зато теперь отделение будет искать причину.",
@@ -1715,6 +1957,11 @@
                 "en": "Tell only Arman: he will draw his own conclusions",
                 "ru": "Сказать только Арману: он сам сделает выводы",
                 "kk": "Тек Арманға айту: өзі қорытынды жасайды"
+              },
+              "reply": {
+                "en": "As you say...",
+                "ru": "Как скажете...",
+                "kk": "Өзіңіз біліңіз..."
               },
               "feedback": {
                 "en": "Arman thanks you in a voice that is wide awake. Your friendship is safe. Daniyar says nothing, but his eyebrows say a lot.",
@@ -1841,6 +2088,11 @@
                 "ru": "Заполнить только три действительно срочные цифры, остальное к вечеру",
                 "kk": "Тек шұғыл керек үш санды толтырып, қалғанын кешке қалдыру"
               },
+              "reply": {
+                "en": "Only three? And I have been waiting for twenty-six.",
+                "ru": "Только три? А я ждала все двадцать шесть.",
+                "kk": "Үшеу-ақ па? Ал мен жиырма алтысын күтіп жүрмін."
+              },
               "feedback": {
                 "en": "It turns out that they were waiting exactly for these three. Kamila Rustemovna raises an eyebrow: \"Why did nobody do that before?\" The rest will still have to be written.",
                 "ru": "Оказывается, ждали именно этих трёх. Камила Рустемовна поднимает бровь: «А что, так можно было?» Остальное всё равно придётся дописать.",
@@ -1862,6 +2114,11 @@
                 "ru": "Честно сказать, что не успеваешь, и назвать реальный срок",
                 "kk": "Үлгермейтініңді ашық айтып, нақты уақытты атау"
               },
+              "reply": {
+                "en": "An honest answer. That is rare here.",
+                "ru": "Честный ответ. У нас это редкость.",
+                "kk": "Адал жауап. Бізде бұл сирек кездеседі."
+              },
               "feedback": {
                 "en": "\"Four o'clock,\" you say. She writes it down and leaves without a word. An honest deadline is better than a beautiful promise, but now it must be met.",
                 "ru": "«В четыре», - звучит ответ. Она записывает и молча уходит. Честный срок лучше красивого обещания, но теперь его придётся выполнить.",
@@ -1882,6 +2139,11 @@
                 "en": "Offer Aliya to collect the numbers while you examine patients",
                 "ru": "Предложить Алии собрать цифры, пока ты осматриваешь пациентов",
                 "kk": "Сен науқас қарап жатқанда, сандарды жинауды Әлияға ұсыну"
+              },
+              "reply": {
+                "en": "A student? Let's see what she can do.",
+                "ru": "Студентка? Посмотрим, что она умеет.",
+                "kk": "Студент пе? Не істей алатынын көрейік."
               },
               "feedback": {
                 "en": "Aliya dives into the papers and finds a mistake in last month's table. The head asks her surname. Now somebody has to explain to Aliya what all these abbreviations mean.",
@@ -1991,6 +2253,11 @@
                 "ru": "Громко и спокойно распределить, кто что делает: Данияр, Алия, ты",
                 "kk": "Кім не істейтінін дауыстап әрі сабырмен бөлу: Данияр, Әлия, сен"
               },
+              "reply": {
+                "en": "Names are mine! Aliya, take the pressure cuff!",
+                "ru": "Имена на мне! Алия, бери тонометр!",
+                "kk": "Аты-жөнін мен жазамын! Әлия, тонометрді ал!"
+              },
               "feedback": {
                 "en": "The noise becomes half as loud. Aliya takes blood pressure, Daniyar writes down names. A woman with a child is offended that you did not come to her first.",
                 "ru": "Шум стихает наполовину. Алия меряет давление, Данияр записывает имена. Женщина с ребёнком обижается, что к ней подошли не сразу.",
@@ -2011,6 +2278,11 @@
                 "en": "Walk past everyone quickly first: ten seconds for each",
                 "ru": "Сначала быстро обойти всех: по десять секунд на каждого",
                 "kk": "Алдымен бәрін жылдам аралап шығу: әрқайсысына он секунд"
+              },
+              "reply": {
+                "en": "Ten seconds each. I am counting!",
+                "ru": "По десять секунд. Засекаю!",
+                "kk": "Әрқайсысына он секунд. Уақытты белгіледім!"
               },
               "feedback": {
                 "en": "In a minute you know the main thing: five are bruised, and one sits too quietly. People grumble that you did not stop next to them.",
@@ -2072,7 +2344,10 @@
                 "ru": "За головой следить правильно. Но говорит она чётко, всё помнит, и у неё только царапина. Кто в списке дышит не так, как остальные?",
                 "kk": "Басты бақылаған дұрыс. Бірақ ол анық сөйлейді, бәрін есінде сақтаған, тек сызат қана бар. Тізімде кім басқаларға ұқсамай тыныс алады?"
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                2
+              ]
             },
             {
               "text": {
@@ -2094,7 +2369,10 @@
                 "attention",
                 "analysis"
               ],
-              "right": true
+              "right": true,
+              "items": [
+                1
+              ]
             },
             {
               "text": {
@@ -2107,26 +2385,41 @@
                 "ru": "Мысль хорошая, но он скачет по комнате с телефоном, и колено прекрасно гнётся. Поищи того, кто старается не шевелиться.",
                 "kk": "Ой жақсы, бірақ ол телефонымен бөлмеде секіріп жүр, тізесі де жақсы бүгіледі. Қозғалмауға тырысып отырған адамды ізде."
               },
-              "traits": []
+              "traits": [],
+              "items": [
+                0
+              ]
             }
           ],
-          "card": [
-            {
-              "en": "Artyom, 20: a bruise on the knee, films everything on his phone",
-              "ru": "Артём, 20 лет: синяк на колене, снимает всё на телефон",
-              "kk": "Артём, 20 жаста: тізесі көгерген, бәрін телефонға түсіріп жатыр"
-            },
-            {
-              "en": "Marat, 45: sits quietly, breathes shallowly, holds his left side",
-              "ru": "Марат, 45 лет: сидит тихо, дышит неглубоко, держится за левый бок",
-              "kk": "Марат, 45 жаста: үнсіз отыр, үстірт тыныс алады, сол жақ бүйірін ұстап отыр"
-            },
-            {
-              "en": "Gulmira, 38: a scratch on the forehead, loudly demands compensation",
-              "ru": "Гульмира, 38 лет: царапина на лбу, громко требует компенсацию",
-              "kk": "Гүлмира, 38 жаста: маңдайы сызылған, өтемақыны дауыстап талап етіп тұр"
-            }
-          ]
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Artyom, 20: a bruise on the knee, films everything on his phone",
+                  "ru": "Артём, 20 лет: синяк на колене, снимает всё на телефон",
+                  "kk": "Артём, 20 жаста: тізесі көгерген, бәрін телефонға түсіріп жатыр"
+                },
+                "face": "teacher/student"
+              },
+              {
+                "text": {
+                  "en": "Marat, 45: sits quietly, breathes shallowly, holds his left side",
+                  "ru": "Марат, 45 лет: сидит тихо, дышит неглубоко, держится за левый бок",
+                  "kk": "Марат, 45 жаста: үнсіз отыр, үстірт тыныс алады, сол жақ бүйірін ұстап отыр"
+                },
+                "face": "programmer/client"
+              },
+              {
+                "text": {
+                  "en": "Gulmira, 38: a scratch on the forehead, loudly demands compensation",
+                  "ru": "Гульмира, 38 лет: царапина на лбу, громко требует компенсацию",
+                  "kk": "Гүлмира, 38 жаста: маңдайы сызылған, өтемақыны дауыстап талап етіп тұр"
+                },
+                "face": "economist/director"
+              }
+            ]
+          }
         },
         {
           "time": "14:00",
@@ -2161,6 +2454,11 @@
                 "ru": "Научить её приёму: сравнить левую сторону с правой",
                 "kk": "Бір тәсіл үйрету: сол жағын оң жағымен салыстыру"
               },
+              "reply": {
+                "en": "Left, right... left, right... Don't tell me!",
+                "ru": "Слева, справа... слева, справа... Не подсказывайте!",
+                "kk": "Сол жақ, оң жақ... сол жақ, оң жақ... Айтып қоймаңызшы!"
+              },
               "feedback": {
                 "en": "Three minutes of silence, and then a cry of joy: \"Seventh!\" Marat behind the glass gets worried. You have to go and explain to him that this is good news about bad news.",
                 "ru": "Три минуты тишины, а потом радостный крик: «Седьмое!» Марат за стеклом пугается. Приходится идти и объяснять, что это хорошая новость о плохой новости.",
@@ -2181,6 +2479,11 @@
                 "en": "Show her the crack at once: a man is in pain and waiting",
                 "ru": "Сразу показать трещину: человеку больно, и он ждёт",
                 "kk": "Жарықшақты бірден көрсету: адам ауырып, күтіп отыр"
+              },
+              "reply": {
+                "en": "Oh. Here it is. So thin.",
+                "ru": "Ой. Вот она. Такая тонкая.",
+                "kk": "Ой. Міне, мынау екен. Сондай жіңішке."
               },
               "feedback": {
                 "en": "Marat gets a painkiller five minutes earlier. Aliya sees the line only after you draw it on paper. \"I would never have found it,\" she says sadly.",
@@ -2296,6 +2599,11 @@
                 "ru": "Сразу сказать «нет» и показать на ЭКГ почему",
                 "kk": "Бірден «жоқ» деп, себебін ЭКГ-дан көрсету"
               },
+              "reply": {
+                "en": "And where is it, that danger? Show me.",
+                "ru": "И где она, эта опасность? Покажите.",
+                "kk": "Сол қауіп қайда? Көрсетіңізші."
+              },
               "feedback": {
                 "en": "He looks at the line for a long time, as if it could change. \"It's just a line,\" he says. But he does not ask for the certificate any more.",
                 "ru": "Он долго смотрит на линию, будто она может измениться. «Это просто линия», - говорит он. Но справку больше не просит.",
@@ -2316,6 +2624,11 @@
                 "en": "First ask what this final means to him",
                 "ru": "Сначала спросить, что для него значит этот финал",
                 "kk": "Алдымен бұл финалдың ол үшін не білдіретінін сұрау"
+              },
+              "reply": {
+                "en": "A scout is coming. From the academy. I have been training for two years for this.",
+                "ru": "Скаут приедет. Из академии. Я два года к этому шёл.",
+                "kk": "Скаут келеді. Академиядан. Мен бұған екі жыл дайындалдым."
               },
               "feedback": {
                 "en": "A scout from a big academy will be there. He has been preparing for two years. You listen to the end, and then you still say \"no\". He turns away to the window so that you do not see his face.",
@@ -2443,6 +2756,11 @@
                 "ru": "Честно сказать: «Пока не знаю. Дождёмся УЗИ и решим вместе»",
                 "kk": "Ашық айту: «Әзірге білмеймін. УДЗ-ны күтіп, бірге шешейік»"
               },
+              "reply": {
+                "en": "Then may I at least sit on the bench tomorrow?",
+                "ru": "Тогда можно хотя бы на скамейке посидеть завтра?",
+                "kk": "Онда ертең ең болмаса орындықта отырсам бола ма?"
+              },
               "feedback": {
                 "en": "\"At least you don't lie,\" says Sanzhar. He asks whether he may sit on the bench tomorrow and shout louder than everyone. He may.",
                 "ru": "«Хоть не врёте», - говорит Санжар. Он спрашивает, можно ли завтра сидеть на скамейке и кричать громче всех. Можно.",
@@ -2463,6 +2781,11 @@
                 "en": "Ask what else he loves in football besides running",
                 "ru": "Спросить, что ещё он любит в футболе, кроме бега",
                 "kk": "Футболда жүгіруден басқа тағы нені жақсы көретінін сұрау"
+              },
+              "reply": {
+                "en": "Besides running? The plans. I see the whole field in my head.",
+                "ru": "Кроме бега? Схемы. Я всё поле в голове вижу.",
+                "kk": "Жүгіруден басқа ма? Схемалар. Бүкіл алаңды ойша көремін."
               },
               "feedback": {
                 "en": "He thinks, and suddenly starts drawing schemes of attacks on your notepad. Ten minutes pass unnoticed. He takes the sheet with him, though the fear in his eyes is still there.",
@@ -2515,6 +2838,11 @@
                 "ru": "Позвонить его маме и спокойно всё объяснить",
                 "kk": "Анасына қоңырау шалып, бәрін сабырмен түсіндіру"
               },
+              "reply": {
+                "en": "Right. A mother will stop him faster than we will.",
+                "ru": "Верно. Мама остановит его быстрее нас.",
+                "kk": "Дұрыс. Анасы оны бізден тезірек тоқтатады."
+              },
               "feedback": {
                 "en": "She did not know anything: neither about fainting nor about autumn. She will pick up the referral herself and will not let him play. Sanzhar will be angry, but he will be safe.",
                 "ru": "Она ничего не знала: ни про обморок, ни про осень. Направление она заберёт сама и на матч его не пустит. Санжар будет злиться, зато он в безопасности.",
@@ -2535,6 +2863,11 @@
                 "en": "Write to Sanzhar: \"You are right, I did not listen. Come back, I will.\" And warn his mother",
                 "ru": "Написать Санжару: «Это правда, тебя не выслушали. Вернись, поговорим». И предупредить маму",
                 "kk": "Санжарға: «Рас, сені тыңдамадық. Қайтып кел, сөйлесейік» деп жазу. Анасына да ескерту"
+              },
+              "reply": {
+                "en": "To admit it first? Strong. I hope he reads it.",
+                "ru": "Первым делом признать? Сильно. Лишь бы прочитал.",
+                "kk": "Алдымен мойындау ма? Мықты. Тек оқыса екен."
               },
               "feedback": {
                 "en": "Two grey ticks for half an hour. Then blue ones. Then: \"ok\". His mother also promises to keep an eye on him. Admitting your mistake is unpleasant, but it works.",
@@ -2586,6 +2919,11 @@
                 "ru": "Присесть к ней на пять минут",
                 "kk": "Қасына бес минут отыру"
               },
+              "reply": {
+                "en": "Go, go. I will tell the others you are on the way.",
+                "ru": "Идите, идите. Остальным скажу, что вы скоро.",
+                "kk": "Барыңыз, барыңыз. Қалғандарына жақында келеді деймін."
+              },
               "feedback": {
                 "en": "She taught physics for forty years and tells you a joke about Newton. It is an old one, but you laugh out loud. The seven patients wait five minutes longer, and you go to them smiling.",
                 "ru": "Она сорок лет преподавала физику и рассказывает анекдот про Ньютона. Старый, но смеяться приходится вслух. Семь пациентов ждут на пять минут дольше, зато к ним ты идёшь с улыбкой.",
@@ -2605,6 +2943,11 @@
                 "en": "Wave to her from the door and promise to come in before the end of the shift",
                 "ru": "Помахать ей от двери и пообещать зайти до конца смены",
                 "kk": "Есіктен қол бұлғап, ауысым біткенше кіруге уәде беру"
+              },
+              "reply": {
+                "en": "I will tell her. She will be waiting, you know.",
+                "ru": "Передам. Она ведь будет ждать.",
+                "kk": "Айтып қоямын. Ол күтеді ғой."
               },
               "feedback": {
                 "en": "She waves back like a queen. Seven patients are seen on time. A promise is written on your hand with a pen: \"Nina P., joke\".",
@@ -2656,6 +2999,11 @@
                 "ru": "Разрешить полчаса и попросить следить, чтобы Нина Петровна пила воду",
                 "kk": "Жарты сағат рұқсат беріп, Нина Петровнаның су ішуін қадағалауды өтіну"
               },
+              "reply": {
+                "en": "Oh, I will watch her like a hawk!",
+                "ru": "Ой, уж я за ней прослежу!",
+                "kk": "Ой, мен оны қатты қадағалаймын!"
+              },
               "feedback": {
                 "en": "Aisha apa straightens her back: she has an important job. In half an hour the jug is empty. The guard at the entrance grumbles, and you have to explain it to him.",
                 "ru": "Айша апа расправляет плечи: у неё важное задание. Через полчаса кувшин пуст. Охранник на входе ворчит, и объясняться с ним приходится тебе.",
@@ -2676,6 +3024,11 @@
                 "en": "Gently remind her about the rules: the ward needs rest",
                 "ru": "Мягко напомнить о правилах: палате нужен покой",
                 "kk": "Ережені жұмсақ еске салу: палатаға тыныштық керек"
+              },
+              "reply": {
+                "en": "Rules are rules. All right, I am going.",
+                "ru": "Правила есть правила. Ладно, ухожу.",
+                "kk": "Ереже - ереже. Жарайды, кетемін."
               },
               "feedback": {
                 "en": "Aisha apa sighs and gathers her parcel. \"I'll come tomorrow at the right time,\" she says to Nina Petrovna. The ward becomes quiet, as it should be, and a little empty.",
@@ -2726,6 +3079,11 @@
                 "ru": "Пойти к пациенту вместе и извиниться",
                 "kk": "Науқасқа бірге барып, кешірім сұрау"
               },
+              "reply": {
+                "en": "Together? Thank you. I would be afraid to go alone.",
+                "ru": "Вместе? Спасибо. Одной мне страшно.",
+                "kk": "Бірге ме? Рахмет. Жалғыз баруға қорқамын."
+              },
               "feedback": {
                 "en": "The patient frowns and then waves his hand: \"All right, the whole block knows anyway.\" Aliya's knees are shaking. She will not forget these five minutes for the rest of her life.",
                 "ru": "Пациент хмурится, а потом машет рукой: «Ладно, у нас и так весь дом всё знает». У Алии дрожат колени. Эти пять минут она запомнит на всю жизнь.",
@@ -2746,6 +3104,11 @@
                 "en": "Sit her down and work out together what to answer next time",
                 "ru": "Усадить её и вместе придумать, что отвечать в следующий раз",
                 "kk": "Оны отырғызып, келесіде не деп жауап беруді бірге ойластыру"
+              },
+              "reply": {
+                "en": "And what should I have said?",
+                "ru": "А как надо было ответить?",
+                "kk": "Ал қалай жауап беру керек еді?"
               },
               "feedback": {
                 "en": "A phrase is born: \"Please ask him yourself or his family.\" Aliya repeats it three times. The patient still has to be told, and you do it yourself in the evening.",
@@ -2797,6 +3160,11 @@
                 "ru": "Предложить яркую красную метку на картах пациентов с аллергией",
                 "kk": "Аллергиясы бар науқастардың картасына жарқын қызыл белгі жапсыруды ұсыну"
               },
+              "reply": {
+                "en": "Red? I like it. Nobody will miss red.",
+                "ru": "Красная? Мне нравится. Красное не пропустишь.",
+                "kk": "Қызыл ма? Маған ұнайды. Қызылды байқамау мүмкін емес."
+              },
               "feedback": {
                 "en": "She takes a red marker from her pocket and puts it on the table: \"Start with ward 4.\" Cheap, simple and from tomorrow. You have one more task today.",
                 "ru": "Она достаёт из кармана красный маркер и кладёт на стол: «Начните с четвёртой палаты». Дёшево, просто и уже с завтрашнего дня. У тебя на сегодня ещё одно дело.",
@@ -2817,6 +3185,11 @@
                 "en": "Say honestly: the main cause is too long shifts",
                 "ru": "Честно сказать: главная причина в слишком длинных сменах",
                 "kk": "Ашық айту: басты себеп - тым ұзақ ауысымдар"
+              },
+              "reply": {
+                "en": "You are the first to say it aloud.",
+                "ru": "Вы первые, кто сказал это вслух.",
+                "kk": "Мұны дауыстап айтқан бірінші адам сізсіз."
               },
               "feedback": {
                 "en": "She is silent for a long time. \"I know. I have been asking for another doctor for a year.\" Tomorrow she will ask again, now with two cases in her hands. Nothing will change by tomorrow.",
@@ -3003,6 +3376,11 @@
                 "ru": "Честно: не скоро. И рассказать, что придётся изменить",
                 "kk": "Ашық айту: жақында емес. Нені өзгерту керегін де түсіндіру"
               },
+              "reply": {
+                "en": "Cigarettes too? And the night shifts?",
+                "ru": "И сигареты? И ночные смены?",
+                "kk": "Темекіні де ме? Түнгі ауысымды да ма?"
+              },
               "feedback": {
                 "en": "Cigarettes, the night shifts, samsa on the road. He bends his fingers and gets gloomier. \"And what is left?\" \"You,\" says Asel from the door.",
                 "ru": "Сигареты, ночные смены, самса на ходу. Он загибает пальцы и мрачнеет. «А что останется?» - «Ты», - говорит Асель из дверей.",
@@ -3023,6 +3401,11 @@
                 "en": "Joke: \"First walk to the window, then we'll talk about the steering wheel\"",
                 "ru": "Пошутить: «Сначала дойдите до окна, потом поговорим про руль»",
                 "kk": "Әзілдеу: «Алдымен терезеге дейін жүріңіз, рөл туралы кейін сөйлесеміз»"
+              },
+              "reply": {
+                "en": "To the window? That is ten metres! All right, deal.",
+                "ru": "До окна? Это же десять метров! Ладно, по рукам.",
+                "kk": "Терезеге дейін бе? Он метр ғой! Жарайды, келістік."
               },
               "feedback": {
                 "en": "He laughs carefully, holding his chest. Then he takes your hand and does not say anything. The serious conversation is left for the cardiologist.",
@@ -3155,6 +3538,11 @@
                 "ru": "Остаться и позвонить домой: «Начинайте без меня»",
                 "kk": "Қалып, үйге қоңырау шалу: «Менсіз бастай беріңдер»"
               },
+              "reply": {
+                "en": "Then I will put the kettle on. And there are biscuits left.",
+                "ru": "Тогда ставлю чайник. И печенье осталось.",
+                "kk": "Онда шәйнек қоямын. Печенье де қалды."
+              },
               "feedback": {
                 "en": "At home they sigh, but they are used to it. The hour passes quietly, with tea and cookies. Dinner will be eaten cold, standing by the fridge.",
                 "ru": "Дома вздыхают, но им не привыкать. Час проходит тихо, с чаем и печеньем. Ужин придётся съесть холодным, стоя у холодильника.",
@@ -3175,6 +3563,11 @@
                 "en": "Call Kamila Rustemovna: maybe she can cover for you",
                 "ru": "Позвонить Камиле Рустемовне: вдруг она сможет подменить",
                 "kk": "Камила Рүстемқызына қоңырау шалу: мүмкін ол алмастыра алар"
+              },
+              "reply": {
+                "en": "Try it. The worst she can say is no.",
+                "ru": "Попробуйте. В худшем случае откажет.",
+                "kk": "Байқап көріңіз. Ең жаманы - жоқ дейді."
               },
               "feedback": {
                 "en": "She is still in the building. \"Go home, I will sit here. I'll check your report at the same time,\" she says and almost smiles. Asking was awkward, but you will be home in time.",
@@ -3226,6 +3619,11 @@
                 "ru": "«Да. Ради сегодняшнего дня: Болат ага, Нина Петровна и твой вопрос»",
                 "kk": "«Иә. Бүгінгі күн үшін: Болат аға, Нина Петровна және сенің сұрағың»"
               },
+              "reply": {
+                "en": "My question too? I will write that down.",
+                "ru": "И мой вопрос тоже? Это я запишу.",
+                "kk": "Менің сұрағым да ма? Мұны жазып аламын."
+              },
               "feedback": {
                 "en": "Aliya smiles and writes it down. On the way out she turns round: \"I'll come tomorrow at half past seven.\" Your legs are heavy, but inside it is warm.",
                 "ru": "Алия улыбается и записывает. На выходе оборачивается: «Я завтра приду в полвосьмого». Ноги тяжёлые, зато внутри тепло.",
@@ -3246,6 +3644,11 @@
                 "en": "\"Ask me after a good night's sleep. But here is what is hard and what is worth it\"",
                 "ru": "«Спроси, когда высплюсь. Но вот что здесь трудно, а вот ради чего стоит»",
                 "kk": "«Ұйқым қанған соң сұра. Бірақ мұнда не қиын, ал не үшін тұрарлық, айтайын»"
+              },
+              "reply": {
+                "en": "Tell me the truth, all of it. I have time.",
+                "ru": "Расскажите всё как есть. Я не спешу.",
+                "kk": "Бәрін қалай болса, солай айтыңызшы. Асықпаймын."
               },
               "feedback": {
                 "en": "You talk for twenty minutes: about nights, about money, about mistakes and about people. Aliya leaves thoughtful. Perhaps this conversation will be more useful than a lecture.",

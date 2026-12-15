@@ -13,7 +13,7 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 
 ## Features
 
-- **One day in a career.** Pick one of 10 careers and live through a working day. Short stories have 5 situations and take about 5 minutes. The doctor also has a long day on duty: 35 situations, small tasks and decisions that come back later, about 30 minutes, with progress saved in the browser. The day looks like a small pixel-art visual novel: the hero walks between places, works on a laptop and meets visitors. Every choice shows what happened next and an honest detail about the job. At the end you see your strengths, whether the career suits you, and what to read or improve.
+- **One day in a career.** Pick one of 10 careers and live through a working day. Short stories have 5-6 situations and take about 5 minutes. The doctor also has a long day on duty: 35 situations, small tasks and decisions that come back later, about 30 minutes, with progress saved in the browser. The day is a small pixel-art game on one screen, with no scrolling: people talk in speech bubbles and answer your choices, patient cards and documents can be picked up and read, and objects in the room can be examined. Every choice shows what happened next and an honest detail about the job. At the end you see your strengths, whether the career suits you, and what to read or improve.
 - **Personal admission roadmap.** Pick your grade (9, 10 or 11) and goal (state grant, paid study or study abroad) and get a month-by-month timeline from today to enrolment: subjects to improve, olympiads, exams, applications, scholarships and a document checklist. Missed tasks move to "catch up now", and missed deadlines get a warning. The plan is shareable by link.
 - **Career catalog.** 10 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
 - **University cards.** 8 universities in Kazakhstan and 5 abroad (Turkey, South Korea, Czechia, China, Hungary). Foreign universities include a step-by-step admission plan for citizens of Kazakhstan: language exam, documents, scholarships, timing and visa.
@@ -47,19 +47,20 @@ Dates that change every year are marked as approximate and link to the official 
 
 ## How the simulator works
 
-1. `src/data/stories/<career>.json` holds the stories of a career in three languages. A short story has 5 scenes, a long one has as many as it needs, each with its own time. Every scene has 2-3 options, and every option has feedback, an honest fact about the job and the traits it shows.
-2. Long stories can use three more things:
+1. `src/data/stories/<career>.json` holds the stories of a career in three languages. Every scene has 2-3 options, and every option has the visitor's `reply`, feedback on what happened next, an honest fact about the job and the traits it shows.
+2. Scenes can use three more things:
    - `sets` on an option remembers the choice. Later scenes check it with `if` and `unless`: in `echoes` (a line about the consequence) or on a whole scene, which then has a second version.
-   - `card` shows a document, for example a medical record, and `right` marks the answer of a small task. A wrong answer gives a hint and another try, but only the first answer counts for the result.
+   - `card` puts something on the stage to tap: separate cards with faces (`cards`) or a document with lines (`page`). `items` on an option says which of them choose it, and `right` marks the answer of a small task. A wrong answer gives a hint and another try, but only the first answer counts for the result.
    - `src/lib/saved-day.ts` keeps an unfinished day in the browser.
 3. `src/data/traits.json` describes 8 common traits: attention to detail, analytical thinking, empathy, communication, resilience, responsibility, decisiveness and creativity.
 4. `getResult` in `src/lib/simulator.ts` builds the result. Half of the match is how many key traits of the career the player showed, the other half is how much they liked the whole day, because skills can be learned. The texts for strengths, advice and the match are ready-made.
 5. `src/lib/stories.ts` checks the data: a missing translation, an unknown picture or trait, or a consequence that is checked before it can happen stops the build.
 
-### The animated stage
+### The game screen
 
-- Every scene names its place and visitor by picture id. `src/data/stages.json` lists them, the files are in `public/stage/<career>`.
-- `src/lib/stage-engine.ts` draws the scene on a canvas: walking, sitting, talking, camera and evening light. It is decoration only: if pictures fail to load, the day continues as text.
+- `src/components/Game.tsx` shows a scene step by step: story, words of the visitor, choice, reply, consequence. Long texts are split into short pages, so everything fits on a phone too.
+- Every scene names its place and visitor by picture id. `src/data/stages.json` lists them together with the details to examine in every place, the files are in `public/stage/<career>`.
+- `src/lib/stage-engine.ts` draws the scene on a canvas: walking, sitting, talking, camera and evening light. It tells the page where the camera is, so speech bubbles and buttons follow the characters. If pictures fail to load, the day continues without them.
 - With "reduce motion" enabled, characters do not move and the text appears at once. Screen readers get the full text without waiting for typing.
 - The pictures were drawn once with `scripts/generate-stage.mjs` from the descriptions in `scripts/stage-prompts.json`. Only this script needs an `OPENAI_API_KEY`; the site never uses it.
 

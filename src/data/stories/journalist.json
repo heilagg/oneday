@@ -86,6 +86,11 @@
                 "ru": "Поискать документы: сколько потратили на ремонт",
                 "kk": "Құжат іздеу: жөндеуге қанша ақша кеткенін"
               },
+              "reply": {
+                "en": "Good. Papers do not change their story.",
+                "ru": "Хорошо. Бумаги показаний не меняют.",
+                "kk": "Жақсы. Қағаз айтқанынан қайтпайды."
+              },
               "feedback": {
                 "en": "In the open purchases there is a contract: the fountain was \"fully repaired\" in May. The topic is no longer small. An hour has passed, and you have not yet talked to anyone.",
                 "ru": "В открытых госзакупках есть договор: фонтан «полностью отремонтирован» в мае. Тема уже не мелкая. Прошёл час, а поговорить ещё ни с кем не удалось.",
@@ -107,6 +112,11 @@
                 "ru": "Сразу поехать на площадь и посмотреть своими глазами",
                 "kk": "Бірден алаңға барып, өз көзімен көру"
               },
+              "reply": {
+                "en": "Go. And take pictures of everything!",
+                "ru": "Поезжайте. И снимайте всё!",
+                "kk": "Барыңыз. Бәрін суретке түсіріңіз!"
+              },
               "feedback": {
                 "en": "By half past nine you are already there. You have photos, dust on your sneakers and three people who want to talk. What the documents say is not yet known.",
                 "ru": "В половине десятого ты уже на месте. Есть фотографии, пыль на кедах и трое желающих поговорить. Что написано в документах, пока неизвестно.",
@@ -127,6 +137,11 @@
                 "en": "Suggest an unusual form: one day in the life of a dry fountain",
                 "ru": "Предложить необычную форму: один день из жизни сухого фонтана",
                 "kk": "Ерекше форма ұсыну: құрғақ субұрқақ өмірінен бір күн"
+              },
+              "reply": {
+                "en": "A day in the life of a fountain? Ha! I have not seen that before.",
+                "ru": "День из жизни фонтана? Ха! Такого у нас ещё не было.",
+                "kk": "Фонтанның бір күні ме? Һа! Бізде мұндай болған емес."
               },
               "feedback": {
                 "en": "Yerlan laughs: \"It will be read.\" The idea is bright, but a joke has to rest on facts, and you have none of them yet.",
@@ -176,6 +191,11 @@
                 "ru": "Дослушать историю до конца",
                 "kk": "Әңгімесін соңына дейін тыңдау"
               },
+              "reply": {
+                "en": "Wait, I have a photograph somewhere here...",
+                "ru": "Погодите, у меня тут где-то фотография...",
+                "kk": "Тұра тұрыңыз, осы жерде бір сурет болуы керек..."
+              },
               "feedback": {
                 "en": "In the twentieth minute he shows a photo: he, she and the fountain full of water. It will be the heart of your text. You are late for the call to the city service.",
                 "ru": "На двадцатой минуте он достаёт фотографию: он, она и фонтан, полный воды. Это станет сердцем текста. Звонок в городскую службу откладывается.",
@@ -197,6 +217,11 @@
                 "ru": "Вежливо уточнить: с какого дня нет воды?",
                 "kk": "Сыпайы нақтылау: су қай күннен бері жоқ?"
               },
+              "reply": {
+                "en": "The second of June. My granddaughter's birthday, how could I forget!",
+                "ru": "Второе июня. День рождения внучки, как забыть!",
+                "kk": "Екінші маусым. Немеремнің туған күні, қалай ұмытайын!"
+              },
               "feedback": {
                 "en": "He remembers exactly: since his granddaughter's birthday, 2 June. So the fountain worked for less than a month after the repair. Seit ata did not finish his story and is a little sad.",
                 "ru": "Он помнит точно: со дня рождения внучки, со второго июня. Значит, после ремонта фонтан проработал меньше месяца. Историю Сеит ата не закончил и немного погрустнел.",
@@ -217,6 +242,11 @@
                 "en": "Offer to record him on video by the fountain",
                 "ru": "Предложить записать его на видео у фонтана",
                 "kk": "Оны субұрқақ жанында видеоға түсіруді ұсыну"
+              },
+              "reply": {
+                "en": "On video? Wait, I will straighten my hat.",
+                "ru": "На видео? Погодите, шапку поправлю.",
+                "kk": "Видеоға ма? Тоқтаңыз, бөркімді түзеп алайын."
               },
               "feedback": {
                 "en": "Seit ata straightens his back and speaks like an actor. The video is wonderful, though the wind blows into the microphone, and half of the words have to be put in subtitles.",
@@ -312,6 +342,118 @@
           ]
         },
         {
+          "time": "14:30",
+          "title": {
+            "en": "Four sentences",
+            "ru": "Четыре предложения",
+            "kk": "Төрт сөйлем"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "A colleague has helped you with a draft. Before it goes to the editor, you check every sentence: how do we know this? One of them has no proof at all.",
+            "ru": "Коллега помогает тебе с черновиком. Прежде чем отдать его редактору, ты проверяешь каждое предложение: откуда мы это знаем? У одного доказательств нет совсем.",
+            "kk": "Әріптесің мақаланың нобайына көмектесті. Редакторға бермес бұрын әр сөйлемді тексеріп шықтың: мұны қайдан білеміз? Біреуінің дәлелі мүлдем жоқ."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Draft",
+              "ru": "Черновик",
+              "kk": "Нобай"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "On the photos taken today the fountain is dry",
+                  "ru": "На сегодняшних снимках фонтан сухой",
+                  "kk": "Бүгінгі суреттерде фонтан құрғақ"
+                }
+              },
+              {
+                "text": {
+                  "en": "The city service says it works as usual",
+                  "ru": "В городской службе говорят, что он работает как обычно",
+                  "kk": "Қалалық қызмет ол қалыпты жұмыс істеп тұр дейді"
+                }
+              },
+              {
+                "text": {
+                  "en": "All the residents of the city are outraged",
+                  "ru": "Все жители города возмущены",
+                  "kk": "Қаланың барлық тұрғыны ашулы"
+                }
+              },
+              {
+                "text": {
+                  "en": "Seit ata comes to the fountain every day",
+                  "ru": "Сеит ата приходит к фонтану каждый день",
+                  "kk": "Сейіт ата фонтанға күн сайын келеді"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "We cannot be sure of this",
+                "ru": "В этом нельзя быть уверенным",
+                "kk": "Бұған сенімді бола алмаймыз"
+              },
+              "feedback": {
+                "en": "You saw it or heard it yourself, and there is a record. Look for a sentence that nobody could have checked.",
+                "ru": "Это ты видишь или слышишь своими ушами, есть запись. Поищи предложение, которое никто не смог бы проверить.",
+                "kk": "Мұны өзің көрдің не естідің, жазбасы бар. Ешкім тексере алмайтын сөйлемді ізде."
+              },
+              "traits": [],
+              "items": [
+                0,
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "The service is not telling the truth",
+                "ru": "Служба говорит неправду",
+                "kk": "Қызмет шындықты айтып тұрған жоқ"
+              },
+              "feedback": {
+                "en": "Perhaps. But the sentence is honest: it only says what they answered. Look for a word that is too big.",
+                "ru": "Возможно. Но предложение честное: оно передаёт, что там ответили. Поищи слишком громкое слово.",
+                "kk": "Мүмкін. Бірақ сөйлем адал: олардың не деп жауап бергенін ғана жеткізеді. Тым үлкен сөзді ізде."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "\"All the residents\": nobody has asked them all",
+                "ru": "«Все жители»: всех никто не спрашивал",
+                "kk": "«Барлық тұрғын»: бәрінен ешкім сұраған жоқ"
+              },
+              "feedback": {
+                "en": "The sentence becomes shorter: \"Three people at the square told us they were upset.\" It is quieter, but now it is true.",
+                "ru": "Предложение меняется: «Трое на площади рассказали, что расстроены». Звучит тише, зато теперь это правда.",
+                "kk": "Сөйлем өзгерді: «Алаңдағы үш адам ренжігенін айтты». Бәсеңірек естіледі, бірақ енді шындық."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "The words \"all\", \"always\" and \"never\" are a red light for an editor. Behind them there is usually no proof.",
+                "ru": "Слова «все», «всегда» и «никогда» для редактора как красный свет. За ними обычно нет доказательств.",
+                "kk": "«Бәрі», «әрқашан», «ешқашан» деген сөздер редактор үшін қызыл шам сияқты. Олардың артында әдетте дәлел болмайды."
+              }
+            }
+          ]
+        },
+        {
           "title": {
             "en": "One sentence",
             "ru": "Одно предложение",
@@ -343,6 +485,11 @@
                 "ru": "Заменить фактами: сумма, дата ремонта, дата поломки",
                 "kk": "Фактімен алмастыру: сома, жөндеу күні, бұзылған күні"
               },
+              "reply": {
+                "en": "This works. Dry, but nobody can argue with it.",
+                "ru": "Вот это годится. Сухо, зато не поспоришь.",
+                "kk": "Міне, бұл жарайды. Құрғақ, бірақ дауласа алмайсың."
+              },
               "feedback": {
                 "en": "Three dry numbers in a row sound even stronger. The reader will make the conclusion. The recording has to be made again from the beginning.",
                 "ru": "Три сухие цифры подряд звучат даже сильнее. Вывод сделает читатель. Запись приходится делать заново с самого начала.",
@@ -364,6 +511,11 @@
                 "ru": "Отдать эту мысль Сеиту ата: пусть это будет его цитата",
                 "kk": "Бұл ойды Сейіт атаға беру: оның сөзі болсын"
               },
+              "reply": {
+                "en": "Let him say it himself. Only check the quote with him.",
+                "ru": "Пусть скажет сам. Только цитату с ним проверьте.",
+                "kk": "Өзі айтсын. Тек дәйексөзді онымен тексеріңіз."
+              },
               "feedback": {
                 "en": "You call him, and he says it even better: \"They repaired it for a photo.\" The quote is alive. You have to read it back to him and get his agreement.",
                 "ru": "Ты звонишь ему, и он говорит ещё лучше: «Починили для фотографии». Цитата живая. Её нужно прочитать ему ещё раз и получить согласие.",
@@ -384,6 +536,11 @@
                 "en": "Defend the sentence: people feel exactly this way",
                 "ru": "Отстаивать предложение: люди чувствуют именно так",
                 "kk": "Сөйлемді қорғау: адамдар дәл солай сезінеді"
+              },
+              "reply": {
+                "en": "I like your fire. But feelings are not proof.",
+                "ru": "Огонь мне нравится. Но чувства - не доказательство.",
+                "kk": "Жалыныңыз ұнайды. Бірақ сезім - дәлел емес."
               },
               "feedback": {
                 "en": "You argue for ten minutes. Yerlan respects your passion, but he crosses the sentence out. It hurts, and an hour later you see that the text has become more honest.",
@@ -434,6 +591,11 @@
                 "ru": "Закрыть комментарии, завтра они никуда не денутся",
                 "kk": "Пікірлерді жабу, олар ертең де сол жерде болады"
               },
+              "reply": {
+                "en": "Right. The internet will still be there tomorrow.",
+                "ru": "Правильно. Интернет до завтра не убежит.",
+                "kk": "Дұрыс. Интернет ертеңге дейін қашып кетпейді."
+              },
               "feedback": {
                 "en": "You walk home past the square. The fountain is still dry, but two workers are already standing next to it. You have missed a message from a reader with a new topic.",
                 "ru": "Дорога домой идёт мимо площади. Фонтан пока сухой, но рядом уже стоят двое рабочих. Сообщение читателя с новой темой остаётся без ответа до утра.",
@@ -453,6 +615,11 @@
                 "en": "Read the comments and answer those with real questions",
                 "ru": "Прочитать комментарии и ответить тем, кто задаёт настоящие вопросы",
                 "kk": "Пікірлерді оқып, нақты сұрақ қойғандарға жауап беру"
+              },
+              "reply": {
+                "en": "Only do not argue with everybody. Nobody has won yet.",
+                "ru": "Только не спорьте со всеми. Ещё никто не побеждал.",
+                "kk": "Тек бәрімен дауласпаңыз. Әлі ешкім жеңген емес."
               },
               "feedback": {
                 "en": "In the 140th comment someone points out a mistake in the name of the street. You correct it and thank them. It takes an hour, and the angry comment still stings a little.",
@@ -474,6 +641,11 @@
                 "en": "Write in the calendar: check the pump in a week",
                 "ru": "Записать в календарь: через неделю проверить насос",
                 "kk": "Күнтізбеге жазып қою: бір аптадан кейін сорғыны тексеру"
+              },
+              "reply": {
+                "en": "That is what a journalist does: comes back.",
+                "ru": "Вот это по-журналистски: вернуться и проверить.",
+                "kk": "Міне, нағыз журналистік іс: қайта барып тексеру."
               },
               "feedback": {
                 "en": "A week later there is water. Seit ata sends you a photo: he is alone, but he is smiling. It becomes the best ending of the story.",

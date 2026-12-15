@@ -86,6 +86,11 @@
                 "ru": "Измерить трещину и остановить работы на этой опоре",
                 "kk": "Жарықшақты өлшеп, осы тіректегі жұмысты тоқтату"
               },
+              "reply": {
+                "en": "Stop everything? The truck is already on its way!",
+                "ru": "Всё остановить? Машина же уже едет!",
+                "kk": "Бәрін тоқтату керек пе? Көлік жолға шығып кетті ғой!"
+              },
               "feedback": {
                 "en": "You mark both ends of the crack with a pencil and write the time. Ten people stand without work, and the concrete truck has to be sent back at the company's expense.",
                 "ru": "Концы трещины отмечены карандашом, рядом записано время. Десять человек стоят без дела, а машину с бетоном приходится отправить обратно за счёт компании.",
@@ -107,6 +112,11 @@
                 "ru": "Расспросить Ерлана и остальных, что здесь было вчера",
                 "kk": "Ерлан мен басқалардан кеше мұнда не болғанын сұрау"
               },
+              "reply": {
+                "en": "Yesterday? It was hot, and the wind blew all evening.",
+                "ru": "Вчера? Жара была, и ветер весь вечер.",
+                "kk": "Кеше ме? Күн ыстық болды, кешке дейін жел соқты."
+              },
               "feedback": {
                 "en": "It turns out the evening was hot and windy, and the concrete dried too fast. Nobody wrote it down. Yerlan is glad that he was asked.",
                 "ru": "Оказывается, вечер был жарким и ветреным, и бетон высох слишком быстро. Никто этого не записал. Ерлан рад, что его спросили.",
@@ -127,6 +137,11 @@
                 "en": "Let them work on the other supports and look at this one later",
                 "ru": "Разрешить работу на других опорах, а эту посмотреть позже",
                 "kk": "Басқа тіректерде жұмыс істеуге рұқсат беріп, мұны кейін қарау"
+              },
+              "reply": {
+                "en": "Got it! Guys, to the next support!",
+                "ru": "Понял! Ребята, на соседнюю опору!",
+                "kk": "Түсіндім! Жігіттер, көрші тірекке!"
               },
               "feedback": {
                 "en": "The concrete is not wasted, and the schedule is saved. By noon the crack is under a layer of dust, and it is harder to find its ends.",
@@ -252,6 +267,11 @@
                 "ru": "Испытать ещё два кубика, прежде чем делать выводы",
                 "kk": "Қорытынды жасамас бұрын тағы екі текшені сынау"
               },
+              "reply": {
+                "en": "Let's do it. One number is not an answer yet.",
+                "ru": "Давайте. Одна цифра - это ещё не ответ.",
+                "kk": "Жасайық. Бір сан әлі жауап емес."
+              },
               "feedback": {
                 "en": "One cube is stronger, the other is weaker. The picture is now more honest, but less simple. The day is slipping away.",
                 "ru": "Один кубик крепче, другой слабее. Картина теперь честнее, но уже не такая простая. День уходит.",
@@ -273,6 +293,11 @@
                 "ru": "Сказать, что опору нельзя нагружать, пока всё не выяснится",
                 "kk": "Бәрі анықталғанша тірекке жүк түсіруге болмайтынын айту"
               },
+              "reply": {
+                "en": "I agree. I will sign next to you.",
+                "ru": "Согласна. Подпишусь рядом с вами.",
+                "kk": "Келісемін. Сіздің жаныңызға қол қоямын."
+              },
               "feedback": {
                 "en": "Sholpan Kanatovna nods and signs the paper next to your name. Now the company will lose days because of your words, and your hands are a little cold.",
                 "ru": "Шолпан Канатовна кивает и подписывает бумагу рядом с твоей фамилией. Теперь компания потеряет дни из-за твоих слов, и ладони немного холодеют.",
@@ -293,6 +318,11 @@
                 "ru": "Предложить усилить опору стальным поясом",
                 "kk": "Тіректі болат белдеумен күшейтуді ұсыну"
               },
+              "reply": {
+                "en": "Interesting. But show me the calculation.",
+                "ru": "Интересно. Но покажите мне расчёт.",
+                "kk": "Қызық екен. Бірақ есебін көрсетіңіз."
+              },
               "feedback": {
                 "en": "The chief engineer likes the idea and asks for a calculation. It may save the support, but now you have to prove it with numbers.",
                 "ru": "Главному инженеру идея нравится, и она просит расчёт. Возможно, опору удастся спасти, но теперь это нужно доказать цифрами.",
@@ -307,6 +337,118 @@
                 "creativity",
                 "analysis"
               ]
+            }
+          ]
+        },
+        {
+          "time": "14:30",
+          "title": {
+            "en": "Before the lift",
+            "ru": "Перед подъёмом",
+            "kk": "Көтермес бұрын"
+          },
+          "place": "site",
+          "situation": {
+            "en": "The crane is ready to lift the beams, and the crew is waiting for your signature. You read the check sheet one more time. One line must stop the work.",
+            "ru": "Кран готов поднимать балки, бригада ждёт твою подпись. Ты ещё раз читаешь лист проверки. Одна строка должна остановить работу.",
+            "kk": "Кран арқалықтарды көтеруге дайын, бригада қолыңды күтіп тұр. Тексеру парағын тағы бір рет оқып шықтың. Бір жол жұмысты тоқтатуы керек."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Check sheet. This crane works in wind up to 10 m/s",
+              "ru": "Лист проверки. Этот кран работает при ветре до 10 м/с",
+              "kk": "Тексеру парағы. Бұл кран 10 м/с дейінгі желде жұмыс істейді"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Crane: examined today at 8:00",
+                  "ru": "Кран: осмотрен сегодня в 8:00",
+                  "kk": "Кран: бүгін 8:00-де тексерілді"
+                }
+              },
+              {
+                "text": {
+                  "en": "Load: beams, 2 tonnes. The limit is 5 tonnes",
+                  "ru": "Груз: балки, 2 тонны. Предел 5 тонн",
+                  "kk": "Жүк: арқалықтар, 2 тонна. Шегі 5 тонна"
+                }
+              },
+              {
+                "text": {
+                  "en": "Wind: 14 m/s, gusts",
+                  "ru": "Ветер: 14 м/с, порывы",
+                  "kk": "Жел: 14 м/с, екпінді"
+                }
+              },
+              {
+                "text": {
+                  "en": "People: nobody under the load, the area is fenced",
+                  "ru": "Люди: под грузом никого, зона огорожена",
+                  "kk": "Адамдар: жүктің астында ешкім жоқ, аймақ қоршалған"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The inspection or the people",
+                "ru": "Осмотр или люди",
+                "kk": "Тексеру не адамдар"
+              },
+              "feedback": {
+                "en": "This line is in order: it was checked, and the area is closed. Compare the numbers with the limits.",
+                "ru": "С этой строкой всё в порядке: проверено, зона закрыта. Сравни числа с пределами.",
+                "kk": "Бұл жолда бәрі дұрыс: тексерілген, аймақ жабық. Сандарды шектермен салыстыр."
+              },
+              "traits": [],
+              "items": [
+                0,
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "The beams are too heavy",
+                "ru": "Балки слишком тяжёлые",
+                "kk": "Арқалықтар тым ауыр"
+              },
+              "feedback": {
+                "en": "Two tonnes, and the limit is five. There is even a reserve. One more number on the sheet also has a limit.",
+                "ru": "Две тонны при пределе в пять. Есть даже запас. Предел на листе есть ещё у одного числа.",
+                "kk": "Шегі бес тонна, ал мұнда екі. Тіпті қоры да бар. Парақта шегі бар тағы бір сан бар."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The wind is too strong for this crane",
+                "ru": "Ветер слишком сильный для этого крана",
+                "kk": "Бұл кран үшін жел тым қатты"
+              },
+              "feedback": {
+                "en": "You do not sign. The crew grumbles and sits down to drink tea. In an hour a gust tears the fence down, and nobody grumbles any more.",
+                "ru": "Ты не подписываешь. Бригада ворчит и садится пить чай. Через час порыв валит ограждение, и ворчать все перестают.",
+                "kk": "Қол қоймадың. Бригада күңкілдеп, шай ішуге отырды. Бір сағаттан кейін екпін қоршауды құлатты, енді ешкім күңкілдемейді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "An engineer can be asked to hurry, but the signature is personal. With it you answer for people's lives.",
+                "ru": "Инженера могут торопить, но подпись у него личная. Ею он отвечает за жизнь людей.",
+                "kk": "Инженерді асықтыруы мүмкін, бірақ қолы өзінікі. Ол сол қолымен адамдардың өміріне жауап береді."
+              }
             }
           ]
         },
@@ -342,6 +484,11 @@
                 "ru": "Показать всем сломанный кубик и объяснить, что это значит",
                 "kk": "Бәріне жарылған текшені көрсетіп, оның мәнін түсіндіру"
               },
+              "reply": {
+                "en": "It just broke, like that? May I keep a piece?",
+                "ru": "Прямо вот так и сломался? Можно я кусочек оставлю?",
+                "kk": "Дәл осылай сынып кетті ме? Бір сынығын алып қалайын ба?"
+              },
               "feedback": {
                 "en": "The cube goes from hand to hand, and the jokes stop. Not everyone is happy, but nobody argues any more. Yerlan keeps a piece.",
                 "ru": "Кубик идёт по рукам, шутки стихают. Довольны не все, но больше никто не спорит. Ерлан оставляет себе осколок.",
@@ -363,6 +510,11 @@
                 "ru": "Пообещать поговорить с руководством о премии",
                 "kk": "Сыйақы туралы басшылықпен сөйлесуге уәде беру"
               },
+              "reply": {
+                "en": "If you ask for us, we will not forget it.",
+                "ru": "Если попросите за нас, мы это запомним.",
+                "kk": "Біз үшін сұрасаңыз, мұны ұмытпаймыз."
+              },
               "feedback": {
                 "en": "The mood gets better. The conversation with the management is hard, and only half of the bonus is saved, but the workers remember who asked for it.",
                 "ru": "Настроение становится лучше. Разговор с руководством выходит тяжёлым, премию удаётся сохранить только наполовину, но рабочие запоминают, кто за неё просил.",
@@ -383,6 +535,11 @@
                 "en": "Say briefly that safety is not discussed, and return to work",
                 "ru": "Коротко сказать, что безопасность не обсуждают, и вернуться к работе",
                 "kk": "Қауіпсіздік талқыланбайды деп қысқа айтып, жұмысқа оралу"
+              },
+              "reply": {
+                "en": "Understood. Nobody is arguing...",
+                "ru": "Понятно. Никто и не спорит...",
+                "kk": "Түсінікті. Ешкім дауласып тұрған жоқ..."
               },
               "feedback": {
                 "en": "The work goes on, and the order is clear. Some people stay offended, and at lunch nobody sits next to you.",
@@ -433,6 +590,11 @@
                 "ru": "Записать всё, включая собственные сомнения",
                 "kk": "Өз күмәніңді қоса, бәрін жазып қою"
               },
+              "reply": {
+                "en": "With the doubts too? Right. That is the honest way.",
+                "ru": "И сомнения тоже? Правильно. Так честно.",
+                "kk": "Күмәніңізді де ме? Дұрыс. Адалы сол."
+              },
               "feedback": {
                 "en": "The report has nine pages, and it is dark when you finish. In it there is everything that a stranger will need in thirty years.",
                 "ru": "В отчёте девять страниц, домой получается уйти поздно. Зато в нём есть всё, что понадобится незнакомому человеку через тридцать лет.",
@@ -454,6 +616,11 @@
                 "ru": "Сделать короткий отчёт с фотографиями и понятной схемой",
                 "kk": "Фотолары мен түсінікті сызбасы бар қысқа есеп жасау"
               },
+              "reply": {
+                "en": "Even my neighbour would understand this. But add the calculations.",
+                "ru": "Это поймёт даже мой сосед. Но расчёты добавьте.",
+                "kk": "Мұны көршім де түсінеді. Бірақ есептерін қосыңыз."
+              },
               "feedback": {
                 "en": "The report is clear even to those who are not engineers. The next morning you still have to add two pages of calculations.",
                 "ru": "Отчёт понятен даже тем, кто не инженер. Утром всё же приходится добавить две страницы расчётов.",
@@ -474,6 +641,11 @@
                 "en": "Write the main thing and go to look at the bridge in the evening light",
                 "ru": "Записать главное и пойти посмотреть на мост в вечернем свете",
                 "kk": "Ең бастысын жазып, кешкі жарықта көпірді көруге бару"
+              },
+              "reply": {
+                "en": "Go. Sometimes you need to see what it is all for.",
+                "ru": "Идите. Иногда нужно увидеть, ради чего всё это.",
+                "kk": "Барыңыз. Кейде мұның бәрі не үшін екенін көру керек."
               },
               "feedback": {
                 "en": "The bridge is quiet and almost beautiful. You understand why you are here. The details of the report will have to be finished tomorrow.",

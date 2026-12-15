@@ -86,6 +86,11 @@
                 "ru": "Расспросить Нурлана по шагам, на что уходят деньги",
                 "kk": "Нұрланнан ақшасы неге кететінін бірінен соң бірін сұрау"
               },
+              "reply": {
+                "en": "Let's count: water, workers, crates, the road...",
+                "ru": "Давайте считать: вода, рабочие, ящики, дорога...",
+                "kk": "Санап көрейік: су, жұмысшылар, жәшіктер, жол..."
+              },
               "feedback": {
                 "en": "He counts on his fingers: water, workers, boxes, the road. It turns out that storage costs more than growing. While you talk, he loses two buyers.",
                 "ru": "Он загибает пальцы: вода, рабочие, ящики, дорога. Оказывается, хранение стоит дороже, чем выращивание. Пока вы говорите, двое покупателей уходят.",
@@ -107,6 +112,11 @@
                 "ru": "Обойти рынок и записать все цены",
                 "kk": "Базарды аралап, барлық бағаны жазып алу"
               },
+              "reply": {
+                "en": "Write, write. Only your notebook will not buy my apples.",
+                "ru": "Пишите, пишите. Только блокнот мои яблоки не купит.",
+                "kk": "Жаза беріңіз. Бірақ дәптеріңіз алмамды сатып алмайды."
+              },
               "feedback": {
                 "en": "There are seventeen sellers and almost the same price. Everyone has a big harvest at once. It becomes clear why, but Nurlan is not cheered by your notebook.",
                 "ru": "Семнадцать продавцов, и цена почти одинаковая. Большой урожай сразу у всех. Причина становится понятнее, но Нурлана твой блокнот не радует.",
@@ -127,6 +137,11 @@
                 "en": "Buy a box from him and promise to think of something",
                 "ru": "Купить у него ящик и пообещать что-нибудь придумать",
                 "kk": "Одан бір жәшік алып, бірдеңе ойлап табуға уәде беру"
+              },
+              "reply": {
+                "en": "Take five more as a present! Good people should eat well.",
+                "ru": "Держите ещё пять в подарок! Хорошие люди должны есть вкусно.",
+                "kk": "Тағы бесеуін сыйға алыңыз! Жақсы адам дәмді жеуі керек."
               },
               "feedback": {
                 "en": "Nurlan laughs and adds five more apples for free. You have a warm feeling, sweet apples and no new numbers for the report.",
@@ -222,6 +237,118 @@
           ]
         },
         {
+          "time": "11:30",
+          "title": {
+            "en": "The sum that is too good",
+            "ru": "Слишком хорошая сумма",
+            "kk": "Тым жақсы сома"
+          },
+          "place": "office",
+          "situation": {
+            "en": "A colleague sends an estimate for renting a cold warehouse for the winter. It looks cheaper than you expected. Before you get happy, check it. Where is the mistake?",
+            "ru": "Коллега присылает смету: аренда холодного склада на зиму. Выходит дешевле, чем ожидалось. Прежде чем радоваться, проверь её. Где ошибка?",
+            "kk": "Әріптесің қысқа суық қойма жалдаудың сметасын жіберді. Күткеннен арзан шығып тұр. Қуанбас бұрын тексеріп шық. Қате қайда?"
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Estimate, million tenge (an example)",
+              "ru": "Смета, миллионы тенге (пример)",
+              "kk": "Смета, миллион теңге (мысал)"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Rent: 6 months, 1 a month = 6",
+                  "ru": "Аренда: 6 месяцев по 1 = 6",
+                  "kk": "Жалға алу: 6 ай, айына 1 = 6"
+                }
+              },
+              {
+                "text": {
+                  "en": "Electricity: 6 months, 0.5 a month = 3",
+                  "ru": "Электричество: 6 месяцев по 0,5 = 3",
+                  "kk": "Электр қуаты: 6 ай, айына 0,5 = 3"
+                }
+              },
+              {
+                "text": {
+                  "en": "Two workers: 6 months, 0.3 each a month = 1.8",
+                  "ru": "Два работника: 6 месяцев по 0,3 каждому = 1,8",
+                  "kk": "Екі жұмысшы: 6 ай, айына әрқайсысына 0,3 = 1,8"
+                }
+              },
+              {
+                "text": {
+                  "en": "Transport: 20 trips, 0.1 each = 2",
+                  "ru": "Перевозка: 20 рейсов по 0,1 = 2",
+                  "kk": "Тасымал: 20 рейс, әрқайсысы 0,1 = 2"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Rent or electricity",
+                "ru": "Аренда или электричество",
+                "kk": "Жалға алу не электр қуаты"
+              },
+              "feedback": {
+                "en": "Six times one and six times a half: everything is right. Check the lines where three numbers must be multiplied.",
+                "ru": "Шесть раз по одному и шесть раз по половине: всё верно. Проверь строку, где нужно умножить три числа.",
+                "kk": "Алты рет бір және алты рет жарты: бәрі дұрыс. Үш санды көбейту керек жолды тексер."
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The workers: only one of the two was counted",
+                "ru": "Работники: посчитали только одного из двух",
+                "kk": "Жұмысшылар: екеуінің біреуі ғана есептелген"
+              },
+              "feedback": {
+                "en": "6 × 0.3 × 2 = 3.6. The estimate grows, and the colleague sends an embarrassed smile. It is better to find this now than in front of the director.",
+                "ru": "6 × 0,3 × 2 = 3,6. Смета растёт, коллега присылает смущённый смайлик. Лучше найти это сейчас, чем при директоре.",
+                "kk": "6 × 0,3 × 2 = 3,6. Смета өсті, әріптесің ұялған смайлик жіберді. Мұны директордың көзінше емес, қазір тапқан жақсы."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "If a result is surprisingly pleasant, economists check it twice. Mistakes like to hide in good news.",
+                "ru": "Если результат неожиданно приятный, экономисты проверяют его дважды. Ошибки любят прятаться в хороших новостях.",
+                "kk": "Нәтиже күтпеген жерден жағымды болса, экономистер оны екі рет тексереді. Қате жақсы жаңалықтың ішіне тығылғанды жақсы көреді."
+              }
+            },
+            {
+              "text": {
+                "en": "Transport",
+                "ru": "Перевозка",
+                "kk": "Тасымал"
+              },
+              "feedback": {
+                "en": "Twenty times 0.1 is exactly two. Read again who has to be paid and for how long.",
+                "ru": "Двадцать раз по 0,1 - ровно два. Перечитай, кому и за сколько месяцев нужно заплатить.",
+                "kk": "Жиырма рет 0,1 - дәл екі. Кімге және қанша айға төлеу керегін қайта оқы."
+              },
+              "traits": [],
+              "items": [
+                3
+              ]
+            }
+          ]
+        },
+        {
           "title": {
             "en": "Three minutes",
             "ru": "Три минуты",
@@ -253,6 +380,11 @@
                 "ru": "Показать одну простую картинку: цена осенью и весной",
                 "kk": "Бір қарапайым сурет көрсету: күзгі және көктемгі баға"
               },
+              "reply": {
+                "en": "Clear. And where is the fuel?",
+                "ru": "Понятно. А где топливо?",
+                "kk": "Түсінікті. Ал жанармай қайда?"
+              },
               "feedback": {
                 "en": "She understands everything in twenty seconds and asks a question about fuel that is not on the slide. You have to honestly say that you will check.",
                 "ru": "Она понимает всё за двадцать секунд и задаёт вопрос про топливо, которого на слайде нет. Приходится честно сказать, что нужно проверить.",
@@ -272,6 +404,11 @@
                 "en": "Begin with the risks: what will happen in a warm winter",
                 "ru": "Начать с рисков: что будет, если зима выйдет тёплой",
                 "kk": "Қауіптен бастау: қыс жылы болса, не болады"
+              },
+              "reply": {
+                "en": "At last somebody starts with the bad news.",
+                "ru": "Наконец-то кто-то начинает с плохих новостей.",
+                "kk": "Әйтеуір біреу жаман жаңалықтан бастады."
               },
               "feedback": {
                 "en": "Saule Askarovna frowns and then thanks you: usually people bring her only good news. She wants a smaller project to begin with.",
@@ -293,6 +430,11 @@
                 "en": "Tell her about Nurlan and his cheap apples",
                 "ru": "Рассказать ей про Нурлана и его дешёвые яблоки",
                 "kk": "Оған Нұрлан мен оның арзан алмасы туралы айту"
+              },
+              "reply": {
+                "en": "A good story. And now the table, please.",
+                "ru": "Хорошая история. А теперь таблицу, пожалуйста.",
+                "kk": "Жақсы әңгіме. Енді кестесін беріңізші."
               },
               "feedback": {
                 "en": "She puts down the phone and listens to the end. The story works, but at the door she still asks for a table with costs.",
@@ -343,6 +485,11 @@
                 "ru": "Честно показать ему и плохой вариант",
                 "kk": "Оған жаман нұсқаны да ашық көрсету"
               },
+              "reply": {
+                "en": "So it can be this bad too... I need to think.",
+                "ru": "Значит, может быть и так плохо... Мне надо подумать.",
+                "kk": "Демек, осындай жаман да болуы мүмкін... Ойлануым керек."
+              },
               "feedback": {
                 "en": "Nurlan looks at the worst number for a long time. \"At least you are not lying,\" he says and asks for a week to think. A quick agreement does not happen.",
                 "ru": "Нурлан долго смотрит на худшую цифру. «Хотя бы не врёте», - говорит он и просит неделю подумать. Быстрого согласия не получается.",
@@ -364,6 +511,11 @@
                 "ru": "Предложить попробовать этой зимой с одним маленьким арендованным складом",
                 "kk": "Осы қыста жалға алынған бір шағын қоймамен байқап көруді ұсыну"
               },
+              "reply": {
+                "en": "One winter, one warehouse? That I can risk.",
+                "ru": "Одна зима, один склад? На это я готов.",
+                "kk": "Бір қыс, бір қойма ма? Бұған тәуекел етемін."
+              },
               "feedback": {
                 "en": "Three farmers agree at once. The profit will be small, but by spring there will be real numbers instead of arguments.",
                 "ru": "Трое фермеров соглашаются сразу. Прибыль будет небольшой, зато к весне вместо споров появятся настоящие цифры.",
@@ -383,6 +535,11 @@
                 "en": "Count right there with him how much his own family will earn",
                 "ru": "Посчитать прямо при нём, сколько заработает его семья",
                 "kk": "Оның отбасы қанша табатынын қасында отырып есептеу"
+              },
+              "reply": {
+                "en": "Wait, crates cost more now. Correct it.",
+                "ru": "Стойте, ящики теперь дороже. Исправьте.",
+                "kk": "Тоқтаңыз, жәшік қазір қымбаттаған. Түзетіңіз."
               },
               "feedback": {
                 "en": "You write on an apple box with a marker. Nurlan corrects two of your numbers and agrees to the third. The marker does not wash off your hands until evening.",
@@ -433,6 +590,11 @@
                 "ru": "Записать три цифры, которые нужно проверить весной",
                 "kk": "Көктемде тексеретін үш санды жазып қою"
               },
+              "reply": {
+                "en": "Good. Numbers do not forget promises.",
+                "ru": "Хорошо. Цифры обещаний не забывают.",
+                "kk": "Жақсы. Сандар уәдені ұмытпайды."
+              },
               "feedback": {
                 "en": "The price, the losses and the farmers' income. Now it will be impossible to pretend that everything went well if it did not.",
                 "ru": "Цена, потери и доход фермеров. Теперь не получится сделать вид, что всё прошло хорошо, если это не так.",
@@ -454,6 +616,11 @@
                 "ru": "Написать страницу так, чтобы её понял и Нурлан",
                 "kk": "Бетті Нұрлан да түсінетіндей етіп жазу"
               },
+              "reply": {
+                "en": "If Nurlan understands it, so will the minister.",
+                "ru": "Если поймёт Нурлан, поймёт и министр.",
+                "kk": "Нұрлан түсінсе, министр де түсінеді."
+              },
               "feedback": {
                 "en": "You cross out \"liquidity\" and \"diversification\" and write \"money\" and \"different buyers\". It takes longer than the clever version.",
                 "ru": "«Ликвидность» и «диверсификация» вычеркнуты, вместо них «деньги» и «разные покупатели». Это дольше, чем писать умно.",
@@ -474,6 +641,11 @@
                 "en": "Eat the apple, go home and write in the morning",
                 "ru": "Съесть яблоко, пойти домой и написать утром",
                 "kk": "Алманы жеп, үйге қайтып, таңертең жазу"
+              },
+              "reply": {
+                "en": "Tomorrow morning, then. But not a minute later than ten.",
+                "ru": "Тогда завтра утром. Но не позже десяти.",
+                "kk": "Онда ертең таңертең. Бірақ оннан кешіктірмеңіз."
               },
               "feedback": {
                 "en": "The apple is very sweet. In the morning the text is written in half an hour, although you have to get up at six.",

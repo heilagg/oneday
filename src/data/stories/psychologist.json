@@ -86,6 +86,11 @@
                 "ru": "Сказать, что молчать можно, и объяснить, что останется между вами",
                 "kk": "Үндемеуге болатынын айтып, екеуіңнің араңда не қалатынын түсіндіру"
               },
+              "reply": {
+                "en": "...",
+                "ru": "...",
+                "kk": "..."
+              },
               "feedback": {
                 "en": "You also say honestly when you would have to tell adults: if someone is in danger. Aruzhan is silent for nine minutes. Then she asks whether you like music.",
                 "ru": "Ты честно говоришь и о том, когда придётся рассказать взрослым: если кому-то грозит опасность. Аружан молчит девять минут. Потом спрашивает, какую музыку ты слушаешь.",
@@ -107,6 +112,11 @@
                 "ru": "Предложить бумагу и карандаши: нарисовать эту неделю как погоду",
                 "kk": "Қағаз бен қарындаш ұсыну: осы аптаны ауа райы етіп салу"
               },
+              "reply": {
+                "en": "Can I draw fog?",
+                "ru": "А туман можно?",
+                "kk": "Тұман салуға бола ма?"
+              },
               "feedback": {
                 "en": "She draws fog and a tiny sun behind it. She does not explain anything, but for the first time she takes off her hood. You have a picture and many guesses.",
                 "ru": "Она рисует туман и крошечное солнце за ним. Ничего не объясняет, зато впервые снимает капюшон. У тебя есть рисунок и много догадок.",
@@ -126,6 +136,11 @@
                 "en": "Ask clear questions: sleep, food, friends, school",
                 "ru": "Задать чёткие вопросы: сон, еда, друзья, школа",
                 "kk": "Нақты сұрақ қою: ұйқы, тамақ, достар, мектеп"
+              },
+              "reply": {
+                "en": "Normal. Normal. I don't know.",
+                "ru": "Нормально. Нормально. Не знаю.",
+                "kk": "Қалыпты. Қалыпты. Білмеймін."
               },
               "feedback": {
                 "en": "She answers \"fine\" five times and \"I don't know\" three times. You learn that she sleeps badly. The conversation feels more like a form than a meeting.",
@@ -175,6 +190,11 @@
                 "ru": "Объяснить, почему ты не перескажешь разговор, и спросить, что его тревожит",
                 "kk": "Неге айтып бермейтініңді түсіндіріп, оны не алаңдататынын сұрау"
               },
+              "reply": {
+                "en": "So you will not tell me? Me, her father?",
+                "ru": "То есть не скажете? Мне, отцу?",
+                "kk": "Яғни айтпайсыз ба? Маған, әкесіне ме?"
+              },
               "feedback": {
                 "en": "Serik gets angry, then is silent, then says: \"She used to sing in the kitchen.\" It is difficult to stand your ground in front of a worried father.",
                 "ru": "Серик сердится, потом молчит, потом говорит: «Раньше она пела на кухне». Выдержать взгляд встревоженного отца трудно.",
@@ -196,6 +216,11 @@
                 "ru": "Сказать, что ему тоже непросто, и налить чаю",
                 "kk": "Оған да оңай емес екенін айтып, шай құю"
               },
+              "reply": {
+                "en": "Thank you. Nobody has asked me how I am for a long time.",
+                "ru": "Спасибо. Меня давно никто не спрашивал, как я.",
+                "kk": "Рахмет. Менің халімді көптен бері ешкім сұраған жоқ."
+              },
               "feedback": {
                 "en": "His shoulders drop. He admits that they have not talked properly since he changed his job. Aruzhan is waiting behind the door, and the time of the meeting is melting.",
                 "ru": "Плечи у него опускаются. Он признаётся, что они толком не разговаривают с тех пор, как он сменил работу. Аружан ждёт за дверью, а время встречи тает.",
@@ -215,6 +240,11 @@
                 "en": "Give him one simple task: ten minutes a day without questions about school",
                 "ru": "Дать ему простое задание: десять минут в день без вопросов о школе",
                 "kk": "Оған оңай тапсырма беру: күніне он минут мектеп туралы сұрамау"
+              },
+              "reply": {
+                "en": "Ten minutes without questions about school? I will try.",
+                "ru": "Десять минут и ни слова о школе? Попробую.",
+                "kk": "Он минут, мектеп туралы бір сөзсіз бе? Байқап көрейін."
               },
               "feedback": {
                 "en": "Serik writes it down on his palm. It is clear and possible to do. But he leaves with the feeling that his question has not been answered.",
@@ -311,6 +341,118 @@
           ]
         },
         {
+          "time": "14:30",
+          "title": {
+            "en": "A fact or a guess?",
+            "ru": "Факт или догадка?",
+            "kk": "Факт пе, әлде болжам ба?"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Before meeting Aruzhan again, you reread your morning notes. Only facts should be there, but one guess has slipped in. Find it and cross it out.",
+            "ru": "Перед новой встречей с Аружан ты перечитываешь утренние записи. Там должны быть только факты, но одна догадка всё же пробралась. Найди её и вычеркни.",
+            "kk": "Аружанмен қайта кездесер алдында таңғы жазбаларыңды оқып шықтың. Онда тек фактілер болуы керек, бірақ бір болжам кіріп кетіпті. Соны тауып, сызып таста."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Notes: Aruzhan, 15",
+              "ru": "Записи: Аружан, 15 лет",
+              "kk": "Жазбалар: Аружан, 15 жаста"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "She came with her father",
+                  "ru": "Пришла вместе с папой",
+                  "kk": "Әкесімен бірге келді"
+                }
+              },
+              {
+                "text": {
+                  "en": "She has left the school singing group",
+                  "ru": "Ушла из школьной группы, где пела",
+                  "kk": "Ән айтқан мектеп тобынан шығып кетті"
+                }
+              },
+              {
+                "text": {
+                  "en": "She does not like music any more",
+                  "ru": "Больше не любит музыку",
+                  "kk": "Енді музыканы ұнатпайды"
+                }
+              },
+              {
+                "text": {
+                  "en": "According to her father, she stays in her room all the time",
+                  "ru": "По словам папы, всё время сидит в комнате",
+                  "kk": "Әкесінің айтуынша, үнемі бөлмесінде отырады"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "This could be a guess",
+                "ru": "Это может быть догадкой",
+                "kk": "Бұл болжам болуы мүмкін"
+              },
+              "feedback": {
+                "en": "No, this is known for sure. A guess is something nobody has said or seen. Read again.",
+                "ru": "Нет, это известно точно. Догадка - это то, чего никто не говорил и не видел. Перечитай ещё раз.",
+                "kk": "Жоқ, бұл анық белгілі. Болжам - ешкім айтпаған да, көрмеген де нәрсе. Қайта оқып көр."
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The father could be wrong",
+                "ru": "Папа может ошибаться",
+                "kk": "Әкесі қателесуі мүмкін"
+              },
+              "feedback": {
+                "en": "He could, and that is why it says \"according to her father\". It is honest. Another line pretends to be a fact.",
+                "ru": "Может, поэтому и написано «по словам папы». Это честно. Фактом притворяется другая строка.",
+                "kk": "Мүмкін, сондықтан «әкесінің айтуынша» деп жазылған. Бұл адал. Факт болып көрініп тұрған басқа жол."
+              },
+              "traits": [],
+              "items": [
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "\"Does not like music\": she has not said that",
+                "ru": "«Не любит музыку»: она этого не говорила",
+                "kk": "«Музыканы ұнатпайды»: ол мұны айтқан жоқ"
+              },
+              "feedback": {
+                "en": "She left the group, but the reason is unknown. You cross the line out and write a question instead: \"What happened at the group?\"",
+                "ru": "Из группы она ушла, но причина неизвестна. Ты вычёркиваешь строку и пишешь вместо неё вопрос: «Что случилось в группе?»",
+                "kk": "Топтан кеткен, бірақ себебі белгісіз. Жолды сызып тастап, орнына «Топта не болды?» деген сұрақ жаздың."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "Our brain loves to finish other people's stories. Psychologists learn for years to notice the moment when it happens.",
+                "ru": "Мозг любит дописывать чужие истории. Психологи годами учатся замечать этот момент.",
+                "kk": "Миымыз өзгенің әңгімесін өзі толықтырғанды жақсы көреді. Психологтар сол сәтті байқауды жылдар бойы үйренеді."
+              }
+            }
+          ]
+        },
+        {
           "title": {
             "en": "A walk",
             "ru": "Прогулка",
@@ -342,6 +484,11 @@
                 "ru": "Не утешать, а спросить, что в этом было хуже всего",
                 "kk": "Жұбатпай, ең ауыры не болғанын сұрау"
               },
+              "reply": {
+                "en": "Nobody has asked me that yet.",
+                "ru": "Меня об этом ещё никто не спрашивал.",
+                "kk": "Бұл туралы менен әлі ешкім сұраған жоқ."
+              },
               "feedback": {
                 "en": "\"That my friend also laughed.\" It was not about the note at all. You both stop by the pond. Now there is something to talk about next time.",
                 "ru": "«Что моя подруга тоже смеялась». Дело было вовсе не в ноте. Вы останавливаетесь у пруда. Теперь понятно, о чём говорить в следующий раз.",
@@ -363,6 +510,11 @@
                 "ru": "Помочь ей разложить: где факты, где догадки, где страхи",
                 "kk": "Қайсысы факт, қайсысы болжам, қайсысы қорқыныш екенін ажыратуға көмектесу"
               },
+              "reply": {
+                "en": "Facts? Well... twenty people have seen it. Not everybody.",
+                "ru": "Факты? Ну... посмотрели двадцать человек. Не все.",
+                "kk": "Фактілер ме? Негізі... жиырма адам көрген. Бәрі емес."
+              },
               "feedback": {
                 "en": "It turns out that twenty people saw the video, not the whole school. Aruzhan breathes out. But about her friend she says only: \"Never mind.\"",
                 "ru": "Оказывается, видео посмотрели двадцать человек, а не вся школа. Аружан выдыхает. Но про подругу говорит только: «Неважно».",
@@ -383,6 +535,11 @@
                 "en": "Offer to find out together who can remove the video",
                 "ru": "Предложить вместе выяснить, кто может удалить видео",
                 "kk": "Видеоны кім өшіре алатынын бірге анықтауды ұсыну"
+              },
+              "reply": {
+                "en": "It can be deleted? Really?",
+                "ru": "А его можно удалить? Правда?",
+                "kk": "Оны өшіруге бола ма? Шын ба?"
               },
               "feedback": {
                 "en": "You make a plan: the school, the administrator of the chat, dad. Aruzhan is glad that something can be done. It becomes a little easier, though the main hurt has not been named.",

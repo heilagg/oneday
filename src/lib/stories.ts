@@ -39,14 +39,14 @@ function localize(value: unknown, lang: Lang): unknown {
   return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, localize(item, lang)]));
 }
 
-/** Short stories have one scene in every part of the day, so their scenes need no time of their own. */
+/** Short stories have one scene at the start of every part of the day. Only the scenes between them need a time. */
 function addTimes({ stories, ...rest }: CareerStories): CareerStories {
   return {
     ...rest,
-    stories: stories.map((story) => ({
-      ...story,
-      scenes: story.scenes.map((scene, i) => ({ ...scene, time: scene.time ?? DAY_TIMES[i] })),
-    })),
+    stories: stories.map((story) => {
+      const starts = DAY_TIMES.values();
+      return { ...story, scenes: story.scenes.map((scene) => ({ ...scene, time: scene.time ?? starts.next().value })) };
+    }),
   };
 }
 
@@ -83,12 +83,19 @@ function check(careerId: string, { keyTraits, stories }: CareerStories) {
     assert(scenes.every(({ time }) => time), `"${id}" has a scene without a time`);
     checkConditions(id, scenes, assert);
     for (const scene of scenes) {
-      const { place, visitor, options } = scene;
+      const { place, visitor, options, card } = scene;
       assert(stage?.places.some((item) => item.id === place), `unknown place "${place}"`);
       assert(!visitor || stage?.visitors.includes(visitor.id), `unknown visitor "${visitor?.id}"`);
       assert(options.length >= 2 && options.length <= 3, `"${id}" has a scene without 2-3 options`);
       assert(options.filter(({ right }) => right).length <= 1, `"${scene.title}" has several right answers`);
-      for (const { text, traits, fact, right } of options) {
+      for (const { face } of card?.items ?? []) {
+        const [faceCareer, faceId] = face?.split("/") ?? [];
+        assert(!face || getStage(faceCareer)?.visitors.includes(faceId), `unknown face "${face}"`);
+      }
+      const linked = options.flatMap(({ items }) => items ?? []).sort();
+      assert(!card || linked.join() === card.items.map((_, i) => i).join(), `"${scene.title}" has a card item without an option`);
+      for (const { text, traits, fact, right, reply } of options) {
+        assert(Boolean(reply) === Boolean(visitor), `"${text}" needs a reply only when there is a visitor`);
         checkTraits(traits);
         const isWrong = isTask(scene) && !right;
         assert(isWrong || (traits.length > 0 && fact), `"${text}" needs traits and a fact`);

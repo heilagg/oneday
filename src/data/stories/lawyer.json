@@ -86,6 +86,11 @@
                 "ru": "Попросить все бумаги и прочитать их строка за строкой",
                 "kk": "Барлық қағазын сұрап, жол-жолымен оқып шығу"
               },
+              "reply": {
+                "en": "All of them? There are forty pages here...",
+                "ru": "Все? Тут страниц сорок...",
+                "kk": "Бәрін бе? Мұнда қырық беттей бар..."
+              },
               "feedback": {
                 "en": "There are forty pages. On page 31 there is a line about a three-month notice. Gulnara waits for an hour and a half and drinks three cups of tea from nerves.",
                 "ru": "Страниц сорок. На тридцать первой находится строка об уведомлении за три месяца. Гульнара ждёт полтора часа и от волнения выпивает три чашки чая.",
@@ -107,6 +112,11 @@
                 "ru": "Налить воды и дать ей рассказать всё с самого начала",
                 "kk": "Су беріп, бәрін басынан бастап айтқызу"
               },
+              "reply": {
+                "en": "You know... his nephew is opening a restaurant next door.",
+                "ru": "Знаете... его племянник рядом ресторан открывает.",
+                "kk": "Білесіз бе... оның жиені жанымыздан мейрамхана ашып жатыр."
+              },
               "feedback": {
                 "en": "She cries a little and remembers an important thing: the owner's nephew is opening a restaurant nearby. The papers are still lying unread.",
                 "ru": "Она немного плачет и вспоминает важное: племянник владельца открывает рядом ресторан. Бумаги пока так и лежат непрочитанными.",
@@ -127,6 +137,11 @@
                 "en": "Say at once: \"We will fight, they have no right\"",
                 "ru": "Сразу сказать: «Будем бороться, они не имеют права»",
                 "kk": "Бірден: «Күресеміз, олардың құқығы жоқ» деу"
+              },
+              "reply": {
+                "en": "Really? You promise?",
+                "ru": "Правда? Вы обещаете?",
+                "kk": "Шын ба? Уәде бересіз бе?"
               },
               "feedback": {
                 "en": "Gulnara smiles for the first time. But you have not read the contract yet, and this promise weighs on you for the rest of the day.",
@@ -221,6 +236,118 @@
           ]
         },
         {
+          "time": "11:30",
+          "title": {
+            "en": "Wednesday before Sunday",
+            "ru": "Среда раньше воскресенья",
+            "kk": "Жексенбіден бұрынғы сәрсенбі"
+          },
+          "place": "archive",
+          "situation": {
+            "en": "Here it is, the notice that the owner's side is so proud of. Four short lines. Something in them could not have happened in real life. Find it.",
+            "ru": "Вот оно, уведомление, на которое так надеется владелец здания. Четыре короткие строки. Кое-чего из них не могло быть на самом деле. Найди это.",
+            "kk": "Міне, ғимарат иесі сеніп отырған хабарлама. Төрт қысқа жол. Ішіндегі бір нәрсе шын өмірде болуы мүмкін емес. Соны тап."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Notice. Written on Sunday, 9 March",
+              "ru": "Уведомление. Составлено в воскресенье, 9 марта",
+              "kk": "Хабарлама. 9 наурыз, жексенбі күні жазылған"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "To: Gulnara, the owner of the café",
+                  "ru": "Кому: Гульнаре, хозяйке кафе",
+                  "kk": "Кімге: Гүлнараға, кафе иесіне"
+                }
+              },
+              {
+                "text": {
+                  "en": "Demand: leave the building",
+                  "ru": "Требование: освободить помещение",
+                  "kk": "Талап: ғимаратты босату"
+                }
+              },
+              {
+                "text": {
+                  "en": "Post office stamp: Wednesday, 5 March",
+                  "ru": "Штамп почты: среда, 5 марта",
+                  "kk": "Пошта мөртабаны: 5 наурыз, сәрсенбі"
+                }
+              },
+              {
+                "text": {
+                  "en": "Signature: the owner of the building",
+                  "ru": "Подпись: владелец здания",
+                  "kk": "Қолы: ғимарат иесі"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The names are wrong",
+                "ru": "Ошибка в именах",
+                "kk": "Есімдерде қате бар"
+              },
+              "feedback": {
+                "en": "The names are right, you check them against the contract. Look at the dates: which was earlier, the letter or the stamp?",
+                "ru": "Имена верные, ты сверяешь их с договором. Посмотри на даты: что было раньше, письмо или штамп?",
+                "kk": "Есімдер дұрыс, шартпен салыстырып шықтың. Күндеріне қара: қайсысы бұрын болған, хат па, мөртабан ба?"
+              },
+              "traits": [],
+              "items": [
+                0,
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "The owner has no right to demand this",
+                "ru": "Владелец не может такого требовать",
+                "kk": "Иесі мұны талап ете алмайды"
+              },
+              "feedback": {
+                "en": "He may ask for it if he follows the rules of the contract. The question is whether he did. Compare the dates.",
+                "ru": "Просить он может, если соблюдает договор. Вопрос в том, соблюдал ли. Сравни даты.",
+                "kk": "Шартты сақтаса, сұрай алады. Мәселе сақтағанында. Күндерін салыстыр."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The letter was sent four days before it was written",
+                "ru": "Письмо отправили за четыре дня до того, как написали",
+                "kk": "Хат жазылмай тұрып, төрт күн бұрын жіберілген"
+              },
+              "feedback": {
+                "en": "You read it twice and laugh aloud in the silent archive. The archive worker looks up from her papers. This sheet goes to the very top of the folder.",
+                "ru": "Ты перечитываешь дважды и смеёшься вслух в тихом архиве. Сотрудница поднимает глаза от бумаг. Этот лист ложится в папку самым первым.",
+                "kk": "Екі рет оқып шығып, тып-тыныш архивте дауыстап күліп жібердің. Архив қызметкері қағаздарынан басын көтерді. Бұл парақ папканың ең үстіне қойылды."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "Cases are often decided not by a loud speech but by a small detail that somebody took the trouble to notice.",
+                "ru": "Дела часто решает не громкая речь, а мелочь, которую кто-то не поленился заметить.",
+                "kk": "Істі көбіне айқайлап айтқан сөз емес, біреу ерінбей байқаған ұсақ нәрсе шешеді."
+              }
+            }
+          ]
+        },
+        {
           "title": {
             "en": "Advice from a senior",
             "ru": "Совет старшего",
@@ -252,6 +379,11 @@
                 "ru": "Позвонить Гульнаре и честно описать оба пути",
                 "kk": "Гүлнараға қоңырау шалып, екі жолды да ашық айту"
               },
+              "reply": {
+                "en": "Right. It is her café and her decision.",
+                "ru": "Верно. Это её кафе и её решение.",
+                "kk": "Дұрыс. Бұл оның кафесі, шешімі де өзінікі."
+              },
               "feedback": {
                 "en": "She is silent for a long time. Then she says that she wants to stay, but is ready to hear an offer. Now it is her decision and not yours.",
                 "ru": "Она долго молчит. Потом говорит, что хочет остаться, но готова выслушать предложение. Теперь это её решение, а не твоё.",
@@ -273,6 +405,11 @@
                 "ru": "Посчитать, что кафе на самом деле потеряет при переезде",
                 "kk": "Көшсе, дәмхана шын мәнінде не жоғалтатынын есептеу"
               },
+              "reply": {
+                "en": "Three times more? Now this is an argument.",
+                "ru": "Втрое больше? Вот это уже аргумент.",
+                "kk": "Үш есе көп пе? Міне, бұл дәлел."
+              },
               "feedback": {
                 "en": "With regular guests, repairs and equipment the sum is three times higher than the offer. Bolat Serikovich raises his eyebrows: this can be used. Lunch is cold.",
                 "ru": "С постоянными гостями, ремонтом и оборудованием сумма выходит втрое больше предложенной. Болат Серикович поднимает брови: с этим можно работать. Обед остыл.",
@@ -293,6 +430,11 @@
                 "en": "Insist on court: the notice was sent with a mistake",
                 "ru": "Настоять на суде: уведомление отправили с ошибкой",
                 "kk": "Сотты талап ету: ескерту қатемен жіберілген"
+              },
+              "reply": {
+                "en": "Stubborn. Good. But prepare a second plan too.",
+                "ru": "Упрямо. Хорошо. Но второй план тоже готовьте.",
+                "kk": "Қайсарлық. Жақсы. Бірақ екінші жоспарды да дайындаңыз."
               },
               "feedback": {
                 "en": "Bolat Serikovich shrugs, but you can see that he respects it. Now you have to prepare for two ways at once, and the evening will be long.",
@@ -343,6 +485,11 @@
                 "ru": "Попросить перерыв и объяснить ей всё простыми словами",
                 "kk": "Үзіліс сұрап, оған бәрін қарапайым тілмен түсіндіру"
               },
+              "reply": {
+                "en": "Two columns. Now I understand. Why don't they speak like that at once?",
+                "ru": "Два столбика. Теперь понятно. Почему сразу так не говорят?",
+                "kk": "Екі баған. Енді түсіндім. Неге бірден осылай айтпайды?"
+              },
               "feedback": {
                 "en": "In the corridor you draw two columns on a piece of paper: what she gets and what she loses. Gulnara calms down. The judge reminds everyone of the time.",
                 "ru": "В коридоре на листке появляются два столбика: что она получит и что потеряет. Гульнара успокаивается. Судья напоминает всем о времени.",
@@ -364,6 +511,11 @@
                 "ru": "Спокойно показать судье неверную дату на уведомлении",
                 "kk": "Судьяға ескертудегі қате күнді сабырмен көрсету"
               },
+              "reply": {
+                "en": "The date is wrong? Just the date, and so much noise?",
+                "ru": "Дата не та? Всего одна дата, а сколько шума?",
+                "kk": "Күні қате ме? Бір ғана күн, ал қаншама шу?"
+              },
               "feedback": {
                 "en": "The other lawyer turns the pages quickly. The judge orders the date to be checked, and the case is put off for two weeks. It is not a victory, but the cafe works for now.",
                 "ru": "Другой юрист быстро листает бумаги. Судья просит проверить дату и переносит дело на две недели. Это не победа, но кафе пока работает.",
@@ -384,6 +536,11 @@
                 "en": "Offer another way: the cafe stays, but pays a little more",
                 "ru": "Предложить другой выход: кафе остаётся, но платит немного больше",
                 "kk": "Басқа жол ұсыну: дәмхана қалады, бірақ сәл көбірек төлейді"
+              },
+              "reply": {
+                "en": "To stay and pay more... I need to count.",
+                "ru": "Остаться, но платить больше... Мне надо посчитать.",
+                "kk": "Қалып, көбірек төлеу... Есептеп көруім керек."
               },
               "feedback": {
                 "en": "The owner of the building thinks for the first time today. Both sides take a week to think. Gulnara worries whether she can afford it.",
@@ -434,6 +591,11 @@
                 "ru": "Вместе разобрать слабые места дела",
                 "kk": "Істің осал жерлерін бірге талдау"
               },
+              "reply": {
+                "en": "I count four. Let's start with the worst one.",
+                "ru": "Я насчитал четыре. Начнём с худшего.",
+                "kk": "Мен төртеуін санадым. Ең нашарынан бастайық."
+              },
               "feedback": {
                 "en": "There are four weak points. One of them you did not see at all. It is unpleasant to hear, but now there are two weeks to fix it.",
                 "ru": "Слабых мест четыре. Одно из них раньше вообще не попадалось на глаза. Слышать это неприятно, зато есть две недели, чтобы всё исправить.",
@@ -455,6 +617,11 @@
                 "ru": "Написать Гульнаре, что делать в ближайшие две недели",
                 "kk": "Гүлнараға алдағы екі аптада не істеу керегін жазу"
               },
+              "reply": {
+                "en": "Five points and no Latin. She is lucky.",
+                "ru": "Пять пунктов, и без латыни. Ей повезло.",
+                "kk": "Бес тармақ, латыншасыз. Оның жолы болды."
+              },
               "feedback": {
                 "en": "The letter has five clear points. She answers with a photo of fresh pies and says she will now read everything she signs.",
                 "ru": "В письме пять понятных пунктов. В ответ она присылает фото свежих пирожков и пишет, что теперь будет читать всё, что подписывает.",
@@ -475,6 +642,11 @@
                 "en": "Close the laptop and have supper at Gulnara's cafe",
                 "ru": "Закрыть ноутбук и поужинать в кафе у Гульнары",
                 "kk": "Ноутбукті жауып, Гүлнараның дәмханасында кешкі ас ішу"
+              },
+              "reply": {
+                "en": "Go. And bring me a pie.",
+                "ru": "Идите. И мне пирожок захватите.",
+                "kk": "Барыңыз. Маған да бәліш ала келіңіз."
               },
               "feedback": {
                 "en": "The cafe is full and noisy. Suddenly you see what the whole dispute was about. The two new cases will wait until the morning.",

@@ -86,6 +86,11 @@
                 "ru": "Честно сказать, что причина неизвестна, и обещать новости через час",
                 "kk": "Себебі әлі белгісіз екенін ашық айтып, бір сағаттан кейін хабар беруге уәде ету"
               },
+              "reply": {
+                "en": "An honest \"we don't know yet\" is better than silence. Writing.",
+                "ru": "Честное «пока не знаем» лучше тишины. Пишу.",
+                "kk": "Адал «әзірше білмейміз» үнсіздіктен жақсы. Жазып жатырмын."
+              },
               "feedback": {
                 "en": "Aigerim writes to the users, and the angry messages slow down. Now you have one hour, and everybody is looking at the clock.",
                 "ru": "Айгерим пишет пользователям, и поток сердитых сообщений слабеет. Теперь у тебя есть один час, и все смотрят на часы.",
@@ -107,6 +112,11 @@
                 "ru": "Вернуть вчерашнюю версию, а потом искать причину",
                 "kk": "Кешегі нұсқаны қайтарып, себебін кейін іздеу"
               },
+              "reply": {
+                "en": "Roll it back. I will explain it to marketing.",
+                "ru": "Откатывай. Маркетингу я объясню.",
+                "kk": "Кері қайтар. Маркетингке өзім түсіндіремін."
+              },
               "feedback": {
                 "en": "In ten minutes most payments work again. But the new feature that the marketing team advertised this morning disappears too, and they come with questions.",
                 "ru": "Через десять минут большая часть оплат снова проходит. Но вместе с ошибкой исчезает новая функция, которую отдел маркетинга утром рекламировал, и они приходят с вопросами.",
@@ -127,6 +137,11 @@
                 "en": "Reread your own part of the code first",
                 "ru": "Сначала перечитать свою часть кода",
                 "kk": "Алдымен кодтың өз бөлігін қайта оқып шығу"
+              },
+              "reply": {
+                "en": "All right, but be quick. They keep writing.",
+                "ru": "Хорошо, только быстрее. Они всё пишут.",
+                "kk": "Жақсы, бірақ тезірек. Олар жазып жатыр."
               },
               "feedback": {
                 "en": "Your part looks fine, and that calms you down. But forty minutes are gone, and Aigerim still has nothing to tell the users.",
@@ -218,6 +233,118 @@
               "traits": [
                 "communication"
               ]
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "title": {
+            "en": "One line of four",
+            "ru": "Одна строка из четырёх",
+            "kk": "Төрт жолдың бірі"
+          },
+          "place": "server",
+          "situation": {
+            "en": "You leave only four payments for the same pizza on the screen. Three went through, and one was refused by the bank. Find the line where the numbers do not match.",
+            "ru": "На экране остаются четыре оплаты одной и той же пиццы. Три прошли, а одну банк отклонил. Найди строку, где числа не сходятся.",
+            "kk": "Экранда бір пиццаға жасалған төрт төлем ғана қалды. Үшеуі өтті, біреуін банк қабылдамады. Сандары сәйкес келмейтін жолды тап."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Payment log",
+              "ru": "Журнал оплат",
+              "kk": "Төлемдер журналы"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "09:12 New phone, 10% off: app 2,201 ₸, bank 2,201 ₸",
+                  "ru": "09:12 Новый телефон, скидка 10%: в приложении 2201 ₸, в банке 2201 ₸",
+                  "kk": "09:12 Жаңа телефон, 10% жеңілдік: қосымшада 2201 ₸, банкте 2201 ₸"
+                }
+              },
+              {
+                "text": {
+                  "en": "09:13 New phone, no discount: app 2,445 ₸, bank 2,445 ₸",
+                  "ru": "09:13 Новый телефон, без скидки: в приложении 2445 ₸, в банке 2445 ₸",
+                  "kk": "09:13 Жаңа телефон, жеңілдіксіз: қосымшада 2445 ₸, банкте 2445 ₸"
+                }
+              },
+              {
+                "text": {
+                  "en": "09:14 Old phone, no discount: app 2,445 ₸, bank 2,445 ₸",
+                  "ru": "09:14 Старый телефон, без скидки: в приложении 2445 ₸, в банке 2445 ₸",
+                  "kk": "09:14 Ескі телефон, жеңілдіксіз: қосымшада 2445 ₸, банкте 2445 ₸"
+                }
+              },
+              {
+                "text": {
+                  "en": "09:15 Old phone, 10% off: app 2,200 ₸, bank 2,201 ₸",
+                  "ru": "09:15 Старый телефон, скидка 10%: в приложении 2200 ₸, в банке 2201 ₸",
+                  "kk": "09:15 Ескі телефон, 10% жеңілдік: қосымшада 2200 ₸, банкте 2201 ₸"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The new phone with a discount",
+                "ru": "Новый телефон со скидкой",
+                "kk": "Жеңілдігі бар жаңа телефон"
+              },
+              "feedback": {
+                "en": "The discount is here, but both numbers are the same, and the bank said yes. Compare the app and the bank in every line.",
+                "ru": "Скидка здесь есть, но оба числа одинаковые, и банк согласился. Сравни приложение и банк в каждой строке.",
+                "kk": "Жеңілдік бар, бірақ екі сан бірдей, банк те келісті. Әр жолдағы қосымша мен банкті салыстыр."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "A payment without a discount",
+                "ru": "Оплата без скидки",
+                "kk": "Жеңілдіксіз төлем"
+              },
+              "feedback": {
+                "en": "Without a discount everything is equal on any phone. Look for a pair of numbers that differ.",
+                "ru": "Без скидки всё сходится на любом телефоне. Поищи пару чисел, которые отличаются.",
+                "kk": "Жеңілдіксіз кез келген телефонда бәрі сәйкес. Айырмасы бар сандар жұбын ізде."
+              },
+              "traits": [],
+              "items": [
+                1,
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "The old phone with a discount: one tenge of difference",
+                "ru": "Старый телефон со скидкой: разница в один тенге",
+                "kk": "Жеңілдігі бар ескі телефон: бір теңге айырма"
+              },
+              "feedback": {
+                "en": "One tenge! Because of it the bank thinks that somebody has changed the price. Now it is clear where to dig: how the old phone rounds the discount.",
+                "ru": "Один тенге! Из-за него банк думает, что цену кто-то подменил. Теперь ясно, где копать: как старый телефон округляет скидку.",
+                "kk": "Бір теңге! Соның кесірінен банк бағаны біреу өзгертті деп ойлайды. Енді қайдан іздеу керегі белгілі: ескі телефон жеңілдікті қалай дөңгелектейді."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "items": [
+                3
+              ],
+              "right": true,
+              "fact": {
+                "en": "Much of a programmer's work is not writing code but reading: logs, other people's code, documentation.",
+                "ru": "Большая часть работы программиста - не писать код, а читать: журналы, чужой код, документацию.",
+                "kk": "Программист жұмысының көбі - код жазу емес, оқу: журналдар, басқалардың коды, құжаттама."
+              }
             }
           ]
         },
@@ -330,6 +457,11 @@
                 "ru": "Предложить включить исправление сначала только для его кафе",
                 "kk": "Түзетуді алдымен тек оның дәмханаларына қосуды ұсыну"
               },
+              "reply": {
+                "en": "Only for me? So I am the test rabbit? All right!",
+                "ru": "Только у меня? То есть я подопытный кролик? Ладно!",
+                "kk": "Тек менде ме? Демек, мен сынақ қоянымын ба? Жарайды!"
+              },
               "feedback": {
                 "en": "Marat agrees, and both of you watch the first orders live. One small error appears, but it touches five people and not fifty thousand.",
                 "ru": "Марат соглашается, и вы вдвоём следите за первыми заказами. Появляется одна мелкая ошибка, но она задевает пять человек, а не пятьдесят тысяч.",
@@ -351,6 +483,11 @@
                 "ru": "Объяснить риск и попросить ещё два часа",
                 "kk": "Қауіпті түсіндіріп, тағы екі сағат сұрау"
               },
+              "reply": {
+                "en": "Two hours... Better one long day than two broken ones.",
+                "ru": "Два часа... Лучше один долгий день, чем два сломанных.",
+                "kk": "Екі сағат... Бұзылған екі күннен бір ұзақ күн артық."
+              },
               "feedback": {
                 "en": "Marat frowns, then says he prefers one long day to a second broken one. The team finishes testing in silence, and the lost orders stay on your mind.",
                 "ru": "Марат хмурится, но говорит, что лучше один долгий день, чем второй такой же сломанный. Команда заканчивает проверку в тишине, а мысль о потерянных заказах не отпускает.",
@@ -371,6 +508,11 @@
                 "en": "Release it now and watch closely",
                 "ru": "Выпустить сейчас и внимательно следить",
                 "kk": "Қазір шығарып, мұқият бақылау"
+              },
+              "reply": {
+                "en": "At last! The first order has come in!",
+                "ru": "Наконец-то! Первый заказ пришёл!",
+                "kk": "Әйтеуір! Алғашқы тапсырыс түсті!"
               },
               "feedback": {
                 "en": "The payments come back, and Marat shakes your hand. At the same time the app slows down for everyone, and the next hour is very nervous.",
@@ -420,6 +562,11 @@
                 "ru": "Написать для команды короткую историю этой поломки",
                 "kk": "Командаға осы ақаудың қысқа тарихын жазу"
               },
+              "reply": {
+                "en": "Without names? Right. We fix code here, not people.",
+                "ru": "Без имён? Правильно. Мы чиним код, а не людей.",
+                "kk": "Есімсіз бе? Дұрыс. Біз адамды емес, кодты жөндейміз."
+              },
               "feedback": {
                 "en": "You describe what broke and why, without names. Two colleagues find the same weak place in their own code. You leave half an hour later than planned.",
                 "ru": "В тексте есть, что сломалось и почему, но нет имён. Двое коллег находят такое же слабое место в своём коде. Домой получается уйти на полчаса позже.",
@@ -441,6 +588,11 @@
                 "ru": "Сделать сигнал, который сам заметит сбой оплаты",
                 "kk": "Төлем ақауын өзі байқайтын дабыл жасау"
               },
+              "reply": {
+                "en": "So next time it wakes up before the users do!",
+                "ru": "Значит, в следующий раз он проснётся раньше пользователей!",
+                "kk": "Демек, келесіде ол пайдаланушылардан бұрын оянады!"
+              },
               "feedback": {
                 "en": "A small program now sends a message when payments drop. The first test alarm wakes up the whole team chat, and everyone laughs.",
                 "ru": "Маленькая программа теперь присылает сообщение, если оплат становится меньше. Первый пробный сигнал будит весь чат команды, и все смеются.",
@@ -461,6 +613,11 @@
                 "en": "Suggest talking tomorrow with a fresh head and go home",
                 "ru": "Предложить обсудить это завтра на свежую голову и пойти домой",
                 "kk": "Мұны ертең сергек баспен талқылауды ұсынып, үйге қайту"
+              },
+              "reply": {
+                "en": "Agreed. Tired people fix one thing and break two.",
+                "ru": "Согласна. Уставшие чинят одно, а ломают два.",
+                "kk": "Келісемін. Шаршаған адам біреуін жөндеп, екеуін бұзады."
               },
               "feedback": {
                 "en": "On the way home the best idea of the day comes by itself. But the details of the failure are already a little blurred by morning.",

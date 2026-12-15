@@ -23,13 +23,12 @@ export function TypedText({ text, instant, onDone }: Props) {
     return () => clearTimeout(timer);
   }, [isDone, length, onDone]);
 
-  if (isDone) return text;
   return (
     <>
       <span className="sr-only">{text}</span>
       <span aria-hidden>
-        {text.slice(0, length)}
-        <span className="invisible">{text.slice(length)}</span>
+        {isDone ? text : text.slice(0, length)}
+        {!isDone && <span className="invisible">{text.slice(length)}</span>}
       </span>
     </>
   );

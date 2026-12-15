@@ -86,6 +86,11 @@
                 "ru": "Повторить задания вслух и записать время",
                 "kk": "Тапсырмаларды дауыстап қайталап, уақытын жазып алу"
               },
+              "reply": {
+                "en": "Wait, which Timur? We have two of them!",
+                "ru": "Подождите, какой Тимур? У нас же их двое!",
+                "kk": "Тоқтаңыз, қай Тимур? Бізде екеуі бар ғой!"
+              },
               "feedback": {
                 "en": "One name turns out to be confused with another: there are two Timurs in the department. The doctor thanks you. You start ten minutes later than planned.",
                 "ru": "Оказывается, одно имя перепутано: в отделении два Тимура. Врач благодарит. Начать получается на десять минут позже.",
@@ -107,6 +112,11 @@
                 "ru": "Разложить задания: что срочно, а что подождёт",
                 "kk": "Тапсырмаларды сұрыптау: не шұғыл, не күте тұрады"
               },
+              "reply": {
+                "en": "Urgent things first. That is how I would do it.",
+                "ru": "Сначала срочное. Я бы тоже так сделала.",
+                "kk": "Алдымен шұғылы. Мен де солай істер едім."
+              },
               "feedback": {
                 "en": "Three things are urgent, five can wait. The morning gets a clear shape. The mother of one \"can wait\" patient is offended.",
                 "ru": "Три дела срочные, пять могут подождать. Утро становится понятным. Мама одного из тех, кто «может подождать», обижается.",
@@ -127,6 +137,11 @@
                 "en": "Honestly say that help will be needed after ten",
                 "ru": "Честно сказать, что после десяти понадобится помощь",
                 "kk": "Оннан кейін көмек керек болатынын ашық айту"
+              },
+              "reply": {
+                "en": "Good that you said it now and not at noon.",
+                "ru": "Хорошо, что сказали сейчас, а не в полдень.",
+                "kk": "Түсте емес, қазір айтқаныңыз жақсы болды."
               },
               "feedback": {
                 "en": "The doctor calls the neighbouring department, and a student trainee comes for two hours. Now there are four hands, but you also have to explain and watch.",
@@ -176,6 +191,11 @@
                 "ru": "Сказать правду: больно три секунды, давай считать вместе",
                 "kk": "Шынын айту: үш секунд ауырады, бірге санайық"
               },
+              "reply": {
+                "en": "Three seconds? Only three? Then I count!",
+                "ru": "Три секунды? Всего три? Тогда считаю я!",
+                "kk": "Үш секунд па? Үшеу ғана ма? Онда мен санаймын!"
+              },
               "feedback": {
                 "en": "Timur thinks, sits down and counts very loudly. At \"three\" there are tears, but also pride. From the corridor someone counts along with him.",
                 "ru": "Тимур думает, садится и очень громко считает. На «три» появляются слёзы, но и гордость тоже. Из коридора кто-то считает вместе с ним.",
@@ -196,6 +216,11 @@
                 "en": "Let him first give an \"injection\" to a toy bear",
                 "ru": "Дать ему сначала сделать «укол» плюшевому мишке",
                 "kk": "Алдымен ойыншық аюға «укол» салдырту"
+              },
+              "reply": {
+                "en": "Don't be afraid, bear. I am here.",
+                "ru": "Не бойся, мишка. Я рядом.",
+                "kk": "Қорықпа, аю. Мен қасыңдамын."
               },
               "feedback": {
                 "en": "The bear bravely endures it, and then Timur does too. Seven minutes are gone, and now the other three also want a bear.",
@@ -218,6 +243,11 @@
                 "ru": "Сделать всё быстро и спокойно, пока мама его обнимает",
                 "kk": "Анасы құшақтап тұрғанда тез әрі сабырлы салып жіберу"
               },
+              "reply": {
+                "en": "Already? And that's all?",
+                "ru": "Уже? И это всё?",
+                "kk": "Болды ма? Бәрі осы ма?"
+              },
               "feedback": {
                 "en": "It is over in ten seconds, and he did not even have time to get scared. But for the rest of the day he watches your hands carefully.",
                 "ru": "Всё заканчивается за десять секунд, испугаться он почти не успевает. Но до конца дня он внимательно следит за твоими руками.",
@@ -232,6 +262,108 @@
                 "decisiveness",
                 "resilience"
               ]
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "title": {
+            "en": "Three boxes",
+            "ru": "Три коробки",
+            "kk": "Үш қорап"
+          },
+          "place": "post",
+          "situation": {
+            "en": "Today is 15 May. The doctor has prescribed a syrup for fever to a six-year-old girl. In the cabinet there are three boxes that look alike. Which one can you take?",
+            "ru": "Сегодня 15 мая. Врач назначила сироп от температуры девочке шести лет. В шкафу три похожие коробки. Какую можно взять?",
+            "kk": "Бүгін 15 мамыр. Дәрігер алты жасар қызға қызу түсіретін сироп тағайындады. Шкафта бір-біріне ұқсас үш қорап тұр. Қайсысын алуға болады?"
+          },
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Box 1: syrup for children from 3 years. Best before: March of this year",
+                  "ru": "Коробка 1: сироп для детей с 3 лет. Годен до марта этого года",
+                  "kk": "1-қорап: 3 жастан асқан балаларға арналған сироп. Жарамдылық мерзімі: осы жылғы наурызға дейін"
+                },
+                "icon": "💊"
+              },
+              {
+                "text": {
+                  "en": "Box 2: syrup for children from 12 years. Best before: December of this year",
+                  "ru": "Коробка 2: сироп для детей с 12 лет. Годен до декабря этого года",
+                  "kk": "2-қорап: 12 жастан асқан балаларға арналған сироп. Жарамдылық мерзімі: осы жылғы желтоқсанға дейін"
+                },
+                "icon": "💊"
+              },
+              {
+                "text": {
+                  "en": "Box 3: syrup for children from 3 years. Best before: August of this year",
+                  "ru": "Коробка 3: сироп для детей с 3 лет. Годен до августа этого года",
+                  "kk": "3-қорап: 3 жастан асқан балаларға арналған сироп. Жарамдылық мерзімі: осы жылғы тамызға дейін"
+                },
+                "icon": "💊"
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Box 1",
+                "ru": "Коробка 1",
+                "kk": "1-қорап"
+              },
+              "feedback": {
+                "en": "The age is right. But look at the date: it is already May. This box goes to be written off.",
+                "ru": "Возраст подходит. Но посмотри на срок: уже май. Эта коробка отправляется на списание.",
+                "kk": "Жасы сай келеді. Бірақ мерзіміне қара: қазір мамыр. Бұл қорап есептен шығаруға кетеді."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Box 2",
+                "ru": "Коробка 2",
+                "kk": "2-қорап"
+              },
+              "feedback": {
+                "en": "The date is fine, but this syrup is for older children, and it is stronger. The girl is six. Check the age on the other boxes.",
+                "ru": "Срок в порядке, но этот сироп для детей постарше, он крепче. Девочке шесть. Проверь возраст на других коробках.",
+                "kk": "Мерзімі дұрыс, бірақ бұл сироп үлкенірек балаларға арналған, күштірек. Қыз алты жаста. Басқа қораптардағы жасқа қара."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Box 3",
+                "ru": "Коробка 3",
+                "kk": "3-қорап"
+              },
+              "feedback": {
+                "en": "Name, age, dose, date: everything matches. The girl drinks it and asks if there is a strawberry one next time.",
+                "ru": "Имя, возраст, доза, срок: всё сходится. Девочка выпивает и спрашивает, будет ли в следующий раз клубничный.",
+                "kk": "Аты, жасы, мөлшері, мерзімі: бәрі сәйкес. Қыз ішіп алып, келесіде құлпынайлысы бола ма деп сұрады."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "items": [
+                2
+              ],
+              "right": true,
+              "fact": {
+                "en": "Nurses check the name, the medicine, the dose and the time before every single tablet. Even for the hundredth time in a day.",
+                "ru": "Медсёстры и медбратья проверяют имя, лекарство, дозу и время перед каждой таблеткой. Даже в сотый раз за день.",
+                "kk": "Мейіргерлер әр таблетканың алдында есімді, дәріні, мөлшерін және уақытын тексереді. Күніне жүзінші рет болса да."
+              }
             }
           ]
         },
@@ -267,6 +399,11 @@
                 "ru": "Сразу измерить температуру",
                 "kk": "Қызуын бірден өлшеу"
               },
+              "reply": {
+                "en": "I am not hot. I am just... a bit tired.",
+                "ru": "Мне не жарко. Просто устал немножко.",
+                "kk": "Маған ыстық емес. Тек сәл шаршадым."
+              },
               "feedback": {
                 "en": "38.1. You call the doctor, and she changes the treatment in time. What is under the pillow remains a secret for now.",
                 "ru": "38,1. Ты зовёшь врача, и она вовремя меняет лечение. Что лежит под подушкой, пока остаётся секретом.",
@@ -288,6 +425,11 @@
                 "ru": "Присесть рядом и спросить, что он охраняет",
                 "kk": "Қасына отырып, нені күзетіп отырғанын сұрау"
               },
+              "reply": {
+                "en": "It is a secret. Well, all right. It is for Dad.",
+                "ru": "Это секрет. Ну ладно. Это папе.",
+                "kk": "Бұл құпия. Жарайды, айтайын. Бұл әкеме."
+              },
               "feedback": {
                 "en": "Under the pillow there is a letter to his father, who works far away in shifts. While he reads it to you, you feel that his forehead is hot, and call the doctor.",
                 "ru": "Под подушкой письмо папе, который работает вахтой далеко от дома. Пока он читает его вслух, становится заметно, что лоб горячий, и ты зовёшь врача.",
@@ -308,6 +450,11 @@
                 "en": "Compare his records from the morning and yesterday",
                 "ru": "Сравнить записи о нём за утро и за вчера",
                 "kk": "Таңғы және кешегі жазбаларын салыстыру"
+              },
+              "reply": {
+                "en": "Why are you looking at the papers and not at me?",
+                "ru": "А почему вы смотрите в бумаги, а не на меня?",
+                "kk": "Неге маған емес, қағазға қарап тұрсыз?"
               },
               "feedback": {
                 "en": "The temperature has been rising slowly since yesterday evening, by a little each time. You show the doctor the whole picture, but it takes twenty minutes.",
@@ -357,6 +504,11 @@
                 "ru": "Спокойно сказать: «Найду через пять минут, сначала палата»",
                 "kk": "Сабырмен: «Бес минутта табамын, алдымен палата» деу"
               },
+              "reply": {
+                "en": "...All right. Five minutes.",
+                "ru": "...Хорошо. Пять минут.",
+                "kk": "...Жақсы. Бес минут."
+              },
               "feedback": {
                 "en": "The doctor stops and nods. The sheet is found in another folder. Later she apologises, but the bitter feeling does not go away at once.",
                 "ru": "Врач замолкает и кивает. Листок находится в чужой папке. Позже она извиняется, но неприятный осадок уходит не сразу.",
@@ -378,6 +530,11 @@
                 "ru": "Выяснить, какой из трёх вызовов самый срочный",
                 "kk": "Үш шақырудың қайсысы ең шұғыл екенін анықтау"
               },
+              "reply": {
+                "en": "And my sheet? Well, I am waiting.",
+                "ru": "А мой листок? Ну хорошо, жду.",
+                "kk": "Ал менің парағым ше? Жарайды, күтемін."
+              },
               "feedback": {
                 "en": "In one ward a child is choking with coughing; in the others they need water and a blanket. You arrive in time. The doctor waits for her sheet, dissatisfied.",
                 "ru": "В одной палате ребёнок сильно закашлялся, в других просят воды и одеяло. Помощь приходит вовремя. Врач недовольно ждёт свой листок.",
@@ -398,6 +555,11 @@
                 "en": "Ask the doctor whether something has happened",
                 "ru": "Спросить врача, не случилось ли чего",
                 "kk": "Дәрігерден бірдеңе болды ма деп сұрау"
+              },
+              "reply": {
+                "en": "Is it so noticeable? A difficult operation. In an hour.",
+                "ru": "Так заметно? Трудная операция. Через час.",
+                "kk": "Сонша байқала ма? Күрделі операция. Бір сағаттан кейін."
               },
               "feedback": {
                 "en": "She sighs: a difficult operation is waiting for her. For a minute you are just two tired people. The calls have been ringing all this time.",
@@ -447,6 +609,11 @@
                 "ru": "Посидеть пять минут и вместе рассмотреть рисунок",
                 "kk": "Бес минут отырып, суретті бірге қарау"
               },
+              "reply": {
+                "en": "Look, you have wings here. To be in time for everybody.",
+                "ru": "Смотрите, у вас тут крылья. Чтобы всюду успевать.",
+                "kk": "Қараңызшы, мұнда қанатыңыз бар. Бәріне үлгеру үшін."
+              },
               "feedback": {
                 "en": "In the drawing you have wings and very big hands. The bus leaves without you, and the drawing now hangs on the board at the nurses' station.",
                 "ru": "На рисунке у тебя крылья и очень большие руки. Автобус уходит без тебя, а рисунок теперь висит на доске у поста.",
@@ -466,6 +633,11 @@
                 "en": "Finish the records first: the night shift will need them",
                 "ru": "Сначала закончить записи: они нужны ночной смене",
                 "kk": "Алдымен жазбаларды аяқтау: олар түнгі ауысымға керек"
+              },
+              "reply": {
+                "en": "All right, I will wait. I am not sleepy at all...",
+                "ru": "Ладно, подожду. Я совсем не хочу спать...",
+                "kk": "Жарайды, күтемін. Ұйқым мүлдем келіп тұрған жоқ..."
               },
               "feedback": {
                 "en": "In the records there is everything about the fever, hour by hour. At night this helps your colleague to decide quickly. Timur falls asleep without waiting for an answer.",
@@ -487,6 +659,11 @@
                 "en": "Promise to come tomorrow and run for the bus",
                 "ru": "Пообещать прийти завтра и побежать на автобус",
                 "kk": "Ертең келуге уәде беріп, автобусқа жүгіру"
+              },
+              "reply": {
+                "en": "You promised! The bear heard it.",
+                "ru": "Вы обещали! Мишка слышал.",
+                "kk": "Уәде бердіңіз! Аю естіді."
               },
               "feedback": {
                 "en": "You get home on time, take a hot shower and sleep nine hours. In the morning you have the strength to smile again. The records were finished by a colleague.",

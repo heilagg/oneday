@@ -86,6 +86,11 @@
                 "ru": "Убрать лист без оценки и попросить его остаться после урока",
                 "kk": "Парақты бағасыз алып қойып, сабақтан кейін қалуын сұрау"
               },
+              "reply": {
+                "en": "After the lesson? Well... all right.",
+                "ru": "После урока? Ну... ладно.",
+                "kk": "Сабақтан кейін бе? Жарайды..."
+              },
               "feedback": {
                 "en": "Daniyar looks surprised and nods. The others notice it, and someone asks loudly why he may do nothing. You have to answer that too.",
                 "ru": "Данияр удивлённо кивает. Остальные это замечают, и кто-то громко спрашивает, почему ему можно ничего не делать. Ответить нужно и на это.",
@@ -107,6 +112,11 @@
                 "ru": "Превратить проверочную в игру, где класс решает командами",
                 "kk": "Тексеру жұмысын сынып топпен шығаратын ойынға айналдыру"
               },
+              "reply": {
+                "en": "In teams? And who is in mine?",
+                "ru": "Командами? А кто в моей?",
+                "kk": "Топпен бе? Менің тобымда кім бар?"
+              },
               "feedback": {
                 "en": "The class comes alive, and Daniyar whispers one correct answer to his team. Half of the planned topic has to be moved to tomorrow.",
                 "ru": "Класс оживает, и Данияр шёпотом подсказывает команде один верный ответ. Половину новой темы приходится перенести на завтра.",
@@ -127,6 +137,11 @@
                 "en": "Give the mark honestly and go on with the lesson",
                 "ru": "Честно поставить оценку и продолжить урок",
                 "kk": "Бағаны әділ қойып, сабақты жалғастыру"
+              },
+              "reply": {
+                "en": "As I said. I don't care.",
+                "ru": "Я же сказал. Мне всё равно.",
+                "kk": "Айттым ғой. Маған бәрібір."
               },
               "feedback": {
                 "en": "The lesson goes smoothly, and the rules are the same for everyone. Daniyar turns to the window and does not open his notebook again.",
@@ -177,6 +192,11 @@
                 "ru": "Сказать, что ты не злишься, а волнуешься, и послушать",
                 "kk": "Ашуланбай, алаңдап тұрғаныңды айтып, тыңдау"
               },
+              "reply": {
+                "en": "They call me a calculator. All of them.",
+                "ru": "Они зовут меня калькулятором. Все.",
+                "kk": "Олар мені калькулятор дейді. Бәрі."
+              },
               "feedback": {
                 "en": "After a long silence he says that classmates laugh at him and call him a calculator. Now he prefers to know nothing. The bell rings in the middle of the sentence.",
                 "ru": "После долгой паузы он говорит, что одноклассники смеются над ним и зовут калькулятором. Теперь проще ничего не знать. Звонок обрывает его на полуслове.",
@@ -198,6 +218,11 @@
                 "ru": "Дать ему хитрую задачу и сказать: без оценок, просто так",
                 "kk": "Оған қулығы бар есеп беріп: бағасыз, жай қызық үшін деу"
               },
+              "reply": {
+                "en": "No grade? At all? Give it here.",
+                "ru": "Без оценки? Совсем? Давайте сюда.",
+                "kk": "Бағасыз ба? Мүлдем бе? Беріңізші."
+              },
               "feedback": {
                 "en": "He turns the paper over twice, and his eyes light up. He says nothing about the reason. But after the next lesson the solution is on your desk.",
                 "ru": "Он дважды переворачивает листок, и глаза загораются. О причине он ничего не говорит. Но после следующего урока решение лежит у тебя на столе.",
@@ -218,6 +243,11 @@
                 "en": "Promise to talk after lessons, because the next class is waiting",
                 "ru": "Пообещать поговорить после уроков, потому что ждёт другой класс",
                 "kk": "Басқа сынып күтіп тұрғандықтан, сабақтан кейін сөйлесуге уәде беру"
+              },
+              "reply": {
+                "en": "Aha. Later.",
+                "ru": "Ага. Потом.",
+                "kk": "Иә. Кейін."
               },
               "feedback": {
                 "en": "The next class starts on time. In the afternoon you find him at the gate, already half on his way home, and he answers in one word.",
@@ -313,6 +343,118 @@
           ]
         },
         {
+          "time": "14:00",
+          "title": {
+            "en": "The red pen",
+            "ru": "Красная ручка",
+            "kk": "Қызыл қалам"
+          },
+          "place": "staffroom",
+          "situation": {
+            "en": "In the next notebook the answer is strange: 14/3. The student worked hard, every step is written down. Find the line where the mistake appeared for the first time.",
+            "ru": "В следующей тетради странный ответ: 14/3. Ученик старался, расписан каждый шаг. Найди строку, где ошибка появилась впервые.",
+            "kk": "Келесі дәптерде жауап оғаш: 14/3. Оқушы тырысқан, әр қадамын жазған. Қате алғаш рет пайда болған жолды тап."
+          },
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Solve: 3(x - 2) = 12",
+              "ru": "Реши: 3(x - 2) = 12",
+              "kk": "Шеш: 3(x - 2) = 12"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "1) 3x - 2 = 12",
+                  "ru": "1) 3x - 2 = 12",
+                  "kk": "1) 3x - 2 = 12"
+                }
+              },
+              {
+                "text": {
+                  "en": "2) 3x = 12 + 2",
+                  "ru": "2) 3x = 12 + 2",
+                  "kk": "2) 3x = 12 + 2"
+                }
+              },
+              {
+                "text": {
+                  "en": "3) 3x = 14",
+                  "ru": "3) 3x = 14",
+                  "kk": "3) 3x = 14"
+                }
+              },
+              {
+                "text": {
+                  "en": "4) x = 14/3",
+                  "ru": "4) x = 14/3",
+                  "kk": "4) x = 14/3"
+                }
+              }
+            ]
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Line 1: the three was not multiplied by the two",
+                "ru": "Строка 1: тройку не умножили на двойку",
+                "kk": "1-жол: үш екіге көбейтілмеген"
+              },
+              "feedback": {
+                "en": "It should be 3x - 6 = 12, and then x = 6. Everything after it is calculated correctly. You write in the margin: \"One slip, three good steps!\"",
+                "ru": "Должно быть 3x - 6 = 12, и тогда x = 6. Всё остальное посчитано верно. На полях ты пишешь: «Одна ошибка, три верных шага!»",
+                "kk": "3x - 6 = 12 болуы керек, сонда x = 6. Қалғанының бәрі дұрыс есептелген. Дәптер шетіне «Бір қате, үш дұрыс қадам!» деп жаздың."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ],
+              "items": [
+                0
+              ],
+              "right": true,
+              "fact": {
+                "en": "A good teacher looks not only at the answer but also at the place where the thought took a wrong turn.",
+                "ru": "Хороший учитель смотрит не только на ответ, но и на место, где мысль свернула не туда.",
+                "kk": "Жақсы мұғалім жауапқа ғана емес, ойдың қай жерде бұрылып кеткеніне де қарайды."
+              }
+            },
+            {
+              "text": {
+                "en": "Line 2: the two was moved in a wrong way",
+                "ru": "Строка 2: двойку перенесли неправильно",
+                "kk": "2-жол: екі дұрыс көшірілмеген"
+              },
+              "feedback": {
+                "en": "Moved correctly: minus became plus. But was this two right from the beginning? Open the brackets yourself.",
+                "ru": "Перенесли верно: минус стал плюсом. А была ли эта двойка правильной с самого начала? Раскрой скобки в уме.",
+                "kk": "Дұрыс көшірілген: минус плюс болды. Бірақ сол екі әу бастан дұрыс па еді? Жақшаны өзің ашып көр."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The mistake is in the calculation at the end",
+                "ru": "Ошибка в подсчёте в конце",
+                "kk": "Қате соңғы есепте"
+              },
+              "feedback": {
+                "en": "12 + 2 is really 14, and the division is right too. The mistake came here from above. Go up line by line.",
+                "ru": "12 + 2 и правда 14, и деление верное. Ошибка пришла сюда сверху. Поднимайся по строкам.",
+                "kk": "12 + 2 шынымен 14, бөлуі де дұрыс. Қате жоғарыдан келген. Жол-жолмен жоғары көтеріл."
+              },
+              "traits": [],
+              "items": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
           "title": {
             "en": "A worried mother",
             "ru": "Встревоженная мама",
@@ -344,6 +486,11 @@
                 "ru": "Сказать, что это не лень, и предложить поговорить вместе с Данияром",
                 "kk": "Бұл жалқаулық емес екенін айтып, Даниярмен бірге сөйлесуді ұсыну"
               },
+              "reply": {
+                "en": "Not lazy... Thank God. Then what is it?",
+                "ru": "Не ленится... Слава богу. А что тогда?",
+                "kk": "Жалқау емес... Шүкір. Онда не болды?"
+              },
               "feedback": {
                 "en": "Aigul breathes out. You agree to talk tomorrow, all three of you. Daniyar may be offended that you spoke at all, and you will have to be honest about it.",
                 "ru": "Айгуль выдыхает. Вы договариваетесь завтра поговорить втроём. Данияр может обидеться, что разговор вообще был, и об этом придётся сказать ему честно.",
@@ -365,6 +512,11 @@
                 "ru": "Показать его работы за два месяца и говорить только о фактах",
                 "kk": "Оның екі айлық жұмысын көрсетіп, тек деректі айту"
               },
+              "reply": {
+                "en": "On the fourteenth everything was fine. And then, at once...",
+                "ru": "Четырнадцатого всё хорошо. А потом сразу...",
+                "kk": "Он төртінде бәрі жақсы. Ал сосын бірден..."
+              },
               "feedback": {
                 "en": "She sees for herself that the fall began on one exact day. She asks what happened then, and you answer that it is better to ask Daniyar.",
                 "ru": "Она сама видит, что спад начался в один конкретный день. Она спрашивает, что тогда случилось, и ты советуешь узнать у самого Данияра.",
@@ -385,6 +537,11 @@
                 "en": "Tell her everything about the teasing right away",
                 "ru": "Сразу рассказать ей всё про насмешки",
                 "kk": "Мазақ туралы бәрін бірден айтып беру"
+              },
+              "reply": {
+                "en": "Who laughs at him? I will call their parents today!",
+                "ru": "Кто над ним смеётся? Сегодня же позвоню их родителям!",
+                "kk": "Кім күледі? Бүгін-ақ ата-аналарына хабарласамын!"
               },
               "feedback": {
                 "en": "Aigul thanks you and wants to call the other parents this evening. The problem will not be hidden, but Daniyar learns about it from the class chat.",

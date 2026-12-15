@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* With "landscape" this means a phone held sideways. */
+@custom-variant short (@media (max-height: 500px));
+
 @theme inline {
   --color-ink: #17203d;
   --color-muted: #56607f;
@@ -41,12 +44,16 @@ h3 {
   outline-offset: 2px;
 }
 
-/* The sky changes as the simulated day moves on, from sunrise to dusk. */
-.sky-0 { background: linear-gradient(160deg, #ffe3c2, #ffd0d0); }
-.sky-1 { background: linear-gradient(160deg, #fff0b8, #cfe8ff); }
-.sky-2 { background: linear-gradient(160deg, #cde9ff, #a9d3ff); }
-.sky-3 { background: linear-gradient(160deg, #ffdca3, #ffb79a); }
-.sky-4 { background: linear-gradient(160deg, #c9c3ff, #f3b5d6); }
+/* Headings get focus only to guide screen readers: there is nothing to press. */
+[tabindex="-1"]:focus-visible { outline: none; }
+
+/* The page behind an open game must not scroll. */
+html:has(dialog[open]) { overflow: hidden; }
+
+/* The sky in the morning, by day and in the evening. */
+.sky-sunrise { background: linear-gradient(160deg, #ffe3c2, #ffd0d0); }
+.sky-day { background: linear-gradient(160deg, #fff0b8, #cfe8ff); }
+.sky-dusk { background: linear-gradient(160deg, #c9c3ff, #f3b5d6); }
 
 .pixelated { image-rendering: pixelated; }
 
@@ -54,8 +61,20 @@ h3 {
   from { opacity: 0; transform: translateY(8px); }
 }
 
+/* A card is dealt onto the table. */
+@keyframes deal {
+  from { opacity: 0; transform: translateY(60px) rotate(8deg) scale(0.9); }
+}
+
+/* Something in the picture can be tapped. */
+@keyframes beacon {
+  50% { box-shadow: 0 0 0 10px rgb(255 207 74 / 0.45); }
+}
+
 .rise { animation: rise 0.3s ease-out; }
+.deal { animation: deal 0.3s ease-out; }
+.beacon { animation: beacon 1.6s ease-in-out infinite; }
 
 @media (prefers-reduced-motion: reduce) {
-  .rise { animation: none; }
+  .rise, .deal, .beacon { animation: none; }
 }

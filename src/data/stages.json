@@ -1,84 +1,1001 @@
 {
   "doctor": {
     "places": [
-      { "id": "office", "desk": true, "name": { "en": "Doctor's office", "ru": "Кабинет врача", "kk": "Дәрігер кабинеті" } },
-      { "id": "xray", "name": { "en": "X-ray room", "ru": "Рентген-кабинет", "kk": "Рентген кабинеті" } },
-      { "id": "ward", "name": { "en": "Hospital ward", "ru": "Палата", "kk": "Палата" } },
-      { "id": "emergency", "name": { "en": "Emergency room", "ru": "Приёмное отделение", "kk": "Қабылдау бөлімі" } },
-      { "id": "staffroom", "name": { "en": "Staff room", "ru": "Ординаторская", "kk": "Дәрігерлер бөлмесі" } }
+      {
+        "id": "office",
+        "desk": true,
+        "name": {
+          "en": "Doctor's office",
+          "ru": "Кабинет врача",
+          "kk": "Дәрігер кабинеті"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 360,
+            "text": {
+              "en": "These are the mountains near Almaty. In a twelve-hour day you see them for about a minute.",
+              "ru": "Это горы возле Алматы. За двенадцатичасовой день на них смотришь примерно минуту.",
+              "kk": "Бұл - Алматы маңындағы таулар. Он екі сағаттық күнде оларға шамамен бір минут қарайсың."
+            }
+          },
+          {
+            "x": 1200,
+            "y": 350,
+            "text": {
+              "en": "An eye chart with shapes instead of letters. It is for children who cannot read yet.",
+              "ru": "Таблица для проверки зрения с фигурами вместо букв. Она для детей, которые ещё не читают.",
+              "kk": "Әріптің орнына пішіндер салынған көз тексеретін кесте. Ол әлі оқи алмайтын балаларға арналған."
+            }
+          }
+        ]
+      },
+      {
+        "id": "xray",
+        "name": {
+          "en": "X-ray room",
+          "ru": "Рентген-кабинет",
+          "kk": "Рентген кабинеті"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 330,
+            "text": {
+              "en": "An X-ray passes through soft tissue but not through bone, so bones look white.",
+              "ru": "Рентген проходит сквозь мягкие ткани, но почти не проходит сквозь кости, поэтому они белые.",
+              "kk": "Рентген жұмсақ тіндерден өтеді, ал сүйектен өте алмайды дерлік, сондықтан сүйек ақ болып көрінеді."
+            }
+          },
+          {
+            "x": 410,
+            "y": 540,
+            "text": {
+              "en": "Tubes with lids of different colours. The colour tells the laboratory which test to do.",
+              "ru": "Пробирки с крышками разного цвета. По цвету в лаборатории понимают, какой анализ делать.",
+              "kk": "Қақпақтарының түсі әртүрлі пробиркалар. Түсіне қарап зертханада қандай анализ жасау керегін біледі."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ward",
+        "name": {
+          "en": "Hospital ward",
+          "ru": "Палата",
+          "kk": "Палата"
+        },
+        "details": [
+          {
+            "x": 490,
+            "y": 410,
+            "text": {
+              "en": "A drip. The speed is counted in drops per minute, and somebody checks it all the time.",
+              "ru": "Капельница. Скорость считают в каплях в минуту, и кто-то всё время за ней следит.",
+              "kk": "Тамшылатқыш. Жылдамдығын минутына тамшымен санайды, оны біреу үнемі бақылап отырады."
+            }
+          },
+          {
+            "x": 770,
+            "y": 530,
+            "text": {
+              "en": "Flowers for the whole ward. Nobody remembers who brought them, but everybody waters them.",
+              "ru": "Цветы на всю палату. Никто не помнит, кто их принёс, но поливают все.",
+              "kk": "Бүкіл палатаға арналған гүлдер. Кім әкелгені ешкімнің есінде жоқ, бірақ бәрі суарады."
+            }
+          }
+        ]
+      },
+      {
+        "id": "emergency",
+        "name": {
+          "en": "Emergency room",
+          "ru": "Приёмное отделение",
+          "kk": "Қабылдау бөлімі"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 330,
+            "text": {
+              "en": "The monitor draws the heartbeat. After a year of work you can hear a problem before you see it.",
+              "ru": "Монитор рисует удары сердца. Через год работы сбой слышишь раньше, чем видишь.",
+              "kk": "Монитор жүрек соғысын сызады. Бір жыл жұмыс істеген соң ақауды көрмей тұрып естисің."
+            }
+          },
+          {
+            "x": 440,
+            "y": 720,
+            "text": {
+              "en": "The emergency bag. It is checked every morning, even if nobody opened it yesterday.",
+              "ru": "Сумка для срочных случаев. Её проверяют каждое утро, даже если вчера никто не открывал.",
+              "kk": "Шұғыл жағдайға арналған сөмке. Кеше ешкім ашпаса да, оны күн сайын таңертең тексереді."
+            }
+          }
+        ]
+      },
+      {
+        "id": "staffroom",
+        "name": {
+          "en": "Staff room",
+          "ru": "Ординаторская",
+          "kk": "Дәрігерлер бөлмесі"
+        },
+        "details": [
+          {
+            "x": 1130,
+            "y": 190,
+            "text": {
+              "en": "The kettle boils about ten times a day. The tea is drunk hot about twice.",
+              "ru": "Чайник кипит раз десять в день. Горячим чай удаётся выпить раза два.",
+              "kk": "Шәйнек күніне он шақты рет қайнайды. Шайды ыстық күйінде екі-ақ рет ішіп үлгересің."
+            }
+          },
+          {
+            "x": 330,
+            "y": 500,
+            "text": {
+              "en": "White coats of the night shift. In one pocket there is a pen, a torch and half a biscuit.",
+              "ru": "Халаты ночной смены. В одном кармане ручка, фонарик и половина печенья.",
+              "kk": "Түнгі ауысымның халаттары. Бір қалтасында қалам, қолшам және жарты печенье бар."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["grandmother", "nurse", "athlete", "driver", "head", "intern"]
+    "visitors": [
+      "grandmother",
+      "nurse",
+      "athlete",
+      "driver",
+      "head",
+      "intern"
+    ]
   },
   "programmer": {
     "places": [
-      { "id": "office", "desk": true, "name": { "en": "Office", "ru": "Офис", "kk": "Кеңсе" } },
-      { "id": "meeting", "desk": true, "name": { "en": "Meeting room", "ru": "Переговорная", "kk": "Жиналыс бөлмесі" } },
-      { "id": "server", "name": { "en": "Server room", "ru": "Серверная", "kk": "Сервер бөлмесі" } }
+      {
+        "id": "office",
+        "desk": true,
+        "name": {
+          "en": "Office",
+          "ru": "Офис",
+          "kk": "Кеңсе"
+        },
+        "details": [
+          {
+            "x": 290,
+            "y": 400,
+            "text": {
+              "en": "The office robot. Programmers explain their code to it aloud, and the mistake often finds itself.",
+              "ru": "Офисный робот. Ему вслух объясняют свой код, и ошибка часто находится сама.",
+              "kk": "Кеңсе роботы. Программистер оған кодын дауыстап түсіндіреді, сонда қате көбіне өзі табылады."
+            }
+          },
+          {
+            "x": 770,
+            "y": 400,
+            "text": {
+              "en": "A window to the city. Somewhere out there people are ordering lunch in your app.",
+              "ru": "Окно в город. Где-то там люди прямо сейчас заказывают обед в твоём приложении.",
+              "kk": "Қалаға қараған терезе. Дәл қазір біреулер сенің қосымшаңнан түскі ас тапсырып жатыр."
+            }
+          }
+        ]
+      },
+      {
+        "id": "meeting",
+        "desk": true,
+        "name": {
+          "en": "Meeting room",
+          "ru": "Переговорная",
+          "kk": "Жиналыс бөлмесі"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 400,
+            "text": {
+              "en": "A diagram of the app. First it is drawn on a board, and only then in code.",
+              "ru": "Схема приложения. Сначала её рисуют на доске и только потом пишут код.",
+              "kk": "Қосымшаның сызбасы. Алдымен оны тақтаға салады, содан кейін ғана код жазады."
+            }
+          },
+          {
+            "x": 300,
+            "y": 540,
+            "text": {
+              "en": "The coffee machine. Half of all good ideas are born in this queue.",
+              "ru": "Кофемашина. Половина хороших идей рождается в очереди к ней.",
+              "kk": "Кофе машинасы. Жақсы ойлардың жартысы осының кезегінде туады."
+            }
+          }
+        ]
+      },
+      {
+        "id": "server",
+        "name": {
+          "en": "Server room",
+          "ru": "Серверная",
+          "kk": "Сервер бөлмесі"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 360,
+            "text": {
+              "en": "The graph shows how many people are using the app right now. The peak is at lunchtime.",
+              "ru": "График показывает, сколько людей сейчас в приложении. Пик бывает в обед.",
+              "kk": "График қазір қосымшада қанша адам отырғанын көрсетеді. Шыңы түскі аста болады."
+            }
+          },
+          {
+            "x": 280,
+            "y": 450,
+            "text": {
+              "en": "Servers. They work day and night, and they are cooled so that they do not overheat.",
+              "ru": "Серверы. Они работают днём и ночью, и их охлаждают, чтобы не перегрелись.",
+              "kk": "Серверлер. Олар күндіз-түні жұмыс істейді, қызып кетпеуі үшін салқындатып тұрады."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["teamlead", "client"]
+    "visitors": [
+      "teamlead",
+      "client"
+    ]
   },
   "teacher": {
     "places": [
-      { "id": "classroom", "desk": true, "name": { "en": "Classroom", "ru": "Класс", "kk": "Сынып" } },
-      { "id": "staffroom", "desk": true, "name": { "en": "Teachers' room", "ru": "Учительская", "kk": "Мұғалімдер бөлмесі" } },
-      { "id": "corridor", "name": { "en": "School corridor", "ru": "Школьный коридор", "kk": "Мектеп дәлізі" } }
+      {
+        "id": "classroom",
+        "desk": true,
+        "name": {
+          "en": "Classroom",
+          "ru": "Класс",
+          "kk": "Сынып"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 380,
+            "text": {
+              "en": "A triangle, a circle and a graph. All three will be useful even to those who say \"I don't need maths\".",
+              "ru": "Треугольник, круг и график. Пригодятся даже тем, кто говорит «мне математика не нужна».",
+              "kk": "Үшбұрыш, шеңбер және график. «Маған математика керек емес» дейтіндерге де керек болады."
+            }
+          },
+          {
+            "x": 1180,
+            "y": 380,
+            "text": {
+              "en": "Two globes. One is old: a few countries on it no longer exist.",
+              "ru": "Два глобуса. Один старый: некоторых стран на нём уже нет.",
+              "kk": "Екі глобус. Біреуі ескі: ондағы кейбір елдер қазір жоқ."
+            }
+          }
+        ]
+      },
+      {
+        "id": "staffroom",
+        "desk": true,
+        "name": {
+          "en": "Teachers' room",
+          "ru": "Учительская",
+          "kk": "Мұғалімдер бөлмесі"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 420,
+            "text": {
+              "en": "The school yard. In five minutes after the bell there will be a hundred people here.",
+              "ru": "Школьный двор. Через пять минут после звонка здесь будет сто человек.",
+              "kk": "Мектеп ауласы. Қоңыраудан бес минут өткенде мұнда жүз адам болады."
+            }
+          },
+          {
+            "x": 300,
+            "y": 620,
+            "text": {
+              "en": "Notebooks of four classes. Checking one takes about three minutes. Now multiply by a hundred.",
+              "ru": "Тетради четырёх классов. На одну уходит минуты три. А теперь умножь на сто.",
+              "kk": "Төрт сыныптың дәптерлері. Біреуіне үш минуттай кетеді. Енді жүзге көбейт."
+            }
+          }
+        ]
+      },
+      {
+        "id": "corridor",
+        "name": {
+          "en": "School corridor",
+          "ru": "Школьный коридор",
+          "kk": "Мектеп дәлізі"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 400,
+            "text": {
+              "en": "Drawings of the youngest pupils. Older ones pretend that they do not look at them.",
+              "ru": "Рисунки младших классов. Старшие делают вид, что на них не смотрят.",
+              "kk": "Кіші сыныптардың суреттері. Үлкендері қарамаған болып жүреді."
+            }
+          },
+          {
+            "x": 370,
+            "y": 480,
+            "text": {
+              "en": "Lockers. Teachers often learn the main news here, and not in the lesson.",
+              "ru": "Шкафчики. Самое важное учителя часто узнают здесь, а не на уроке.",
+              "kk": "Шкафтар. Мұғалімдер ең маңызды жаңалықты көбіне сабақта емес, осы жерде біледі."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["student", "mother"]
+    "visitors": [
+      "student",
+      "mother"
+    ]
   },
   "architect": {
     "places": [
-      { "id": "studio", "desk": true, "name": { "en": "Architecture studio", "ru": "Архитектурное бюро", "kk": "Сәулет бюросы" } },
-      { "id": "site", "outdoors": true, "name": { "en": "Building site", "ru": "Стройка", "kk": "Құрылыс алаңы" } },
-      { "id": "hall", "name": { "en": "Presentation hall", "ru": "Зал презентаций", "kk": "Таныстырылым залы" } }
+      {
+        "id": "studio",
+        "desk": true,
+        "name": {
+          "en": "Architecture studio",
+          "ru": "Архитектурное бюро",
+          "kk": "Сәулет бюросы"
+        },
+        "details": [
+          {
+            "x": 350,
+            "y": 520,
+            "text": {
+              "en": "Models of cardboard. With them it is easier to see a mistake than on a screen.",
+              "ru": "Макеты из картона. На них ошибку видно лучше, чем на экране.",
+              "kk": "Картоннан жасалған макеттер. Қатені экраннан гөрі олардан көру оңай."
+            }
+          },
+          {
+            "x": 1190,
+            "y": 400,
+            "text": {
+              "en": "A blueprint. They used to be made on blue paper, and the name has remained.",
+              "ru": "Чертёж на синей бумаге. Раньше такими были все копии чертежей, по-английски их так и зовут: blueprint.",
+              "kk": "Көк қағаздағы сызба. Бұрын сызбалардың көшірмесі осындай болған, ағылшынша әлі күнге дейін blueprint деп аталады."
+            }
+          }
+        ]
+      },
+      {
+        "id": "site",
+        "outdoors": true,
+        "name": {
+          "en": "Building site",
+          "ru": "Стройка",
+          "kk": "Құрылыс алаңы"
+        },
+        "details": [
+          {
+            "x": 700,
+            "y": 560,
+            "text": {
+              "en": "The frame of the building. Walls can be moved on paper in a second, and here in two weeks.",
+              "ru": "Каркас здания. На бумаге стену двигают за секунду, а здесь за две недели.",
+              "kk": "Ғимараттың қаңқасы. Қағазда қабырғаны бір секундта жылжытады, ал мұнда екі аптада."
+            }
+          },
+          {
+            "x": 1150,
+            "y": 330,
+            "text": {
+              "en": "The hook of the crane. Nobody may stand under it, not even the architect.",
+              "ru": "Крюк крана. Стоять под ним нельзя никому, даже архитектору.",
+              "kk": "Кранның ілгегі. Оның астында ешкім тұруға болмайды, тіпті сәулетші де."
+            }
+          }
+        ]
+      },
+      {
+        "id": "hall",
+        "name": {
+          "en": "Presentation hall",
+          "ru": "Зал презентаций",
+          "kk": "Таныстырылым залы"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 300,
+            "text": {
+              "en": "A picture of the future building. The weather in such pictures is always good.",
+              "ru": "Картинка будущего здания. Погода на таких картинках всегда хорошая.",
+              "kk": "Болашақ ғимараттың суреті. Мұндай суреттерде ауа райы әрқашан жақсы."
+            }
+          },
+          {
+            "x": 770,
+            "y": 610,
+            "text": {
+              "en": "A model of the district. One centimetre here is five metres in life.",
+              "ru": "Макет района. Один сантиметр здесь - это пять метров в жизни.",
+              "kk": "Ауданның макеті. Мұндағы бір сантиметр - өмірдегі бес метр."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["foreman", "client"]
+    "visitors": [
+      "foreman",
+      "client"
+    ]
   },
   "journalist": {
     "places": [
-      { "id": "newsroom", "desk": true, "name": { "en": "Newsroom", "ru": "Редакция", "kk": "Редакция" } },
-      { "id": "studio", "desk": true, "name": { "en": "Recording studio", "ru": "Студия", "kk": "Студия" } },
-      { "id": "square", "outdoors": true, "name": { "en": "City square", "ru": "Городская площадь", "kk": "Қала алаңы" } }
+      {
+        "id": "newsroom",
+        "desk": true,
+        "name": {
+          "en": "Newsroom",
+          "ru": "Редакция",
+          "kk": "Редакция"
+        },
+        "details": [
+          {
+            "x": 760,
+            "y": 380,
+            "text": {
+              "en": "A map of the world, but today's main topic is a fountain five streets away.",
+              "ru": "Карта мира, а главная тема дня - фонтан в пяти улицах отсюда.",
+              "kk": "Әлем картасы, ал бүгінгі басты тақырып - осыдан бес көше жердегі фонтан."
+            }
+          },
+          {
+            "x": 1240,
+            "y": 400,
+            "text": {
+              "en": "A board of connections: who knows whom. It looks like a film about detectives, but it works.",
+              "ru": "Доска связей: кто с кем знаком. Похоже на кино про сыщиков, но работает.",
+              "kk": "Байланыстар тақтасы: кім кімді таниды. Тыңшылар туралы кинодағыдай, бірақ пайдасы бар."
+            }
+          }
+        ]
+      },
+      {
+        "id": "studio",
+        "desk": true,
+        "name": {
+          "en": "Recording studio",
+          "ru": "Студия",
+          "kk": "Студия"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 300,
+            "text": {
+              "en": "The background for recording. Any city can appear behind you later on the computer.",
+              "ru": "Фон для съёмки. Потом на компьютере за спиной может появиться любой город.",
+              "kk": "Түсірілімге арналған фон. Кейін компьютерде артыңнан кез келген қала шыға келуі мүмкін."
+            }
+          },
+          {
+            "x": 1090,
+            "y": 500,
+            "text": {
+              "en": "The camera is off. Beginners always check it twice, and experienced people three times.",
+              "ru": "Камера выключена. Новички проверяют это дважды, а опытные трижды.",
+              "kk": "Камера өшірулі. Жаңадан бастағандар мұны екі рет, ал тәжірибелілер үш рет тексереді."
+            }
+          }
+        ]
+      },
+      {
+        "id": "square",
+        "outdoors": true,
+        "name": {
+          "en": "City square",
+          "ru": "Городская площадь",
+          "kk": "Қала алаңы"
+        },
+        "details": [
+          {
+            "x": 640,
+            "y": 330,
+            "text": {
+              "en": "The mountains. Photographers come here in the morning while the light is soft.",
+              "ru": "Горы. Фотографы приходят сюда утром, пока свет мягкий.",
+              "kk": "Таулар. Фотографтар мұнда таңертең, жарық жұмсақ кезде келеді."
+            }
+          },
+          {
+            "x": 1360,
+            "y": 620,
+            "text": {
+              "en": "A coffee stand. The seller sees the square all day: an excellent witness.",
+              "ru": "Киоск с кофе. Продавец видит площадь целый день: отличный свидетель.",
+              "kk": "Кофе дүңгіршегі. Сатушы алаңды күні бойы көріп тұрады: тамаша куәгер."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["editor", "elder"]
+    "visitors": [
+      "editor",
+      "elder"
+    ]
   },
   "civil-engineer": {
     "places": [
-      { "id": "office", "desk": true, "name": { "en": "Engineering office", "ru": "Проектный отдел", "kk": "Жобалау бөлімі" } },
-      { "id": "site", "outdoors": true, "name": { "en": "Bridge site", "ru": "Стройка моста", "kk": "Көпір құрылысы" } },
-      { "id": "lab", "name": { "en": "Testing lab", "ru": "Лаборатория", "kk": "Зертхана" } }
+      {
+        "id": "office",
+        "desk": true,
+        "name": {
+          "en": "Engineering office",
+          "ru": "Проектный отдел",
+          "kk": "Жобалау бөлімі"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 400,
+            "text": {
+              "en": "A drawing of a bridge. Behind every thin line there is a page of calculations.",
+              "ru": "Чертёж моста. За каждой тонкой линией стоит страница расчётов.",
+              "kk": "Көпірдің сызбасы. Әр жіңішке сызықтың артында бір бет есеп тұр."
+            }
+          },
+          {
+            "x": 320,
+            "y": 390,
+            "text": {
+              "en": "A small model of a bridge. Somebody's first student project, kept for twenty years.",
+              "ru": "Маленькая модель моста. Чей-то первый студенческий проект, ему уже двадцать лет.",
+              "kk": "Көпірдің кішкентай моделі. Біреудің алғашқы студенттік жобасы, оған жиырма жыл болды."
+            }
+          }
+        ]
+      },
+      {
+        "id": "site",
+        "outdoors": true,
+        "name": {
+          "en": "Bridge site",
+          "ru": "Стройка моста",
+          "kk": "Көпір құрылысы"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 430,
+            "text": {
+              "en": "The span of the bridge. Steel rods stick out of it: without them concrete breaks when it is bent.",
+              "ru": "Пролёт моста. Из него торчат стальные прутья: без них бетон ломается при изгибе.",
+              "kk": "Көпірдің аралығы. Одан болат шыбықтар шығып тұр: оларсыз бетон иілгенде сынады."
+            }
+          },
+          {
+            "x": 390,
+            "y": 560,
+            "text": {
+              "en": "An excavator. Before it starts, people check where the pipes and cables are.",
+              "ru": "Экскаватор. Прежде чем он начнёт, проверяют, где проходят трубы и кабели.",
+              "kk": "Экскаватор. Ол жұмысын бастамас бұрын құбырлар мен кабельдердің қайда екенін тексереді."
+            }
+          }
+        ]
+      },
+      {
+        "id": "lab",
+        "name": {
+          "en": "Testing lab",
+          "ru": "Лаборатория",
+          "kk": "Зертхана"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 520,
+            "text": {
+              "en": "The press. It squeezes a cube of concrete until it cracks, and so they learn its strength.",
+              "ru": "Пресс. Он сжимает кубик бетона, пока тот не треснет: так узнают прочность.",
+              "kk": "Пресс. Ол бетон текшені жарылғанша қысады: беріктігін осылай біледі."
+            }
+          },
+          {
+            "x": 370,
+            "y": 540,
+            "text": {
+              "en": "Cubes from every batch. Concrete gains most of its strength in 28 days, so they wait their turn.",
+              "ru": "Кубики из каждой партии. Основную прочность бетон набирает за 28 дней, вот они и ждут.",
+              "kk": "Әр партиядан алынған текшелер. Бетон беріктігінің негізгі бөлігін 28 күнде жинайды, сондықтан олар кезегін күтуде."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["worker", "chief"]
+    "visitors": [
+      "worker",
+      "chief"
+    ]
   },
   "lawyer": {
     "places": [
-      { "id": "office", "desk": true, "name": { "en": "Law office", "ru": "Юридический офис", "kk": "Заң кеңсесі" } },
-      { "id": "court", "name": { "en": "Courtroom", "ru": "Зал суда", "kk": "Сот залы" } },
-      { "id": "archive", "name": { "en": "Archive", "ru": "Архив", "kk": "Мұрағат" } }
+      {
+        "id": "office",
+        "desk": true,
+        "name": {
+          "en": "Law office",
+          "ru": "Юридический офис",
+          "kk": "Заң кеңсесі"
+        },
+        "details": [
+          {
+            "x": 760,
+            "y": 400,
+            "text": {
+              "en": "The city outside. Behind every lit window there is a contract that somebody has not read.",
+              "ru": "Город за окном. За каждым вторым окном есть договор, который никто не дочитал.",
+              "kk": "Терезе сыртындағы қала. Әр екінші терезенің ар жағында біреу соңына дейін оқымаған шарт бар."
+            }
+          },
+          {
+            "x": 1210,
+            "y": 570,
+            "text": {
+              "en": "Scales. They are a reminder: first listen to both sides.",
+              "ru": "Весы. Напоминание: сначала выслушай обе стороны.",
+              "kk": "Таразы. Бұл ескерту: алдымен екі жақты да тыңда."
+            }
+          }
+        ]
+      },
+      {
+        "id": "court",
+        "name": {
+          "en": "Courtroom",
+          "ru": "Зал суда",
+          "kk": "Сот залы"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 300,
+            "text": {
+              "en": "The emblem with scales. In court even the loudest people begin to speak more quietly.",
+              "ru": "Эмблема с весами. В суде даже самые громкие начинают говорить тише.",
+              "kk": "Таразы бейнеленген эмблема. Сотта ең дауысты адамдар да ақырын сөйлей бастайды."
+            }
+          },
+          {
+            "x": 880,
+            "y": 460,
+            "text": {
+              "en": "A gavel. You see it in films much more often than in real courts.",
+              "ru": "Молоток. В кино его видишь гораздо чаще, чем в настоящем суде.",
+              "kk": "Балға. Оны нағыз соттан гөрі кинодан әлдеқайда жиі көресің."
+            }
+          }
+        ]
+      },
+      {
+        "id": "archive",
+        "name": {
+          "en": "Archive",
+          "ru": "Архив",
+          "kk": "Мұрағат"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 590,
+            "text": {
+              "en": "A ladder. The document you need is always on the top shelf.",
+              "ru": "Лестница. Нужный документ всегда на верхней полке.",
+              "kk": "Саты. Керек құжат әрқашан ең жоғарғы сөреде тұрады."
+            }
+          },
+          {
+            "x": 400,
+            "y": 440,
+            "text": {
+              "en": "Thousands of folders. A single sheet from one of them once decided somebody's fate.",
+              "ru": "Тысячи папок. Однажды лист из такой папки решил чью-то судьбу.",
+              "kk": "Мыңдаған папка. Бірде осындай папкадағы бір парақ біреудің тағдырын шешкен."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["client", "partner"]
+    "visitors": [
+      "client",
+      "partner"
+    ]
   },
   "economist": {
     "places": [
-      { "id": "office", "desk": true, "name": { "en": "Analyst's office", "ru": "Кабинет аналитика", "kk": "Талдаушы кабинеті" } },
-      { "id": "meeting", "desk": true, "name": { "en": "Boardroom", "ru": "Зал совещаний", "kk": "Мәжіліс залы" } },
-      { "id": "market", "outdoors": true, "name": { "en": "Farmers' market", "ru": "Рынок", "kk": "Базар" } }
+      {
+        "id": "office",
+        "desk": true,
+        "name": {
+          "en": "Analyst's office",
+          "ru": "Кабинет аналитика",
+          "kk": "Талдаушы кабинеті"
+        },
+        "details": [
+          {
+            "x": 700,
+            "y": 400,
+            "text": {
+              "en": "Columns grow from left to right. The first question of an economist: what is on the axis?",
+              "ru": "Столбики растут слева направо. Первый вопрос экономиста: а что на оси?",
+              "kk": "Бағандар солдан оңға қарай өсіп тұр. Экономистің бірінші сұрағы: осьте не тұр?"
+            }
+          },
+          {
+            "x": 1090,
+            "y": 400,
+            "text": {
+              "en": "The line falls and rises again. The whole work is to understand why.",
+              "ru": "Линия падает и снова растёт. Вся работа в том, чтобы понять почему.",
+              "kk": "Сызық төмендеп, қайта өседі. Бүкіл жұмыс - неге екенін түсіну."
+            }
+          }
+        ]
+      },
+      {
+        "id": "meeting",
+        "desk": true,
+        "name": {
+          "en": "Boardroom",
+          "ru": "Зал совещаний",
+          "kk": "Мәжіліс залы"
+        },
+        "details": [
+          {
+            "x": 750,
+            "y": 380,
+            "text": {
+              "en": "A pie chart. If it has more than five pieces, nobody will remember any.",
+              "ru": "Круговая диаграмма. Если кусков больше пяти, никто не запомнит ни одного.",
+              "kk": "Дөңгелек диаграмма. Бөлігі бесеуден көп болса, ешкім біреуін де есте сақтамайды."
+            }
+          },
+          {
+            "x": 1240,
+            "y": 510,
+            "text": {
+              "en": "Water and glasses. Long meetings end faster if there is no tea.",
+              "ru": "Вода и стаканы. Без чая совещания заканчиваются быстрее.",
+              "kk": "Су мен стақандар. Шай болмаса, жиналыс тезірек бітеді."
+            }
+          }
+        ]
+      },
+      {
+        "id": "market",
+        "outdoors": true,
+        "name": {
+          "en": "Farmers' market",
+          "ru": "Рынок",
+          "kk": "Базар"
+        },
+        "details": [
+          {
+            "x": 780,
+            "y": 620,
+            "text": {
+              "en": "Carrots and cabbage. In autumn they are cheap, because everybody has a harvest at once.",
+              "ru": "Морковь и капуста. Осенью они дешёвые, потому что урожай сразу у всех.",
+              "kk": "Сәбіз бен қырыққабат. Күзде олар арзан, өйткені бәрінде бірден өнім бар."
+            }
+          },
+          {
+            "x": 340,
+            "y": 610,
+            "text": {
+              "en": "Apples from Almaty. Wild apple trees still grow in the mountains nearby.",
+              "ru": "Алматинские яблоки. В горах неподалёку до сих пор растут дикие яблони.",
+              "kk": "Алматы алмалары. Жақын маңдағы тауларда әлі күнге дейін жабайы алма ағаштары өседі."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["director", "farmer"]
+    "visitors": [
+      "director",
+      "farmer"
+    ]
   },
   "nurse": {
     "places": [
-      { "id": "post", "desk": true, "name": { "en": "Nurses' station", "ru": "Сестринский пост", "kk": "Мейіргер бекеті" } },
-      { "id": "ward", "name": { "en": "Children's ward", "ru": "Детская палата", "kk": "Балалар палатасы" } },
-      { "id": "treatment", "name": { "en": "Treatment room", "ru": "Процедурный кабинет", "kk": "Ем-шара бөлмесі" } }
+      {
+        "id": "post",
+        "desk": true,
+        "name": {
+          "en": "Nurses' station",
+          "ru": "Сестринский пост",
+          "kk": "Мейіргер бекеті"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 360,
+            "text": {
+              "en": "The board of the shift. Red is urgent, and the star is for the bravest patient of the day.",
+              "ru": "Доска смены. Красное - срочно, а звезда для самого смелого пациента дня.",
+              "kk": "Ауысым тақтасы. Қызылы - шұғыл, ал жұлдыз күннің ең батыл пациентіне арналған."
+            }
+          },
+          {
+            "x": 350,
+            "y": 480,
+            "text": {
+              "en": "The medicine cabinet. It is always locked, and every bottle is counted.",
+              "ru": "Шкаф с лекарствами. Он всегда заперт, и каждый флакон на счету.",
+              "kk": "Дәрі шкафы. Ол әрқашан құлыптаулы, әр құты есепте тұр."
+            }
+          }
+        ]
+      },
+      {
+        "id": "ward",
+        "name": {
+          "en": "Children's ward",
+          "ru": "Детская палата",
+          "kk": "Балалар палатасы"
+        },
+        "details": [
+          {
+            "x": 650,
+            "y": 550,
+            "text": {
+              "en": "The bear has been here for five years. He has been given more injections than anybody.",
+              "ru": "Мишка живёт здесь пять лет. Уколов ему сделали больше, чем кому-либо.",
+              "kk": "Аю мұнда бес жылдан бері тұрады. Одан көп екпе алған ешкім жоқ."
+            }
+          },
+          {
+            "x": 770,
+            "y": 320,
+            "text": {
+              "en": "The window. Children choose the bed next to it first.",
+              "ru": "Окно. Кровать рядом с ним дети занимают первой.",
+              "kk": "Терезе. Балалар алдымен соның жанындағы төсекті таңдайды."
+            }
+          }
+        ]
+      },
+      {
+        "id": "treatment",
+        "name": {
+          "en": "Treatment room",
+          "ru": "Процедурный кабинет",
+          "kk": "Ем-шара бөлмесі"
+        },
+        "details": [
+          {
+            "x": 640,
+            "y": 530,
+            "text": {
+              "en": "A trolley with everything for a dressing. Each thing has its place, so the hand finds it by itself.",
+              "ru": "Столик со всем для перевязки. У каждой вещи своё место, рука находит её сама.",
+              "kk": "Таңуға керектің бәрі бар арба. Әр заттың өз орны бар, қол өзі табады."
+            }
+          },
+          {
+            "x": 330,
+            "y": 400,
+            "text": {
+              "en": "A sink and a mirror. Hands are washed here several dozen times a day.",
+              "ru": "Раковина и зеркало. Руки здесь моют по несколько десятков раз в день.",
+              "kk": "Қолжуғыш пен айна. Мұнда күніне қолды ондаған рет жуады."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["boy", "doctor"]
+    "visitors": [
+      "boy",
+      "doctor"
+    ]
   },
   "psychologist": {
     "places": [
-      { "id": "office", "desk": true, "name": { "en": "Psychologist's office", "ru": "Кабинет психолога", "kk": "Психолог кабинеті" } },
-      { "id": "group", "name": { "en": "Group room", "ru": "Комната для занятий", "kk": "Топтық сабақ бөлмесі" } },
-      { "id": "park", "outdoors": true, "name": { "en": "Park", "ru": "Парк", "kk": "Саябақ" } }
+      {
+        "id": "office",
+        "desk": true,
+        "name": {
+          "en": "Psychologist's office",
+          "ru": "Кабинет психолога",
+          "kk": "Психолог кабинеті"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 400,
+            "text": {
+              "en": "A bright window. It is easier to speak when you can look not at a person but outside.",
+              "ru": "Светлое окно. Говорить легче, когда можно смотреть не на человека, а на улицу.",
+              "kk": "Жарық терезе. Адамға емес, далаға қарап отырғанда сөйлеу оңайырақ."
+            }
+          },
+          {
+            "x": 400,
+            "y": 580,
+            "text": {
+              "en": "Books. Between them there is a box of tissues: it runs out faster than anything else.",
+              "ru": "Книги. Между ними коробка салфеток: она заканчивается быстрее всего.",
+              "kk": "Кітаптар. Олардың арасында сулық қорабы тұр: ең тез таусылатыны сол."
+            }
+          }
+        ]
+      },
+      {
+        "id": "group",
+        "name": {
+          "en": "Group room",
+          "ru": "Комната для занятий",
+          "kk": "Топтық сабақ бөлмесі"
+        },
+        "details": [
+          {
+            "x": 790,
+            "y": 400,
+            "text": {
+              "en": "A board of moods. Today somebody has chosen two smiles at once.",
+              "ru": "Доска настроений. Сегодня кто-то выбрал сразу две улыбки.",
+              "kk": "Көңіл күй тақтасы. Бүгін біреу бірден екі күлкіні таңдапты."
+            }
+          },
+          {
+            "x": 1190,
+            "y": 620,
+            "text": {
+              "en": "Cushions. People who sit on the floor in a circle talk more openly.",
+              "ru": "Подушки. Когда все сидят на полу в кругу, говорят откровеннее.",
+              "kk": "Жастықтар. Бәрі еденде дөңгелене отырғанда ашығырақ сөйлейді."
+            }
+          }
+        ]
+      },
+      {
+        "id": "park",
+        "outdoors": true,
+        "name": {
+          "en": "Park",
+          "ru": "Парк",
+          "kk": "Саябақ"
+        },
+        "details": [
+          {
+            "x": 800,
+            "y": 670,
+            "text": {
+              "en": "A pond. Walking side by side is easier than sitting face to face.",
+              "ru": "Пруд. Идти рядом легче, чем сидеть лицом к лицу.",
+              "kk": "Тоған. Бетпе-бет отырғаннан гөрі қатар жүру оңай."
+            }
+          },
+          {
+            "x": 320,
+            "y": 680,
+            "text": {
+              "en": "A bench. Sometimes the main thing is said in the last minute, when it is time to get up.",
+              "ru": "Скамейка. Иногда главное говорят в последнюю минуту, когда пора вставать.",
+              "kk": "Орындық. Кейде ең маңыздысын соңғы минутта, тұратын кезде айтады."
+            }
+          }
+        ]
+      }
     ],
-    "visitors": ["teen", "father"]
+    "visitors": [
+      "teen",
+      "father"
+    ]
   }
 }

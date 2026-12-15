@@ -11,7 +11,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
 
   return (
     <>
-      <section className="sky-1 rounded-3xl p-6 sm:p-12">
+      <section className="sky-day rounded-3xl p-6 sm:p-12">
         <h1 className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl">{t.home.title}</h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed">{t.home.lead}</p>
       </section>
