@@ -666,6 +666,3126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "word-against-word",
+      "title": {
+        "en": "Word against word",
+        "ru": "Слово против слова",
+        "kk": "Сөзге қарсы сөз"
+      },
+      "summary": {
+        "en": "One dismissed seamstress, one strange signature, a hearing at half past two and a button hanging by a thread.",
+        "ru": "Уволенная швея, странная подпись, заседание в половине третьего и пуговица, которая висит на нитке.",
+        "kk": "Жұмыстан шығарылған тігінші, оғаш қолтаңба, сағат екі жарымдағы отырыс және жіпке ілініп тұрған түйме."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "08:00",
+          "title": {
+            "en": "The hearing is today",
+            "ru": "Заседание сегодня",
+            "kk": "Отырыс бүгін"
+          },
+          "place": "office",
+          "situation": {
+            "en": "A small law office in Astana. Outside it is minus twenty. Senior lawyer Bolat Serikovich puts a folder in front of you: a labour dispute. The colleague who was in charge of it has the flu. The hearing is at half past two. Today.",
+            "ru": "Небольшой юридический офис в Астане. За окном минус двадцать. Старший юрист Болат Серикович кладёт перед тобой папку: трудовой спор. Коллега, который его вёл, слёг с гриппом. Заседание в половине третьего. Сегодня.",
+            "kk": "Астанадағы шағын заң кеңсесі. Далада минус жиырма. Аға заңгер Болат Серікұлы алдыңа папка қойды: еңбек дауы. Оны жүргізген әріптес тұмаумен жатып қалды. Отырыс сағат екі жарымда. Бүгін."
+          },
+          "visitor": {
+            "id": "partner",
+            "name": {
+              "en": "Bolat Serikovich, senior lawyer",
+              "ru": "Болат Серикович, старший юрист",
+              "kk": "Болат Серікұлы, аға заңгер"
+            },
+            "line": {
+              "en": "It's thin, but that doesn't mean it's simple. What will you do first?",
+              "ru": "Тонкая, но это не значит простая. С чего начнёшь?",
+              "kk": "Жұқа, бірақ бұл оңай деген сөз емес. Неден бастайсың?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Read the whole folder to the end and write out dates on a separate sheet",
+                "ru": "Прочитать папку до конца и выписать все даты на отдельный лист",
+                "kk": "Папканы соңына дейін оқып, барлық күнді бөлек параққа жазып алу"
+              },
+              "reply": {
+                "en": "Dates. Good. People forget, and dates argue with each other.",
+                "ru": "Даты. Хорошо. Люди забывают, а даты спорят друг с другом.",
+                "kk": "Күндер. Жақсы. Адам ұмытады, ал күндер бір-бірімен дауласады."
+              },
+              "feedback": {
+                "en": "Seventeen pages, nine dates. On the fourth of them you put a question mark: something does not fit there, but you do not yet see what. The client will be here in ten minutes.",
+                "ru": "Семнадцать страниц, девять дат. Возле четвёртой ты ставишь вопрос: что-то там не сходится, но пока непонятно что. Клиентка будет через десять минут.",
+                "kk": "Он жеті бет, тоғыз күн. Төртіншісінің қасына сұрақ қойдың: онда бірдеңе сәйкес емес, бірақ не екені әзірге белгісіз. Клиент он минуттан кейін келеді."
+              },
+              "fact": {
+                "en": "Most of a lawyer's work is reading. Speeches in court take minutes, and preparation for them takes days.",
+                "ru": "Большая часть работы юриста - чтение. Речь в суде занимает минуты, а подготовка к ней - дни.",
+                "kk": "Заңгер жұмысының көбі - оқу. Соттағы сөз бірнеше минут, ал оған дайындық бірнеше күн алады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call the colleague who is ill: two minutes about what is not in the folder",
+                "ru": "Позвонить заболевшему коллеге: две минуты о том, чего нет в папке",
+                "kk": "Ауырып қалған әріптеске қоңырау шалу: папкада жоқ нәрсе туралы екі минут"
+              },
+              "reply": {
+                "en": "Right. The most important thing is never written on the cover.",
+                "ru": "Верно. Самое важное на обложке не пишут.",
+                "kk": "Дұрыс. Ең маңыздысын мұқабаға жазбайды."
+              },
+              "feedback": {
+                "en": "Between two coughs he says: \"She is honest, but she's keeping something back. Ask her.\" Useful. But you have read the folder only as far as page six.",
+                "ru": "Между двумя приступами кашля он говорит: «Она честная, но чего-то недоговаривает. Спроси». Полезно. Зато папка прочитана только до шестой страницы.",
+                "kk": "Екі жөтел арасында ол: «Ол адал, бірақ бірдеңені айтпай жүр. Сұра», - деді. Пайдалы. Бірақ папка алтыншы бетке дейін ғана оқылды."
+              },
+              "fact": {
+                "en": "When a case changes hands, details are lost. That is why lawyers keep notes so that a colleague can understand them.",
+                "ru": "Когда дело переходит из рук в руки, теряются детали. Поэтому юристы ведут записи так, чтобы понял и коллега.",
+                "kk": "Іс бір қолдан екіншісіне өткенде, егжей-тегжей жоғалады. Сондықтан заңгерлер жазбаны әріптесі де түсінетіндей жүргізеді."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:20",
+          "title": {
+            "en": "Eleven years at the machine",
+            "ru": "Одиннадцать лет за машинкой",
+            "kk": "Машина басындағы он бір жыл"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zaure has sewn at one workshop for eleven years. In October she was dismissed: the company says that on the 14th she did not come to work. She says that she did. She sits upright and looks at your jacket: one button is hanging by a thread.",
+            "ru": "Зауре одиннадцать лет шила в одной мастерской. В октябре её уволили: компания говорит, что четырнадцатого она не вышла на работу. Она говорит, что вышла. Сидит прямо и смотрит на твой пиджак: пуговица висит на нитке.",
+            "kk": "Зәуре бір шеберханада он бір жыл тікті. Қазанда оны шығарып жіберді: компания он төртінде жұмысқа келмеді дейді. Ол келдім дейді. Тік отырып, пиджагыңа қарайды: бір түйме жіпке ілініп тұр."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "It's my word against theirs. And they have a stamp.",
+              "ru": "Моё слово против их слова. А у них ещё и печать.",
+              "kk": "Менің сөзім олардың сөзіне қарсы. Ал олардың мөрі де бар."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask her to tell the whole day by the hour, and especially what is unpleasant to tell",
+                "ru": "Попросить рассказать весь день по часам, особенно то, что говорить неприятно",
+                "kk": "Бүкіл күнді сағаттап, әсіресе айтуға жағымсыз жерін айтуын өтіну"
+              },
+              "reply": {
+                "en": "...All right. I left at four. My daughter's school called. I was afraid to say.",
+                "ru": "...Ладно. В четыре я ушла. Позвонили из школы дочки. Я боялась сказать.",
+                "kk": "...Жарайды. Төртте кетіп қалдым. Қызымның мектебінен қоңырау шалды. Айтуға қорықтым."
+              },
+              "feedback": {
+                "en": "There is a weak spot in the case now, and it is good that you are the first to know it. She breathes out. \"Give me the jacket,\" she says. \"I can't look at that button.\"",
+                "ru": "Теперь в деле есть слабое место, и хорошо, что оно известно тебе, а не только им. Она выдыхает. «Дайте пиджак, - говорит она. - Не могу смотреть на эту пуговицу».",
+                "kk": "Енді істің әлсіз жері белгілі болды, оны ерте білгенің жақсы. Ол дем шығарды. «Пиджагыңызды беріңізші, - деді ол. - Мына түймеге қарай алмаймын»."
+              },
+              "fact": {
+                "en": "What a client tells a lawyer stays between them. So it is worth telling everything: the other side may find it anyway.",
+                "ru": "То, что клиент говорит юристу, остаётся между ними. Поэтому рассказывать стоит всё: другая сторона может узнать и сама.",
+                "kk": "Клиенттің заңгерге айтқаны екеуінің арасында қалады. Сондықтан бәрін айтқан жөн: қарсы жақ бәрібір біліп қоюы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ],
+              "sets": "truth"
+            },
+            {
+              "text": {
+                "en": "Say that you believe her, and explain simply what will happen in court today",
+                "ru": "Сказать, что ты ей веришь, и просто объяснить, что сегодня будет в суде",
+                "kk": "Оған сенетініңді айтып, бүгін сотта не болатынын қарапайым түсіндіру"
+              },
+              "reply": {
+                "en": "So I may sit? And speak normally, not from a paper?",
+                "ru": "То есть можно сидеть? И говорить нормально, не по бумажке?",
+                "kk": "Яғни отыруға бола ма? Қағазсыз, қалыпты сөйлеуге ме?"
+              },
+              "feedback": {
+                "en": "Her hands lie calmly on her bag now. But when you ask \"Is that everything?\", she nods a little too quickly. You notice it and put it aside until later.",
+                "ru": "Руки у неё теперь спокойно лежат на сумке. Но на вопрос «Это всё?» она кивает чуть быстрее, чем надо. Ты это замечаешь и откладываешь на потом.",
+                "kk": "Енді қолы сөмкесінің үстінде тыныш жатыр. Бірақ «Бәрі осы ма?» дегенде, тым тез бас изеді. Мұны байқап, кейінге қалдырдың."
+              },
+              "fact": {
+                "en": "Court frightens people because it is unknown. To explain the order of things in simple words is half of the support.",
+                "ru": "Суд пугает неизвестностью. Объяснить порядок простыми словами - уже половина поддержки.",
+                "kk": "Сот белгісіздігімен қорқытады. Тәртібін қарапайым сөзбен түсіндіру - қолдаудың жартысы."
+              },
+              "traits": [
+                "empathy",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:45",
+          "title": {
+            "en": "What is evidence",
+            "ru": "Что такое доказательство",
+            "kk": "Дәлел деген не"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zaure takes out of her bag everything she has brought. A lot of things, all of them dear to her. But the court needs something that can be checked. What will you put into the folder first?",
+            "ru": "Зауре достаёт из сумки всё, что принесла. Вещей много, и все ей дороги. Но суду нужно то, что можно проверить. Что ты положишь в папку первым?",
+            "kk": "Зәуре сөмкесінен әкелгенінің бәрін шығарды. Зат көп, бәрі де өзіне қымбат. Бірақ сотқа тексеруге болатын нәрсе керек. Папкаға алдымен нені саласың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The letter",
+                "ru": "Письмо",
+                "kk": "Хат"
+              },
+              "feedback": {
+                "en": "It is kind, but the dispute is not about character. The question is: was she at work on that day? What speaks about the 14th?",
+                "ru": "Оно доброе, но спор не о характере. Вопрос один: была ли она в тот день на работе? Что говорит о четырнадцатом числе?",
+                "kk": "Ол жылы хат, бірақ дау мінез туралы емес. Сұрақ біреу: сол күні ол жұмыста болды ма? Он төрті туралы не айтады?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The notebook",
+                "ru": "Тетрадь",
+                "kk": "Дәптер"
+              },
+              "feedback": {
+                "en": "\"14.10. Blue dress, sleeves and hem. Order 218.\" Now there is something to look for: if she wrote the truth, the dress will remember it too.",
+                "ru": "«14.10. Синее платье, рукава и подол. Заказ 218». Теперь есть что искать: если здесь правда, её помнит и само платье.",
+                "kk": "«14.10. Көк көйлек, жеңі мен етегі. 218-тапсырыс». Енді іздейтін нәрсе бар: мұнда шындық болса, көйлектің өзі де соны растайды."
+              },
+              "fact": {
+                "en": "Evidence is what helps to check a fact: a document, a record, a photograph, the words of a witness.",
+                "ru": "Доказательство - то, что помогает проверить факт: документ, запись, фотография, слова свидетеля.",
+                "kk": "Дәлел - деректі тексеруге көмектесетін нәрсе: құжат, жазба, фото, куәгердің сөзі."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The photo",
+                "ru": "Фото",
+                "kk": "Фото"
+              },
+              "feedback": {
+                "en": "A warm photo, but it is about another day. Look for something in which there is the date we are arguing about.",
+                "ru": "Тёплый снимок, но он про другой день. Поищи вещь, в которой есть нужная дата.",
+                "kk": "Жылы сурет, бірақ ол басқа күн туралы. Дау болып отырған күн бар затты ізде."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Letter: the neighbours write that Zaure is a good person",
+                  "ru": "Письмо: соседи пишут, что Зауре - хороший человек",
+                  "kk": "Хат: көршілері Зәуренің жақсы адам екенін жазған"
+                },
+                "icon": "💌"
+              },
+              {
+                "text": {
+                  "en": "Notebook: what she sewed and when, day by day, 14 October too",
+                  "ru": "Тетрадь: что и когда сшито, по дням, есть и 14 октября",
+                  "kk": "Дәптер: не тігілді, қашан, күн сайын, 14 қазан да бар"
+                },
+                "icon": "📓"
+              },
+              {
+                "text": {
+                  "en": "Photo: the team at the New Year party last year",
+                  "ru": "Фото: коллектив на новогоднем празднике в прошлом году",
+                  "kk": "Фото: ұжым былтырғы жаңажылдық кеште"
+                },
+                "icon": "📷"
+              }
+            ]
+          }
+        },
+        {
+          "time": "09:05",
+          "title": {
+            "en": "The paper with a stamp",
+            "ru": "Бумага с печатью",
+            "kk": "Мөрі бар қағаз"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Here it is, the main paper of the other side: the record of absence. There is a stamp, a signature, everything looks solid. Beside it lies the holiday list from the same company. Compare them: which line could not be true?",
+            "ru": "Вот он, главный документ другой стороны: акт об отсутствии. Печать, подпись, всё выглядит солидно. Рядом лежит график отпусков той же компании. Сравни: какая строка не может быть правдой?",
+            "kk": "Міне, қарсы жақтың басты құжаты: жұмыста болмағаны туралы акт. Мөрі, қолы бар, бәрі салмақты көрінеді. Қасында сол компанияның демалыс кестесі. Салыстыр: қай жол шындық болуы мүмкін емес?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Date or place",
+                "ru": "Дата или место",
+                "kk": "Күні не орны"
+              },
+              "feedback": {
+                "en": "These lines do not argue with anything. Look at the last line: where was one of these people on that day?",
+                "ru": "Эти строки ни с чем не спорят. Посмотри на последнюю: где в тот день был один из этих людей?",
+                "kk": "Бұл жолдар ештеңеге қайшы емес. Соңғысына қара: сол күні осы адамдардың бірі қайда болды?"
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The signature: on 14 October Akhmetov was on holiday",
+                "ru": "Подпись: 14 октября Ахметов был в отпуске",
+                "kk": "Қолы: 14 қазанда Ахметов демалыста болған"
+              },
+              "feedback": {
+                "en": "You read both papers three times, aloud the third time. He could not have signed \"on the spot\" from the seaside. Either the date is wrong or the signature came later. Now the stamp does not look so solid.",
+                "ru": "Ты перечитываешь обе бумаги трижды, в третий раз вслух. С моря «на месте» не подпишешь. Либо дата неверная, либо подпись появилась позже. Печать уже не кажется такой солидной.",
+                "kk": "Екі қағазды үш рет оқып шықтың, үшіншісінде дауыстап. Теңізден «орнында» қол қоя алмайды. Не күні қате, не қолы кейін қойылған. Мөр енді онша салмақты көрінбейді."
+              },
+              "fact": {
+                "en": "Documents are checked not only by themselves but also against one another. Contradictions live between the papers.",
+                "ru": "Документы проверяют не только сами по себе, но и друг с другом. Противоречия живут между бумагами.",
+                "kk": "Құжаттарды жеке ғана емес, бір-бірімен салыстырып тексереді. Қайшылық қағаздардың арасында жатады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                2,
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Record of absence",
+              "ru": "Акт об отсутствии",
+              "kk": "Жұмыста болмау туралы акт"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Date: 14 October, absent all day",
+                  "ru": "Дата: 14 октября, не было весь день",
+                  "kk": "Күні: 14 қазан, күні бойы болмаған"
+                }
+              },
+              {
+                "text": {
+                  "en": "Place: the workshop, first floor",
+                  "ru": "Место: мастерская, первый этаж",
+                  "kk": "Орны: шеберхана, бірінші қабат"
+                }
+              },
+              {
+                "text": {
+                  "en": "Signed on the spot by the manager, R. Akhmetov",
+                  "ru": "Подписал на месте начальник цеха Р. Ахметов",
+                  "kk": "Орнында қол қойған цех бастығы Р. Ахметов"
+                }
+              },
+              {
+                "text": {
+                  "en": "From the holiday list: R. Akhmetov, 10-20 October",
+                  "ru": "Из графика отпусков: Р. Ахметов, 10-20 октября",
+                  "kk": "Демалыс кестесінен: Р. Ахметов, 10-20 қазан"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "09:25",
+          "title": {
+            "en": "One paper is not enough",
+            "ru": "Одной бумаги мало",
+            "kk": "Бір қағаз жеткіліксіз"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Bolat Serikovich listens without interrupting, then looks at the holiday list for a long time. \"Beautiful,\" he says. And at once becomes gloomy: the other side will say \"a misprint\", and that will be the end of the beauty.",
+            "ru": "Болат Серикович слушает не перебивая, потом долго смотрит на график отпусков. «Красиво», - говорит он. И сразу хмурится: другая сторона скажет «опечатка», и вся красота кончится.",
+            "kk": "Болат Серікұлы сөзіңді бөлмей тыңдап, демалыс кестесіне ұзақ қарады. «Әдемі», - деді ол. Сосын бірден қабағын түйді: қарсы жақ «қате басылған» дейді де, бүкіл әдемілік бітеді."
+          },
+          "visitor": {
+            "id": "partner",
+            "name": {
+              "en": "Bolat Serikovich, senior lawyer",
+              "ru": "Болат Серикович, старший юрист",
+              "kk": "Болат Серікұлы, аға заңгер"
+            },
+            "line": {
+              "en": "A paper is doubted. What will you put next to it? You've got five hours.",
+              "ru": "Бумагу поставят под сомнение. Что положишь рядом? У тебя пять часов.",
+              "kk": "Қағазға күмән келтіреді. Қасына не қоясың? Бес сағатың бар."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make a plan: the workshop, then the archive, and by one everything has to be copied",
+                "ru": "Составить план: мастерская, потом архив, к часу всё скопировано",
+                "kk": "Жоспар құру: шеберхана, сосын мұрағат, сағат бірге дейін бәрі көшірілуі керек"
+              },
+              "reply": {
+                "en": "And half an hour for what goes wrong. It always does.",
+                "ru": "И полчаса на то, что пойдёт не так. Оно всегда идёт.",
+                "kk": "Және қате кететін нәрсеге жарты сағат. Ол әрқашан болады."
+              },
+              "feedback": {
+                "en": "Three points on one sheet, opposite each one the time. The half hour for misfortunes is written in pencil. Outside it is still minus twenty, and the car does not start at once.",
+                "ru": "Три пункта на одном листе, напротив каждого время. Полчаса на неприятности вписаны карандашом. За окном всё те же минус двадцать, и машина заводится не сразу.",
+                "kk": "Бір парақта үш тармақ, әрқайсысының тұсында уақыты. Сәтсіздікке арналған жарты сағат қарындашпен жазылды. Далада әлі минус жиырма, көлік бірден от алмады."
+              },
+              "fact": {
+                "en": "A good lawyer prepares for how their words will be answered. They argue with themselves before others do.",
+                "ru": "Хороший юрист готовится к тому, что ему ответят. Он спорит с собой раньше, чем это сделают другие.",
+                "kk": "Жақсы заңгер өзіне не жауап беретініне дайындалады. Басқалардан бұрын өзімен өзі дауласады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Go to the workshop right now, together with Zaure, while it is quiet there",
+                "ru": "Ехать в мастерскую прямо сейчас, вместе с Зауре, пока там тихо",
+                "kk": "Шеберханаға дәл қазір, тыныш тұрғанда, Зәуремен бірге бару"
+              },
+              "reply": {
+                "en": "Go. But call first: one enters other people's premises with permission.",
+                "ru": "Езжай. Но сначала позвони: на чужую территорию входят с разрешения.",
+                "kk": "Бар. Бірақ алдымен қоңырау шал: бөтен жерге рұқсатпен кіреді."
+              },
+              "feedback": {
+                "en": "The administrator hesitates, then says: \"Half an hour. And don't touch anything.\" That is enough. Your scarf stays on the hook in the office. You will remember this for a whole day.",
+                "ru": "Администратор мнётся, потом говорит: «Полчаса. И ничего не трогать». Этого хватит. Шарф остаётся в офисе на крючке. Вспоминать о нём придётся весь день.",
+                "kk": "Әкімші кідіріп: «Жарты сағат. Ештеңеге тиіспеңіздер», - деді. Бұл жетеді. Шарфың кеңседе ілгіште қалды. Оны күні бойы есіңе аласың."
+              },
+              "fact": {
+                "en": "Evidence obtained by breaking the rules may be useless, however interesting it is.",
+                "ru": "Доказательство, добытое с нарушением правил, может оказаться бесполезным, каким бы интересным оно ни было.",
+                "kk": "Ережені бұзып алынған дәлел қанша қызық болса да, пайдасыз болып шығуы мүмкін."
+              },
+              "traits": [
+                "decisiveness",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "09:50",
+          "title": {
+            "en": "An empty chair",
+            "ru": "Пустой стул",
+            "kk": "Бос орындық"
+          },
+          "place": "workshop",
+          "situation": {
+            "en": "The workshop smells of steam and new cloth. Six machines hum, the seventh is covered with a sheet. It is hers. Zaure strokes the cover as one strokes a horse. The women raise their heads and at once lower them again.",
+            "ru": "В мастерской пахнет паром и новой тканью. Шесть машинок гудят, седьмая накрыта чехлом. Это её. Зауре гладит чехол, как гладят лошадь. Женщины поднимают головы и тут же опускают.",
+            "kk": "Шеберханада бу мен жаңа мата иісі бар. Алты машина гуілдейді, жетіншісі жабулы. Бұл - онікі. Зәуре жабуын жылқыны сипағандай сипады. Әйелдер бастарын көтеріп, бірден қайта төмен түсірді."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "I know every one of them. And they're looking at me as if I were a stranger.",
+              "ru": "Я каждую из них знаю. А они смотрят как на чужую.",
+              "kk": "Мен олардың әрқайсысын білемін. Ал олар маған бөтен адамдай қарайды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Give her a minute, then say: \"They aren't against you. They are afraid for their own chairs\"",
+                "ru": "Дать ей минуту и сказать: «Они не против вас. Они боятся за свои стулья»",
+                "kk": "Бір минут беріп: «Олар сізге қарсы емес. Өз орындарынан қорқады», - деу"
+              },
+              "reply": {
+                "en": "Yes. I was like that too, when Maira was dismissed. I kept silent.",
+                "ru": "Да. Я тоже такой была, когда уволили Майру. Молчала.",
+                "kk": "Иә. Майраны шығарғанда мен де солай болдым. Үндемедім."
+              },
+              "feedback": {
+                "en": "She straightens the cover, folds back the corner and for the first time looks at the women without offence. The youngest one nods to her, almost invisibly, behind a reel.",
+                "ru": "Она поправляет чехол, загибает уголок и впервые смотрит на женщин без обиды. Самая молодая кивает ей, почти незаметно, из-за катушки.",
+                "kk": "Ол жабуды түзеп, бұрышын қайырып, әйелдерге алғаш рет ренжімей қарады. Ең жасы катушка артынан байқалмай ғана басын изеді."
+              },
+              "fact": {
+                "en": "Behind a labour dispute there are not only papers. For a person it is a loss of people, habits, their place in the world.",
+                "ru": "За трудовым спором стоят не только бумаги. Человек теряет людей, привычки, своё место.",
+                "kk": "Еңбек дауының артында тек қағаз емес. Адам ортасын, әдетін, өз орнын жоғалтады."
+              },
+              "traits": [
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask her to show the way of an order: who takes it, who sews and where it is written down",
+                "ru": "Попросить показать путь заказа: кто берёт, кто шьёт и где это записывают",
+                "kk": "Тапсырыстың жолын көрсетуін өтіну: кім алады, кім тігеді, қайда жазылады"
+              },
+              "reply": {
+                "en": "Here's the board, here's the journal. Here they put a label inside. See?",
+                "ru": "Вот доска, вот журнал. А тут внутрь вшивают бирку. Видите?",
+                "kk": "Міне тақта, міне журнал. Ал мұнда ішіне жапсырма тігеді. Көрдіңіз бе?"
+              },
+              "feedback": {
+                "en": "Every dress has a label with a number, and in the journal there is a line for every number. She talks about it and forgets to be sad. And you have three places to check instead of one.",
+                "ru": "У каждого платья бирка с номером, а в журнале строка на каждый номер. Она рассказывает и забывает грустить. А у тебя вместо одного места для проверки теперь три.",
+                "kk": "Әр көйлекте нөмірі бар жапсырма, журналда әр нөмірге бір жол. Айтып жүріп, мұңаюды ұмытты. Ал сенде енді бір емес, тексеретін үш орын бар."
+              },
+              "fact": {
+                "en": "A lawyer has to understand other people's work quickly: today sewing, tomorrow building, the day after a bakery.",
+                "ru": "Юристу приходится быстро разбираться в чужом деле: сегодня шитьё, завтра стройка, послезавтра пекарня.",
+                "kk": "Заңгер бөтен істі тез түсінуі керек: бүгін тігін, ертең құрылыс, арғы күні наубайхана."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:10",
+          "title": {
+            "en": "The journal of orders",
+            "ru": "Журнал заказов",
+            "kk": "Тапсырыс журналы"
+          },
+          "place": "workshop",
+          "situation": {
+            "en": "The journal lies on the cutting table, thick, with greasy corners. Order 218: \"Blue dress. Accepted 13.10. Finished 14.10. Sewn by: Zaure.\" The administrator is looking at the clock. Seven of your thirty minutes are left.",
+            "ru": "Журнал лежит на раскройном столе, толстый, с замасленными уголками. Заказ 218: «Платье синее. Принят 13.10. Готов 14.10. Шила: Зауре». Администратор смотрит на часы. Из тридцати минут осталось семь.",
+            "kk": "Журнал пішу үстелінде жатыр, қалың, бұрыштары майланған. 218-тапсырыс: «Көк көйлек. Қабылданды 13.10. Дайын 14.10. Тіккен: Зәуре». Әкімші сағатқа қарап тұр. Отыз минуттан жетеуі қалды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask the administrator's permission to photograph the page and note down the time",
+                "ru": "Попросить у администратора разрешения сфотографировать страницу и записать время",
+                "kk": "Әкімшіден бетті суретке түсіруге рұқсат сұрап, уақытын жазып алу"
+              },
+              "feedback": {
+                "en": "He thinks for so long that the iron has time to cool. \"One page. With me.\" One is enough. You write: \"10:14, with permission, in the presence of.\" Dull words that will speak well in court.",
+                "ru": "Он думает так долго, что успевает остыть утюг. «Одну страницу. При мне». Одной хватит. Ты записываешь: «10:14, с разрешения, в присутствии». Скучные слова, которые хорошо звучат в суде.",
+                "kk": "Ол ұзақ ойланғаны сондай, үтік суып үлгерді. «Бір бет. Менің көзімше». Біреуі жетеді. «10:14, рұқсатпен, қатысуымен», - деп жаздың. Сотта жақсы естілетін қызықсыз сөздер."
+              },
+              "fact": {
+                "en": "It is important not only what has been found but also how: who, when, with whose permission. It is written down at once.",
+                "ru": "Важно не только что найдено, но и как: кто, когда, с чьего разрешения. Это записывают сразу.",
+                "kk": "Не табылғаны ғана емес, қалай табылғаны да маңызды: кім, қашан, кімнің рұқсатымен. Мұны бірден жазады."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ],
+              "sets": "photo"
+            },
+            {
+              "text": {
+                "en": "Copy the line out by hand and ask the company officially for the whole journal",
+                "ru": "Переписать строку от руки и официально запросить у компании весь журнал",
+                "kk": "Жолды қолмен көшіріп, компаниядан бүкіл журналды ресми сұрату"
+              },
+              "feedback": {
+                "en": "The request goes off at 10:20. An answer is promised \"this week\", and the hearing is today. But the judge will see that you asked for the document openly, and who is in no hurry with it.",
+                "ru": "Запрос уходит в 10:20. Ответ обещают «на неделе», а заседание сегодня. Зато судья увидит, что документ запрошен открыто, и кто с ним не торопится.",
+                "kk": "Сұрау 10:20-да кетті. Жауапты «осы аптада» деп уәде етті, ал отырыс бүгін. Есесіне судья құжаттың ашық сұралғанын және кімнің асықпай отырғанын көреді."
+              },
+              "fact": {
+                "en": "A lawyer does not take somebody else's documents without asking. There are requests for this, and they leave a trace too.",
+                "ru": "Юрист не берёт чужие документы без спроса. Для этого есть запросы, и они тоже оставляют след.",
+                "kk": "Заңгер бөтен құжатты сұраусыз алмайды. Ол үшін сұрау салу бар, оның да ізі қалады."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:30",
+          "title": {
+            "en": "Six backs",
+            "ru": "Шесть спин",
+            "kk": "Алты арқа"
+          },
+          "place": "workshop",
+          "situation": {
+            "en": "You ask the seamstresses whether anybody remembers 14 October. The machines begin to hum louder. Nobody turns round. Only the youngest has been threading the same needle for a whole minute, although the thread went through long ago.",
+            "ru": "Ты спрашиваешь швей, помнит ли кто-нибудь четырнадцатое октября. Машинки гудят громче. Никто не оборачивается. Только самая молодая уже минуту вдевает нитку в иголку, хотя нитка давно там.",
+            "kk": "Тігіншілерден он төртінші қазанды есінде сақтаған біреу бар ма деп сұрадың. Машиналар қаттырақ гуілдеді. Ешкім бұрылмады. Тек ең жасы бір минуттан бері инеге жіп сабақтап отыр, бірақ жіп баяғыда өтіп кеткен."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Leave a card on the table and say that nobody is obliged to speak and nobody will be named",
+                "ru": "Оставить на столе визитку и сказать, что никто не обязан говорить и имён ты не назовёшь",
+                "kk": "Үстелге визитка қалдырып, ешкім айтуға міндетті емес екенін, атын атамайтыныңды айту"
+              },
+              "feedback": {
+                "en": "The backs become a little softer. Nobody takes the card. But when you turn round at the door, it is no longer on the table, and all six are sewing with great diligence.",
+                "ru": "Спины становятся чуть мягче. Визитку никто не берёт. Но когда ты оборачиваешься у двери, на столе её уже нет, а все шестеро шьют очень старательно.",
+                "kk": "Арқалар сәл жұмсарды. Визитканы ешкім алмады. Бірақ есіктен бұрылып қарағаныңда, үстелде ол жоқ еді, ал алтауы да өте ұқыпты тігіп отыр."
+              },
+              "fact": {
+                "en": "A witness cannot be forced or frightened by a lawyer. Often it is worth simply leaving the door open.",
+                "ru": "Юрист не вправе давить на свидетеля или пугать его. Часто достаточно просто оставить дверь открытой.",
+                "kk": "Заңгер куәгерге қысым жасап, қорқыта алмайды. Көбіне есікті ашық қалдырса жеткілікті."
+              },
+              "traits": [
+                "empathy",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask not about Zaure but about the dress: \"Who remembers the blue one, order 218?\"",
+                "ru": "Спросить не про Зауре, а про платье: «Кто помнит синее, заказ 218?»",
+                "kk": "Зәуре емес, көйлек туралы сұрау: «218-тапсырыс, көк көйлекті кім есінде сақтады?»"
+              },
+              "feedback": {
+                "en": "\"The one with the naughty hem!\" one of them bursts out. \"She redid it three times, we missed...\" and breaks off. The hum stops. Everybody has understood what has just been said.",
+                "ru": "«С капризным подолом! - вырывается у одной. - Она его трижды переделывала, мы даже обед...» И осекается. Гул стихает. Все поняли, что сейчас прозвучало.",
+                "kk": "«Етегі қыңыр көйлек пе! - деп қалды біреуі. - Ол үш рет қайта тікті, біз тіпті түскі асты...» Сосын тоқтап қалды. Гуіл басылды. Не айтылғанын бәрі түсінді."
+              },
+              "fact": {
+                "en": "People remember not dates but things: a dress, rain, a broken iron. A good question leads to a memory, not to fear.",
+                "ru": "Люди помнят не даты, а вещи: платье, дождь, сломанный утюг. Хороший вопрос ведёт к памяти, а не к страху.",
+                "kk": "Адам күнді емес, затты есте сақтайды: көйлек, жаңбыр, сынған үтік. Жақсы сұрақ қорқынышқа емес, естелікке жеткізеді."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:50",
+          "title": {
+            "en": "A question without a hint",
+            "ru": "Вопрос без подсказки",
+            "kk": "Ишарасыз сұрақ"
+          },
+          "place": "workshop",
+          "situation": {
+            "en": "In the corridor the youngest seamstress catches up with you. \"I can answer one thing. Only quickly.\" In court an answer which you have prompted is worth little. Which question will you ask?",
+            "ru": "В коридоре тебя догоняет самая молодая швея. «Могу ответить на один вопрос. Только быстро». Ответ, который ты подскажешь, в суде почти ничего не стоит. Какой вопрос ты задашь?",
+            "kk": "Дәлізде сені ең жас тігінші қуып жетті. «Бір сұраққа жауап бере аламын. Тек тезірек». Өзің айтып берген жауап сотта түкке тұрмайды. Қандай сұрақ қоясың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The hint",
+                "ru": "Подсказка",
+                "kk": "Ишара"
+              },
+              "feedback": {
+                "en": "The answer is already inside the question. The judge will ask: whose words are these, hers or yours? Let her remember by herself.",
+                "ru": "Ответ уже спрятан в вопросе. Судья спросит: чьи это слова, её или твои? Дай ей вспомнить самой.",
+                "kk": "Жауап сұрақтың ішінде тұр. Судья: «Бұл кімнің сөзі, оныкі ме, сенікі ме?» - деп сұрайды. Өзі еске түсірсін."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The story",
+                "ru": "Рассказ",
+                "kk": "Әңгіме"
+              },
+              "feedback": {
+                "en": "\"We had lunch late that day. The cafe woman brought seven portions, and Zaure held hers with a needle in her teeth.\" Seven. And the cafe is next door. You say thank you and almost run.",
+                "ru": "«Обедали тогда поздно. Женщина из кафе принесла семь порций, Зауре ещё иголку во рту держала». Семь. А кафе за стеной. Ты благодаришь и почти бежишь.",
+                "kk": "«Ол күні кеш тамақтандық. Кафедегі әйел жеті порция әкелді, Зәуре аузына ине тістеп отырған». Жетеу. Ал кафе көрші қабырғада. Рақмет айтып, жүгіре жөнелдің."
+              },
+              "fact": {
+                "en": "Open questions give a witness room to remember. A prompted answer may ruin even the truth.",
+                "ru": "Открытые вопросы дают свидетелю место для воспоминаний. Подсказка может испортить даже правду.",
+                "kk": "Ашық сұрақ куәгерге еске түсіруге орын береді. Ишара тіпті шындықты да бүлдіруі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Pressure",
+                "ru": "Давление",
+                "kk": "Қысым"
+              },
+              "feedback": {
+                "en": "She came up to you herself, and now she is taking a step back. People must not be frightened, and fear spoils memory. Which question invites her to speak?",
+                "ru": "Она подошла сама, а теперь делает шаг назад. Пугать людей нельзя, да и память от страха портится. Какой вопрос приглашает говорить?",
+                "kk": "Ол өзі келген еді, енді артқа шегінді. Адамды қорқытуға болмайды, қорқыныш жадты да бұзады. Қай сұрақ сөйлеуге шақырады?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Hint: \"You saw Zaure here on the 14th, didn't you?\"",
+                  "ru": "Подсказка: «Ты же видела Зауре здесь четырнадцатого, правда?»",
+                  "kk": "Ишара: «Он төртінде Зәурені осында көрдің ғой, иә?»"
+                },
+                "icon": "👉"
+              },
+              {
+                "text": {
+                  "en": "Story: \"Tell me how the day went when the blue dress was finished\"",
+                  "ru": "Рассказ: «Расскажи, как прошёл день, когда сдавали синее платье»",
+                  "kk": "Әңгіме: «Көк көйлек бітірілген күн қалай өткенін айтып берші»"
+                },
+                "icon": "💬"
+              },
+              {
+                "text": {
+                  "en": "Pressure: \"Do you understand what happens if you keep silent?\"",
+                  "ru": "Давление: «Ты понимаешь, что будет, если промолчишь?»",
+                  "kk": "Қысым: «Үндемесең не болатынын түсінесің бе?»"
+                },
+                "icon": "⚠️"
+              }
+            ]
+          }
+        },
+        {
+          "time": "11:05",
+          "title": {
+            "en": "Seven portions",
+            "ru": "Семь порций",
+            "kk": "Жеті порция"
+          },
+          "place": "workshop",
+          "situation": {
+            "en": "There is no need to run far: Gulnara, the owner of the cafe, is already standing in the workshop in her apron with a tray. She has brought lunch. Her lease is with the same landlord, and she does not want any quarrels. But she has an excellent memory.",
+            "ru": "Бежать далеко не нужно: Гульнара, хозяйка кафе, уже стоит в мастерской в фартуке и с подносом. Принесла обед. Помещение у неё от того же владельца, и ссоры ей ни к чему. Зато память отличная.",
+            "kk": "Алысқа жүгірудің қажеті жоқ: кафе иесі Гүлнара алжапқышпен, науа ұстап, шеберханада тұр. Түскі ас әкеліпті. Орынды сол бір иеден жалға алады, оған ұрыс керек емес. Бірақ жады тамаша."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Gulnara, cafe owner",
+              "ru": "Гульнара, хозяйка кафе",
+              "kk": "Гүлнара, кафе иесі"
+            },
+            "line": {
+              "en": "Zaure? Of course she was. She always asks for soup without carrots.",
+              "ru": "Зауре? Конечно была. Она всегда просит суп без моркови.",
+              "kk": "Зәуре ме? Әрине, болды. Ол әрқашан сәбізсіз сорпа сұрайды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask her to come to court at half past two and say the same there",
+                "ru": "Попросить её прийти в суд к половине третьего и сказать то же самое",
+                "kk": "Екі жарымда сотқа келіп, дәл осыны айтуын өтіну"
+              },
+              "reply": {
+                "en": "To court? In this apron? ...All right. But I have to put the dough away.",
+                "ru": "В суд? В этом фартуке? ...Ладно. Только тесто уберу.",
+                "kk": "Сотқа ма? Осы алжапқышпен бе? ...Жарайды. Тек қамырымды жинап қояйын."
+              },
+              "feedback": {
+                "en": "She is worried and has already wiped the clean tray twice. You explain: only what she saw herself, nothing more. And you write down where to come and whom to ask for.",
+                "ru": "Она волнуется и уже дважды вытирает чистый поднос. Ты объясняешь: только то, что было видно ей самой, ничего лишнего. И пишешь, куда прийти и кого спросить.",
+                "kk": "Ол толқып, таза науаны екі рет сүртті. Түсіндірдің: тек өз көзімен көргенін, артық ештеңе емес. Қайда келетінін, кімді сұрайтынын жазып бердің."
+              },
+              "fact": {
+                "en": "A witness speaks only about what they saw or heard themselves. Opinions and guesses are separate things.",
+                "ru": "Свидетель говорит только о том, что видел или слышал сам. Мнения и догадки - отдельно.",
+                "kk": "Куәгер тек өзі көрген не естіген нәрсені айтады. Пікір мен болжам - бөлек."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ],
+              "sets": "witness"
+            },
+            {
+              "text": {
+                "en": "Understand that she is afraid of the landlord, and ask only about the receipts for lunches",
+                "ru": "Понять, что она боится владельца, и спросить только про накладные на обеды",
+                "kk": "Оның иесінен қорқатынын түсініп, тек түскі ас түбіртектері туралы сұрау"
+              },
+              "reply": {
+                "en": "Receipts I do have! In the archive, in boxes. Everything by date.",
+                "ru": "Накладные есть! В архиве, в коробках. Всё по датам.",
+                "kk": "Түбіртек бар! Мұрағатта, қорапта. Бәрі күні бойынша."
+              },
+              "feedback": {
+                "en": "She is relieved: a paper is not afraid of the landlord. The archive is two streets away. You did not ask her to come to court, and you hope that the paper will speak loudly enough.",
+                "ru": "Ей явно легче: бумага владельца не боится. До архива две улицы. В суд ты её не зовёшь и надеешься, что бумага скажет достаточно громко.",
+                "kk": "Ол жеңілдеп қалды: қағаз иесінен қорықпайды. Мұрағатқа екі көше. Оны сотқа шақырған жоқсың, қағаз жеткілікті қатты айтады деп үміттенесің."
+              },
+              "fact": {
+                "en": "People often have reasons not to be witnesses. A lawyer respects this and looks for other ways to prove a fact.",
+                "ru": "У людей часто есть причины не идти в свидетели. Юрист это уважает и ищет другой способ доказать факт.",
+                "kk": "Адамдардың куәгер болғысы келмейтін себебі болады. Заңгер мұны құрметтеп, деректі дәлелдеудің басқа жолын іздейді."
+              },
+              "traits": [
+                "empathy",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "title": {
+            "en": "A hundred and forty boxes",
+            "ru": "Сто сорок коробок",
+            "kk": "Жүз қырық қорап"
+          },
+          "place": "archive",
+          "situation": {
+            "en": "The archive is in the basement: a hundred and forty boxes and a bulb that blinks. The keeper waves his hand: \"Cafe, workshop, hairdresser's, all in one row. There used to be order here.\" There are forty minutes left by the plan.",
+            "ru": "Архив в подвале: сто сорок коробок и мигающая лампочка. Хранитель машет рукой: «Кафе, мастерская, парикмахерская, всё в одном ряду. Раньше тут был порядок». По плану осталось сорок минут.",
+            "kk": "Мұрағат жертөледе: жүз қырық қорап және жыпылықтаған шам. Сақтаушы қолын сермеді: «Кафе, шеберхана, шаштараз, бәрі бір қатарда. Бұрын мұнда тәртіп болған». Жоспар бойынша қырық минут қалды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go along the row box after box, without skipping any",
+                "ru": "Идти вдоль ряда коробка за коробкой, ни одной не пропуская",
+                "kk": "Қатарды бойлап, ешқайсысын өткізіп жібермей, қорапты бірінен соң бірін қарау"
+              },
+              "feedback": {
+                "en": "The twenty-third box is the hairdresser's, with somebody's comb. The thirty-first: \"Cafe. October.\" There is dust on your nose, on the folder and, it seems, in your thoughts. But the box is here.",
+                "ru": "Двадцать третья коробка - парикмахерская, с чьей-то расчёской. Тридцать первая: «Кафе. Октябрь». Пыль на носу, на папке и, кажется, в мыслях. Зато коробка найдена.",
+                "kk": "Жиырма үшінші қорап - шаштараздікі, ішінде біреудің тарағы. Отыз біріншісі: «Кафе. Қазан». Мұрныңда, папкада, тіпті ойыңда да шаң. Есесіне қорап табылды."
+              },
+              "fact": {
+                "en": "In films cases are won by speeches. In life they are often won by patience and a box from the bottom shelf.",
+                "ru": "В кино дела выигрывают речами. В жизни чаще терпением и коробкой с нижней полки.",
+                "kk": "Кинода істі сөзбен жеңеді. Өмірде көбіне шыдамдылықпен және төменгі сөредегі қораппен."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the keeper what happened to the order, and understand how the boxes were mixed up",
+                "ru": "Спросить хранителя, куда делся порядок, и понять, как перепутались коробки",
+                "kk": "Сақтаушыдан тәртіп қайда кеткенін сұрап, қораптардың қалай араласқанын түсіну"
+              },
+              "feedback": {
+                "en": "It turns out that after a leak they were put back from right to left. So October is not at the end but at the beginning. Four minutes. The keeper looks at you with respect and offers you a sweet.",
+                "ru": "Оказывается, после протечки их ставили справа налево. Значит, октябрь не в конце, а в начале. Четыре минуты. Хранитель смотрит с уважением и угощает карамелькой.",
+                "kk": "Су аққаннан кейін оларды оңнан солға қарай қойған екен. Демек, қазан соңында емес, басында. Төрт минут. Сақтаушы құрметпен қарап, кәмпит ұсынды."
+              },
+              "fact": {
+                "en": "Before searching it is worth asking how everything is arranged. People who have worked in a place for years know more than any index.",
+                "ru": "Прежде чем искать, стоит спросить, как тут всё устроено. Те, кто работает здесь годами, знают больше любого указателя.",
+                "kk": "Іздемес бұрын мұнда бәрі қалай реттелгенін сұраған жөн. Жылдап істейтін адам кез келген көрсеткіштен көп біледі."
+              },
+              "traits": [
+                "analysis",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:50",
+          "title": {
+            "en": "The cafe's October",
+            "ru": "Октябрь в накладных",
+            "kk": "Түбіртектердегі қазан"
+          },
+          "place": "archive",
+          "situation": {
+            "en": "In the box there are receipts held together with a rubber band. Lunches for the workshop: date, number of portions, signature of the person who took them. Which line will you ask to copy first of all?",
+            "ru": "В коробке накладные, стянутые резинкой. Обеды для мастерской: дата, число порций, подпись того, кто принял. Какую строку ты попросишь скопировать прежде всего?",
+            "kk": "Қорапта резеңкемен буылған түбіртектер бар. Шеберханаға түскі ас: күні, порция саны, қабылдаған адамның қолы. Алдымен қай жолды көшіруді сұрайсың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "13 October",
+                "ru": "13 октября",
+                "kk": "13 қазан"
+              },
+              "feedback": {
+                "en": "Nobody argues about the thirteenth. Remember the date in the record of absence and look at the signature opposite it.",
+                "ru": "О тринадцатом никто не спорит. Вспомни дату из акта и посмотри на подпись напротив.",
+                "kk": "Он үшінші туралы ешкім дауласпайды. Актідегі күнді есіңе түсіріп, тұсындағы қолға қара."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "14 October: Zaure herself signed for the lunch",
+                "ru": "14 октября: обед приняла сама Зауре",
+                "kk": "14 қазан: түскі асты Зәуренің өзі қабылдаған"
+              },
+              "feedback": {
+                "en": "The letter Z with a tail, the same as in her notebook. According to the record she was not there at all, and at 13:25 she was signing for seven soups, one of them without carrots.",
+                "ru": "Буква «З» с хвостиком, точно как в её тетради. По акту её в тот день вообще не было, а в 13:25 она расписалась за семь супов, один без моркови.",
+                "kk": "Құйрықты «З» әрпі, дәптеріндегідей. Акт бойынша ол күні мүлде болмаған, ал 13:25-те жеті сорпаға қол қойған, біреуі сәбізсіз."
+              },
+              "fact": {
+                "en": "Small everyday papers are often the most honest: nobody thought of a court when filling them in.",
+                "ru": "Мелкие бытовые бумаги часто самые честные: заполняя их, никто не думал о суде.",
+                "kk": "Ұсақ тұрмыстық қағаздар көбіне ең адалы: толтырғанда ешкім сотты ойламаған."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "15 October",
+                "ru": "15 октября",
+                "kk": "15 қазан"
+              },
+              "feedback": {
+                "en": "It is the next day. Useful for comparison, but the dispute is about another date. Which one?",
+                "ru": "Это следующий день. Для сравнения пригодится, но спор о другой дате. О какой?",
+                "kk": "Бұл - келесі күн. Салыстыруға жарайды, бірақ дау басқа күн туралы. Қай күн?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Lunches, workshop",
+              "ru": "Обеды, мастерская",
+              "kk": "Түскі ас, шеберхана"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "13 October, 12:40, 7 portions, signed by Saule",
+                  "ru": "13 октября, 12:40, 7 порций, приняла Сауле",
+                  "kk": "13 қазан, 12:40, 7 порция, қабылдаған Сәуле"
+                }
+              },
+              {
+                "text": {
+                  "en": "14 October, 13:25, 7 portions, signed by Zaure",
+                  "ru": "14 октября, 13:25, 7 порций, приняла Зауре",
+                  "kk": "14 қазан, 13:25, 7 порция, қабылдаған Зәуре"
+                }
+              },
+              {
+                "text": {
+                  "en": "15 October, 12:35, 7 portions, signed by Saule",
+                  "ru": "15 октября, 12:35, 7 порций, приняла Сауле",
+                  "kk": "15 қазан, 12:35, 7 порция, қабылдаған Сәуле"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "12:05",
+          "title": {
+            "en": "A man with a thin briefcase",
+            "ru": "Человек с тонким портфелем",
+            "kk": "Жұқа портфельді адам"
+          },
+          "place": "archive",
+          "situation": {
+            "en": "Between the shelves appears Damir Kairatovich, the company's lawyer. He is also looking for something here, and in his grey suit there is not a speck of dust. He smiles and speaks in a low voice, as though you were in a library.",
+            "ru": "Между стеллажами появляется Дамир Кайратович, юрист компании. Он тоже что-то здесь ищет, и на сером костюме ни пылинки. Он улыбается и говорит вполголоса, как в библиотеке.",
+            "kk": "Сөрелердің арасынан компания заңгері Дамир Қайратұлы шықты. Ол да бірдеңе іздеп жүр, сұр костюмінде бір түйір шаң жоқ. Күлімсіреп, кітапханадағыдай ақырын сөйлейді."
+          },
+          "visitor": {
+            "id": "opponent",
+            "name": {
+              "en": "Damir Kairatovich, company lawyer",
+              "ru": "Дамир Кайратович, юрист компании",
+              "kk": "Дамир Қайратұлы, компания заңгері"
+            },
+            "line": {
+              "en": "One month's salary, and she signs today. Why do you need this basement?",
+              "ru": "Один оклад, и она подписывает сегодня. Зачем вам этот подвал?",
+              "kk": "Бір айлық жалақы, ол бүгін қол қояды. Бұл жертөле сізге не керек?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Thank him politely and say that you will pass the offer on to your client word for word",
+                "ru": "Вежливо поблагодарить и сказать, что передашь предложение клиентке слово в слово",
+                "kk": "Сыпайы рақмет айтып, ұсынысты клиентке сөзбе-сөз жеткізетініңді айту"
+              },
+              "reply": {
+                "en": "Correct. It's pleasant to work with a professional. See you at half past two.",
+                "ru": "Корректно. С профессионалом работать приятно. До половины третьего.",
+                "kk": "Әдепті. Кәсіби маманмен істеу жағымды. Екі жарымда көріскенше."
+              },
+              "feedback": {
+                "en": "He takes his box and leaves. You have not shown what you have found, and have not quarrelled. Only on his sleeve there is now a cobweb. You decide to tell him. He is grateful.",
+                "ru": "Он забирает свою коробку и уходит. Ты не показываешь, что уже найдено, и не ссоришься. Только на рукаве у него теперь паутина. Ты говоришь об этом, и он благодарен.",
+                "kk": "Ол қорабын алып кетті. Не тапқаныңды көрсетпедің, ұрыспадың да. Тек жеңінде енді өрмек бар. Айтып едің, ол риза болды."
+              },
+              "fact": {
+                "en": "A lawyer must pass every offer on to the client, even one they dislike. The decision is the client's.",
+                "ru": "Юрист обязан передать клиенту любое предложение, даже если оно ему не нравится. Решает клиент.",
+                "kk": "Заңгер өзіне ұнамаса да, кез келген ұсынысты клиентке жеткізуі тиіс. Шешімді клиент қабылдайды."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ],
+              "sets": "calm"
+            },
+            {
+              "text": {
+                "en": "Answer at once: \"Eleven years of work cost more than one salary. No\"",
+                "ru": "Ответить сразу: «Одиннадцать лет работы стоят больше одного оклада. Нет»",
+                "kk": "Бірден жауап беру: «Он бір жылдық еңбек бір жалақыдан қымбат. Жоқ»"
+              },
+              "reply": {
+                "en": "And have you asked her? Or have you already decided for her?",
+                "ru": "А её вы спросили? Или уже решили за неё?",
+                "kk": "Ал оның өзінен сұрадыңыз ба? Әлде орнына шешіп қойдыңыз ба?"
+              },
+              "feedback": {
+                "en": "It was said beautifully, only this is her decision, and he is right. On the way out you are already dialling Zaure's number. She listens and says: \"No. But thank you for asking.\"",
+                "ru": "Сказано красиво, только решать не тебе, и тут он прав. На выходе ты уже набираешь номер Зауре. Она слушает и говорит: «Нет. Но спасибо, что спросили».",
+                "kk": "Әдемі айтылды, бірақ шешім сенікі емес, бұл жерде онікі дұрыс. Шыға бере Зәуренің нөмірін тердің. Ол тыңдап: «Жоқ. Бірақ сұрағаныңызға рақмет», - деді."
+              },
+              "fact": {
+                "en": "Firmness is useful, but a lawyer speaks for the client. Without their agreement even a correct \"no\" is too early.",
+                "ru": "Твёрдость полезна, но юрист говорит от имени клиента. Без его согласия даже верное «нет» звучит слишком рано.",
+                "kk": "Табандылық пайдалы, бірақ заңгер клиент атынан сөйлейді. Оның келісімінсіз дұрыс «жоқ» та ерте айтылған сөз."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "if": "truth",
+          "title": {
+            "en": "The weak spot",
+            "ru": "Слабое место",
+            "kk": "Әлсіз жер"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zaure is sitting in the office with your jacket on her knees and is finishing the button. Beside her lies a sheet from her daughter's school: \"Called the mother at 15:40. The girl was collected at 16:20.\" She went there in the morning herself, without being reminded.",
+            "ru": "Зауре сидит в офисе с твоим пиджаком на коленях и заканчивает с пуговицей. Рядом листок из школы дочки: «Маме позвонили в 15:40. Девочку забрали в 16:20». Она съездила туда утром сама, без напоминаний.",
+            "kk": "Зәуре кеңседе тізесінде пиджагыңмен отыр, түймесін тігіп бітіріп жатыр. Қасында қызының мектебінен қағаз: «Анасына 15:40-та қоңырау шалынды. Қызды 16:20-да алып кетті». Таңертең өзі барып келіпті."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "They'll say: \"You see, she left!\" Maybe we shouldn't mention it at all?",
+              "ru": "Они скажут: «Вот видите, ушла!» Может, вообще не говорить?",
+              "kk": "Олар: «Көрдіңіз бе, кетіп қалған!» - дейді. Мүмкін, мүлде айтпайық?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Explain: we will say it first ourselves, calmly and with the paper from the school",
+                "ru": "Объяснить: скажем об этом первыми, спокойно и с бумагой из школы",
+                "kk": "Түсіндіру: мұны бірінші өзіміз айтамыз, сабырмен және мектеп қағазымен"
+              },
+              "reply": {
+                "en": "First? ...Then they'll have nothing to surprise us with. Cunning.",
+                "ru": "Первыми? ...Тогда им нечем будет удивить. Хитро.",
+                "kk": "Бірінші ме? ...Онда олар таңғалдыра алмайды. Айлакер екенсіз."
+              },
+              "feedback": {
+                "en": "\"Not cunning. Honest. It just looks the same today.\" She bites off the thread. The button holds so firmly that now it will outlive the jacket.",
+                "ru": "«Не хитро. Честно. Просто сегодня это выглядит одинаково». Она откусывает нитку. Пуговица держится так, что переживёт сам пиджак.",
+                "kk": "«Айла емес. Адалдық. Бүгін екеуі бірдей көрінеді». Ол жіпті тістеп үзді. Түйме мықты тігілгені сондай, пиджактың өзінен ұзақ шыдайды."
+              },
+              "fact": {
+                "en": "A weak spot which you name yourself frightens less than one found by the other side.",
+                "ru": "Слабое место, которое называешь сам, пугает меньше, чем то, которое нашла другая сторона.",
+                "kk": "Өзің атаған әлсіз жер қарсы жақ тапқаннан гөрі аз қорқытады."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask about her daughter first: what happened on that day and how she is now",
+                "ru": "Сначала спросить про дочку: что случилось в тот день и как она теперь",
+                "kk": "Алдымен қызы туралы сұрау: сол күні не болды, қазір қалай"
+              },
+              "reply": {
+                "en": "Temperature, thirty-nine. Now she's well. She drew a dress for you, look.",
+                "ru": "Температура, тридцать девять. Сейчас здорова. Она вам платье нарисовала.",
+                "kk": "Қызуы отыз тоғыз болды. Қазір сау. Сізге көйлек салып берді."
+              },
+              "feedback": {
+                "en": "On the sheet there is a blue dress with a huge pocket \"for documents\". She has calmed down, and while telling you she has remembered exactly who she warned: the administrator. A new name in the notes.",
+                "ru": "На листке синее платье с огромным карманом «для документов». Она успокоилась и, рассказывая, вспомнила, кого предупредила об уходе: администратора. В записях новое имя.",
+                "kk": "Қағазда «құжатқа арналған» үлкен қалтасы бар көк көйлек. Ол тынышталып, айтып отырып, кетерін кімге ескерткенін есіне түсірді: әкімшіге. Жазбада жаңа есім."
+              },
+              "fact": {
+                "en": "When a person is not being interrogated but listened to, they remember more. Including what is important for the case.",
+                "ru": "Когда человека не допрашивают, а слушают, он вспоминает больше. В том числе важное для дела.",
+                "kk": "Адамнан жауап алмай, тыңдасаң, ол көбірек еске түсіреді. Іс үшін маңыздысын да."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:30",
+          "unless": "truth",
+          "title": {
+            "en": "Six teas",
+            "ru": "Шесть чаёв",
+            "kk": "Алты шай"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Among the cafe receipts there is one more: \"14 October, 16:30, tea, 6 portions\". Six, not seven. You put it on the table in front of Zaure. She is holding your jacket, and the needle stops in mid-air.",
+            "ru": "Среди накладных кафе нашлась ещё одна: «14 октября, 16:30, чай, 6 порций». Шесть, а не семь. Ты кладёшь её на стол перед Зауре. У неё в руках твой пиджак, и иголка замирает в воздухе.",
+            "kk": "Кафе түбіртектерінің арасынан тағы біреуі табылды: «14 қазан, 16:30, шай, 6 порция». Жетеу емес, алтау. Оны Зәуренің алдына қойдың. Қолында сенің пиджагың, инесі ауада тоқтап қалды."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "I left at four. For my daughter. I thought you'd stop believing me.",
+              "ru": "Я ушла в четыре. За дочкой. Думала, вы перестанете мне верить.",
+              "kk": "Төртте кетіп қалдым. Қызыма. Маған сенбей қоясыз ба деп ойладым."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say: \"Good that we know it before court. Who called you, and can it be confirmed?\"",
+                "ru": "Сказать: «Хорошо, что узнали до суда. Кто вам звонил и можно ли это подтвердить?»",
+                "kk": "«Сотқа дейін білгеніміз жақсы болды. Кім қоңырау шалды, растауға бола ма?» - деу"
+              },
+              "reply": {
+                "en": "The school. Now... I'm calling. They have a journal, they're strict there.",
+                "ru": "Школа. Сейчас... звоню. У них журнал, там строго.",
+                "kk": "Мектеп. Қазір... қоңырау шаламын. Оларда журнал бар, қатаң."
+              },
+              "feedback": {
+                "en": "The secretary sends a photo of the page: a call at 15:40, collected at 16:20. It arrives an hour and a half before the hearing. Asked in the morning, it would have been calmer. But it is here.",
+                "ru": "Секретарь присылает фото страницы: звонок в 15:40, забрали в 16:20. До заседания полтора часа. Спросить утром было бы спокойнее. Но бумага есть.",
+                "kk": "Хатшы бет суретін жіберді: 15:40-та қоңырау, 16:20-да алып кетті. Отырысқа бір жарым сағат қалды. Таңертең сұрағанда тынышырақ болар еді. Бірақ қағаз бар."
+              },
+              "fact": {
+                "en": "Clients often hide not a lie but a fear. The question \"Is there anything that worries you?\" helps more than a reproach.",
+                "ru": "Клиенты часто скрывают не ложь, а страх. Вопрос «Что вас беспокоит?» помогает больше упрёка.",
+                "kk": "Клиент көбіне өтірікті емес, қорқынышты жасырады. «Сізді не алаңдатады?» деген сұрақ кінәлаудан пайдалы."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Put the receipt aside and say: \"I still believe you. Tell me about that hour\"",
+                "ru": "Отложить накладную и сказать: «Я вам верю и сейчас. Расскажите про этот час»",
+                "kk": "Түбіртекті қоя тұрып: «Сізге әлі де сенемін. Сол сағат туралы айтыңызшы», - деу"
+              },
+              "reply": {
+                "en": "She had thirty-nine. I ran. I only shouted to the administrator: \"The child!\"",
+                "ru": "У неё было тридцать девять. Я бежала. Только крикнула администратору: «Ребёнок!»",
+                "kk": "Қызуы отыз тоғыз еді. Жүгіріп кеттім. Әкімшіге тек «Балам!» деп айқайладым."
+              },
+              "feedback": {
+                "en": "So somebody knew that she was leaving. She wipes her eyes with the sleeve of your jacket, is horrified, and then you both laugh. The button is in its place, firm as a full stop.",
+                "ru": "Значит, кто-то знал, что она уходит. Она вытирает глаза рукавом твоего пиджака, пугается, и вы оба смеётесь. Пуговица на месте, крепкая, как точка.",
+                "kk": "Демек, оның кеткенін біреу білген. Ол көзін пиджагыңның жеңімен сүртіп, шошып кетті, сосын екеуің де күлдіңдер. Түйме орнында, нүктедей берік."
+              },
+              "fact": {
+                "en": "Trust between a lawyer and a client has to be mended quickly: in court they speak as one side.",
+                "ru": "Доверие между юристом и клиентом нужно чинить быстро: в суде они говорят как одна сторона.",
+                "kk": "Заңгер мен клиент арасындағы сенімді тез қалпына келтіру керек: сотта олар бір жақ болып сөйлейді."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:50",
+          "title": {
+            "en": "An easy way",
+            "ru": "Лёгкий путь",
+            "kk": "Оңай жол"
+          },
+          "place": "office",
+          "situation": {
+            "en": "A relative of Zaure's calls: \"Let her write that she left at six. Who will check? Everyone does it.\" Bolat Serikovich hears it, because the telephone is loud. He says nothing, only takes off his glasses and waits.",
+            "ru": "Звонит родственник Зауре: «Пусть напишет, что ушла в шесть. Кто проверит? Все так делают». Болат Серикович слышит, потому что телефон громкий. Он ничего не говорит, только снимает очки и ждёт.",
+            "kk": "Зәуренің туысы қоңырау шалды: «Алтыда кеттім деп жаза салсын. Кім тексереді? Бәрі солай істейді». Болат Серікұлы естіді, телефонның даусы қатты. Ештеңе демей, көзілдірігін шешіп, күтіп тұр."
+          },
+          "visitor": {
+            "id": "partner",
+            "name": {
+              "en": "Bolat Serikovich, senior lawyer",
+              "ru": "Болат Серикович, старший юрист",
+              "kk": "Болат Серікұлы, аға заңгер"
+            },
+            "line": {
+              "en": "Well? One stroke of a pen, and the case looks prettier.",
+              "ru": "Ну? Один росчерк, и дело выглядит красивее.",
+              "kk": "Иә? Бір сызық, іс әдемірек көрінеді."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Answer the caller: \"No. One untruth will kill everything that is true here\"",
+                "ru": "Ответить в трубку: «Нет. Одна неправда убьёт всё, что здесь правда»",
+                "kk": "Тұтқаға жауап беру: «Жоқ. Бір өтірік мұндағы бүкіл шындықты құртады»"
+              },
+              "reply": {
+                "en": "I'd have said it longer. But not better. Where are my glasses? Ah, in my hand.",
+                "ru": "Я бы сказал длиннее. Но не лучше. Где мои очки? А, в руке.",
+                "kk": "Мен ұзағырақ айтар едім. Бірақ артық емес. Көзілдірігім қайда? Ә, қолымда екен."
+              },
+              "feedback": {
+                "en": "The relative is offended and hangs up. In a minute he calls back: \"All right. You know better.\" The case has not become prettier. But you can look at it from any side.",
+                "ru": "Родственник обижается и бросает трубку. Через минуту перезванивает: «Ладно. Вам виднее». Дело не стало красивее. Зато смотреть на него можно с любой стороны.",
+                "kk": "Туысы ренжіп, тұтқаны қойды. Бір минуттан кейін қайта шалды: «Жарайды. Сіз білесіз». Іс әдемі болған жоқ. Есесіне оған кез келген жақтан қарауға болады."
+              },
+              "fact": {
+                "en": "A lawyer defends a client but does not invent facts. False evidence is a serious offence and the end of a reputation.",
+                "ru": "Юрист защищает клиента, но не придумывает факты. Ложные доказательства - серьёзное нарушение и конец репутации.",
+                "kk": "Заңгер клиентті қорғайды, бірақ дерек ойлап таппайды. Жалған дәлел - ауыр бұзушылық әрі беделдің соңы."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Explain to him calmly what will happen when the school journal turns up in court",
+                "ru": "Спокойно объяснить ему, что будет, когда в суде всплывёт школьный журнал",
+                "kk": "Сотта мектеп журналы шыққанда не болатынын оған сабырмен түсіндіру"
+              },
+              "reply": {
+                "en": "You see? Not \"bad\", but \"look where it leads\". He'll understand that.",
+                "ru": "Вот. Не «плохо», а «смотрите, куда это ведёт». Такое он поймёт.",
+                "kk": "Міне. «Жаман» емес, «қайда апаратынын қараңыз». Мұны ол түсінеді."
+              },
+              "feedback": {
+                "en": "You draw the chain for him aloud: journal, question, silence, lost case. On the third link the relative sighs: \"Let her write the truth.\" It took seven minutes, and now he is also on your side.",
+                "ru": "Ты вслух рисуешь ему цепочку: журнал, вопрос, молчание, проигранное дело. На третьем звене он вздыхает: «Пусть пишет правду». Ушло семь минут, зато теперь он на вашей стороне.",
+                "kk": "Оған тізбекті дауыстап айттың: журнал, сұрақ, үнсіздік, жеңілген іс. Үшінші буында ол күрсінді: «Шындықты жазсын». Жеті минут кетті, есесіне енді ол да сендермен."
+              },
+              "fact": {
+                "en": "To explain consequences is a large part of legal work. People more often agree with what they have understood.",
+                "ru": "Объяснять последствия - большая часть работы юриста. Люди чаще соглашаются с тем, что поняли.",
+                "kk": "Салдарын түсіндіру - заңгер жұмысының үлкен бөлігі. Адам түсінген нәрсесіне жиірек келіседі."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:10",
+          "title": {
+            "en": "An hour and twenty",
+            "ru": "Час двадцать",
+            "kk": "Бір сағат жиырма минут"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Everything is copied and laid out in four piles. Until the hearing there is an hour and twenty. In your head the dates are already dancing, and your stomach reminds you that breakfast was a coffee. The radiator is warm, the chair is soft.",
+            "ru": "Всё скопировано и разложено на четыре стопки. До заседания час двадцать. В голове уже пляшут даты, а живот напоминает, что на завтрак был кофе. Батарея тёплая, кресло мягкое.",
+            "kk": "Бәрі көшіріліп, төрт бумаға бөлінді. Отырысқа бір сағат жиырма минут бар. Баста күндер билеп жүр, ал қарның таңғы ас тек кофе болғанын есіңе салады. Жылытқыш жылы, кресло жұмсақ."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go down to eat something hot and not open the folder for twenty minutes",
+                "ru": "Спуститься поесть горячего и двадцать минут не открывать папку",
+                "kk": "Түсіп, ыстық тамақ ішіп, жиырма минут папканы ашпау"
+              },
+              "feedback": {
+                "en": "Lagman, tea, a window with frost. In the sixteenth minute, by itself, without any effort, comes the first sentence of your speech. You write it down on a napkin. The napkin goes into your breast pocket.",
+                "ru": "Лагман, чай, окно в морозных узорах. На шестнадцатой минуте сама собой приходит первая фраза речи. Ты записываешь её на салфетке. Салфетка ложится в нагрудный карман.",
+                "kk": "Лағман, шай, аязды өрнек түскен терезе. Он алтыншы минутта сөзіңнің бірінші сөйлемі өздігінен келді. Оны майлыққа жазып алдың. Майлық төс қалтаға түсті."
+              },
+              "fact": {
+                "en": "The brain goes on working when you take a break. Many people find their best wording not at the desk.",
+                "ru": "Мозг продолжает работать и во время перерыва. Лучшие формулировки часто приходят не за столом.",
+                "kk": "Ми үзілісте де жұмыс істей береді. Ең жақсы тұжырым көбіне үстел басында келмейді."
+              },
+              "traits": [
+                "resilience"
+              ],
+              "sets": "rest"
+            },
+            {
+              "text": {
+                "en": "Write out what the other side will say and prepare an answer to each point",
+                "ru": "Выписать всё, что скажет другая сторона, и подготовить ответ на каждый пункт",
+                "kk": "Қарсы жақ айтатынның бәрін жазып, әр тармаққа жауап дайындау"
+              },
+              "feedback": {
+                "en": "Five objections, five answers. The fifth one is weak, you honestly underline it twice. Dry biscuits from Bolat Serikovich's drawer turn out to be from last year. But the list is ready.",
+                "ru": "Пять возражений, пять ответов. Пятый слабый, и ты честно подчёркиваешь его дважды. Сушки из ящика Болата Сериковича оказываются прошлогодними. Зато список готов.",
+                "kk": "Бес қарсылық, бес жауап. Бесіншісі әлсіз, адал түрде астын екі рет сыздың. Болат Серікұлының тартпасындағы кептірілген тоқаш былтырғы болып шықты. Есесіне тізім дайын."
+              },
+              "fact": {
+                "en": "To write a speech for your opponent is an old exercise for lawyers. It shows holes in your own position.",
+                "ru": "Написать речь за соперника - старое упражнение юристов. Оно показывает дыры в собственной позиции.",
+                "kk": "Қарсыластың сөзін өзің жазу - заңгерлердің ескі жаттығуы. Ол өз ұстанымыңдағы олқылықты көрсетеді."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "title": {
+            "en": "The first minute",
+            "ru": "Первая минута",
+            "kk": "Алғашқы минут"
+          },
+          "place": "office",
+          "situation": {
+            "en": "In court you will be given a few minutes. The judge has read dozens of folders this week. What will you begin your speech with so that the main thing is understood at once?",
+            "ru": "В суде у тебя будет несколько минут. За эту неделю судья прочитала десятки папок. С чего начать речь, чтобы главное стало понятно сразу?",
+            "kk": "Сотта бірнеше минутың болады. Осы аптада судья ондаған папка оқыды. Ең бастысы бірден түсінікті болуы үшін сөзді неден бастайсың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Feelings",
+                "ru": "Чувства",
+                "kk": "Сезім"
+              },
+              "feedback": {
+                "en": "The judge will have to ask: \"And what exactly happened?\" Feelings will be clear by themselves if the fact sounds first. Which beginning has it?",
+                "ru": "Судье придётся спросить: «А что именно произошло?» Чувства будут понятны и сами, если сначала прозвучит факт. Где он есть?",
+                "kk": "Судья: «Нақты не болды?» - деп сұрауға мәжбүр болады. Алдымен дерек айтылса, сезім өзі түсінікті. Ол қайсысында бар?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Fact",
+                "ru": "Факт",
+                "kk": "Дерек"
+              },
+              "feedback": {
+                "en": "You say it aloud to the empty office. Eleven seconds. Then the three records, one sentence for each. Bolat Serikovich claps once from behind the wall: that means \"good\".",
+                "ru": "Ты произносишь это вслух в пустом кабинете. Одиннадцать секунд. Потом три записи, по фразе на каждую. За стеной Болат Серикович хлопает один раз: это значит «хорошо».",
+                "kk": "Мұны бос кабинетте дауыстап айттың. Он бір секунд. Сосын үш жазба, әрқайсысына бір сөйлемнен. Қабырға артынан Болат Серікұлы бір рет шапалақ ұрды: бұл «жақсы» дегені."
+              },
+              "fact": {
+                "en": "A strong speech begins with the main point: what happened and how it is proved. Beauty can wait.",
+                "ru": "Сильная речь начинается с главного: что произошло и чем это доказано. Красота подождёт.",
+                "kk": "Мықты сөз ең бастысынан басталады: не болды және немен дәлелденеді. Әдемілік күте тұрады."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "History",
+                "ru": "История",
+                "kk": "Тарих"
+              },
+              "feedback": {
+                "en": "By the time you get to October, your time will be over. Which beginning answers the question of the dispute at once?",
+                "ru": "Пока ты дойдёшь до октября, время закончится. Какое начало сразу отвечает на вопрос спора?",
+                "kk": "Қазанға жеткенше уақытың бітеді. Қай бастау даудың сұрағына бірден жауап береді?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Feelings: \"Esteemed court, how unfairly my client has been treated!\"",
+                  "ru": "Чувства: «Уважаемый суд, как же несправедливо обошлись с моей клиенткой!»",
+                  "kk": "Сезім: «Құрметті сот, клиентіме қандай әділетсіздік жасалды!»"
+                },
+                "icon": "😢"
+              },
+              {
+                "text": {
+                  "en": "Fact: \"On 14 October Zaure was at work. This is confirmed by three records\"",
+                  "ru": "Факт: «14 октября Зауре была на работе. Это подтверждают три записи»",
+                  "kk": "Дерек: «14 қазанда Зәуре жұмыста болды. Мұны үш жазба растайды»"
+                },
+                "icon": "📌"
+              },
+              {
+                "text": {
+                  "en": "History: \"The workshop was founded many years ago, and at first...\"",
+                  "ru": "История: «Мастерская была основана много лет назад, и поначалу...»",
+                  "kk": "Тарих: «Шеберхана көп жыл бұрын құрылған, алғашында...»"
+                },
+                "icon": "📚"
+              }
+            ]
+          }
+        },
+        {
+          "time": "13:50",
+          "title": {
+            "en": "A rehearsal",
+            "ru": "Репетиция",
+            "kk": "Дайындық"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Two chairs and a stool: this is the court, this is the other side, this is you. Zaure has put on her best blouse and is answering the questions of an invisible judge. To each one she begins with \"Excuse me, please\".",
+            "ru": "Два стула и табуретка: это суд, это другая сторона, это вы. Зауре надела лучшую блузку и отвечает на вопросы невидимого судьи. Каждый ответ она начинает со слов «Извините, пожалуйста».",
+            "kk": "Екі орындық пен бір табурет: бұл - сот, бұл - қарсы жақ, бұл - сендер. Зәуре ең жақсы блузкасын киіп, көрінбейтін судьяның сұрағына жауап беріп отыр. Әр жауабын «Кешіріңіз» деп бастайды."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "Excuse me, please, I was at work. Is it right like that?",
+              "ru": "Извините, пожалуйста, я была на работе. Так правильно?",
+              "kk": "Кешіріңіз, мен жұмыста болдым. Осылай дұрыс па?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask her to tell how a sleeve is set in, and then to answer in the same voice",
+                "ru": "Попросить рассказать, как вшивают рукав, а потом ответить тем же голосом",
+                "kk": "Жеңді қалай қондыратынын айтқызып, сосын сол дауыспен жауап беруін өтіну"
+              },
+              "reply": {
+                "en": "First you find the top point. Then... Oh. I was at work that day.",
+                "ru": "Сначала находишь верхнюю точку. Потом... Ой. Я была в тот день на работе.",
+                "kk": "Алдымен жоғарғы нүктесін табасың. Сосын... Ой. Мен сол күні жұмыста болдым."
+              },
+              "feedback": {
+                "en": "This is another voice: the voice of a person with eleven years behind her. She hears it herself and straightens her shoulders. You have learned a lot about sleeves, probably more than you needed.",
+                "ru": "Это другой голос: голос мастера с одиннадцатью годами за плечами. Она сама это слышит и расправляет плечи. О рукавах тебе теперь известно больше, чем нужно.",
+                "kk": "Бұл басқа дауыс: артында он бір жылы бар шебердің даусы. Мұны өзі де естіп, иығын тіктеді. Жең туралы енді керегінен де көп білесің."
+              },
+              "fact": {
+                "en": "One may not teach a client what to say, but one can help them to speak calmly. This difference is very important.",
+                "ru": "Нельзя учить клиента, что говорить, но можно помочь ему говорить спокойно. Разница очень важная.",
+                "kk": "Клиентке не айту керегін үйретуге болмайды, бірақ сабырмен сөйлеуіне көмектесуге болады. Бұл айырмашылық өте маңызды."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Play the other side and ask the most unpleasant question: \"Why did you leave at four?\"",
+                "ru": "Сыграть другую сторону и задать самый неприятный вопрос: «Почему ушли в четыре?»",
+                "kk": "Қарсы жақты ойнап, ең жағымсыз сұрақты қою: «Неге төртте кеттіңіз?»"
+              },
+              "reply": {
+                "en": "...My daughter had a fever. I told the administrator. Here's the paper.",
+                "ru": "...У дочки была температура. Я предупредила администратора. Вот бумага.",
+                "kk": "...Қызымның қызуы көтерілді. Әкімшіге ескерттім. Міне қағазы."
+              },
+              "feedback": {
+                "en": "The first time her voice breaks. The second time it does not. After the fourth she says: \"Ask something harder.\" You are ashamed for the tone you had to use, and you tell her so. She laughs.",
+                "ru": "В первый раз голос срывается. Во второй нет. После четвёртого она просит: «Спросите что-нибудь потруднее». За свой тон тебе неловко, и ты говоришь об этом. Она смеётся.",
+                "kk": "Бірінші ретте даусы үзілді. Екіншісінде жоқ. Төртіншіден кейін: «Қиынырақ бірдеңе сұраңызшы», - деді. Қатты дауысың үшін ыңғайсызданып, соны айттың. Ол күлді."
+              },
+              "fact": {
+                "en": "The hardest questions are better heard for the first time in the office and not in the courtroom.",
+                "ru": "Самые трудные вопросы лучше впервые услышать в офисе, а не в зале суда.",
+                "kk": "Ең қиын сұрақты сот залында емес, алдымен кеңседе естіген жақсы."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "title": {
+            "en": "Before the door",
+            "ru": "Перед дверью",
+            "kk": "Есік алдында"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Ten minutes before the beginning. Zaure sits on the bench and smooths her skirt for the hundredth time. Damir Kairatovich comes up to your table, puts down his briefcase and looks at your four piles of papers.",
+            "ru": "Десять минут до начала. Зауре сидит на скамье и в сотый раз разглаживает юбку. Дамир Кайратович подходит к твоему столу, ставит портфель и смотрит на четыре стопки бумаг.",
+            "kk": "Басталуына он минут. Зәуре орындықта юбкасын жүзінші рет түзеп отыр. Дамир Қайратұлы үстеліңе келіп, портфелін қойып, төрт бума қағазға қарады."
+          },
+          "visitor": {
+            "id": "opponent",
+            "name": {
+              "en": "Damir Kairatovich, company lawyer",
+              "ru": "Дамир Кайратович, юрист компании",
+              "kk": "Дамир Қайратұлы, компания заңгері"
+            },
+            "line": {
+              "en": "So many papers for one day of absence. Is there anything I should know?",
+              "ru": "Столько бумаг ради одного прогула. Мне стоит о чём-то знать?",
+              "kk": "Бір күндік прогул үшін сонша қағаз. Менің білуім керек нәрсе бар ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Give him copies of everything you are going to show to the court",
+                "ru": "Передать ему копии всего, что ты собираешься показать суду",
+                "kk": "Сотқа көрсететін нәрсенің бәрінің көшірмесін беру"
+              },
+              "reply": {
+                "en": "...The holiday list? Give me five minutes. I need to make a call.",
+                "ru": "...График отпусков? Дайте мне пять минут. Нужно позвонить.",
+                "kk": "...Демалыс кестесі ме? Бес минут беріңізші. Қоңырау шалуым керек."
+              },
+              "feedback": {
+                "en": "Through the glass door you can see how he is asking somebody something and covering his forehead with his hand. The surprise is lost. But now he knows that there is something to talk about.",
+                "ru": "За стеклянной дверью видно, как он кого-то о чём-то спрашивает и трёт лоб. Эффект неожиданности потерян. Зато теперь он знает, что разговаривать есть о чём.",
+                "kk": "Шыны есіктен оның біреуден бірдеңе сұрап, маңдайын уқалап тұрғаны көрінеді. Тосын әсер жоғалды. Есесіне енді ол сөйлесетін нәрсе барын біледі."
+              },
+              "fact": {
+                "en": "In a civil case the sides show each other their evidence. A trial is not a magic show with a rabbit from a hat.",
+                "ru": "В гражданском споре стороны заранее показывают друг другу доказательства. Суд - не фокус с кроликом из шляпы.",
+                "kk": "Азаматтық дауда тараптар дәлелін бір-біріне алдын ала көрсетеді. Сот - қалпақтан қоян шығаратын сиқыр емес."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Answer evenly: \"You will receive everything in the hearing\", and sit down next to Zaure",
+                "ru": "Ровно ответить: «Всё получите на заседании» и сесть рядом с Зауре",
+                "kk": "Байсалды жауап беріп: «Бәрін отырыста аласыз», - деп, Зәуренің қасына отыру"
+              },
+              "reply": {
+                "en": "As you wish. Then I'll ask for time to read them.",
+                "ru": "Как хотите. Тогда я попрошу время на ознакомление.",
+                "kk": "Қалауыңыз білсін. Онда танысуға уақыт сұраймын."
+              },
+              "feedback": {
+                "en": "Zaure's hands have stopped smoothing the skirt: you are near. But he will keep his word about the time, and the hearing will be longer by a quarter of an hour.",
+                "ru": "Руки Зауре перестают разглаживать юбку: рядом кто-то есть. Но слово о времени он сдержит, и заседание станет длиннее на четверть часа.",
+                "kk": "Зәуренің қолы юбкасын түзеуді қойды: қасында сен барсың. Бірақ ол уақыт туралы сөзінде тұрады, отырыс он бес минутқа ұзарады."
+              },
+              "fact": {
+                "en": "A client looks at their lawyer as at a barometer. A calm face is also part of the work.",
+                "ru": "Клиент смотрит на своего юриста как на барометр. Спокойное лицо - тоже часть работы.",
+                "kk": "Клиент заңгеріне барометрге қарағандай қарайды. Сабырлы жүз де - жұмыстың бөлігі."
+              },
+              "traits": [
+                "resilience",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "calm",
+              "text": {
+                "en": "\"Thank you for the cobweb,\" he says quietly. \"The judge would have noticed it.\" It seems that one can talk to him.",
+                "ru": "«Спасибо за паутину, - говорит он тихо. - Судья бы заметила». Кажется, с ним можно разговаривать.",
+                "kk": "«Өрмек үшін рақмет, - деді ол ақырын. - Судья байқап қояр еді». Онымен сөйлесуге болатын сияқты."
+              }
+            },
+            {
+              "unless": "calm",
+              "text": {
+                "en": "After the conversation in the archive he is cold and speaks only in official phrases.",
+                "ru": "После разговора в архиве он холоден и говорит только официальными фразами.",
+                "kk": "Мұрағаттағы әңгімеден кейін ол салқын, тек ресми сөзбен сөйлейді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:35",
+          "title": {
+            "en": "\"Briefly, please\"",
+            "ru": "«Коротко, пожалуйста»",
+            "kk": "«Қысқаша, өтінемін»"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Everybody stands up and sits down. Judge Nurgalieva opens the folder and looks over her glasses. Behind her is the golden emblem, in front of her a cup of tea that has gone cold. It is her fifth hearing today.",
+            "ru": "Все встают и садятся. Судья Нургалиева открывает папку и смотрит поверх очков. За спиной у неё золотая эмблема, перед ней остывшая чашка чая. Это её пятое заседание за день.",
+            "kk": "Бәрі тұрып, қайта отырды. Судья Нұрғалиева папканы ашып, көзілдірігінің үстінен қарады. Артында алтын түсті эмблема, алдында суып қалған шай. Бұл - бүгінгі бесінші отырысы."
+          },
+          "visitor": {
+            "id": "judge",
+            "name": {
+              "en": "Judge Nurgalieva",
+              "ru": "Судья Нургалиева",
+              "kk": "Судья Нұрғалиева"
+            },
+            "line": {
+              "en": "I've read the claim. Tell me what isn't written there. Briefly, please.",
+              "ru": "Иск я прочитала. Скажите то, чего там нет. Коротко, пожалуйста.",
+              "kk": "Талап арызды оқыдым. Онда жазылмағанын айтыңыз. Қысқаша, өтінемін."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Three facts in three sentences: the order, the lunch, the manager's holiday",
+                "ru": "Три факта в трёх фразах: заказ, обед, отпуск начальника",
+                "kk": "Үш сөйлемде үш дерек: тапсырыс, түскі ас, бастықтың демалысы"
+              },
+              "reply": {
+                "en": "Thank you. I understood it the first time. That's rare.",
+                "ru": "Спасибо. Поняла с первого раза. Это редкость.",
+                "kk": "Рақмет. Бірінші реттен түсіндім. Бұл сирек болады."
+              },
+              "feedback": {
+                "en": "Forty seconds. The judge puts three ticks in her notebook. You sit down and only now notice that you have been squeezing the pen so hard that your fingers ache.",
+                "ru": "Сорок секунд. Судья ставит в блокноте три галочки. Ты садишься и только теперь замечаешь, что ручка сжата до боли в пальцах.",
+                "kk": "Қырық секунд. Судья блокнотына үш белгі қойды. Отырғанда ғана қаламды саусағың ауырғанша қысып тұрғаныңды байқадың."
+              },
+              "fact": {
+                "en": "A judge must hear both sides equally attentively. Clear and short speech helps them to do it.",
+                "ru": "Судья обязан одинаково внимательно выслушать обе стороны. Ясная и короткая речь помогает ему в этом.",
+                "kk": "Судья екі жақты да бірдей мұқият тыңдауға міндетті. Анық әрі қысқа сөз оған көмектеседі."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Begin with the weak spot: \"On that day my client left early. I will show why\"",
+                "ru": "Начать со слабого места: «В тот день моя клиентка ушла раньше. Я покажу почему»",
+                "kk": "Әлсіз жерден бастау: «Сол күні клиентім ерте кетті. Себебін көрсетемін»"
+              },
+              "reply": {
+                "en": "She left. So, she was there? Continue.",
+                "ru": "Ушла. То есть сначала была? Продолжайте.",
+                "kk": "Кетті. Яғни алдымен болған ғой? Жалғастырыңыз."
+              },
+              "feedback": {
+                "en": "Damir Kairatovich puts down his pen: his best question has just been taken. The risk was great. But the judge is now listening not to a dispute but to a story of one day.",
+                "ru": "Дамир Кайратович откладывает ручку: его лучший вопрос только что забрали. Риск был большим. Зато судья слушает теперь не спор, а историю одного дня.",
+                "kk": "Дамир Қайратұлы қаламын қойды: ең жақсы сұрағын алып қойдың. Тәуекел үлкен еді. Есесіне судья енді дауды емес, бір күннің тарихын тыңдап отыр."
+              },
+              "fact": {
+                "en": "The order in which you present facts changes how they are understood. That is why a speech is built and not just told.",
+                "ru": "Порядок, в котором звучат факты, меняет их понимание. Поэтому речь строят, а не просто рассказывают.",
+                "kk": "Деректердің айтылу реті оларды түсінуді өзгертеді. Сондықтан сөзді жай айтпайды, құрастырады."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:50",
+          "title": {
+            "en": "The unpleasant question",
+            "ru": "Неприятный вопрос",
+            "kk": "Жағымсыз сұрақ"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Damir Kairatovich stands up: \"Madam Zaure, the door log shows your exit at 16:02. So you left your workplace?\" The hall becomes very quiet. Zaure looks not at him but at you. She has forgotten every rehearsal.",
+            "ru": "Встаёт Дамир Кайратович: «Госпожа Зауре, журнал двери показывает ваш выход в 16:02. Значит, вы ушли с рабочего места?» В зале становится очень тихо. Зауре смотрит не на него, а на тебя. Все репетиции забыты.",
+            "kk": "Дамир Қайратұлы тұрды: «Зәуре ханым, есік журналы 16:02-де шыққаныңызды көрсетеді. Демек, жұмыс орнынан кеттіңіз бе?» Зал тым-тырыс болды. Зәуре оған емес, саған қарады. Барлық дайындық ұмытылды."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "I... Excuse me, please...",
+              "ru": "Я... Извините, пожалуйста...",
+              "kk": "Мен... Кешіріңіз..."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Nod to her calmly and touch the button on your jacket",
+                "ru": "Спокойно кивнуть ей и коснуться пуговицы на пиджаке",
+                "kk": "Оған сабырмен бас изеп, пиджагыңдағы түймені ұстау"
+              },
+              "reply": {
+                "en": "Yes. I left. My daughter had thirty-nine. Before that I finished the dress.",
+                "ru": "Да. Ушла. У дочки было тридцать девять. А до этого я закончила платье.",
+                "kk": "Иә. Кеттім. Қызымның қызуы отыз тоғыз болды. Оған дейін көйлекті бітірдім."
+              },
+              "feedback": {
+                "en": "That very voice: the voice about sleeves. Nobody prompted her a word. The judge asks for the school paper, reads it and for the first time today takes off her glasses.",
+                "ru": "Тот самый голос, голос про рукава. Никто не подсказал ей ни слова. Судья просит бумагу из школы, читает и впервые за день снимает очки.",
+                "kk": "Сол баяғы дауыс, жең туралы дауыс. Ешкім оған бір сөз де айтып берген жоқ. Судья мектеп қағазын сұрап, оқып, бүгін алғаш рет көзілдірігін шешті."
+              },
+              "fact": {
+                "en": "A lawyer may not answer for a witness or prompt. But to be near and calm is allowed, and it helps a lot.",
+                "ru": "Юрист не может отвечать за клиента и подсказывать. Но быть рядом и спокойным можно, и это очень помогает.",
+                "kk": "Заңгер клиенттің орнына жауап беріп, айтып тұра алмайды. Бірақ қасында сабырлы болуға болады, бұл көп көмектеседі."
+              },
+              "traits": [
+                "resilience",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the court for a minute of pause and a glass of water for your client",
+                "ru": "Попросить у суда минуту паузы и стакан воды для клиентки",
+                "kk": "Соттан клиент үшін бір минут үзіліс пен бір стақан су сұрау"
+              },
+              "reply": {
+                "en": "Thank you. ...I left at four. For my sick child. The dress was ready.",
+                "ru": "Спасибо. ...Я ушла в четыре. За больным ребёнком. Платье было готово.",
+                "kk": "Рақмет. ...Төртте кеттім. Ауырған балама. Көйлек дайын еді."
+              },
+              "feedback": {
+                "en": "The water helps. Damir Kairatovich waits without hurrying her. \"No more questions,\" he says, and it sounds a little different from how he planned it.",
+                "ru": "Вода помогает. Дамир Кайратович ждёт и не торопит. «Вопросов больше нет», - говорит он, и звучит это не совсем так, как он планировал.",
+                "kk": "Су көмектесті. Дамир Қайратұлы асықтырмай күтіп тұрды. «Басқа сұрағым жоқ», - деді ол, бірақ бұл ойлағанындай естілмеді."
+              },
+              "fact": {
+                "en": "In court one may ask for a break, for a question to be repeated or explained. This is normal, not a sign of weakness.",
+                "ru": "В суде можно попросить паузу, повторить или объяснить вопрос. Это нормально, а не признак слабости.",
+                "kk": "Сотта үзіліс, сұрақты қайталауды не түсіндіруді сұрауға болады. Бұл - әлсіздік емес, қалыпты нәрсе."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "truth",
+              "text": {
+                "en": "The paper from the school is on the very top of the pile. She put it there herself.",
+                "ru": "Бумага из школы лежит на самом верху стопки. Она сама её туда положила.",
+                "kk": "Мектеп қағазы буманың ең үстінде жатыр. Оны өзі қойған."
+              }
+            },
+            {
+              "unless": "truth",
+              "text": {
+                "en": "The photo from the school came only two hours ago, you had no time to print it. It is in your phone.",
+                "ru": "Фото из школы пришло всего два часа назад, распечатать не хватило времени. Оно в телефоне.",
+                "kk": "Мектептен келген фотоға екі-ақ сағат болды, басып шығаруға уақыт жетпеді. Ол телефонда."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "title": {
+            "en": "Which came first",
+            "ru": "Что было раньше",
+            "kk": "Қайсысы бұрын болды"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Damir Kairatovich hands in new papers: before the dismissal, he says, the company honestly asked Zaure for an explanation. You have three minutes to look through them. Put the dates in order: which line breaks his story?",
+            "ru": "Дамир Кайратович передаёт новые бумаги: перед увольнением, говорит он, компания честно запросила у Зауре объяснение. У тебя три минуты. Расставь даты по порядку: какая строка ломает его рассказ?",
+            "kk": "Дамир Қайратұлы жаңа қағаздар берді: жұмыстан шығарар алдында компания Зәуреден түсініктеме сұраған дейді. Үш минутың бар. Күндерді ретімен қой: қай жол оның әңгімесін бұзады?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The record or the receipt of the letter",
+                "ru": "Акт или получение письма",
+                "kk": "Акт не хаттың алынуы"
+              },
+              "feedback": {
+                "en": "These lines only begin and end the story. Look at the middle: what was done first, and what was asked later?",
+                "ru": "Эти строки только начинают и завершают историю. Посмотри в середину: что сделали сначала, а о чём спросили потом?",
+                "kk": "Бұл жолдар оқиғаны тек бастап, аяқтайды. Ортасына қара: алдымен не істеді, кейін не сұрады?"
+              },
+              "traits": [],
+              "items": [
+                0,
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "First they dismissed her, and only three days later asked why",
+                "ru": "Сначала уволили и только через три дня спросили почему",
+                "kk": "Алдымен шығарып, тек үш күннен кейін себебін сұраған"
+              },
+              "feedback": {
+                "en": "\"First the sentence and then the question,\" you say, and put the two sheets side by side. The judge also puts them side by side. Damir Kairatovich looks at them longest of all.",
+                "ru": "«Сначала решение, а потом вопрос», - говоришь ты и кладёшь два листа рядом. Судья тоже кладёт их рядом. Дольше всех на них смотрит Дамир Кайратович.",
+                "kk": "«Алдымен шешім, сосын сұрақ», - деп, екі парақты қатар қойдың. Судья да қатар қойды. Оларға ең ұзақ қараған - Дамир Қайратұлы."
+              },
+              "fact": {
+                "en": "Before punishing an employee, they must be asked for an explanation. The order of actions matters as much as the reason.",
+                "ru": "Прежде чем наказывать работника, у него запрашивают объяснение. Порядок действий важен не меньше причины.",
+                "kk": "Қызметкерді жазаламас бұрын одан түсініктеме сұрайды. Әрекет реті себептен кем маңызды емес."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                1,
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "The company's papers",
+              "ru": "Бумаги компании",
+              "kk": "Компания қағаздары"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "14 October: record of absence",
+                  "ru": "14 октября: акт об отсутствии",
+                  "kk": "14 қазан: жұмыста болмау туралы акт"
+                }
+              },
+              {
+                "text": {
+                  "en": "18 October: order of dismissal",
+                  "ru": "18 октября: приказ об увольнении",
+                  "kk": "18 қазан: жұмыстан шығару туралы бұйрық"
+                }
+              },
+              {
+                "text": {
+                  "en": "21 October: letter \"Please explain the reason for your absence\"",
+                  "ru": "21 октября: письмо «Просим объяснить причину отсутствия»",
+                  "kk": "21 қазан: «Болмау себебін түсіндіруіңізді сұраймыз» деген хат"
+                }
+              },
+              {
+                "text": {
+                  "en": "22 October: the letter is received by Zaure",
+                  "ru": "22 октября: письмо получила Зауре",
+                  "kk": "22 қазан: хатты Зәуре алды"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "15:25",
+          "if": "witness",
+          "title": {
+            "en": "The witness in an apron",
+            "ru": "Свидетель в фартуке",
+            "kk": "Алжапқышты куәгер"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Gulnara comes in with snow on her shawl. She has not had time to take off the apron, there is flour on her cheek. She has never been in a courtroom and speaks to everybody at once: to the judge, to the emblem and to Zaure.",
+            "ru": "Входит Гульнара, на платке снег. Фартук снять она не успела, на щеке мука. В зале суда она впервые и обращается сразу ко всем: к судье, к эмблеме и к Зауре.",
+            "kk": "Гүлнара кірді, орамалында қар. Алжапқышын шешіп үлгермепті, бетінде ұн. Сот залында алғаш рет, бәріне бірден сөйлейді: судьяға да, эмблемаға да, Зәуреге де."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Gulnara, cafe owner",
+              "ru": "Гульнара, хозяйка кафе",
+              "kk": "Гүлнара, кафе иесі"
+            },
+            "line": {
+              "en": "I'll tell you only about the soup. I don't know anything else.",
+              "ru": "Я только про суп расскажу. Больше ничего не знаю.",
+              "kk": "Мен тек сорпа туралы айтамын. Басқа ештеңе білмеймін."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask one open question: \"Tell us how you brought the lunch on 14 October\"",
+                "ru": "Задать один открытый вопрос: «Расскажите, как вы принесли обед 14 октября»",
+                "kk": "Бір ашық сұрақ қою: «14 қазанда түскі асты қалай әкелгеніңізді айтыңызшы»"
+              },
+              "reply": {
+                "en": "At twenty-five past one. Zaure signed. With a needle in her teeth!",
+                "ru": "В двадцать пять минут второго. Зауре расписалась. С иголкой в зубах!",
+                "kk": "Бірден жиырма бес минут өткенде. Зәуре қол қойды. Тісінде ине бар!"
+              },
+              "feedback": {
+                "en": "The judge asks her only one thing: \"Are you sure about the day?\" Gulnara takes a receipt out of her apron: \"It's written here.\" Somebody in the hall laughs quietly. It seems to be the secretary.",
+                "ru": "Судья спрашивает только одно: «Вы уверены в дне?» Гульнара достаёт из фартука накладную: «Тут написано». В зале кто-то тихо смеётся. Кажется, секретарь.",
+                "kk": "Судья тек біреуін сұрады: «Күніне сенімдісіз бе?» Гүлнара алжапқышынан түбіртек шығарды: «Мұнда жазулы». Залда біреу ақырын күлді. Хатшы сияқты."
+              },
+              "fact": {
+                "en": "A live witness who remembers a detail is often more convincing than a smooth story learned by heart.",
+                "ru": "Живой свидетель, который помнит деталь, часто убедительнее гладкого заученного рассказа.",
+                "kk": "Бір ұсақ нәрсені есінде сақтаған тірі куәгер көбіне жаттанды әңгімеден сенімдірек."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "First tell her where to stand and that she may take her time, then begin",
+                "ru": "Сначала подсказать, где встать и что спешить не надо, а потом начать",
+                "kk": "Алдымен қайда тұру керегін, асықпауға болатынын айтып, содан кейін бастау"
+              },
+              "reply": {
+                "en": "Here? Uh... All right. So: seven soups, one without carrots.",
+                "ru": "Сюда? Уф... Хорошо. Значит, так: семь супов, один без моркови.",
+                "kk": "Осында ма? Уһ... Жарайды. Сонымен: жеті сорпа, біреуі сәбізсіз."
+              },
+              "feedback": {
+                "en": "She speaks slowly and only about what she saw. When she leaves, she winks at Zaure. The dough, it turns out, has been waiting for her in the car all this time.",
+                "ru": "Она говорит медленно и только о том, что было при ней. Уходя, подмигивает Зауре. Тесто, оказывается, всё это время ждёт её в машине.",
+                "kk": "Ол баяу, тек өз көзімен көргенін айтты. Кетерде Зәуреге көзін қысты. Қамыры осы уақыт бойы көлікте күтіп тұр екен."
+              },
+              "fact": {
+                "en": "For a witness court is stressful. A lawyer takes care of people who have come to help, and not only of the result.",
+                "ru": "Для свидетеля суд - стресс. Юрист заботится о тех, кто пришёл помочь, а не только о результате.",
+                "kk": "Куәгер үшін сот - стресс. Заңгер тек нәтижеге емес, көмектесуге келген адамдарға да қамқор болады."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:25",
+          "unless": "witness",
+          "title": {
+            "en": "A receipt without a voice",
+            "ru": "Накладная без голоса",
+            "kk": "Дауыссыз түбіртек"
+          },
+          "place": "court",
+          "situation": {
+            "en": "You hand in the receipt with the seven portions. The judge turns it over: \"A signature. And who can confirm that it is hers?\" You did not invite Gulnara to court. The paper is silent, as papers do. You have to speak for it.",
+            "ru": "Ты передаёшь накладную с семью порциями. Судья вертит её в руках: «Подпись. А кто подтвердит, что её?» Гульнару в суд никто не звал. Бумага молчит, как и положено бумаге. Говорить за неё придётся тебе.",
+            "kk": "Жеті порциялық түбіртекті бердің. Судья оны айналдырып қарады: «Қолтаңба. Ал оныкі екенін кім растайды?» Гүлнараны сотқа ешкім шақырмаған. Қағаз үндемейді. Оның орнына сен сөйлеуің керек."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put next to it the notebook and other receipts: the same \"Z\" everywhere",
+                "ru": "Положить рядом тетрадь и другие накладные: везде одна и та же «З» с хвостиком",
+                "kk": "Қасына дәптер мен басқа түбіртектерді қою: бәрінде бірдей құйрықты «З»"
+              },
+              "feedback": {
+                "en": "The judge compares them for a long time, letter after letter. \"Similar. Very.\" It is not the same as a living voice, but the papers speak in chorus. Next time a witness is worth at least asking.",
+                "ru": "Судья долго сравнивает, букву за буквой. «Похоже. Очень». Это не живой голос, но бумаги говорят хором. В следующий раз свидетеля стоит хотя бы спросить.",
+                "kk": "Судья әріптерді ұзақ салыстырды. «Ұқсайды. Өте». Бұл тірі дауыс емес, бірақ қағаздар хормен сөйледі. Келесіде куәгерден ең болмаса сұрап көрген жөн."
+              },
+              "fact": {
+                "en": "When there is no witness, documents are compared. If necessary, a court can order an examination of handwriting.",
+                "ru": "Когда нет свидетеля, сравнивают документы. При необходимости суд может назначить экспертизу почерка.",
+                "kk": "Куәгер болмаса, құжаттарды салыстырады. Қажет болса, сот қолтаңба сараптамасын тағайындай алады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the judge for permission to contact the cafe owner right now",
+                "ru": "Попросить у судьи разрешения связаться с хозяйкой кафе прямо сейчас",
+                "kk": "Судьядан кафе иесімен дәл қазір байланысуға рұқсат сұрау"
+              },
+              "feedback": {
+                "en": "The judge thinks and agrees to a video call. Gulnara appears with flour on her cheek: \"Zaure? Of course. Soup without carrots!\" The connection breaks twice, but the carrots were heard by everybody.",
+                "ru": "Судья думает и соглашается на видеосвязь. Появляется Гульнара с мукой на щеке: «Зауре? Конечно. Суп без моркови!» Связь рвётся дважды, но про морковь слышали все.",
+                "kk": "Судья ойланып, бейнебайланысқа келісті. Бетінде ұны бар Гүлнара шықты: «Зәуре ме? Әрине. Сәбізсіз сорпа!» Байланыс екі рет үзілді, бірақ сәбіз туралы бәрі естіді."
+              },
+              "fact": {
+                "en": "Many hearings are now held by video. But such things are better agreed with the court beforehand.",
+                "ru": "Сейчас многое в судах проходит по видеосвязи. Но о таких вещах лучше договариваться с судом заранее.",
+                "kk": "Қазір соттарда көп нәрсе бейнебайланыспен өтеді. Бірақ мұны сотпен алдын ала келіскен дұрыс."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:45",
+          "title": {
+            "en": "\"A simple misprint\"",
+            "ru": "«Простая опечатка»",
+            "kk": "«Жай ғана қате»"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Damir Kairatovich speaks about the manager's signature: \"A technical misprint in the date. It happens to everyone.\" He says it smoothly. Bolat Serikovich warned you of exactly this word in the morning.",
+            "ru": "Дамир Кайратович говорит о подписи начальника: «Техническая опечатка в дате. С кем не бывает». Говорит гладко. Именно об этом слове утром предупреждал Болат Серикович.",
+            "kk": "Дамир Қайратұлы бастықтың қолы туралы: «Күніндегі техникалық қате. Кімде болмайды», - деді. Тегіс айтты. Болат Серікұлы таңертең дәл осы сөзді ескерткен."
+          },
+          "visitor": {
+            "id": "opponent",
+            "name": {
+              "en": "Damir Kairatovich, company lawyer",
+              "ru": "Дамир Кайратович, юрист компании",
+              "kk": "Дамир Қайратұлы, компания заңгері"
+            },
+            "line": {
+              "en": "One wrong figure doesn't change anything. Do you agree, colleague?",
+              "ru": "Одна неверная цифра ничего не меняет. Вы согласны, коллега?",
+              "kk": "Бір қате сан ештеңені өзгертпейді. Келісесіз бе, әріптес?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "\"If the date is wrong, then on which day was she absent? Which one shall we check?\"",
+                "ru": "«Если дата неверна, то в какой день её не было? Какой нам проверять?»",
+                "kk": "«Күні қате болса, ол қай күні болмады? Қайсысын тексереміз?»"
+              },
+              "reply": {
+                "en": "...I need to clarify that with the company.",
+                "ru": "...Это мне нужно уточнить у компании.",
+                "kk": "...Мұны компаниядан нақтылауым керек."
+              },
+              "feedback": {
+                "en": "He is an honest person, and it can be seen that he himself does not like this paper. The question remains hanging in the air, and nobody is in a hurry to take it down.",
+                "ru": "Он честный человек, и видно, что ему самому эта бумага не нравится. Вопрос так и висит в воздухе, и снимать его никто не торопится.",
+                "kk": "Ол адал адам, бұл қағаз өзіне де ұнамайтыны көрініп тұр. Сұрақ ауада ілулі қалды, оны алуға ешкім асықпайды."
+              },
+              "fact": {
+                "en": "Sometimes it is more useful not to argue but to agree for a minute and see where the other's thought leads.",
+                "ru": "Иногда полезнее не спорить, а на минуту согласиться и посмотреть, куда ведёт чужая мысль.",
+                "kk": "Кейде дауласқаннан гөрі бір минутқа келісіп, бөтен ойдың қайда апаратынын көрген пайдалы."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw a line of days on a sheet: the holiday, the dress, the lunch, the order",
+                "ru": "Нарисовать на листе линию дней: отпуск, платье, обед, приказ",
+                "kk": "Қағазға күндер сызығын сызу: демалыс, көйлек, түскі ас, бұйрық"
+              },
+              "reply": {
+                "en": "May I have a closer look? ...Yes. It looks bad like this.",
+                "ru": "Можно поближе? ...Да. Вот так это выглядит плохо.",
+                "kk": "Жақынырақ қарауға бола ма? ...Иә. Бұлай нашар көрінеді екен."
+              },
+              "feedback": {
+                "en": "One picture instead of ten minutes of words. The judge asks to attach it to the case. You hurriedly rub out a small soup plate that your hand drew by itself on the 14th.",
+                "ru": "Одна картинка вместо десяти минут слов. Судья просит приложить её к делу. Ты спешно стираешь маленькую тарелку супа, которую рука сама нарисовала возле 14-го.",
+                "kk": "Он минуттық сөздің орнына бір сурет. Судья оны іске тіркеуді сұрады. Қолың 14-інің жанына өзі салып қойған кішкентай сорпа тәрелкесін асығыс өшірдің."
+              },
+              "fact": {
+                "en": "Timelines and diagrams help a court to see a complicated case at one glance. They are also a lawyer's tools.",
+                "ru": "Схемы и линии времени помогают суду увидеть сложное дело с одного взгляда. Это тоже инструмент юриста.",
+                "kk": "Сызба мен уақыт сызығы сотқа күрделі істі бір қарағанда көруге көмектеседі. Бұл да - заңгер құралы."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "photo",
+              "text": {
+                "en": "In your folder there is a photograph of the journal with the time and the permission. It has no misprints.",
+                "ru": "В папке у тебя фото журнала, со временем и разрешением. В нём опечаток нет.",
+                "kk": "Папкаңда журналдың фотосы бар, уақыты мен рұқсаты жазылған. Онда қате жоқ."
+              }
+            },
+            {
+              "unless": "photo",
+              "text": {
+                "en": "In your folder there is the official request for the journal. The company has not answered it yet.",
+                "ru": "В папке у тебя официальный запрос на журнал. Компания на него до сих пор не ответила.",
+                "kk": "Папкаңда журналға ресми сұрау бар. Компания оған әлі жауап берген жоқ."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:05",
+          "title": {
+            "en": "Half an hour",
+            "ru": "Полчаса",
+            "kk": "Жарты сағат"
+          },
+          "place": "court",
+          "situation": {
+            "en": "Judge Nurgalieva closes the folder, but not completely: her finger stays between the pages. \"I can go on and give a decision. And you can try to come to an agreement yourselves. Half an hour. Sometimes it is worth more.\"",
+            "ru": "Судья Нургалиева закрывает папку, но не до конца: палец остаётся между страницами. «Я могу продолжить и вынести решение. А вы можете попробовать договориться сами. Полчаса. Иногда это ценнее».",
+            "kk": "Судья Нұрғалиева папканы жапты, бірақ түгел емес: саусағы беттердің арасында қалды. «Мен жалғастырып, шешім шығара аламын. Ал сіздер өздеріңіз келісіп көре аласыздар. Жарты сағат. Кейде бұл қымбатырақ»."
+          },
+          "visitor": {
+            "id": "judge",
+            "name": {
+              "en": "Judge Nurgalieva",
+              "ru": "Судья Нургалиева",
+              "kk": "Судья Нұрғалиева"
+            },
+            "line": {
+              "en": "Does your side need this half hour?",
+              "ru": "Вашей стороне нужны эти полчаса?",
+              "kk": "Сіздің жаққа осы жарты сағат керек пе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "\"Let me ask my client. One minute, please\"",
+                "ru": "«Разрешите спросить клиентку. Одну минуту, пожалуйста»",
+                "kk": "«Клиентімнен сұрауға рұқсат етіңіз. Бір минут»"
+              },
+              "reply": {
+                "en": "Of course. That's the right order.",
+                "ru": "Конечно. Это правильный порядок.",
+                "kk": "Әрине. Бұл - дұрыс тәртіп."
+              },
+              "feedback": {
+                "en": "You bend down to Zaure and explain in a whisper: what we may get, what we may lose, and that \"no\" is also an answer. She thinks for a whole minute. Then nods: \"Let's try.\"",
+                "ru": "Ты наклоняешься к Зауре и шёпотом объясняешь: что можно получить, что потерять и что «нет» - тоже ответ. Она думает целую минуту. Потом кивает: «Попробуем».",
+                "kk": "Зәуреге еңкейіп, сыбырлап түсіндірдің: не алуға болады, не жоғалтуға болады, «жоқ» деген де жауап. Ол бір минут ойланды. Сосын бас изеді: «Көрейік»."
+              },
+              "fact": {
+                "en": "Many disputes end in an agreement and not in a decision. It is faster, and both sides choose the conditions themselves.",
+                "ru": "Многие споры кончаются соглашением, а не решением. Так быстрее, и условия выбирают сами стороны.",
+                "kk": "Көп дау шешіммен емес, келісіммен бітеді. Бұл тезірек, шартын тараптар өздері таңдайды."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Agree at once: you are in a strong position now, and it is the best moment to negotiate",
+                "ru": "Согласиться сразу: позиция сейчас сильная, лучшего момента для переговоров не будет",
+                "kk": "Бірден келісу: қазір ұстаным мықты, келіссөзге бұдан жақсы сәт болмайды"
+              },
+              "reply": {
+                "en": "Good. Half an hour from this moment. And open the window in the corridor.",
+                "ru": "Хорошо. Полчаса с этой минуты. И откройте в коридоре окно.",
+                "kk": "Жақсы. Осы минуттан бастап жарты сағат. Дәліздегі терезені де ашыңыздар."
+              },
+              "feedback": {
+                "en": "The moment is chosen exactly. But Zaure is looking at you in bewilderment: \"Have we already agreed to something?\" You will have to begin the half hour with an explanation.",
+                "ru": "Момент выбран точно. Но Зауре смотрит растерянно: «Мы уже на что-то согласились?» Начинать полчаса придётся с объяснения.",
+                "kk": "Сәт дәл таңдалды. Бірақ Зәуре абдырап: «Біз бірдеңеге келісіп қойдық па?» - деп қарады. Жарты сағатты түсіндіруден бастауға тура келеді."
+              },
+              "fact": {
+                "en": "To feel the moment is valuable. But a client must understand every step, otherwise even a victory becomes somebody else's.",
+                "ru": "Чувствовать момент - ценно. Но клиент должен понимать каждый шаг, иначе и победа станет чужой.",
+                "kk": "Сәтті сезу - құнды. Бірақ клиент әр қадамды түсінуі керек, әйтпесе жеңістің өзі бөтендікі болады."
+              },
+              "traits": [
+                "decisiveness",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:15",
+          "title": {
+            "en": "What does she want",
+            "ru": "Чего она хочет",
+            "kk": "Ол не қалайды"
+          },
+          "place": "court",
+          "situation": {
+            "en": "The corridor, a window, frost on the glass. Before going to the negotiations you need to understand for what. Money? The old place? Zaure is winding the end of the measuring tape round her finger and is silent.",
+            "ru": "Коридор, окно, иней на стекле. Прежде чем идти на переговоры, нужно понять, ради чего. Деньги? Прежнее место? Зауре наматывает на палец конец сантиметровой ленты и молчит.",
+            "kk": "Дәліз, терезе, шыныдағы қырау. Келіссөзге бармас бұрын не үшін екенін түсіну керек. Ақша ма? Бұрынғы орын ба? Зәуре сантиметр таспаның ұшын саусағына орап, үндемей тұр."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "Everyone asks how much. Nobody has asked what for.",
+              "ru": "Все спрашивают «сколько». А «зачем» никто не спросил.",
+              "kk": "Бәрі «қанша» деп сұрайды. Ал «не үшін» деп ешкім сұраған жоқ."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask: \"And what for?\" And wait for as long as necessary",
+                "ru": "Спросить: «А зачем?» И подождать, сколько понадобится",
+                "kk": "«Ал не үшін?» - деп сұрап, қанша керек болса, сонша күту"
+              },
+              "reply": {
+                "en": "So that it isn't written there that I'm a truant. My daughter can read already.",
+                "ru": "Чтобы там не было написано, что я прогульщица. Дочка уже читает.",
+                "kk": "Онда «жұмыстан қалған» деп жазылмасын. Қызым оқи алады енді."
+              },
+              "feedback": {
+                "en": "Not money and not even the machine by the window. One line in a document. You cross out the first point in your notes and write another one there.",
+                "ru": "Не деньги и даже не машинка у окна. Одна строка в документе. Ты зачёркиваешь в записях первый пункт и пишешь на его место другой.",
+                "kk": "Ақша да емес, терезе жанындағы машина да емес. Құжаттағы бір жол. Жазбаңдағы бірінші тармақты сызып, орнына басқасын жаздың."
+              },
+              "fact": {
+                "en": "Behind a demand there is an interest: what the demand is for. Whoever has understood the interest finds an agreement faster.",
+                "ru": "За требованием стоит интерес: ради чего оно. Кто понял интерес, тот быстрее находит соглашение.",
+                "kk": "Талаптың артында мүдде тұрады: ол не үшін керек. Мүддені түсінген адам келісімді тезірек табады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give her three slips of paper, \"money\", \"place\", \"name\", and ask her to put them in order",
+                "ru": "Дать ей три листочка, «деньги», «место», «имя», и попросить разложить по важности",
+                "kk": "«Ақша», «орын», «ат» деген үш қағаз беріп, маңыздылығына қарай қоюын өтіну"
+              },
+              "reply": {
+                "en": "Name. Then money. And the place... it turns out I don't want to go back there.",
+                "ru": "Имя. Потом деньги. А место... оказывается, я туда не хочу.",
+                "kk": "Ат. Сосын ақша. Ал орын... қайтқым келмейді екен."
+              },
+              "feedback": {
+                "en": "She herself is surprised by the third slip and turns it over to see whether there is anything on the back. With such a list one can go to negotiations. You take two slips with you.",
+                "ru": "Третьему листочку она удивляется сама и переворачивает: нет ли чего на обороте. С таким списком можно идти на переговоры. Два листочка ты берёшь с собой.",
+                "kk": "Үшінші қағазға өзі таңғалып, сыртында бірдеңе бар ма деп аударып қарады. Мұндай тізіммен келіссөзге баруға болады. Екі қағазды өзіңмен алдың."
+              },
+              "fact": {
+                "en": "People do not always know at once what they want. Simple tools, even slips of paper, help to sort it out.",
+                "ru": "Люди не всегда сразу знают, чего хотят. Простые приёмы, даже листочки бумаги, помогают разобраться.",
+                "kk": "Адам не қалайтынын бірден біле бермейді. Қарапайым тәсіл, тіпті қағаз қиындысы да, анықтауға көмектеседі."
+              },
+              "traits": [
+                "analysis",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:25",
+          "title": {
+            "en": "One floor lower",
+            "ru": "Этажом ниже",
+            "kk": "Бір қабат төменде"
+          },
+          "place": "court",
+          "situation": {
+            "en": "You meet by the coffee machine. Damir Kairatovich has spoken with the company: they are ready to pay. But they ask to leave the line about absence, \"because the system will not allow it to be changed\". The machine gives him a tea instead of coffee.",
+            "ru": "Вы встречаетесь у кофейного автомата. Дамир Кайратович поговорил с компанией: заплатить готовы. Но строку о прогуле просят оставить, «система не даёт изменить». Вместо кофе автомат наливает ему чай.",
+            "kk": "Кофе автоматының жанында кездестіңдер. Дамир Қайратұлы компаниямен сөйлесті: төлеуге дайын. Бірақ прогул туралы жолды қалдыруды сұрайды, «жүйе өзгертуге мүмкіндік бермейді». Автомат кофенің орнына шай құйды."
+          },
+          "visitor": {
+            "id": "opponent",
+            "name": {
+              "en": "Damir Kairatovich, company lawyer",
+              "ru": "Дамир Кайратович, юрист компании",
+              "kk": "Дамир Қайратұлы, компания заңгері"
+            },
+            "line": {
+              "en": "Three salaries. What difference does one line make to her?",
+              "ru": "Три оклада. Какая ей разница, одна строчка?",
+              "kk": "Үш жалақы. Бір жолдың оған қандай айырмасы бар?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Tell him honestly: for her the line is more important than money. And why",
+                "ru": "Честно сказать: для неё эта строка важнее денег. И объяснить почему",
+                "kk": "Шынын айту: ол үшін бұл жол ақшадан маңызды. Себебін түсіндіру"
+              },
+              "reply": {
+                "en": "Her daughter reads... All right. I'll tell them that a system can be repaired.",
+                "ru": "Дочка читает... Понял. Скажу им, что систему можно и починить.",
+                "kk": "Қызы оқиды... Түсіндім. Жүйені жөндеуге болатынын айтамын."
+              },
+              "feedback": {
+                "en": "He goes to the window to call, and you hear: \"No, it's not stubbornness. Listen to me.\" In four minutes he returns with the tea, already cold, and with the line.",
+                "ru": "Он отходит к окну звонить, и до тебя доносится: «Нет, это не упрямство. Послушайте меня». Через четыре минуты он возвращается с остывшим чаем и с нужной строкой.",
+                "kk": "Ол терезеге барып қоңырау шалды: «Жоқ, бұл қыңырлық емес. Мені тыңдаңыздар», - дегені естілді. Төрт минуттан кейін суыған шаймен және керек жолмен оралды."
+              },
+              "fact": {
+                "en": "The other side's lawyer is not an enemy. Often it is they who explain to their client what is reasonable.",
+                "ru": "Юрист другой стороны - не враг. Часто именно он объясняет своему клиенту, что разумно.",
+                "kk": "Қарсы жақтың заңгері - жау емес. Көбіне өз клиентіне ақылға қонымдысын дәл сол түсіндіреді."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Put two slips on the machine: \"Without the first one there is no second\"",
+                "ru": "Положить на автомат два листочка: «Без первого нет и второго»",
+                "kk": "Автоматтың үстіне екі қағаз қою: «Біріншісінсіз екіншісі де жоқ»"
+              },
+              "reply": {
+                "en": "\"Name\" and \"money\". In that order. You bargain in an unusual way.",
+                "ru": "«Имя» и «деньги». Именно в таком порядке. Необычно торгуетесь.",
+                "kk": "«Ат» пен «ақша». Дәл осы ретпен. Саудаңыз ерекше екен."
+              },
+              "feedback": {
+                "en": "He takes the first slip and goes to call. The conversation is long, the tea gets cold. In the end: \"They'll change the line. But two salaries instead of three.\" You go to ask Zaure.",
+                "ru": "Он берёт первый листочек и идёт звонить. Разговор долгий, чай стынет. Итог: «Строку исправят. Но два оклада вместо трёх». Ты идёшь спрашивать Зауре.",
+                "kk": "Бірінші қағазды алып, қоңырау шалуға кетті. Әңгіме ұзақ, шай суып қалды. Нәтиже: «Жолды түзетеді. Бірақ үш емес, екі жалақы». Зәуреден сұрауға бардың."
+              },
+              "fact": {
+                "en": "In negotiations it is important to know in advance what you will not give up, and where you can yield.",
+                "ru": "В переговорах важно заранее знать, чего ты не уступишь, а где можешь подвинуться.",
+                "kk": "Келіссөзде неден бас тартпайтыныңды, қай жерде жол бере алатыныңды алдын ала білу маңызды."
+              },
+              "traits": [
+                "decisiveness",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:40",
+          "title": {
+            "en": "An exact line",
+            "ru": "Точная строка",
+            "kk": "Нақты жол"
+          },
+          "place": "court",
+          "situation": {
+            "en": "The agreement is being written on the window sill. The sides have agreed in words, now it has to be put on paper. Three versions of the same point. Which one will work in a month, when everybody has forgotten this conversation?",
+            "ru": "Соглашение пишется на подоконнике. На словах стороны договорились, теперь это нужно перенести на бумагу. Три варианта одного пункта. Какой сработает через месяц, когда этот разговор все забудут?",
+            "kk": "Келісім терезе алдында жазылып жатыр. Ауызша келісілді, енді қағазға түсіру керек. Бір тармақтың үш нұсқасы. Бір айдан кейін, бәрі бұл әңгімені ұмытқанда, қайсысы істейді?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The first version",
+                "ru": "Первый вариант",
+                "kk": "Бірінші нұсқа"
+              },
+              "feedback": {
+                "en": "And when will the opportunity appear? In a week, in a year? Look for a version by which one can check whether the promise has been kept.",
+                "ru": "А когда появится возможность? Через неделю, через год? Поищи вариант, по которому можно проверить, сдержано ли обещание.",
+                "kk": "Ал мүмкіндік қашан болады? Бір аптадан кейін бе, бір жылдан ба? Уәденің орындалғанын тексеруге болатын нұсқаны ізде."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The second version",
+                "ru": "Второй вариант",
+                "kk": "Екінші нұсқа"
+              },
+              "feedback": {
+                "en": "Who, what, by when and how we shall know. Damir Kairatovich reads it and adds a comma himself. \"Now it's good.\" Both of you, it turns out, love exact commas.",
+                "ru": "Кто, что, до какого числа и как мы об этом узнаем. Дамир Кайратович читает и сам добавляет запятую. «Вот теперь хорошо». Оба вы, оказывается, любите точные запятые.",
+                "kk": "Кім, нені, қай күнге дейін және оны қалай білеміз. Дамир Қайратұлы оқып, үтірін өзі қосты. «Енді жақсы». Екеуің де дәл үтірді жақсы көреді екенсіңдер."
+              },
+              "fact": {
+                "en": "A good agreement answers four questions: who, what, when, and what will happen if it is not done.",
+                "ru": "Хороший договор отвечает на четыре вопроса: кто, что, когда и что будет, если этого не сделать.",
+                "kk": "Жақсы шарт төрт сұраққа жауап береді: кім, не, қашан және орындалмаса не болады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The third version",
+                "ru": "Третий вариант",
+                "kk": "Үшінші нұсқа"
+              },
+              "feedback": {
+                "en": "Warm, but it obliges nobody to anything. Zaure needs the line in the document to be changed. Where is that written?",
+                "ru": "Тепло, но никого ни к чему не обязывает. Зауре нужно, чтобы изменили строку в документе. Где это написано?",
+                "kk": "Жылы, бірақ ешкімді ештеңеге міндеттемейді. Зәуреге құжаттағы жолдың өзгергені керек. Бұл қайда жазылған?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Point 1",
+              "ru": "Пункт 1",
+              "kk": "1-тармақ"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "The company will correct the record as soon as it has the opportunity",
+                  "ru": "Компания исправит запись, как только появится возможность",
+                  "kk": "Компания мүмкіндік болған кезде жазбаны түзетеді"
+                }
+              },
+              {
+                "text": {
+                  "en": "The company will correct the record by 25 December and give Zaure a copy",
+                  "ru": "Компания исправит запись до 25 декабря и выдаст Зауре копию",
+                  "kk": "Компания жазбаны 25 желтоқсанға дейін түзетіп, Зәуреге көшірмесін береді"
+                }
+              },
+              {
+                "text": {
+                  "en": "The company regrets everything and wishes Zaure success",
+                  "ru": "Компания обо всём сожалеет и желает Зауре успехов",
+                  "kk": "Компания бәріне өкініш білдіріп, Зәуреге сәттілік тілейді"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "17:00",
+          "title": {
+            "en": "\"Is everything clear to you?\"",
+            "ru": "«Вам всё понятно?»",
+            "kk": "«Сізге бәрі түсінікті ме?»"
+          },
+          "place": "court",
+          "situation": {
+            "en": "The judge reads the agreement to the end, moving a pencil along the lines. Then she lifts her eyes and asks not you but Zaure: \"Is everything clear to you here?\" Zaure nods. You know this nod: it is a little too quick.",
+            "ru": "Судья читает соглашение до конца, ведя карандашом по строкам. Потом поднимает глаза и спрашивает не тебя, а Зауре: «Вам здесь всё понятно?» Зауре кивает. Этот кивок тебе знаком: он чуть быстрее, чем надо.",
+            "kk": "Судья келісімді қарындашпен жолдап, соңына дейін оқыды. Сосын сенен емес, Зәуреден: «Мұнда сізге бәрі түсінікті ме?» - деп сұрады. Зәуре басын изеді. Бұл саған таныс: сәл тым тез."
+          },
+          "visitor": {
+            "id": "judge",
+            "name": {
+              "en": "Judge Nurgalieva",
+              "ru": "Судья Нургалиева",
+              "kk": "Судья Нұрғалиева"
+            },
+            "line": {
+              "en": "Then please sign. If you're sure.",
+              "ru": "Тогда подписывайте. Если уверены.",
+              "kk": "Онда қол қойыңыз. Сенімді болсаңыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask for two more minutes and go through each point with Zaure in simple words",
+                "ru": "Попросить ещё две минуты и пройти с Зауре каждый пункт простыми словами",
+                "kk": "Тағы екі минут сұрап, Зәуремен әр тармақты қарапайым сөзбен өту"
+              },
+              "reply": {
+                "en": "Take five. I also prefer it when people know what they sign.",
+                "ru": "Берите пять. Мне тоже нравится, когда люди знают, что подписывают.",
+                "kk": "Беске дейін алыңыз. Адамның неге қол қоятынын білгені маған да ұнайды."
+              },
+              "feedback": {
+                "en": "\"'Parties' is who?\" asks Zaure. \"It's you and they.\" \"And I thought it was about parties with a cake.\" She laughs, the secretary laughs, and then she signs slowly, with a tail on the letter Z.",
+                "ru": "«А \"стороны\" - это кто?» - спрашивает Зауре. «Это вы и они». «А я думала, стены». Смеётся она, смеётся секретарь, а потом она медленно подписывает, с хвостиком у буквы «З».",
+                "kk": "«\"Тараптар\" деген кім?» - деп сұрады Зәуре. «Бұл - сіз және олар». «Ал мен қабырға екен десем». Ол күлді, хатшы күлді, сосын «З» әрпінің құйрығымен баяу қол қойды."
+              },
+              "fact": {
+                "en": "A person has the right to understand every word before signing. \"I'll explain\" is one of the main phrases of a lawyer.",
+                "ru": "Человек вправе понимать каждое слово, прежде чем подписать. «Я объясню» - одна из главных фраз юриста.",
+                "kk": "Адам қол қоймас бұрын әр сөзді түсінуге құқылы. «Түсіндіремін» - заңгердің басты сөздерінің бірі."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Zaure to retell in her own words what she is signing",
+                "ru": "Попросить Зауре пересказать своими словами, что она подписывает",
+                "kk": "Зәуреден неге қол қойып жатқанын өз сөзімен айтып беруін өтіну"
+              },
+              "reply": {
+                "en": "An excellent habit. I'm listening too.",
+                "ru": "Отличная привычка. Я тоже послушаю.",
+                "kk": "Тамаша әдет. Мен де тыңдайын."
+              },
+              "feedback": {
+                "en": "\"They write that I worked. They pay by the twenty-fifth. And I don't complain any more.\" A pause. \"And I don't!\" You have to explain only the point about the copy. Then she signs.",
+                "ru": "«Они пишут, что я работала. Платят до двадцать пятого. А я больше не жалуюсь». Пауза. «И не буду!» Пояснить пришлось только про копию. Потом она подписывает.",
+                "kk": "«Олар менің жұмыс істегенімді жазады. Жиырма бесіне дейін төлейді. Ал мен енді шағымданбаймын». Үнсіздік. «Шағымданбаймын да!» Тек көшірме туралы түсіндірдің. Сосын ол қол қойды."
+              },
+              "fact": {
+                "en": "If a person can retell a document, they have understood it. If they cannot, it is too early to sign.",
+                "ru": "Если человек может пересказать документ, он его понял. Если нет, подписывать рано.",
+                "kk": "Адам құжатты айтып бере алса, түсінгені. Айта алмаса, қол қоюға ерте."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:35",
+          "title": {
+            "en": "What could have gone wrong",
+            "ru": "Что могло пойти не так",
+            "kk": "Не қате кетуі мүмкін еді"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The office is warm, the scarf hangs where it was left in the morning. Bolat Serikovich has already heard everything: from the secretary, from the judge and from Zaure, who called him twice. He pours two cups of tea and opens a clean page.",
+            "ru": "В офисе тепло, шарф висит там, где остался утром. Болат Серикович уже всё знает: от секретаря, от судьи и от Зауре, которая звонила ему дважды. Он наливает две чашки чая и открывает чистую страницу.",
+            "kk": "Кеңседе жылы, шарфың таңертеңгі орнында ілулі. Болат Серікұлы бәрін біліп үлгерген: хатшыдан, судьядан және екі рет қоңырау шалған Зәуреден. Екі кесе шай құйып, таза бетті ашты."
+          },
+          "visitor": {
+            "id": "partner",
+            "name": {
+              "en": "Bolat Serikovich, senior lawyer",
+              "ru": "Болат Серикович, старший юрист",
+              "kk": "Болат Серікұлы, аға заңгер"
+            },
+            "line": {
+              "en": "Congratulations. And now tell me what could have gone wrong.",
+              "ru": "Поздравляю. А теперь расскажи, что могло пойти не так.",
+              "kk": "Құттықтаймын. Ал енді не қате кетуі мүмкін болғанын айт."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go through the day honestly, beginning with your own mistake",
+                "ru": "Честно разобрать день, начиная с собственной ошибки",
+                "kk": "Өз қатеңнен бастап, күнді адал талдау"
+              },
+              "reply": {
+                "en": "Good. Those who begin with other people's mistakes don't grow with me.",
+                "ru": "Хорошо. Кто начинает с чужих ошибок, у меня не растёт.",
+                "kk": "Жақсы. Бөтеннің қатесінен бастайтындар менде өспейді."
+              },
+              "feedback": {
+                "en": "It turns out to be a list of four lines and one exclamation mark. It stings a little. Then he draws a tick next to each one: \"You'll never do this again. That's what it is for.\"",
+                "ru": "Получается список из четырёх строк и одного восклицательного знака. Немного щиплет. Потом он ставит у каждой галочку: «Больше так не сделаешь. Для того и пишем».",
+                "kk": "Төрт жол мен бір леп белгісінен тұратын тізім шықты. Сәл шымшып тұр. Сосын ол әрқайсысына белгі қойды: «Енді бұлай істемейсің. Сол үшін жазамыз»."
+              },
+              "fact": {
+                "en": "After a hearing lawyers go through it like athletes after a match. A victory teaches too, if you look at it without pride.",
+                "ru": "После заседания юристы разбирают его, как спортсмены матч. Победа тоже учит, если смотреть без гордости.",
+                "kk": "Отырыстан кейін заңгерлер оны спортшылар матчты талдағандай қарайды. Тәкаппарсыз қарасаң, жеңіс те үйретеді."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Turn the question round: ask him about his first lost case",
+                "ru": "Перевернуть вопрос: спросить его о его первом проигранном деле",
+                "kk": "Сұрақты аударып, оның алғашқы жеңілген ісі туралы сұрау"
+              },
+              "reply": {
+                "en": "Ha. A goat. I lost a case about a goat. Sit down.",
+                "ru": "Ха. Коза. Я проиграл дело о козе. Садись.",
+                "kk": "Ха. Ешкі. Мен ешкі туралы істі ұтылғанмын. Отыр."
+              },
+              "feedback": {
+                "en": "The goat had two owners, three witnesses and its own opinion. You laugh until you cry. And at the end he says quietly: \"I did not check one date either.\" The lesson has been learned.",
+                "ru": "У козы было два хозяина, три свидетеля и собственное мнение. Ты смеёшься до слёз. А в конце он тихо говорит: «Я тоже не проверил одну дату». Урок усвоен.",
+                "kk": "Ешкінің екі иесі, үш куәгері және өз пікірі болған. Көзіңнен жас аққанша күлдің. Соңында ол ақырын: «Мен де бір күнді тексермегенмін», - деді. Сабақ алынды."
+              },
+              "fact": {
+                "en": "A large part of this profession is learned from older colleagues: in conversations, stories, shared cases.",
+                "ru": "Большую часть профессии перенимают у старших коллег: в разговорах, историях, общих делах.",
+                "kk": "Мамандықтың үлкен бөлігін аға әріптестерден үйренеді: әңгімеден, оқиғадан, ортақ істен."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "rest",
+              "text": {
+                "en": "You take out the napkin with the first sentence of the speech. He reads it and asks for the recipe of the lagman.",
+                "ru": "Ты достаёшь салфетку с первой фразой речи. Он читает и просит рецепт лагмана.",
+                "kk": "Сөзіңнің бірінші сөйлемі жазылған майлықты шығардың. Ол оқып, лағманның рецептін сұрады."
+              }
+            },
+            {
+              "unless": "rest",
+              "text": {
+                "en": "You take out the list of five objections. Four came true. He nods with respect and pushes the fresh biscuits to you.",
+                "ru": "Ты достаёшь список из пяти возражений. Четыре прозвучали. Он уважительно кивает и пододвигает свежие сушки.",
+                "kk": "Бес қарсылық тізімін шығардың. Төртеуі айтылды. Ол құрметпен бас изеп, жаңа тоқаштарды жылжытты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:55",
+          "title": {
+            "en": "A message from the workshop",
+            "ru": "Сообщение из мастерской",
+            "kk": "Шеберханадан хабарлама"
+          },
+          "place": "office",
+          "situation": {
+            "en": "An unknown number: \"Good evening. I'm from the workshop. The one with the needle. They say that from January we'll be paid less. Is that legal? Only don't tell anybody that I wrote.\" It seems she has remembered your number.",
+            "ru": "Неизвестный номер: «Добрый вечер. Я из мастерской. Которая с иголкой. Говорят, с января нам будут платить меньше. Это законно? Только не говорите, что я писала». Похоже, она запомнила твой номер.",
+            "kk": "Белгісіз нөмір: «Қайырлы кеш. Мен шеберханаданмын. Ине ұстаған. Қаңтардан бастап аз төлейді дейді. Бұл заңды ма? Тек жазғанымды айтпаңызшы». Нөміріңді есінде сақтаған сияқты."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Answer: \"I won't tell. I can't judge without the contract. Come on Thursday, the first talk is free\"",
+                "ru": "Ответить: «Не скажу. Без договора судить не могу. Приходите в четверг, первая беседа бесплатно»",
+                "kk": "Жауап беру: «Айтпаймын. Шартсыз баға бере алмаймын. Бейсенбіде келіңіз, алғашқы кеңес тегін»"
+              },
+              "feedback": {
+                "en": "The answer comes at once: \"May there be three of us?\" And a minute later: \"Five.\" You look for where in the office there are five chairs. One will have to be borrowed from the notary.",
+                "ru": "Ответ приходит сразу: «А можно втроём?» И через минуту: «Впятером». Ты прикидываешь, где в офисе взять пять стульев. Один придётся одолжить у нотариуса.",
+                "kk": "Жауап бірден келді: «Үшеулеп келсек бола ма?» Бір минуттан кейін: «Бесеулеп». Кеңседе бес орындықты қайдан табарыңды ойладың. Бірін нотариустан сұрауға тура келеді."
+              },
+              "fact": {
+                "en": "A lawyer does not give advice blindly. First the documents, then the answer. \"I need to look\" is an honest phrase.",
+                "ru": "Юрист не даёт советов вслепую. Сначала документы, потом ответ. «Нужно посмотреть» - честная фраза.",
+                "kk": "Заңгер көзсіз кеңес бермейді. Алдымен құжат, сосын жауап. «Қарауым керек» - адал сөз."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call her back, let her calm down and tell her which papers to collect this evening",
+                "ru": "Перезвонить, дать ей успокоиться и сказать, какие бумаги собрать уже сегодня",
+                "kk": "Қайта қоңырау шалып, тынышталуына мүмкіндік беріп, бүгін қандай қағаз жинау керегін айту"
+              },
+              "feedback": {
+                "en": "She speaks in a whisper, because the children are asleep at home. Contract, pay slips, messages from the manager. \"I'll write it all down,\" she whispers. \"I have a needle and a pen.\"",
+                "ru": "Она говорит шёпотом: дома спят дети. Договор, расчётные листки, сообщения от начальника. «Всё записываю, - шепчет она. - Иголка есть, ручка тоже».",
+                "kk": "Ол сыбырлап сөйлейді: үйінде балалары ұйықтап жатыр. Шарт, жалақы парақтары, бастықтың хабарламалары. «Бәрін жазып жатырмын, - деп сыбырлады ол. - Инем де, қаламым да бар»."
+              },
+              "fact": {
+                "en": "Helping one person often helps others to speak out. Rights are more easily defended together.",
+                "ru": "Помощь одному часто помогает заговорить другим. Отстаивать права легче вместе.",
+                "kk": "Біреуге көрсетілген көмек басқалардың да сөйлеуіне көмектеседі. Құқықты бірге қорғау оңай."
+              },
+              "traits": [
+                "empathy",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:10",
+          "title": {
+            "en": "\"One minute\"",
+            "ru": "«На одну минуту»",
+            "kk": "«Бір минутқа»"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Gulnara comes in with a tray of pies and a thick contract under her arm. The landlord has offered to extend the lease of the cafe, signing is tomorrow at nine. \"Just look with one eye. For a lawyer it's one minute, isn't it?\"",
+            "ru": "Заходит Гульнара с подносом пирожков и толстым договором под мышкой. Владелец предлагает продлить аренду кафе, подписать нужно завтра в девять. «Гляньте одним глазком. Юристу же это минута?»",
+            "kk": "Гүлнара бір науа бәлішпен, қолтығында қалың шартпен кірді. Ғимарат иесі кафенің жалға алу мерзімін ұзартуды ұсыныпты, ертең тоғызда қол қою керек. «Бір көзбен қарай салыңызшы. Заңгерге бір минут қой?»"
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Gulnara, cafe owner",
+              "ru": "Гульнара, хозяйка кафе",
+              "kk": "Гүлнара, кафе иесі"
+            },
+            "line": {
+              "en": "There are cherry ones and potato ones. I'll wait, I'm in no hurry.",
+              "ru": "Тут с вишней и с картошкой. Я подожду, мне не к спеху.",
+              "kk": "Мұнда шиелі де, картоптысы да бар. Күтемін, асықпаймын."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say honestly: \"Twelve pages are an hour, not a minute. Sit down, we'll read them together\"",
+                "ru": "Сказать честно: «Двенадцать страниц - это час, а не минута. Садитесь, прочитаем вместе»",
+                "kk": "Шынын айту: «Он екі бет - бір минут емес, бір сағат. Отырыңыз, бірге оқимыз»"
+              },
+              "reply": {
+                "en": "An hour? For me? Then take two cherry ones.",
+                "ru": "Час? Ради меня? Тогда берите два с вишней.",
+                "kk": "Бір сағат па? Мен үшін бе? Онда шиелі екеуін алыңыз."
+              },
+              "feedback": {
+                "en": "You read aloud, she writes questions on a napkin. By the fifth page there are nine of them, and four pies fewer. You will be home late. But tomorrow she will not sign blindly.",
+                "ru": "Ты читаешь вслух, она пишет вопросы на салфетке. К пятой странице их девять, а пирожков на четыре меньше. Домой выйдет поздно. Зато завтра она не подпишет вслепую.",
+                "kk": "Сен дауыстап оқисың, ол сұрақтарын майлыққа жазады. Бесінші бетке дейін сұрақ тоғызға жетті, бәліш төртеуге азайды. Үйге кеш қайтасың. Есесіне ертең ол көзсіз қол қоймайды."
+              },
+              "fact": {
+                "en": "\"Look for a minute\" is the most frequent request to lawyers. But a hurried look can cost more than no look at all.",
+                "ru": "«Глянь на минутку» - самая частая просьба к юристам. Но беглый взгляд может стоить дороже, чем никакого.",
+                "kk": "«Бір минутқа қарай салшы» - заңгерлерге ең жиі өтініш. Бірақ үстірт қарау мүлде қарамағаннан қымбатқа түсуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Advise her not to sign at nine, and write to the landlord for her: \"We need two days\"",
+                "ru": "Посоветовать не подписывать в девять и вместе написать владельцу: «Нам нужно два дня»",
+                "kk": "Тоғызда қол қоймауға кеңес беріп, иесіне бірге жазу: «Бізге екі күн керек»"
+              },
+              "reply": {
+                "en": "And is that allowed? He said: tomorrow or never.",
+                "ru": "А так можно? Он сказал: завтра или никогда.",
+                "kk": "Солай істеуге бола ма? Ол «ертең немесе ешқашан» деді."
+              },
+              "feedback": {
+                "en": "The landlord answers in three minutes: \"All right, till Friday.\" Gulnara looks at the telephone as at a conjuring trick. While she is wondering, you open page one all the same.",
+                "ru": "Владелец отвечает через три минуты: «Хорошо, до пятницы». Гульнара смотрит на телефон, как на фокус. Пока она удивляется, ты всё-таки открываешь первую страницу.",
+                "kk": "Иесі үш минуттан кейін жауап берді: «Жарайды, жұмаға дейін». Гүлнара телефонға сиқырға қарағандай қарады. Ол таңғалып тұрғанда, бірінші бетті бәрібір аштың."
+              },
+              "fact": {
+                "en": "If you are being hurried to sign, this is a reason to slow down. Usually a couple of days can be agreed.",
+                "ru": "Если с подписью торопят, это повод притормозить. Обычно пару дней можно выпросить.",
+                "kk": "Қол қоюға асықтырса, бұл - баяулауға себеп. Әдетте екі-үш күн сұрап алуға болады."
+              },
+              "traits": [
+                "decisiveness",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "title": {
+            "en": "The smallest letters",
+            "ru": "Самые мелкие буквы",
+            "kk": "Ең ұсақ әріптер"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Page seven of Gulnara's contract. The letters have become smaller here, as if they were shy. Four points, three ordinary. Which one will you underline in red?",
+            "ru": "Седьмая страница договора Гульнары. Буквы здесь стали мельче, будто стесняются. Четыре пункта, три из них обычные. Какой ты подчеркнёшь красным?",
+            "kk": "Гүлнара шартының жетінші беті. Мұнда әріптер ұялғандай ұсақтап кетіпті. Төрт тармақ, үшеуі қалыпты. Қайсысының астын қызылмен сызасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "7.1 or 7.2",
+                "ru": "7.1 или 7.2",
+                "kk": "7.1 не 7.2"
+              },
+              "feedback": {
+                "en": "These are ordinary duties, and Gulnara's cafe shines anyway. Look for a point where one side can do everything and the other nothing.",
+                "ru": "Обычные обязанности, а кафе у Гульнары и так блестит. Поищи пункт, где одной стороне можно всё, а другой ничего.",
+                "kk": "Бұл - әдеттегі міндеттер, Гүлнараның кафесі онсыз да жарқырап тұр. Бір жаққа бәрі, екіншісіне ештеңе болмайтын тармақты ізде."
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "7.3",
+                "ru": "7.3",
+                "kk": "7.3"
+              },
+              "feedback": {
+                "en": "\"At any time. Without warning,\" reads Gulnara and puts down the pie. You offer another wording: \"once a year, with three months' notice\". She writes it on her palm, for safety.",
+                "ru": "«В любое время. Без предупреждения», - читает Гульнара и откладывает пирожок. Ты предлагаешь другое: «раз в год, предупредив за три месяца». Она пишет это на ладони, для верности.",
+                "kk": "«Кез келген уақытта. Ескертусіз», - деп оқып, Гүлнара бәлішін қойды. Басқасын ұсындың: «жылына бір рет, үш ай бұрын ескертіп». Ол сенімді болсын деп алақанына жазып алды."
+              },
+              "fact": {
+                "en": "The terms of a contract can be discussed before signing. After the signature it is much harder.",
+                "ru": "Условия договора можно обсуждать до подписи. После неё это намного труднее.",
+                "kk": "Шарт талаптарын қол қойғанға дейін талқылауға болады. Одан кейін әлдеқайда қиын."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "7.4",
+                "ru": "7.4",
+                "kk": "7.4"
+              },
+              "feedback": {
+                "en": "Two copies are good: one for each. The danger is in a point about money and surprise.",
+                "ru": "Два экземпляра - это хорошо: каждому по одному. Опасность в пункте про деньги и внезапность.",
+                "kk": "Екі дана - жақсы: әрқайсысына біреуден. Қауіп ақша мен күтпеген жағдай туралы тармақта."
+              },
+              "traits": [],
+              "items": [
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Lease of the cafe",
+              "ru": "Аренда кафе",
+              "kk": "Кафені жалға алу"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "7.1 The rent is paid before the 5th day of the month",
+                  "ru": "7.1 Аренда оплачивается до 5 числа месяца",
+                  "kk": "7.1 Жалға алу ақысы айдың 5-іне дейін төленеді"
+                }
+              },
+              {
+                "text": {
+                  "en": "7.2 The tenant keeps the premises clean",
+                  "ru": "7.2 Арендатор содержит помещение в чистоте",
+                  "kk": "7.2 Жалға алушы орынды таза ұстайды"
+                }
+              },
+              {
+                "text": {
+                  "en": "7.3 The owner may raise the rent at any time without warning",
+                  "ru": "7.3 Владелец может повысить плату в любое время без предупреждения",
+                  "kk": "7.3 Иесі ақыны кез келген уақытта ескертусіз көтере алады"
+                }
+              },
+              {
+                "text": {
+                  "en": "7.4 The contract is made in two copies",
+                  "ru": "7.4 Договор составлен в двух экземплярах",
+                  "kk": "7.4 Шарт екі данада жасалған"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "18:55",
+          "title": {
+            "en": "The last shelf",
+            "ru": "Последняя полка",
+            "kk": "Соңғы сөре"
+          },
+          "place": "workshop",
+          "situation": {
+            "en": "Zaure has asked you to come with her to collect her things: alone she is uneasy. The workshop is empty, a single lamp is on. In a box: scissors, a thimble, a cup with a cat. On the seventh machine somebody has left a reel of blue thread with a ribbon.",
+            "ru": "Зауре попросила зайти с ней за вещами: одной ей не по себе. Мастерская пустая, горит одна лампа. В коробке ножницы, напёрсток, кружка с котом. На седьмой машинке кто-то оставил катушку синих ниток с бантиком.",
+            "kk": "Зәуре заттарын алуға бірге баруды өтінді: жалғыз ыңғайсыз екен. Шеберхана бос, бір шам жанып тұр. Қорапта қайшы, оймақ, мысық суреті бар кесе. Жетінші машинада біреу бантикпен көк жіп қалдырыпты."
+          },
+          "visitor": {
+            "id": "seamstress",
+            "name": {
+              "en": "Zaure, seamstress",
+              "ru": "Зауре, швея",
+              "kk": "Зәуре, тігінші"
+            },
+            "line": {
+              "en": "I can't pay much. But I'll sew you a jacket. A real one.",
+              "ru": "Много заплатить я не смогу. Но пиджак вам сошью. Настоящий.",
+              "kk": "Көп төлей алмаймын. Бірақ сізге пиджак тігіп беремін. Нағыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Thank her and refuse: the work is paid under the contract, and the button is already priceless",
+                "ru": "Поблагодарить и отказаться: работа оплачена по договору, а пуговица и так бесценна",
+                "kk": "Рақмет айтып, бас тарту: жұмыс шарт бойынша төленген, ал түйменің өзі баға жетпес"
+              },
+              "reply": {
+                "en": "Then I'll embroider a small scale of justice inside the pocket. Nobody will see.",
+                "ru": "Тогда вышью внутри кармана маленькие весы. Никто не увидит.",
+                "kk": "Онда қалтаның ішіне кішкентай таразы кестелеймін. Ешкім көрмейді."
+              },
+              "feedback": {
+                "en": "You argue for three minutes and lose: it is impossible to win against her. She puts the reel into the box on the very top. On the ribbon there are six signatures, all small.",
+                "ru": "Вы спорите три минуты, и ты проигрываешь: победить её невозможно. Катушку она кладёт в коробку на самый верх. На ленточке шесть подписей, все мелкие.",
+                "kk": "Үш минут дауласып, ұтылдың: оны жеңу мүмкін емес. Катушканы қораптың ең үстіне қойды. Таспада алты қолтаңба бар, бәрі ұсақ."
+              },
+              "fact": {
+                "en": "Payment for a lawyer's work is agreed beforehand and honestly. Then gratitude stays gratitude and not a debt.",
+                "ru": "Об оплате работы юриста договариваются заранее и честно. Тогда благодарность остаётся благодарностью, а не долгом.",
+                "kk": "Заңгер еңбегінің ақысын алдын ала, адал келіседі. Сонда алғыс қарыз емес, алғыс болып қалады."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask what she would sew if it were her own workshop",
+                "ru": "Спросить, что бы она шила, если бы мастерская была её собственной",
+                "kk": "Шеберхана өзінікі болса, не тігер еді деп сұрау"
+              },
+              "reply": {
+                "en": "Dresses with pockets. With big ones! ...Why are you taking out a notebook?",
+                "ru": "Платья с карманами. С большими! ...А зачем вы достаёте блокнот?",
+                "kk": "Қалтасы бар көйлектер. Үлкен қалталы! ...Блокнотты неге шығардыңыз?"
+              },
+              "feedback": {
+                "en": "By the tenth minute the sheet has a list: how to register, where to find a room, whom to ask. The name is already there too: \"Order 218\". She laughs, but does not cross it out.",
+                "ru": "К десятой минуте на листе список: как открыть своё дело, где искать помещение, кого спросить. И название уже есть: «Заказ 218». Она смеётся, но не зачёркивает.",
+                "kk": "Оныншы минутта парақта тізім бар: өз ісін қалай ашу, орынды қайдан іздеу, кімнен сұрау. Атауы да дайын: «218-тапсырыс». Ол күлді, бірақ сызып тастаған жоқ."
+              },
+              "fact": {
+                "en": "Lawyers not only argue in court. They help to open a business, make contracts and prevent disputes before they begin.",
+                "ru": "Юристы не только спорят в суде. Они помогают открыть дело, составить договор и предотвратить спор заранее.",
+                "kk": "Заңгерлер сотта дауласып қана қоймайды. Олар іс ашуға, шарт жасауға, дауды алдын ала болдырмауға көмектеседі."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "19:30",
+          "title": {
+            "en": "The light on the table",
+            "ru": "Свет на столе",
+            "kk": "Үстелдегі жарық"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The office is empty. Behind the window are the lights of Astana and fine snow. The folder has become four times thicker than in the morning. On the jacket is a button sewn on so that it could hold a door. The telephone is silent, at last.",
+            "ru": "Офис пуст. За окном огни Астаны и мелкий снег. Папка стала вчетверо толще, чем утром. На пиджаке пуговица, пришитая так, что удержит дверь. Телефон наконец-то молчит.",
+            "kk": "Кеңсе бос. Терезе сыртында Астананың шамдары мен ұсақ қар. Папка таңертеңгіден төрт есе қалыңдады. Пиджакта есікті ұстап тұрардай берік тігілген түйме. Телефон ақыры үндемейді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put the case in order: copies, dates, a note for the colleague with the flu",
+                "ru": "Привести дело в порядок: копии, даты, записка коллеге с гриппом",
+                "kk": "Істі ретке келтіру: көшірмелер, күндер, тұмауратқан әріптеске жазба"
+              },
+              "feedback": {
+                "en": "\"She was hiding not a lie but a sick daughter. Get well.\" Twenty minutes, and the folder closes with a soft sound. Anyone who opens it in a year will understand everything.",
+                "ru": "«Она скрывала не ложь, а больную дочку. Выздоравливай». Двадцать минут, и папка закрывается с мягким звуком. Кто откроет её через год, всё поймёт.",
+                "kk": "«Ол өтірікті емес, ауырған қызын жасырған. Тез жазыл». Жиырма минут, папка жұмсақ жабылды. Бір жылдан кейін ашқан адам бәрін түсінеді."
+              },
+              "fact": {
+                "en": "A finished case is kept for years. Order in it is respect for those who will open it after you.",
+                "ru": "Законченное дело хранят годами. Порядок в нём - уважение к тем, кто откроет его после тебя.",
+                "kk": "Аяқталған істі жылдап сақтайды. Ондағы тәртіп - сенен кейін ашатын адамға құрмет."
+              },
+              "traits": [
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Turn off the lamp, wind the scarf round you and walk home on foot",
+                "ru": "Выключить лампу, намотать шарф и пойти домой пешком",
+                "kk": "Шамды өшіріп, шарфыңды орап, үйге жаяу кету"
+              },
+              "feedback": {
+                "en": "The snow crunches, your breath turns into clouds. By the third crossing the dates stop jumping in your head. By the fifth there remains only one: 14 October, soup without carrots.",
+                "ru": "Снег хрустит, дыхание превращается в облачка. К третьему перекрёстку даты перестают прыгать в голове. К пятому остаётся одна: 14 октября, суп без моркови.",
+                "kk": "Қар сықырлайды, демің буға айналады. Үшінші қиылыста баста күндер секіруін қойды. Бесіншісінде біреуі ғана қалды: 14 қазан, сәбізсіз сорпа."
+              },
+              "fact": {
+                "en": "Cases follow a lawyer home. To be able to leave them in the office is a skill that is learned for years.",
+                "ru": "Дела идут за юристом домой. Умение оставлять их в офисе нарабатывают годами.",
+                "kk": "Істер заңгермен бірге үйге еріп барады. Оларды кеңседе қалдыра білуді жылдап үйренеді."
+              },
+              "traits": [
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write to your mother: \"How are you? Do you need anything?\" And call without waiting for an answer",
+                "ru": "Написать маме: «Как ты? Не нужно ли чего?» И позвонить, не дожидаясь ответа",
+                "kk": "Анаңа: «Қалайсың? Бірдеңе керек пе?» - деп жазып, жауабын күтпей қоңырау шалу"
+              },
+              "feedback": {
+                "en": "\"What's happened?\" your mother is alarmed. \"Nothing. A woman sewed a button on for me today.\" Your mother is silent and says: \"You could have asked me.\" There is a lot of love in this reproach.",
+                "ru": "«Что случилось?» - пугается мама. «Ничего. Мне сегодня пришили пуговицу». Мама молчит, потом вздыхает: «А маме сказать?» В этом упрёке много любви.",
+                "kk": "«Не болды?» - деп шошыды анаң. «Ештеңе. Бүгін маған түйме тігіп берді». Анаң үндемей тұрып: «Маған айтпайсың ба», - деді. Бұл өкпеде махаббат көп."
+              },
+              "fact": {
+                "en": "Behind every case there is somebody's family, daughter, home. After such days you feel like calling your own.",
+                "ru": "За каждым делом стоит чья-то семья, дочка, дом. После таких дней хочется позвонить своим.",
+                "kk": "Әр істің артында біреудің отбасы, қызы, үйі тұрады. Мұндай күннен кейін өз жақындарыңа қоңырау шалғың келеді."
+              },
+              "traits": [
+                "empathy"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

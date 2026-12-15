@@ -637,6 +637,3011 @@
           ]
         }
       ]
+    },
+    {
+      "id": "trust-day",
+      "title": {
+        "en": "A day of trust",
+        "ru": "День доверия",
+        "kk": "Сенім күні"
+      },
+      "summary": {
+        "en": "A silent girl, a boy under the table, eight frightened pupils and a telephone that rings in the evening.",
+        "ru": "Молчаливая девочка, мальчик под столом, восемь испуганных учеников и телефон, который звонит вечером.",
+        "kk": "Үндемейтін қыз, үстел астындағы бала, сегіз үрейлі оқушы және кешке шырылдайтын телефон."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "08:30",
+          "title": {
+            "en": "Two new people",
+            "ru": "Двое новых",
+            "kk": "Екі жаңа адам"
+          },
+          "place": "office",
+          "situation": {
+            "en": "A youth centre in Almaty. You are a psychologist here. Yerlan Saparovich, the oldest of your colleagues, brings two thin folders and one thick cup of tea. Today there will be two first meetings, a group, and in the evening your turn at the helpline.",
+            "ru": "Молодёжный центр в Алматы. Ты здесь психолог. Ерлан Сапарович, самый опытный из коллег, приносит две тонкие папки и одну большую чашку чая. Сегодня две первые встречи, группа, а вечером твоя очередь у телефона доверия.",
+            "kk": "Алматыдағы жастар орталығы. Сен мұнда психологсың. Ең тәжірибелі әріптесің Ерлан Сапарұлы екі жұқа папка мен бір үлкен кесе шай әкелді. Бүгін екі алғашқы кездесу, топ, ал кешке сенім телефонында сенің кезегің."
+          },
+          "visitor": {
+            "id": "mentor",
+            "name": {
+              "en": "Yerlan Saparovich, senior psychologist",
+              "ru": "Ерлан Сапарович, старший психолог",
+              "kk": "Ерлан Сапарұлы, аға психолог"
+            },
+            "line": {
+              "en": "A girl who is silent and a boy who hides. Which folder will you open?",
+              "ru": "Девочка, которая молчит, и мальчик, который прячется. Какую папку откроешь?",
+              "kk": "Үндемейтін қыз бен тығылатын бала. Қай папканы ашасың?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Open both and write out only facts: age, school, what has changed lately",
+                "ru": "Открыть обе и выписать только факты: возраст, школа, что недавно изменилось",
+                "kk": "Екеуін де ашып, тек деректерді жазу: жасы, мектебі, жақында не өзгерді"
+              },
+              "reply": {
+                "en": "\"What has changed.\" That's the right line. It is often empty.",
+                "ru": "«Что изменилось». Верная строка. Часто она пустая.",
+                "kk": "«Не өзгерді». Дұрыс жол. Ол көбіне бос тұрады."
+              },
+              "feedback": {
+                "en": "In the girl's folder the line is empty. In the boy's it says: \"Moved in October.\" You put a question mark next to the first one and drink half of the tea. It is still too hot.",
+                "ru": "В папке девочки эта строка пустая. В папке мальчика: «Переехал в октябре». Рядом с первой ты ставишь вопрос и выпиваешь полчашки чая. Слишком горячо.",
+                "kk": "Қыздың папкасында бұл жол бос. Баланыкінде: «Қазанда көшіп келді». Біріншісінің қасына сұрақ қойып, шайдың жартысын іштің. Тым ыстық екен."
+              },
+              "fact": {
+                "en": "Before a meeting a psychologist studies what is known, but tries not to decide beforehand what the person is like.",
+                "ru": "Перед встречей психолог изучает то, что известно, но старается не решать заранее, какой перед ним человек.",
+                "kk": "Кездесу алдында психолог белгілі деректі зерттейді, бірақ адамның қандай екенін алдын ала шешпеуге тырысады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Leave the folders closed and ask how these children came here: by themselves or were brought",
+                "ru": "Не открывать и спросить, как они сюда попали: сами или их привели",
+                "kk": "Ашпай, олардың мұнда қалай келгенін сұрау: өздері ме, әлде әкелді ме"
+              },
+              "reply": {
+                "en": "Both were brought. So first they will be angry with you. Fairly.",
+                "ru": "Обоих привели. Значит, сначала будут сердиться на тебя. И справедливо.",
+                "kk": "Екеуін де әкелді. Демек, алдымен саған ашуланады. Әділ ашу."
+              },
+              "feedback": {
+                "en": "Now you know the main thing: nobody asked them. You move the second chair so that it does not face yours. The folders you will have to read in the break.",
+                "ru": "Теперь ясно главное: их не спросили. Ты переставляешь второе кресло, чтобы оно не стояло лицом к твоему. А папки придётся читать в перерыве.",
+                "kk": "Енді ең бастысы белгілі: олардан ешкім сұрамаған. Екінші креслоны сенікіне қарсы тұрмайтындай етіп жылжыттың. Ал папканы үзілісте оқуға тура келеді."
+              },
+              "fact": {
+                "en": "Teenagers rarely come to a psychologist by themselves. The first task is not to help but to show that here they are not repaired.",
+                "ru": "Подростки редко приходят к психологу сами. Первая задача - не помочь, а показать, что здесь их не чинят.",
+                "kk": "Жасөспірімдер психологқа сирек өздері келеді. Алғашқы міндет - көмектесу емес, мұнда оларды «жөндемейтінін» көрсету."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:50",
+          "title": {
+            "en": "Three letters",
+            "ru": "Три письма",
+            "kk": "Үш хат"
+          },
+          "place": "office",
+          "situation": {
+            "en": "In the mail there are three new letters. The day is full, there is only one free hour, at eleven. To whom will you offer it?",
+            "ru": "В почте три новых письма. День заполнен, свободен только один час, в одиннадцать. Кому ты его предложишь?",
+            "kk": "Поштада үш жаңа хат бар. Күн толы, тек бір сағат бос, он бірде. Оны кімге ұсынасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The university",
+                "ru": "Университету",
+                "kk": "Университетке"
+              },
+              "feedback": {
+                "en": "Spring is far away, you can answer in the evening. In which letter is somebody having a bad time right now?",
+                "ru": "До весны далеко, ответить можно и вечером. А в каком письме кому-то плохо прямо сейчас?",
+                "kk": "Көктемге әлі ерте, кешке жауап беруге болады. Ал қай хатта біреуге дәл қазір қиын?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The boy's mother",
+                "ru": "Маме мальчика",
+                "kk": "Баланың анасына"
+              },
+              "feedback": {
+                "en": "She answers in a minute: \"We'll come. Is it all right if he is with a dinosaur?\" This is the very boy from the second folder. You write: \"The dinosaur is also welcome.\"",
+                "ru": "Она отвечает через минуту: «Придём. Ничего, если он с динозавром?» Это тот самый мальчик из второй папки. Ты пишешь: «Динозавру тоже будем рады».",
+                "kk": "Ол бір минутта жауап берді: «Келеміз. Динозаврымен келсе бола ма?» Бұл - екінші папкадағы бала. «Динозаврға да қуаныштымыз», - деп жаздың."
+              },
+              "fact": {
+                "en": "If a child suddenly stops going to school, there is almost always a reason. The earlier it is found, the easier it is to return.",
+                "ru": "Если ребёнок вдруг перестаёт ходить в школу, причина почти всегда есть. Чем раньше её найти, тем легче вернуться.",
+                "kk": "Бала кенет мектепке бармай қойса, себебі дерлік әрқашан бар. Ерте табылса, қайту оңай."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The student",
+                "ru": "Студенту",
+                "kk": "Студентке"
+              },
+              "feedback": {
+                "en": "The student is in a hurry, but he is not in trouble. Look who has been silent for a whole week.",
+                "ru": "Студент спешит, но он не в беде. Посмотри, кто молчит уже целую неделю.",
+                "kk": "Студент асығып тұр, бірақ оған қиын емес. Кімнің бір аптадан бері үндемей жүргеніне қара."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "University: asks for a lecture about stress, some time in spring",
+                  "ru": "Университет: просит лекцию о стрессе, когда-нибудь весной",
+                  "kk": "Университет: стресс туралы дәріс сұрайды, көктемде бір кезде"
+                },
+                "icon": "🎓"
+              },
+              {
+                "text": {
+                  "en": "Mother: her son is nine, he has not gone to school for a week and does not say why",
+                  "ru": "Мама: сыну девять, неделю не ходит в школу и не говорит почему",
+                  "kk": "Ана: ұлы тоғызда, бір аптадан бері мектепке бармайды, себебін айтпайды"
+                },
+                "icon": "✉️"
+              },
+              {
+                "text": {
+                  "en": "Student: needs ten people for a questionnaire by Friday",
+                  "ru": "Студент: до пятницы нужны десять человек для опроса",
+                  "kk": "Студент: жұмаға дейін сауалнамаға он адам керек"
+                },
+                "icon": "📋"
+              }
+            ]
+          }
+        },
+        {
+          "time": "09:10",
+          "title": {
+            "en": "The hood",
+            "ru": "Капюшон",
+            "kk": "Капюшон"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Aruzhan is fifteen. She sat down on the very edge of the chair and pulled the hood down to her eyebrows. Her father brought her: \"She's a stranger at home.\" From under the hood one can see a chin, an earphone and nothing else.",
+            "ru": "Аружан пятнадцать. Она села на самый край кресла и натянула капюшон до бровей. Её привёл папа: «Дома как чужая». Из-под капюшона видны подбородок, наушник и больше ничего.",
+            "kk": "Аружан он бесте. Креслоның ең шетіне отырып, капюшонын қасына дейін түсіріп алды. Әкесі әкелген: «Үйде бөтен адамдай». Капюшон астынан иегі мен құлаққабы ғана көрінеді."
+          },
+          "visitor": {
+            "id": "teen",
+            "name": {
+              "en": "Aruzhan, 15",
+              "ru": "Аружан, 15 лет",
+              "kk": "Аружан, 15 жаста"
+            },
+            "line": {
+              "en": "You'll tell my dad everything anyway. So let's just sit.",
+              "ru": "Вы всё равно всё расскажете папе. Так что давайте просто посидим.",
+              "kk": "Бәрібір бәрін әкеме айтасыз. Сондықтан жай отыра салайық."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Explain the rules at once: what stays in this room, and what you could not keep to yourself",
+                "ru": "Сразу объяснить правила: что останется здесь, а о чём промолчать ты не сможешь",
+                "kk": "Ережені бірден түсіндіру: не осында қалады, нені айтпай қала алмайсың"
+              },
+              "reply": {
+                "en": "Only if someone's in danger? And my marks don't count?",
+                "ru": "Только если кому-то опасно? А оценки не считаются?",
+                "kk": "Тек біреуге қауіп болса ма? Ал бағалар есепке кірмей ме?"
+              },
+              "feedback": {
+                "en": "\"Marks don't count.\" One earphone comes out. The conversation began with rules, like a contract, a little dry. But now she knows where the walls are.",
+                "ru": "«Оценки не считаются». Один наушник вынут. Разговор начался с правил, как договор, немного сухо. Зато теперь она знает, где стены.",
+                "kk": "«Бағалар есепке кірмейді». Бір құлаққабын шығарды. Әңгіме шарт сияқты ережеден, сәл құрғақ басталды. Есесіне ол енді қабырғаның қайда екенін біледі."
+              },
+              "fact": {
+                "en": "Confidentiality has limits: if life or safety is at risk, others must be told. This is said honestly at the first meeting.",
+                "ru": "У тайны разговора есть границы: если под угрозой жизнь или безопасность, молчать нельзя. Об этом честно говорят на первой встрече.",
+                "kk": "Құпиялылықтың шегі бар: өмірге не қауіпсіздікке қатер төнсе, үндемеуге болмайды. Мұны алғашқы кездесуде ашық айтады."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ],
+              "sets": "rules"
+            },
+            {
+              "text": {
+                "en": "Agree: \"Let's just sit.\" And push the box with coloured pencils to the middle of the table",
+                "ru": "Согласиться: «Давай посидим». И подвинуть коробку карандашей на середину стола",
+                "kk": "Келісу: «Отырайық». Сосын қарындаш қорабын үстелдің ортасына жылжыту"
+              },
+              "reply": {
+                "en": "...You're really not going to ask?",
+                "ru": "...Вы правда не будете спрашивать?",
+                "kk": "...Шынымен сұрамайсыз ба?"
+              },
+              "feedback": {
+                "en": "Six minutes of silence, the longest this week. Then she takes the grey pencil and draws a box with adhesive tape. Her father in the corridor can be heard walking to and fro.",
+                "ru": "Шесть минут тишины, самых длинных за неделю. Потом она берёт серый карандаш и рисует коробку, заклеенную скотчем. Слышно, как в коридоре ходит туда-сюда папа.",
+                "kk": "Алты минут тыныштық, аптадағы ең ұзағы. Сосын ол сұр қарындаш алып, скотчпен желімделген қорап салды. Дәлізде әкесінің ары-бері жүргені естіледі."
+              },
+              "fact": {
+                "en": "Silence is also a conversation. A psychologist learns not to fill it only because it is awkward.",
+                "ru": "Молчание - тоже разговор. Психолог учится не заполнять его только потому, что неловко.",
+                "kk": "Үнсіздік те - әңгіме. Психолог оны ыңғайсыз болғаны үшін ғана толтырмауды үйренеді."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "09:35",
+          "title": {
+            "en": "One question",
+            "ru": "Один вопрос",
+            "kk": "Бір сұрақ"
+          },
+          "place": "office",
+          "situation": {
+            "en": "She is looking out of the window. It seems one can ask one question. One only: after a bad one the hood will come down again. Which one will you choose?",
+            "ru": "Она смотрит в окно. Кажется, можно задать один вопрос. Только один: после неудачного капюшон опустится снова. Какой выберешь?",
+            "kk": "Ол терезеге қарап отыр. Бір сұрақ қоюға болатын сияқты. Тек біреу: сәтсіз болса, капюшон қайта түседі. Қайсысын таңдайсың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The first one",
+                "ru": "Первый",
+                "kk": "Біріншісі"
+              },
+              "feedback": {
+                "en": "To such a question everybody answers \"yes\", out of politeness. Which question cannot be closed with one word?",
+                "ru": "На такой вопрос все из вежливости отвечают «да». А на какой нельзя ответить одним словом?",
+                "kk": "Мұндай сұраққа бәрі сыпайылықтан «иә» дейді. Ал қайсысына бір сөзбен жауап беру мүмкін емес?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The second one",
+                "ru": "Второй",
+                "kk": "Екіншісі"
+              },
+              "feedback": {
+                "en": "There is already an accusation inside it. She would have to defend herself instead of telling you. Look for a question without a judgement.",
+                "ru": "Внутри уже обвинение. Ей придётся защищаться, а не рассказывать. Поищи вопрос без оценки.",
+                "kk": "Ішінде айып тұр. Ол айтып берудің орнына қорғанады. Бағалаусыз сұрақты ізде."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The third one",
+                "ru": "Третий",
+                "kk": "Үшіншісі"
+              },
+              "feedback": {
+                "en": "She thinks about it. \"To act surprised,\" she says at last. You do not understand yet what it means, but this is not \"fine\" any more.",
+                "ru": "Она думает. «Делать удивлённое лицо», - говорит она наконец. Ты пока не понимаешь, о чём это, но это уже не «нормально».",
+                "kk": "Ол ойланып қалды. «Таңғалған кейіп таныту», - деді ақыры. Мұның не екенін әзірге түсінбейсің, бірақ бұл енді «жақсы» деген жауап емес."
+              },
+              "fact": {
+                "en": "Open questions begin with \"what\", \"how\", \"tell me\". They let a person choose what to talk about.",
+                "ru": "Открытые вопросы начинаются с «что», «как», «расскажи». Они дают человеку самому выбрать, о чём говорить.",
+                "kk": "Ашық сұрақтар «не», «қалай», «айтып берші» деп басталады. Олар адамға не туралы айтуды өзі таңдауға мүмкіндік береді."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "In your notebook",
+              "ru": "В твоём блокноте",
+              "kk": "Блокнотыңда"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Is everything all right with you?",
+                  "ru": "У тебя всё нормально?",
+                  "kk": "Сенде бәрі жақсы ма?"
+                }
+              },
+              {
+                "text": {
+                  "en": "Why are you upsetting your father like this?",
+                  "ru": "Зачем ты так расстраиваешь папу?",
+                  "kk": "Әкеңді неге сонша ренжітесің?"
+                }
+              },
+              {
+                "text": {
+                  "en": "What was the hardest thing this week?",
+                  "ru": "Что на этой неделе было самым трудным?",
+                  "kk": "Осы аптада ең қиыны не болды?"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "09:50",
+          "title": {
+            "en": "The boxes",
+            "ru": "Коробки",
+            "kk": "Қораптар"
+          },
+          "place": "office",
+          "situation": {
+            "en": "It turns out that she knows everything. In January her father is being transferred to Aktau, and they are moving. She saw the letter by chance a month ago. He is silent, because he is afraid to upset her. And she is silent, because he is silent.",
+            "ru": "Оказывается, она всё знает. В январе папу переводят в Актау, и они переезжают. Письмо она увидела случайно месяц назад. Он молчит, потому что боится её расстроить. А она молчит, потому что молчит он.",
+            "kk": "Ол бәрін біледі екен. Қаңтарда әкесін Ақтауға ауыстырады, олар көшеді. Хатты бір ай бұрын кездейсоқ көріпті. Әкесі оны ренжітуден қорқып үндемейді. Ал ол әкесі үндемегендіктен үндемейді."
+          },
+          "visitor": {
+            "id": "teen",
+            "name": {
+              "en": "Aruzhan, 15",
+              "ru": "Аружан, 15 лет",
+              "kk": "Аружан, 15 жаста"
+            },
+            "line": {
+              "en": "He buys boxes and says they're for winter clothes. Who buys twenty boxes?",
+              "ru": "Он покупает коробки и говорит, что для зимних вещей. Кому нужно двадцать коробок?",
+              "kk": "Ол қорап сатып алып, қысқы киімге дейді. Жиырма қорап кімге керек?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say what you hear: \"It seems you are both carrying the same secret, each on their own\"",
+                "ru": "Сказать, что слышишь: «Похоже, вы несёте одну тайну вдвоём, но порознь»",
+                "kk": "Естігеніңді айту: «Екеуің бір құпияны бөлек-бөлек көтеріп жүрген сияқтысыңдар»"
+              },
+              "reply": {
+                "en": "Yes. And it's heavy, by the way. Heavier than the boxes.",
+                "ru": "Да. И она тяжёлая, между прочим. Тяжелее коробок.",
+                "kk": "Иә. Айтпақшы, ол ауыр. Қораптардан да ауыр."
+              },
+              "feedback": {
+                "en": "She takes off the hood to wipe her nose, and forgets to put it on again. No decision has been found. But for the first time in a month somebody else knows.",
+                "ru": "Она снимает капюшон, чтобы вытереть нос, и забывает надеть обратно. Решения пока нет. Но впервые за месяц об этом знает кто-то ещё.",
+                "kk": "Ол мұрнын сүрту үшін капюшонын шешіп, қайта киюді ұмытты. Шешім әзірге жоқ. Бірақ бір айда алғаш рет мұны тағы біреу біледі."
+              },
+              "fact": {
+                "en": "To say back in your own words what you have heard is a basic skill. A person sees that they have been understood, and goes on.",
+                "ru": "Вернуть услышанное своими словами - базовое умение. Человек видит, что его поняли, и говорит дальше.",
+                "kk": "Естігеніңді өз сөзіңмен қайтару - негізгі дағды. Адам өзін түсінгенін көріп, әрі қарай айтады."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw two columns together: what she loses by moving, and what can go with her",
+                "ru": "Вместе нарисовать два столбика: что она теряет с переездом и что можно взять с собой",
+                "kk": "Бірге екі баған сызу: көшкенде не жоғалтады, нені өзімен ала алады"
+              },
+              "reply": {
+                "en": "Zhanel doesn't fit into a box. Nor does the choir.",
+                "ru": "Жанель в коробку не влезет. И хор тоже.",
+                "kk": "Жанель қорапқа сыймайды. Хор да."
+              },
+              "feedback": {
+                "en": "In the left column there are nine lines, in the right one two: \"voice\" and \"cat\". She looks at it for a long time. \"The left one is longer. But I thought that it was endless.\"",
+                "ru": "В левом столбике девять строк, в правом две: «голос» и «кот». Она долго смотрит. «Левый длиннее. Но казалось, что он бесконечный».",
+                "kk": "Сол бағанда тоғыз жол, оң жақта екеу: «дауыс» пен «мысық». Ол ұзақ қарады. «Сол жағы ұзынырақ. Бірақ маған шексіз сияқты көрінетін»."
+              },
+              "fact": {
+                "en": "A worry that has been written down becomes countable. It does not disappear, but one can begin to work with it.",
+                "ru": "Записанная тревога становится конечной. Она не исчезает, но с ней уже можно работать.",
+                "kk": "Қағазға түскен алаңдау шектеулі болады. Ол жоғалмайды, бірақ онымен жұмыс істеуге болады."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:15",
+          "title": {
+            "en": "The right to know",
+            "ru": "Право знать",
+            "kk": "Білу құқығы"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Aruzhan has gone to wash her face. Her father Serik comes in at once and closes the door behind him. He is turning the car keys in his fingers. There are dark circles under his eyes, and on his sleeve there is a piece of brown tape.",
+            "ru": "Аружан ушла умыться. Сразу заходит её папа, Серик, и закрывает за собой дверь. Он крутит в пальцах ключи от машины. Под глазами круги, а к рукаву прилип кусочек коричневого скотча.",
+            "kk": "Аружан бетін жууға шықты. Сол сәтте әкесі Серік кіріп, есікті жапты. Саусақтарында көлік кілтін айналдырып тұр. Көзінің асты көгерген, ал жеңіне қоңыр скотчтың бір бөлігі жабысып қалыпты."
+          },
+          "visitor": {
+            "id": "father",
+            "name": {
+              "en": "Serik, Aruzhan's father",
+              "ru": "Серик, папа Аружан",
+              "kk": "Серік, Аружанның әкесі"
+            },
+            "line": {
+              "en": "Did she say something about me? I'm her father. I have the right to know.",
+              "ru": "Она говорила обо мне? Я отец. Я имею право знать.",
+              "kk": "Ол мен туралы бірдеңе айтты ма? Мен әкесімін. Білуге құқығым бар."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say calmly: \"She will tell you that herself. I can help you two to begin\"",
+                "ru": "Спокойно сказать: «Это она расскажет сама. Я могу помочь вам начать»",
+                "kk": "Сабырмен айту: «Мұны өзі айтады. Мен екеуіңізге бастауға көмектесе аламын»"
+              },
+              "reply": {
+                "en": "Herself... She hasn't told me anything herself since the summer.",
+                "ru": "Сама... Она мне сама с лета ничего не рассказывает.",
+                "kk": "Өзі... Жаздан бері маған өзі ештеңе айтпайды."
+              },
+              "feedback": {
+                "en": "He is upset and goes out to the car without saying goodbye. But in the corridor you hear him ask: \"Would you like some tea?\" Aruzhan looks at your door and nods.",
+                "ru": "Он огорчён и идёт к машине, не попрощавшись. Но из коридора слышно, как он спрашивает: «Чаю хочешь?» Аружан смотрит на твою дверь и кивает.",
+                "kk": "Ол ренжіп, қоштаспай көлігіне кетті. Бірақ дәлізден «Шай ішесің бе?» деген сөзі естілді. Аружан сенің есігіңе қарап, басын изеді."
+              },
+              "fact": {
+                "en": "Parents have the right to know whether a child is safe. Details are told only together with the child or with their consent.",
+                "ru": "Родители вправе знать, в безопасности ли ребёнок. Подробности рассказывают вместе с ним или с его согласия.",
+                "kk": "Ата-ана баланың қауіпсіздігін білуге құқылы. Егжей-тегжейін баланың өзімен бірге не келісімімен айтады."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Notice the tape on his sleeve and ask how he himself is sleeping",
+                "ru": "Заметить скотч на рукаве и спросить, как он сам спит",
+                "kk": "Жеңіндегі скотчты байқап, өзі қалай ұйықтап жүргенін сұрау"
+              },
+              "reply": {
+                "en": "Me? Badly. I'm packing at night. ...I didn't say that.",
+                "ru": "Я? Плохо. Собираю вещи по ночам. ...Я этого не говорил.",
+                "kk": "Мен бе? Нашар. Түнде зат жинаймын. ...Мен бұны айтқан жоқпын."
+              },
+              "feedback": {
+                "en": "He sits down in the chair and for some time simply looks at the keys. Nothing has been given away, but he has understood that here he is also listened to. Ten minutes of your break are gone.",
+                "ru": "Он садится в кресло и какое-то время просто смотрит на ключи. Ни одна тайна не выдана, но он понял, что и его здесь слышат. Десяти минут перерыва как не бывало.",
+                "kk": "Ол креслоға отырып, біраз уақыт кілтіне қарап отырды. Ешқандай құпия ашылған жоқ, бірақ мұнда өзін де тыңдайтынын түсінді. Үзілістің он минуты кетті."
+              },
+              "fact": {
+                "en": "Behind a demand there is often fear. When a parent has been heard, it becomes easier for the child too.",
+                "ru": "За требованием часто стоит страх. Когда услышан родитель, легче становится и ребёнку.",
+                "kk": "Талаптың артында көбіне қорқыныш тұрады. Ата-ана тыңдалса, балаға да жеңілдейді."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ],
+              "sets": "father"
+            }
+          ],
+          "echoes": [
+            {
+              "if": "rules",
+              "text": {
+                "en": "Aruzhan heard the rules this morning. If you break them now, she will not come again.",
+                "ru": "Утром Аружан услышала правила. Нарушишь их сейчас, и больше она не придёт.",
+                "kk": "Таңертең Аружан ережені естіді. Қазір бұзсаң, ол енді келмейді."
+              }
+            },
+            {
+              "unless": "rules",
+              "text": {
+                "en": "Aruzhan never heard from you what stays in this room. She is probably waiting behind the door to see.",
+                "ru": "Аружан так и не услышала, что останется в этой комнате. Наверное, ждёт за дверью, чем всё кончится.",
+                "kk": "Аружан осы бөлмеде не қалатынын естімеді. Есік артында немен бітерін күтіп тұрған болар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:40",
+          "title": {
+            "en": "A guess among facts",
+            "ru": "Догадка среди фактов",
+            "kk": "Деректер арасындағы болжам"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You write down the meeting while you remember it. There must be only what you saw and heard. But tiredness has slipped one guess into the notes. Find it and cross it out.",
+            "ru": "Ты записываешь встречу по свежей памяти. Там должно быть только то, что было видно и слышно. Но одна догадка всё же проскочила. Найди и вычеркни её.",
+            "kk": "Кездесуді ұмытпай тұрып жазып отырсың. Онда тек көргенің мен естігенің болуы керек. Бірақ бір болжам сыналап кіріп кетті. Тауып, сызып таста."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "About the hood",
+                "ru": "Про капюшон",
+                "kk": "Капюшон туралы"
+              },
+              "feedback": {
+                "en": "Anyone who was in the room could have seen it. That is a fact. Look for what nobody could see or hear.",
+                "ru": "Это увидел бы любой, кто был в комнате. Значит, факт. Поищи то, чего нельзя увидеть и услышать.",
+                "kk": "Мұны бөлмедегі кез келген адам көрер еді. Демек, дерек. Көруге де, естуге де болмайтынды ізде."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Her own words",
+                "ru": "Её слова",
+                "kk": "Оның сөздері"
+              },
+              "feedback": {
+                "en": "She said it herself, and you wrote it as her words. That is honest. Which line is a conclusion, and perhaps a wrong one?",
+                "ru": "Она сказала это сама, и записано именно как её слова. Это честно. А какая строка - вывод, к тому же поспешный?",
+                "kk": "Мұны өзі айтты, оның сөзі деп жазылған. Бұл адал. Ал қай жол - асығыс қорытынды?"
+              },
+              "traits": [],
+              "items": [
+                1,
+                3
+              ]
+            },
+            {
+              "text": {
+                "en": "\"Does not love her father\"",
+                "ru": "«Не любит отца»",
+                "kk": "«Әкесін жақсы көрмейді»"
+              },
+              "feedback": {
+                "en": "You cross it out and write instead: \"Is silent so as not to upset him.\" It looks like the opposite. One hurried line could have led all the future meetings astray.",
+                "ru": "Ты зачёркиваешь и пишешь вместо этого: «Молчит, чтобы его не расстроить». Выходит почти наоборот. Одна поспешная строка увела бы все встречи не туда.",
+                "kk": "Оны сызып, орнына: «Әкесін ренжітпеу үшін үндемейді», - деп жаздың. Керісінше дерлік шықты. Бір асығыс жол барлық кездесуді теріс жаққа бұрар еді."
+              },
+              "fact": {
+                "en": "Facts and guesses are written separately. A guess can be useful, but only if it is remembered that it is a guess.",
+                "ru": "Факты и догадки записывают отдельно. Догадка бывает полезной, если помнить, что это догадка.",
+                "kk": "Дерек пен болжамды бөлек жазады. Болжам екенін ұмытпасаң, ол да пайдалы."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Meeting 1",
+              "ru": "Встреча 1",
+              "kk": "1-кездесу"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Kept her hood on for the first 30 minutes",
+                  "ru": "Первые 30 минут сидела в капюшоне",
+                  "kk": "Алғашқы 30 минут капюшонын шешпеді"
+                }
+              },
+              {
+                "text": {
+                  "en": "Said: \"The hardest thing is to act surprised\"",
+                  "ru": "Сказала: «Труднее всего делать удивлённое лицо»",
+                  "kk": "«Ең қиыны - таңғалған кейіп таныту», - деді"
+                }
+              },
+              {
+                "text": {
+                  "en": "Does not love her father",
+                  "ru": "Не любит отца",
+                  "kk": "Әкесін жақсы көрмейді"
+                }
+              },
+              {
+                "text": {
+                  "en": "Sleeps for about 6 hours, in her own words",
+                  "ru": "Спит около 6 часов, по её словам",
+                  "kk": "Өз айтуынша, шамамен 6 сағат ұйықтайды"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "11:00",
+          "title": {
+            "en": "Under the table",
+            "ru": "Под столом",
+            "kk": "Үстел астында"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Altai is nine. He entered, looked at the chair, looked at you and climbed under the table together with a green dinosaur. His mother is red with embarrassment. From under the table the tips of his trainers can be seen.",
+            "ru": "Алтаю девять. Он вошёл, посмотрел на кресло, посмотрел на тебя и залез под стол вместе с зелёным динозавром. Мама покраснела от неловкости. Из-под стола видны носы кроссовок.",
+            "kk": "Алтай тоғыз жаста. Кіріп, креслоға қарады, саған қарады да, жасыл динозаврымен үстел астына кіріп кетті. Анасы ұялғаннан қызарып кетті. Үстел астынан кроссовкасының тұмсығы көрінеді."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Altai, 9",
+              "ru": "Алтай, 9 лет",
+              "kk": "Алтай, 9 жаста"
+            },
+            "line": {
+              "en": "We're not here.",
+              "ru": "Нас тут нет.",
+              "kk": "Біз мұнда жоқпыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sit down on the floor and speak to the dinosaur: \"Good morning. Is it crowded there?\"",
+                "ru": "Сесть на пол и обратиться к динозавру: «Доброе утро. Там не тесно?»",
+                "kk": "Еденге отырып, динозаврға: «Қайырлы таң. Онда тар емес пе?» - деу"
+              },
+              "reply": {
+                "en": "He says it's normal. His name is Rex. He doesn't like school.",
+                "ru": "Он говорит, нормально. Его зовут Рекс. Он не любит школу.",
+                "kk": "Ол жақсы дейді. Оның аты Рекс. Ол мектепті ұнатпайды."
+              },
+              "feedback": {
+                "en": "Your back will remember this floor until the evening. But in ten minutes Rex tells you more than Altai has told his mother in a week. Altai only translates.",
+                "ru": "Спина будет помнить этот пол до вечера. Зато за десять минут Рекс рассказывает больше, чем Алтай маме за неделю. Алтай только переводит.",
+                "kk": "Арқаң бұл еденді кешке дейін ұмытпайды. Есесіне он минутта Рекс Алтайдың анасына бір аптада айтқанынан көп айтты. Алтай тек аударып отыр."
+              },
+              "fact": {
+                "en": "Through a toy a child can say what is too frightening to say about oneself. That is why there are so many toys in such offices.",
+                "ru": "Через игрушку ребёнок может сказать то, что страшно сказать о себе. Поэтому в таких кабинетах много игрушек.",
+                "kk": "Бала өзі туралы айтуға қорқатынын ойыншық арқылы айта алады. Сондықтан мұндай кабинеттерде ойыншық көп."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ],
+              "sets": "dino"
+            },
+            {
+              "text": {
+                "en": "Say that one may sit under the table, and calmly ask his mother about the first days at the new school",
+                "ru": "Сказать, что под столом сидеть можно, и спокойно расспросить маму о новой школе",
+                "kk": "Үстел астында отыруға болатынын айтып, анасынан жаңа мектеп туралы сабырмен сұрау"
+              },
+              "reply": {
+                "en": "It wasn't the first day. It was on Tuesday. Because of the word.",
+                "ru": "Это не в первый день. Это во вторник. Из-за слова.",
+                "kk": "Бұл бірінші күні емес. Сейсенбіде. Бір сөзге бола."
+              },
+              "feedback": {
+                "en": "He cannot bear an inexact story and corrects it from below. You learn when it began. But as soon as you look under the table, the trainers draw further back.",
+                "ru": "Неточного рассказа он не выдерживает и поправляет снизу. Теперь известно, когда всё началось. Но стоит заглянуть под стол, и кроссовки отползают подальше.",
+                "kk": "Дәл емес әңгімеге шыдамай, төменнен түзетті. Енді қашан басталғаны белгілі. Бірақ үстел астына қарасаң, кроссовкалар әрірек жылжиды."
+              },
+              "fact": {
+                "en": "A child who is not forced to come out often comes out alone. The feeling of safety comes first, and the talk after it.",
+                "ru": "Ребёнок, которого не заставляют выходить, часто выходит сам. Сначала чувство безопасности, потом разговор.",
+                "kk": "Шығуға мәжбүрлемеген бала көбіне өзі шығады. Алдымен қауіпсіздік сезімі, сосын әңгіме."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:25",
+          "title": {
+            "en": "A drawing of the class",
+            "ru": "Рисунок класса",
+            "kk": "Сынып суреті"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Altai has come out and is drawing \"my class\". In the drawing there are twenty people with big mouths. By the door, in the very corner, there is a tiny figure without a mouth. He is colouring the mouths in red and pressing hard on the pencil.",
+            "ru": "Алтай вылез и рисует «мой класс». На рисунке двадцать человек с большими ртами. У двери, в самом углу, крошечная фигурка, рта у неё нет. Рты он закрашивает красным и сильно давит на карандаш.",
+            "kk": "Алтай шығып, «менің сыныбымды» салып отыр. Суретте аузы үлкен жиырма адам. Есік жанында, дәл бұрышта, кішкентай адам тұр, оның аузы жоқ. Ауыздарды қызылмен бояп, қарындашты қатты басып отыр."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Altai, 9",
+              "ru": "Алтай, 9 лет",
+              "kk": "Алтай, 9 жаста"
+            },
+            "line": {
+              "en": "In the village I said this word and it was normal. Here they all laugh.",
+              "ru": "В ауле я говорил это слово, и было нормально. А тут все смеются.",
+              "kk": "Ауылда бұл сөзді айтсам, ештеңе болмайтын. Ал мұнда бәрі күледі."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask about the small figure: what would it say if it had a mouth?",
+                "ru": "Спросить про маленькую фигурку: что бы она сказала, будь у неё рот?",
+                "kk": "Кішкентай адам туралы сұрау: аузы болса, не айтар еді?"
+              },
+              "reply": {
+                "en": "\"I know the answer.\" He knows the answer in maths. Always.",
+                "ru": "«Я знаю ответ». Он знает ответ по математике. Всегда.",
+                "kk": "«Мен жауабын білемін». Ол математикадан жауабын біледі. Әрқашан."
+              },
+              "feedback": {
+                "en": "He draws the mouth, very small, and then wipes it out with a rubber. \"Not yet.\" So he is not silent because he does not know. He is waiting for it to be safe.",
+                "ru": "Он рисует рот, совсем маленький, и стирает. «Пока рано». Значит, он молчит не потому, что не знает. Он ждёт, когда станет безопасно.",
+                "kk": "Ол кіп-кішкентай ауыз салып, сосын өшіріп тастады. «Әлі ерте». Демек, білмегендіктен емес, қауіпсіз болғанын күтіп үндемейді."
+              },
+              "fact": {
+                "en": "A drawing is not a test with ready answers. It is a reason for a conversation: it is the child who explains what is in it.",
+                "ru": "Рисунок - не тест с готовыми ответами. Это повод для разговора: что на нём, объясняет сам ребёнок.",
+                "kk": "Сурет - дайын жауабы бар тест емес. Бұл - әңгімеге себеп: онда не барын баланың өзі түсіндіреді."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask him to show on the drawing who laughs first, who just repeats, and who is silent",
+                "ru": "Попросить показать, кто смеётся первым, кто просто повторяет, а кто молчит",
+                "kk": "Суреттен кім бірінші күлетінін, кім жай қайталайтынын, кім үндемейтінін көрсетуін өтіну"
+              },
+              "reply": {
+                "en": "These two start. These repeat. And she... she never laughed.",
+                "ru": "Эти двое начинают. Эти повторяют. А она... она ни разу не смеялась.",
+                "kk": "Мына екеуі бастайды. Мыналар қайталайды. Ал ол... ол бірде-бір рет күлген жоқ."
+              },
+              "feedback": {
+                "en": "There were twenty enemies, now there are two, and one girl with plaits who does not laugh. Altai gives her a yellow dress. The pencil no longer tears the paper.",
+                "ru": "Врагов было двадцать, а осталось двое, и ещё девочка с косичками, которая не смеётся. Алтай рисует ей жёлтое платье. Карандаш больше не рвёт бумагу.",
+                "kk": "Жиырма жау бар еді, енді екеу қалды, тағы күлмейтін бұрымды қыз бар. Алтай оған сары көйлек салды. Қарындаш енді қағазды жыртпайды."
+              },
+              "fact": {
+                "en": "In bullying there are usually a few who begin, and many who watch. Often it is the watchers who can change everything.",
+                "ru": "В травле обычно есть те, кто начинает, и много тех, кто смотрит. Часто изменить всё могут именно они.",
+                "kk": "Қудалауда әдетте бірнеше бастаушы мен көп қараушы болады. Көбіне бәрін өзгерте алатын - сол қараушылар."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:45",
+          "title": {
+            "en": "A quarrel or not a quarrel",
+            "ru": "Ссора или не ссора",
+            "kk": "Ұрыс па, ұрыс емес пе"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You will have to speak with the school, and for that the right word is needed. In front of you are three situations from different schools. In which of them is it no longer a quarrel but bullying?",
+            "ru": "Предстоит разговор со школой, и для него нужно точное слово. Перед тобой три случая из разных школ. Где это уже не ссора, а травля?",
+            "kk": "Мектеппен сөйлесу керек, ол үшін дәл сөз қажет. Алдыңда әр мектептен үш жағдай. Қайсысында бұл ұрыс емес, қудалау?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Football",
+                "ru": "Футбол",
+                "kk": "Футбол"
+              },
+              "feedback": {
+                "en": "They shouted equally loudly and made up. Look where the forces are not equal and where it is repeated.",
+                "ru": "Кричали оба, и оба помирились. Посмотри, где силы неравны и где это повторяется.",
+                "kk": "Екеуі де айқайлап, екеуі де татуласты. Күш тең емес және қайталанатын жерге қара."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Every day",
+                "ru": "Каждый день",
+                "kk": "Күн сайын"
+              },
+              "feedback": {
+                "en": "Again and again, several against one, and he cannot stop it. You underline these three signs: with them it will be easier to speak with the teacher, without accusations.",
+                "ru": "Снова и снова, несколько против одного, и сам он остановить не может. Ты подчёркиваешь эти три признака: с ними легче говорить с учителем, без обвинений.",
+                "kk": "Қайта-қайта, бірнешеуі біреуге қарсы, өзі тоқтата алмайды. Осы үш белгінің астын сыздың: мұғаліммен айыптаусыз сөйлесу оңайырақ болады."
+              },
+              "fact": {
+                "en": "Bullying is when someone is hurt repeatedly and the forces are unequal. A child should not have to cope with it alone.",
+                "ru": "Травля - это когда человека обижают снова и снова, а силы неравны. Ребёнок не обязан справляться с этим один.",
+                "kk": "Қудалау - адамды қайта-қайта ренжітіп, күш тең болмаған жағдай. Бала мұны жалғыз жеңуге міндетті емес."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "At the door",
+                "ru": "У двери",
+                "kk": "Есік алдында"
+              },
+              "feedback": {
+                "en": "It happened once, by accident, and they apologised. Which situation will be repeated tomorrow too?",
+                "ru": "Это случилось раз, нечаянно, и перед ней извинились. А что повторится и завтра?",
+                "kk": "Бұл бір рет, байқаусызда болды, кешірім сұрады. Ал қайсысы ертең де қайталанады?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Football: two boys argued over a goal, shouted, and made up the next day",
+                  "ru": "Футбол: двое поспорили из-за гола, покричали и назавтра помирились",
+                  "kk": "Футбол: екеуі гол үшін таласып, айқайласып, ертеңіне татуласты"
+                },
+                "icon": "⚽"
+              },
+              {
+                "text": {
+                  "en": "Every day: several people laugh at one boy's speech, and he cannot stop it",
+                  "ru": "Каждый день: несколько человек смеются над речью одного, и он не может это остановить",
+                  "kk": "Күн сайын: бірнеше адам біреудің сөйлеуіне күледі, ол тоқтата алмайды"
+                },
+                "icon": "🔁"
+              },
+              {
+                "text": {
+                  "en": "At the door: a girl was pushed by accident, they apologised",
+                  "ru": "У двери: девочку случайно толкнули, извинились",
+                  "kk": "Есік алдында: қызды байқамай итеріп жіберіп, кешірім сұрады"
+                },
+                "icon": "🚪"
+              }
+            ]
+          }
+        },
+        {
+          "time": "12:10",
+          "title": {
+            "en": "Whose side",
+            "ru": "На чьей стороне",
+            "kk": "Кімнің жағында"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Altai's mother wants to go to the school right now and \"find these two\". She is waiting in the corridor with her coat on. Yerlan Saparovich looks in to take back his cup and at once understands everything from your face.",
+            "ru": "Мама Алтая хочет прямо сейчас ехать в школу и «найти этих двоих». Она ждёт в коридоре уже в пальто. Ерлан Сапарович заглядывает за своей чашкой и сразу всё понимает по твоему лицу.",
+            "kk": "Алтайдың анасы дәл қазір мектепке барып, «сол екеуін табамын» дейді. Пальтосын киіп, дәлізде күтіп тұр. Ерлан Сапарұлы кесесін алуға кіріп, бәрін сенің жүзіңнен бірден түсінді."
+          },
+          "visitor": {
+            "id": "mentor",
+            "name": {
+              "en": "Yerlan Saparovich, senior psychologist",
+              "ru": "Ерлан Сапарович, старший психолог",
+              "kk": "Ерлан Сапарұлы, аға психолог"
+            },
+            "line": {
+              "en": "Anger is good fuel and a bad driver. Who will be at the wheel?",
+              "ru": "Злость - хорошее топливо и плохой водитель. Кто будет за рулём?",
+              "kk": "Ашу - жақсы жанармай, бірақ нашар жүргізуші. Рөлге кім отырады?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Suggest to the mother that, with her consent, you call the class teacher today yourself",
+                "ru": "Предложить маме: с её согласия ты сегодня позвонишь классной руководительнице",
+                "kk": "Анасына ұсыну: оның келісімімен сынып жетекшісіне бүгін өзің қоңырау шаласың"
+              },
+              "reply": {
+                "en": "Good. Get her consent in writing. And ask Altai too.",
+                "ru": "Хорошо. Согласие возьми письменно. И Алтая тоже спроси.",
+                "kk": "Жақсы. Келісімін жазбаша ал. Алтайдан да сұра."
+              },
+              "feedback": {
+                "en": "She signs the consent and takes off the coat. Altai, when asked, thinks and says: \"All right. But don't tell them about Rex.\" A serious condition. You write it down.",
+                "ru": "Она подписывает согласие и снимает пальто. Алтай, когда его спрашивают, думает и говорит: «Ладно. Только про Рекса не рассказывайте». Серьёзное условие. Ты его записываешь.",
+                "kk": "Анасы келісімге қол қойып, пальтосын шешті. Алтайдан сұрағанда, ойланып: «Жарайды. Тек Рекс туралы айтпаңыз», - деді. Маңызды шарт. Жазып алдың."
+              },
+              "fact": {
+                "en": "A psychologist does not speak with the school behind the family's back. First consent, then the call.",
+                "ru": "Психолог не говорит со школой за спиной у семьи. Сначала согласие, потом звонок.",
+                "kk": "Психолог отбасының сыртынан мектеппен сөйлеспейді. Алдымен келісім, сосын қоңырау."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "First give the mother ten minutes: let her say aloud everything that has piled up",
+                "ru": "Сначала дать маме десять минут: пусть скажет вслух всё, что накопилось",
+                "kk": "Алдымен анасына он минут беру: жиналғанын дауыстап айтсын"
+              },
+              "reply": {
+                "en": "Right. The wheel is free when the driver has cried enough.",
+                "ru": "Верно. Руль освобождается, когда водитель выплачется.",
+                "kk": "Дұрыс. Жүргізуші жылап алғанда, рөл босайды."
+              },
+              "feedback": {
+                "en": "She blames the school, the city, the move and at last herself. Then she blows her nose: \"And what can be done so that it doesn't get worse?\" Now one can think together.",
+                "ru": "Она винит школу, город, переезд и наконец себя. Потом сморкается: «А как сделать, чтобы не стало хуже?» Вот теперь можно думать вместе.",
+                "kk": "Ол мектепті, қаланы, көшуді, ақыры өзін кінәлады. Сосын мұрнын сүртіп: «Жаман болып кетпес үшін не істеуге болады?» - деді. Енді бірге ойлануға болады."
+              },
+              "fact": {
+                "en": "Strong feelings do not let one think. They are not forbidden, they are given a place, and then the plan comes.",
+                "ru": "Сильные чувства мешают думать. Их не запрещают, им дают место, и потом появляется план.",
+                "kk": "Күшті сезім ойлауға кедергі. Оған тыйым салмайды, орын береді, сосын жоспар пайда болады."
+              },
+              "traits": [
+                "empathy",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:40",
+          "title": {
+            "en": "The sandwich",
+            "ru": "Бутерброд",
+            "kk": "Бутерброд"
+          },
+          "place": "office",
+          "situation": {
+            "en": "There are thirty minutes until the group. In your bag there is a sandwich, on the table the unread folders, on the telephone seven messages. In your head the words of three people are still sounding at once. Your neck has turned to stone.",
+            "ru": "До группы полчаса. В сумке бутерброд, на столе недочитанные папки, в телефоне семь сообщений. В голове всё ещё звучат сразу три чужих голоса. Шея будто каменная.",
+            "kk": "Топқа дейін жарты сағат. Сөмкеде бутерброд, үстелде оқылмаған папкалар, телефонда жеті хабарлама. Баста үш адамның даусы әлі қатар естіліп тұр. Мойын тастай қатып қалды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go out to the park with the sandwich and without the telephone",
+                "ru": "Выйти в парк с бутербродом и без телефона",
+                "kk": "Бутербродпен, телефонсыз саябаққа шығу"
+              },
+              "feedback": {
+                "en": "A duck looks at the sandwich with professional interest. In twenty minutes the voices fall silent one after another. The folders stay unread, and there will be nine messages by now.",
+                "ru": "Утка смотрит на бутерброд с профессиональным интересом. За двадцать минут голоса затихают один за другим. Папки остались недочитанными, а сообщений уже девять.",
+                "kk": "Үйрек бутербродқа кәсіби қызығушылықпен қарап отыр. Жиырма минутта дауыстар бірінен соң бірі тынышталды. Папкалар оқылмай қалды, ал хабарлама тоғызға жетті."
+              },
+              "fact": {
+                "en": "Listening to other people's troubles is hard work. Breaks between meetings are needed not out of laziness but for accuracy.",
+                "ru": "Слушать чужие беды - тяжёлая работа. Перерывы между встречами нужны не от лени, а для точности.",
+                "kk": "Біреудің қайғысын тыңдау - ауыр жұмыс. Кездесулер арасындағы үзіліс жалқаулықтан емес, дәлдік үшін керек."
+              },
+              "traits": [
+                "resilience"
+              ],
+              "sets": "pause"
+            },
+            {
+              "text": {
+                "en": "Eat at the table, finish reading the folders and answer the messages",
+                "ru": "Поесть за столом, дочитать папки и ответить на сообщения",
+                "kk": "Үстел басында тамақтанып, папкаларды оқып бітіріп, хабарламаларға жауап беру"
+              },
+              "feedback": {
+                "en": "All seven are answered, and in the boy's folder you find an important detail: in his old school he won a maths contest. There are crumbs on the keyboard, and the neck is still of stone.",
+                "ru": "Все семь отвечены, а в папке мальчика нашлась важная деталь: в старой школе он выиграл конкурс по математике. На клавиатуре крошки, а шея всё такая же каменная.",
+                "kk": "Жетеуіне де жауап берілді, баланың папкасынан маңызды дерек табылды: ескі мектебінде математика байқауын жеңіпті. Пернетақтада үгінді, мойын әлі тастай."
+              },
+              "fact": {
+                "en": "A psychologist has a lot of invisible work: notes, letters, preparation. It takes hours that clients do not see.",
+                "ru": "У психолога много невидимой работы: записи, письма, подготовка. На неё уходят часы, которых клиенты не видят.",
+                "kk": "Психологтың көрінбейтін жұмысы көп: жазба, хат, дайындық. Оған клиенттер көрмейтін сағаттар кетеді."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:10",
+          "title": {
+            "en": "Eight chairs",
+            "ru": "Восемь стульев",
+            "kk": "Сегіз орындық"
+          },
+          "place": "group",
+          "situation": {
+            "en": "The group \"How not to be afraid of exams\". Eight teenagers sit in a circle: two are giggling, one is on the telephone, one girl is tearing a tissue into snow. Somebody says quietly: \"None of this is any use.\" Everyone looks at you.",
+            "ru": "Группа «Как не бояться экзаменов». Восемь подростков в кругу: двое хихикают, один в телефоне, девочка рвёт салфетку на снег. Кто-то говорит тихо: «Всё это бесполезно». Все смотрят на тебя.",
+            "kk": "«Емтиханнан қалай қорықпау керек» тобы. Сегіз жасөспірім шеңбер болып отыр: екеуі сықылықтайды, біреуі телефонда, бір қыз сулықты қардай ұсақтап жыртып отыр. Біреу: «Мұның бәрі пайдасыз», - деді. Бәрі саған қарады."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Give out slips of paper: everyone writes their fear without a name and puts it into a hat",
+                "ru": "Раздать листки: каждый без имени пишет свой страх и кладёт в шапку",
+                "kk": "Қағаз тарату: әркім атын жазбай, қорқынышын жазып, бас киімге салады"
+              },
+              "feedback": {
+                "en": "The hat is somebody's, yellow with a pompom. First there are jokes, then pencils scratch. The one who said \"no use\" writes longest of all and covers the sheet with his elbow.",
+                "ru": "Шапка чья-то, жёлтая, с помпоном. Сначала шутки, потом скрип карандашей. Тот, кто говорил «бесполезно», пишет дольше всех и прикрывает листок локтем.",
+                "kk": "Бас киім біреудікі, сары, шашағы бар. Алдымен әзіл, сосын қарындаш сықыры. «Пайдасыз» деген бала бәрінен ұзақ жазып, қағазын шынтағымен жауып отыр."
+              },
+              "fact": {
+                "en": "It is easier to admit to fear when there is no signature. And when the notes are read aloud, it turns out that many are the same.",
+                "ru": "Признаться в страхе проще, когда нет подписи. А когда записки читают вслух, многие оказываются одинаковыми.",
+                "kk": "Қол қойылмаса, қорқынышты мойындау оңай. Ал жазбаларды дауыстап оқығанда, көбі бірдей болып шығады."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ],
+              "sets": "circle"
+            },
+            {
+              "text": {
+                "en": "Say: \"Maybe it is no use. Let's check. And first agree on the rules of the circle\"",
+                "ru": "Сказать: «Может, и бесполезно. Проверим. Но сначала договоримся о правилах круга»",
+                "kk": "«Мүмкін, пайдасыз. Тексерейік. Алдымен шеңбер ережесін келісейік», - деу"
+              },
+              "feedback": {
+                "en": "\"Not to laugh at each other. Not to take it outside. One may be silent.\" They make the third rule up themselves. The telephone goes into a pocket. Ten minutes have gone on the rules.",
+                "ru": "«Не смеяться друг над другом. Не выносить наружу. Можно молчать». Третье правило они придумали сами. Телефон убран в карман. На правила ушло десять минут.",
+                "kk": "«Бір-біріне күлмеу. Сыртқа шығармау. Үндемеуге болады». Үшінші ережені өздері ойлап тапты. Телефон қалтаға түсті. Ережеге он минут кетті."
+              },
+              "fact": {
+                "en": "A group begins with agreements. When teenagers make the rules themselves, they also keep them themselves.",
+                "ru": "Группа начинается с договорённостей. Если правила придумали сами подростки, они сами их и берегут.",
+                "kk": "Топ келісімнен басталады. Ережені жасөспірімдер өздері ойлап тапса, өздері сақтайды."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:35",
+          "title": {
+            "en": "Four thoughts",
+            "ru": "Четыре мысли",
+            "kk": "Төрт ой"
+          },
+          "place": "group",
+          "situation": {
+            "en": "On the board there are four thoughts before an exam. Fear likes to exaggerate, and one of the thoughts is honest: there is worry in it, but there are also facts. Which one can really help?",
+            "ru": "На доске четыре мысли перед экзаменом. Страх любит преувеличивать, а одна мысль честная: в ней есть и тревога, и факты. Какая из них правда поможет?",
+            "kk": "Тақтада емтихан алдындағы төрт ой жазылған. Қорқыныш асыра айтқанды жақсы көреді, ал бір ой адал: онда алаңдау да, дерек те бар. Қайсысы шынымен көмектеседі?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The first or the second",
+                "ru": "Первая или вторая",
+                "kk": "Біріншісі не екіншісі"
+              },
+              "feedback": {
+                "en": "Look for the words \"life\", \"everybody\", \"only I\". Can this be checked? Find the thought in which something can be counted.",
+                "ru": "Обрати внимание на слова «жизнь», «все», «одна я». Можно ли это проверить? Найди мысль, в которой что-то можно посчитать.",
+                "kk": "«Өмірім», «бәрі», «тек мен» деген сөздерге назар аудар. Мұны тексеруге бола ма? Бірдеңені санауға болатын ойды тап."
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The third one",
+                "ru": "Третья",
+                "kk": "Үшіншісі"
+              },
+              "feedback": {
+                "en": "\"Three out of five is already more than half,\" says the girl with the tissue, surprised. The snow on her knees stops falling. The boys who were giggling are copying the sentence.",
+                "ru": "«Три из пяти - это уже больше половины», - удивляется девочка с салфеткой. Снег на её коленях больше не идёт. Хихикавшие мальчишки переписывают фразу.",
+                "kk": "«Бестен үшеуі - жартысынан көп қой», - деп таңғалды сулық жыртқан қыз. Тізесіндегі қар тоқтады. Сықылықтаған балалар сөйлемді көшіріп жатыр."
+              },
+              "fact": {
+                "en": "Anxious thoughts are not forbidden but checked: is it a fact or an exaggeration? This simple technique is taught to adults too.",
+                "ru": "Тревожные мысли не запрещают, а проверяют: это факт или преувеличение? Этому приёму учат и взрослых.",
+                "kk": "Үрейлі ойға тыйым салмайды, тексереді: бұл дерек пе, әлде асыра айту ма? Бұл тәсілді ересектерге де үйретеді."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "The fourth one",
+                "ru": "Четвёртая",
+                "kk": "Төртіншісі"
+              },
+              "feedback": {
+                "en": "Somebody laughs, but a bit too loudly. If worry is hidden, it does not go away. Which thought admits it and goes on?",
+                "ru": "Кто-то смеётся, но слишком громко. Спрятанная тревога никуда не девается. Какая мысль признаёт её и идёт дальше?",
+                "kk": "Біреу күлді, бірақ тым қатты. Жасырған толқу ешқайда кетпейді. Қай ой оны мойындап, әрі қарай жүреді?"
+              },
+              "traits": [],
+              "items": [
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Thoughts before an exam",
+              "ru": "Мысли перед экзаменом",
+              "kk": "Емтихан алдындағы ойлар"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "If I fail, my life is over",
+                  "ru": "Если не сдам, жизнь кончена",
+                  "kk": "Өте алмасам, өмірім бітті"
+                }
+              },
+              {
+                "text": {
+                  "en": "Everybody else is ready, only I am not",
+                  "ru": "Все готовы, одна я нет",
+                  "kk": "Бәрі дайын, тек мен ғана дайын емеспін"
+                }
+              },
+              {
+                "text": {
+                  "en": "I'm worried. I know 3 topics of 5, two evenings are left for the rest",
+                  "ru": "Волнуюсь. Знаю 3 темы из 5, на остальные есть два вечера",
+                  "kk": "Толқимын. 5 тақырыптың 3-еуін білемін, қалғанына екі кеш бар"
+                }
+              },
+              {
+                "text": {
+                  "en": "I'm not worried at all. Ha-ha",
+                  "ru": "Я вообще не волнуюсь. Ха-ха",
+                  "kk": "Мен мүлде толқымаймын. Ха-ха"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "13:55",
+          "title": {
+            "en": "Laughter",
+            "ru": "Смешок",
+            "kk": "Күлкі"
+          },
+          "place": "group",
+          "situation": {
+            "en": "You read out somebody's words: \"I'm afraid of disappointing my mum.\" And one of the boys snorts. It is a short sound, but the whole circle freezes. He himself has turned red and is staring at his shoelaces.",
+            "ru": "Ты читаешь вслух чьи-то слова: «Боюсь разочаровать маму». И один из мальчишек фыркает. Звук короткий, но замирает весь круг. Сам он покраснел и уставился на свои шнурки.",
+            "kk": "Біреудің сөзін дауыстап оқыдың: «Анамның үмітін ақтамаудан қорқамын». Сол кезде бір бала мырс етті. Дыбыс қысқа еді, бірақ бүкіл шеңбер қатып қалды. Өзі қызарып, бәтеңкесінің бауына қадалып қалды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say: \"Sometimes we laugh when it hits us exactly. Who recognises themselves here?\"",
+                "ru": "Сказать: «Иногда смеются, когда попало в точку. Кто тут узнал себя?»",
+                "kk": "«Кейде дәл тигенде күлеміз. Мұнда өзін таныған кім бар?» - деу"
+              },
+              "feedback": {
+                "en": "One hand. Three. Six. The last one to go up is the hand of the one who snorted. Nobody laughs now, and it is somehow easier to breathe in the room.",
+                "ru": "Одна рука. Три. Шесть. Последней поднимается рука того, кто фыркнул. Теперь никто не смеётся, и дышать в комнате почему-то легче.",
+                "kk": "Бір қол. Үшеу. Алтау. Ең соңында мырс еткен баланың қолы көтерілді. Енді ешкім күлмейді, бөлмеде тыныс алу неге екені белгісіз жеңілдеді."
+              },
+              "fact": {
+                "en": "Laughter is often protection. If one does not shame a person but names the feeling, the group becomes safer for everyone.",
+                "ru": "Смех часто бывает защитой. Если не стыдить, а назвать чувство, группа становится безопаснее для всех.",
+                "kk": "Күлкі көбіне қорғаныс болады. Ұялтпай, сезімді атаса, топ бәріне қауіпсізірек болады."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Stop calmly: \"Here we don't do this. After the circle I'd like a word with you\"",
+                "ru": "Спокойно остановить: «Здесь так нельзя. После круга задержись на минуту»",
+                "kk": "Сабырмен тоқтату: «Мұнда бұлай болмайды. Шеңберден кейін бір минутқа қал»"
+              },
+              "feedback": {
+                "en": "It becomes quiet and strict, but nobody feels threatened. After the circle he mumbles: \"I have the same thing with my mum.\" So it was worth staying.",
+                "ru": "Становится тихо и строго, но никому не страшно. После круга он бурчит: «У меня с мамой так же». Значит, остаться стоило.",
+                "kk": "Тыныш әрі қатаң болды, бірақ ешкім қорыққан жоқ. Шеңберден кейін ол: «Менде де анаммен солай», - деп күңк етті. Демек, қалғаны бекер емес."
+              },
+              "fact": {
+                "en": "The leader answers for the safety of the circle. One can stop a person firmly and still not humiliate them.",
+                "ru": "За безопасность круга отвечает ведущий. Остановить можно твёрдо и при этом не унизить.",
+                "kk": "Шеңбердің қауіпсіздігіне жүргізуші жауап береді. Адамды қатаң тоқтатып, бірақ қорламауға болады."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "circle",
+              "text": {
+                "en": "The note had no name. Nobody knows whose it is. Perhaps it is his own.",
+                "ru": "На записке нет имени. Чья она, никто не знает. Может быть, и его собственная.",
+                "kk": "Жазбада есім жоқ. Кімдікі екенін ешкім білмейді. Мүмкін, өзінікі шығар."
+              }
+            },
+            {
+              "unless": "circle",
+              "text": {
+                "en": "\"First rule,\" says the girl with the tissue quietly. The rules are hanging on the wall, in their own handwriting.",
+                "ru": "«Первое правило», - тихо говорит девочка с салфеткой. Правила висят на стене, написанные их же почерком.",
+                "kk": "«Бірінші ереже», - деді сулық жыртқан қыз ақырын. Ережелер қабырғада ілулі тұр, өз қолдарымен жазылған."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:20",
+          "title": {
+            "en": "What to take with you",
+            "ru": "Что взять с собой",
+            "kk": "Өзіңмен не алып кетесің"
+          },
+          "place": "group",
+          "situation": {
+            "en": "Ten minutes are left. They have talked a lot, and now they need something which can be used on Monday, at the desk, when the heart is beating in the ears. Something simple. Better if it makes them smile.",
+            "ru": "Осталось десять минут. Поговорили много, а теперь нужно что-то, что пригодится в понедельник, за партой, когда сердце стучит в ушах. Что-то простое. Хорошо бы, чтобы они ещё и улыбнулись.",
+            "kk": "Он минут қалды. Көп сөйлесілді, енді дүйсенбіде, партада, жүрек құлақта соғып тұрғанда керек болатын нәрсе қажет. Қарапайым нәрсе. Күлімсіретсе, тіпті жақсы."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make a \"pocket plan\" together: each one draws three small steps on a card",
+                "ru": "Вместе сделать «карманный план»: каждый рисует на карточке три маленьких шага",
+                "kk": "Бірге «қалта жоспарын» жасау: әркім карточкаға үш шағын қадам салады"
+              },
+              "feedback": {
+                "en": "\"Breathe out. Find the easiest problem. Drink water.\" On one card the third step is \"Remember about the cat\". The boy with the telephone takes a photo of all eight.",
+                "ru": "«Выдохнуть. Найти самую лёгкую задачу. Попить воды». На одной карточке третий шаг: «Вспомнить про кота». Мальчик с телефоном фотографирует все восемь.",
+                "kk": "«Дем шығару. Ең оңай есепті табу. Су ішу». Бір карточкада үшінші қадам: «Мысықты еске алу». Телефоны бар бала сегізін де суретке түсірді."
+              },
+              "fact": {
+                "en": "In a moment of strong worry it is difficult to think up a plan. That is why it is prepared beforehand and made very short.",
+                "ru": "В минуту сильного волнения придумать план трудно. Поэтому его готовят заранее и делают совсем коротким.",
+                "kk": "Қатты толқыған сәтте жоспар ойлап табу қиын. Сондықтан оны алдын ала дайындап, өте қысқа жасайды."
+              },
+              "traits": [
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Teach them to breathe out longer than they breathe in, and do it together for one minute",
+                "ru": "Научить выдыхать дольше, чем вдыхаешь, и минуту подышать так вместе",
+                "kk": "Дем алғаннан гөрі ұзағырақ дем шығаруды үйретіп, бір минут бірге жасау"
+              },
+              "feedback": {
+                "en": "In the thirtieth second somebody yawns so widely that the whole circle catches it. Eight people yawn in turn. It has worked better than planned.",
+                "ru": "На тридцатой секунде кто-то зевает так широко, что заражается весь круг. Восемь человек зевают по очереди. Сработало лучше, чем задумано.",
+                "kk": "Отызыншы секундта біреу қатты есінегені сондай, бүкіл шеңберге жұқты. Сегіз адам кезекпен есінеді. Ойлағаннан да жақсы шықты."
+              },
+              "fact": {
+                "en": "A long calm breath out helps the body to slow down. It is not magic and does not replace preparation, but it helps to begin.",
+                "ru": "Долгий спокойный выдох помогает телу замедлиться. Это не магия и не замена подготовке, но начать с ним легче.",
+                "kk": "Ұзақ әрі тыныш дем шығару денеге баяулауға көмектеседі. Бұл сиқыр емес, дайындықты алмастырмайды, бірақ бастауға көмектеседі."
+              },
+              "traits": [
+                "resilience",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:50",
+          "title": {
+            "en": "Two voices",
+            "ru": "Два голоса",
+            "kk": "Екі дауыс"
+          },
+          "place": "park",
+          "situation": {
+            "en": "Aruzhan has written herself: \"May I come for ten minutes?\" You walk round the pond. The hood is down. It turns out that in December she and her friend Zhanel are to sing a duet at the school concert. And she has already said: \"I won't sing.\"",
+            "ru": "Аружан написала сама: «Можно на десять минут?» Вы идёте вокруг пруда. Капюшон снят. Оказывается, в конце декабря они с подругой Жанель должны петь дуэтом на школьном концерте. А она уже сказала: «Я не буду».",
+            "kk": "Аружан өзі жазды: «Он минутқа келсем бола ма?» Тоғанды айналып жүріп келесіңдер. Капюшоны түсірулі. Желтоқсанда құрбысы Жанельмен мектеп концертінде дуэт айтуы керек екен. Ал ол «айтпаймын» деп қойған."
+          },
+          "visitor": {
+            "id": "teen",
+            "name": {
+              "en": "Aruzhan, 15",
+              "ru": "Аружан, 15 лет",
+              "kk": "Аружан, 15 жаста"
+            },
+            "line": {
+              "en": "If we quarrel now, it won't hurt so much in January. Logical, isn't it?",
+              "ru": "Если сейчас поссоримся, в январе будет не так больно. Логично же?",
+              "kk": "Қазір ренжісіп қалсақ, қаңтарда онша ауырмайды. Қисынды ғой?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask: \"And does it hurt less now that you have quarrelled?\"",
+                "ru": "Спросить: «А сейчас, когда вы в ссоре, болит меньше?»",
+                "kk": "«Ал қазір, ренжісіп жүргенде, аз ауыра ма?» - деп сұрау"
+              },
+              "reply": {
+                "en": "No. It hurts twice. First now, and then in January too.",
+                "ru": "Нет. Болит дважды. Сейчас и потом ещё в январе.",
+                "kk": "Жоқ. Екі рет ауырады. Қазір, сосын қаңтарда тағы."
+              },
+              "feedback": {
+                "en": "She stops, as if she had heard herself from outside. Two ducks swim past, arguing. \"Not logical,\" says Aruzhan and kicks a chestnut into the water.",
+                "ru": "Она останавливается, будто услышала себя со стороны. Мимо, переругиваясь, плывут две утки. «Не логично», - говорит Аружан и пинает каштан в воду.",
+                "kk": "Ол өзін сырттан естігендей тоқтап қалды. Жанынан екі үйрек ұрысып жүзіп өтті. «Қисынды емес екен», - деп Аружан талшынды суға теуіп жіберді."
+              },
+              "fact": {
+                "en": "A psychologist seldom says \"you are wrong\". With a question they help a person to check their own logic.",
+                "ru": "Психолог редко говорит «ты не права». Он вопросом помогает человеку самому проверить свою логику.",
+                "kk": "Психолог «сенікі дұрыс емес» деп сирек айтады. Сұрақпен адамның өз қисынын өзі тексеруіне көмектеседі."
+              },
+              "traits": [
+                "empathy",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Suggest telling Zhanel the truth first: about the move and why she refused",
+                "ru": "Предложить сначала сказать Жанель правду: про переезд и про то, почему отказалась",
+                "kk": "Алдымен Жанельге шындықты айтуды ұсыну: көшу туралы және неге бас тартқанын"
+              },
+              "reply": {
+                "en": "First Zhanel, before dad? That's easier, actually. I'll try.",
+                "ru": "Сначала Жанель, а потом папа? Так и правда легче. Попробую.",
+                "kk": "Алдымен Жанель, сосын әкем бе? Расымен солай оңайырақ. Көрейін."
+              },
+              "feedback": {
+                "en": "She types on the go, trips over a root and laughs. The answer comes before you have reached the bench: \"You're silly. I'm running to you.\"",
+                "ru": "Она пишет на ходу, спотыкается о корень и смеётся. Ответ приходит раньше, чем вы доходите до скамейки: «Дурочка. Бегу к тебе».",
+                "kk": "Ол жүріп келе жатып жазып, тамырға сүрініп, күліп жіберді. Орындыққа жеткенше жауап келді: «Жындысың ғой. Саған жүгіріп барамын»."
+              },
+              "fact": {
+                "en": "To practise a difficult conversation on a close friend is a good idea. The first time is the hardest, the second is easier.",
+                "ru": "Потренироваться в трудном разговоре на близком друге - хорошая идея. Первый раз самый тяжёлый, второй уже легче.",
+                "kk": "Қиын әңгімеге жақын доспен дайындалу - жақсы ой. Бірінші рет ең ауыры, екіншісі жеңілірек."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:10",
+          "title": {
+            "en": "A letter to dad",
+            "ru": "Письмо папе",
+            "kk": "Әкеге хат"
+          },
+          "place": "park",
+          "situation": {
+            "en": "You have sat down on the bench. Aruzhan has begun a letter to her father in her phone and got stuck on the second line. The first one is \"Dad, I know\". She shows you the screen and asks you to write the rest for her.",
+            "ru": "Вы сидите на скамейке. Аружан начала в телефоне письмо папе и застряла на второй строке. Первая: «Пап, я знаю». Она показывает экран и просит дописать за неё.",
+            "kk": "Орындыққа отырдыңдар. Аружан телефонда әкесіне хат бастап, екінші жолда тоқтап қалды. Біріншісі: «Әке, мен білемін». Экранды көрсетіп, қалғанын өзі үшін жазып беруіңді сұрады."
+          },
+          "visitor": {
+            "id": "teen",
+            "name": {
+              "en": "Aruzhan, 15",
+              "ru": "Аружан, 15 лет",
+              "kk": "Аружан, 15 жаста"
+            },
+            "line": {
+              "en": "You know how to say it right. Write it, please. I'll just send it.",
+              "ru": "Вы же умеете правильно. Напишите, пожалуйста. А я отправлю.",
+              "kk": "Сіз дұрыс айта білесіз ғой. Жазып беріңізші. Мен жай жібере саламын."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Refuse gently: \"He needs your words. Tell me what you want him to understand\"",
+                "ru": "Мягко отказаться: «Ему нужны твои слова. Что ты хочешь, чтобы он понял?»",
+                "kk": "Жұмсақ бас тарту: «Оған сенің сөзің керек. Оның нені түсінгенін қалайсың?»"
+              },
+              "reply": {
+                "en": "That I'm not angry. That I'm scared. And that the cat comes with us.",
+                "ru": "Что я не злюсь. Что мне страшно. И что кот едет с нами.",
+                "kk": "Ашуланбайтынымды. Қорқатынымды. Мысық бізбен бірге баратынын."
+              },
+              "feedback": {
+                "en": "\"Well, that's it, the letter is ready,\" you say. She looks at the screen, at you, and types these three sentences. She does not send it yet. She puts the telephone into her pocket like an egg.",
+                "ru": "«Ну вот, письмо готово», - говоришь ты. Она смотрит на экран, на тебя и печатает эти три фразы. Пока не отправляет. Убирает телефон в карман бережно, как яйцо.",
+                "kk": "«Міне, хат дайын», - дедің. Ол экранға, саған қарап, осы үш сөйлемді терді. Әзірге жіберген жоқ. Телефонын қалтасына жұмыртқадай абайлап салды."
+              },
+              "fact": {
+                "en": "A psychologist does not live a person's life instead of them. Help is when they can do it themselves next time.",
+                "ru": "Психолог не проживает жизнь за человека. Помощь - это когда в следующий раз он справится сам.",
+                "kk": "Психолог адамның өмірін оның орнына сүрмейді. Көмек - келесіде өзі істей алуы."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer not a letter but a label for one of the boxes, for dad to find",
+                "ru": "Предложить вместо письма надпись на коробке, которую папа найдёт сам",
+                "kk": "Хаттың орнына әкесі өзі табатын қорапқа жазу ұсыну"
+              },
+              "reply": {
+                "en": "On a box? \"Winter clothes. And one daughter who knows\". Ha!",
+                "ru": "На коробке? «Зимние вещи. И одна дочь, которая всё знает». Ха!",
+                "kk": "Қорапқа ма? «Қысқы киім. Және бәрін білетін бір қыз». Ха!"
+              },
+              "feedback": {
+                "en": "She laughs aloud, for the first time today, and at once becomes serious: \"He'll cry. All right. So will I.\" In the evening a thick felt-tip pen will be needed.",
+                "ru": "Она смеётся вслух, впервые за день, и тут же становится серьёзной: «Он заплачет. Ну и ладно. Я тоже». К вечеру понадобится толстый фломастер.",
+                "kk": "Ол бүгін алғаш рет дауыстап күліп, бірден байсалды болды: «Ол жылайды. Мейлі. Мен де жылаймын». Кешке жуан фломастер керек болады."
+              },
+              "fact": {
+                "en": "Important things do not have to be said in a serious voice. Humour sometimes opens a door that is stuck.",
+                "ru": "Важное не обязательно говорить серьёзным голосом. Юмор иногда открывает дверь, которую заклинило.",
+                "kk": "Маңызды нәрсені міндетті түрде байсалды айту керек емес. Әзіл кейде қысылып қалған есікті ашады."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "if": "dino",
+          "title": {
+            "en": "Rex returns",
+            "ru": "Рекс вернулся",
+            "kk": "Рекс қайтып келді"
+          },
+          "place": "office",
+          "situation": {
+            "en": "There is a knock at the door, low down, at the height of the handle. Altai and his mother have come back for a forgotten cap. He holds out Rex to you with both hands. The dinosaur has a plaster on its paw.",
+            "ru": "В дверь стучат, низко, у самой ручки. Алтай с мамой вернулись за забытой шапкой. Он протягивает тебе Рекса обеими руками. У динозавра на лапе пластырь.",
+            "kk": "Есік қағылды, төменнен, тұтқа тұсынан. Алтай анасымен ұмытып кеткен бас киіміне қайтып келіпті. Ол Рексті саған екі қолымен ұсынды. Динозаврдың табанында пластырь бар."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Altai, 9",
+              "ru": "Алтай, 9 лет",
+              "kk": "Алтай, 9 жаста"
+            },
+            "line": {
+              "en": "Rex wants to go to school on Monday. But he's afraid to be first.",
+              "ru": "Рекс хочет в понедельник в школу. Но боится идти первым.",
+              "kk": "Рекс дүйсенбіде мектепке барғысы келеді. Бірақ бірінші болып кіруге қорқады."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Rehearse with Rex: you are the class, Altai is Rex, and the armchair is the school door",
+                "ru": "Отрепетировать с Рексом: ты класс, Алтай - Рекс, а кресло - дверь школы",
+                "kk": "Рекспен бірге жаттығу: сен - сыныпсың, Алтай - Рекс, ал кресло - мектеп есігі"
+              },
+              "reply": {
+                "en": "Rex says: \"Hi. I talk like that because I'm from Narynkol.\"",
+                "ru": "Рекс говорит: «Привет. Я так говорю, потому что я из Нарынкола».",
+                "kk": "Рекс айтады: «Сәлем. Мен Нарынқолданмын, сондықтан солай сөйлеймін»."
+              },
+              "feedback": {
+                "en": "The first time in a whisper, the fourth one so that the window rings. His mother is standing in the doorway and laughing with wet eyes. For the role of the class you had to be everybody at once.",
+                "ru": "В первый раз шёпотом, в четвёртый так, что звенит окно. Мама стоит в дверях и смеётся с мокрыми глазами. А тебе пришлось побыть сразу всем классом.",
+                "kk": "Бірінші ретте сыбырлап, төртіншіде терезе сыңғырлады. Анасы есік алдында көзі жасаурап күліп тұр. Ал сенің бүкіл сынып болуыңа тура келді."
+              },
+              "fact": {
+                "en": "Rehearsing a difficult moment in play, a child prepares an answer beforehand. In life it becomes a little less frightening.",
+                "ru": "Когда трудный момент проигран заранее, у ребёнка уже есть ответ. В жизни становится чуть менее страшно.",
+                "kk": "Қиын сәтті ойында қайталаған балада жауап алдын ала дайын болады. Өмірде сәл аз қорқынышты болады."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Rex who could walk beside him, and remember the girl in the yellow dress",
+                "ru": "Спросить Рекса, кто мог бы идти рядом, и вспомнить девочку в жёлтом платье",
+                "kk": "Рекстен қасында кім жүре алатынын сұрап, сары көйлекті қызды еске алу"
+              },
+              "reply": {
+                "en": "Tomiris. She gave me a rubber once. Without laughing.",
+                "ru": "Томирис. Она один раз дала мне ластик. И не смеялась.",
+                "kk": "Томирис. Ол маған бір рет өшіргіш берген. Күлген жоқ."
+              },
+              "feedback": {
+                "en": "His mother finds Tomiris's mother in the class chat. It takes three minutes. On Monday at ten to eight, at the crossroads by the bakery. Rex puts it in his calendar.",
+                "ru": "Мама находит маму Томирис в чате класса. Это занимает три минуты. Понедельник, без десяти восемь, перекрёсток у пекарни. Рекс заносит в календарь.",
+                "kk": "Анасы сынып чатынан Томиристің анасын тапты. Үш минут кетті. Дүйсенбі, сегізге он минут қалғанда, наубайхана жанындағы қиылыс. Рекс күнтізбеге жазып қойды."
+              },
+              "fact": {
+                "en": "One friend in class changes a lot for a child who is being hurt. It is worth looking not only for the guilty but for allies.",
+                "ru": "Один друг в классе многое меняет для ребёнка, которого обижают. Искать стоит не только виноватых, но и союзников.",
+                "kk": "Сыныптағы бір дос ренжітілген балаға көп нәрсені өзгертеді. Тек кінәліні емес, жақтасты да іздеген жөн."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "unless": "dino",
+          "title": {
+            "en": "A look from behind the door",
+            "ru": "Взгляд из-за двери",
+            "kk": "Есік артындағы көзқарас"
+          },
+          "place": "office",
+          "situation": {
+            "en": "There is a knock at the door, low down. Altai and his mother have come back for a forgotten cap. He stays behind the door frame, and Rex is hidden behind his back. He has not shown him to you yet. Only the green tail is sticking out.",
+            "ru": "В дверь стучат, низко. Алтай с мамой вернулись за забытой шапкой. Он остаётся за косяком, а динозавра прячет за спиной. Познакомиться с ним тебе так и не удалось. Торчит только зелёный хвост.",
+            "kk": "Есік төменнен қағылды. Алтай анасымен ұмытып кеткен бас киіміне қайтып келіпті. Ол есік жақтауының артында тұр, динозаврын артына тығып алған. Онымен әлі таныспадың. Тек жасыл құйрығы көрінеді."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Altai, 9",
+              "ru": "Алтай, 9 лет",
+              "kk": "Алтай, 9 жаста"
+            },
+            "line": {
+              "en": "We only came for the hat. ...Do you talk to toys too?",
+              "ru": "Мы только за шапкой. ...А вы с игрушками тоже разговариваете?",
+              "kk": "Біз тек бас киімге келдік. ...Ал сіз ойыншықтармен де сөйлесесіз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Crouch down: \"If they want to. What's his name?\"",
+                "ru": "Присесть на корточки: «Если они не против. Как его зовут?»",
+                "kk": "Тізе бүгіп отырып: «Қарсы болмаса. Оның аты кім?» - деу"
+              },
+              "reply": {
+                "en": "Rex. He's a bit shy. But he wants to ask about Monday.",
+                "ru": "Рекс. Он немного стесняется. Но хочет спросить про понедельник.",
+                "kk": "Рекс. Ол сәл ұялшақ. Бірақ дүйсенбі туралы сұрағысы келеді."
+              },
+              "feedback": {
+                "en": "It has happened after all, only four hours later than it could have. Rex is afraid to walk into the class first. You three think who could go beside him, and the name Tomiris comes up.",
+                "ru": "Всё-таки получилось, просто на четыре часа позже, чем могло бы. Рекс боится входить в класс первым. Втроём вы думаете, кто пойдёт рядом, и звучит имя Томирис.",
+                "kk": "Ақыры болды, тек мүмкін болғаннан төрт сағат кеш. Рекс сыныпқа бірінші кіруге қорқады. Үшеуің қасында кім жүретінін ойладыңдар, Томирис деген есім аталды."
+              },
+              "fact": {
+                "en": "With trust it is never too late to take a second step. Children give adults more than one chance.",
+                "ru": "Сделать второй шаг к доверию никогда не поздно. Дети дают взрослым больше одного шанса.",
+                "kk": "Сенімге екінші қадам жасау ешқашан кеш емес. Балалар ересектерге бірден көп мүмкіндік береді."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say: \"All day. Today I have already talked to a duck.\" And wait",
+                "ru": "Сказать: «Постоянно. Сегодня уже был разговор с уткой». И подождать",
+                "kk": "«Үнемі. Бүгін үйрекпен де сөйлестім», - деп, күту"
+              },
+              "reply": {
+                "en": "With a duck?! Rex, did you hear? That's a normal person.",
+                "ru": "С уткой?! Рекс, слышал? Нормальный человек.",
+                "kk": "Үйрекпен бе?! Рекс, естідің бе? Дұрыс адам екен."
+              },
+              "feedback": {
+                "en": "The tail appears, then the whole dinosaur. The conversation lasts four minutes, but next time he will come in without hiding. Into your calendar you write: \"Monday. Ask about the first lesson.\"",
+                "ru": "Появляется хвост, потом весь динозавр. Разговор длится четыре минуты, но в следующий раз он войдёт не прячась. Ты записываешь: «Понедельник. Спросить про первый урок».",
+                "kk": "Құйрығы көрінді, сосын динозаврдың өзі шықты. Әңгіме төрт минутқа созылды, бірақ келесіде тығылмай кіреді. Сен: «Дүйсенбі. Бірінші сабақ туралы сұрау», - деп жаздың."
+              },
+              "fact": {
+                "en": "A joke about oneself makes an adult less dangerous in the eyes of a child. And patience does the rest.",
+                "ru": "Шутка над собой делает взрослого менее страшным в глазах ребёнка. Остальное делает терпение.",
+                "kk": "Өзі туралы әзіл ересекті баланың көзіне аз қорқынышты етеді. Қалғанын шыдамдылық жасайды."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:05",
+          "title": {
+            "en": "A call to the school",
+            "ru": "Звонок в школу",
+            "kk": "Мектепке қоңырау"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Altai's class teacher answers on the sixth ring. Her voice is tired and wary: \"We have a friendly class. Boys joke. Has his mother complained?\" Behind her you can hear the bell and somebody's running feet.",
+            "ru": "Классная руководительница Алтая отвечает на шестом гудке. Голос усталый и настороженный: «У нас дружный класс. Мальчишки шутят. Это мама пожаловалась?» За её спиной слышны звонок и чей-то топот.",
+            "kk": "Алтайдың сынып жетекшісі алтыншы гудокта жауап берді. Даусы шаршаңқы әрі сақ: «Біздің сынып тату. Балалар әзілдейді ғой. Анасы шағымданды ма?» Артынан қоңырау мен біреудің жүгіргені естіледі."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "\"Nobody is blaming you. I need your help: you see them every day, and I don't\"",
+                "ru": "«Вас никто не винит. Нужна ваша помощь: вы видите их каждый день, а я нет»",
+                "kk": "«Сізді ешкім кінәламайды. Көмегіңіз керек: сіз оларды күнде көресіз, ал мен жоқ»"
+              },
+              "feedback": {
+                "en": "A pause. Then in a different voice: \"To be honest, I noticed it myself. I didn't know how to begin.\" You speak for twenty minutes and end with a plan for Monday.",
+                "ru": "Пауза. Потом другим голосом: «Честно говоря, я и сама заметила. Не знала, как начать». Вы говорите двадцать минут и заканчиваете планом на понедельник.",
+                "kk": "Үнсіздік. Сосын басқа дауыспен: «Шынымды айтсам, өзім де байқадым. Қалай бастарымды білмедім». Жиырма минут сөйлесіп, дүйсенбіге жоспар құрдыңдар."
+              },
+              "fact": {
+                "en": "A teacher is an ally. A conversation begun with an accusation makes people defend themselves and not look for a way out.",
+                "ru": "Учитель - союзник. Разговор, начатый с обвинения, заставляет защищаться, а не искать выход.",
+                "kk": "Мұғалім - одақтас. Айыптаудан басталған әңгіме адамды шешім іздеуге емес, қорғануға мәжбүрлейді."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Name the three signs: again and again, several against one, he cannot stop it himself",
+                "ru": "Назвать три признака: снова и снова, несколько против одного, сам остановить не может",
+                "kk": "Үш белгіні атау: қайта-қайта, бірнешеуі біреуге қарсы, өзі тоқтата алмайды"
+              },
+              "feedback": {
+                "en": "She is silent and writes it down, you can hear the pen. \"Yes. All three.\" The word \"joke\" is not heard again. You agree that tomorrow she will speak to the two of them separately.",
+                "ru": "Она молчит и записывает, слышно ручку. «Да. Все три». Слово «шутят» больше не звучит. Вы договариваетесь, что завтра она поговорит с теми двумя, по отдельности.",
+                "kk": "Ол үндемей жазып жатыр, қаламның дыбысы естіледі. «Иә. Үшеуі де бар». «Әзіл» деген сөз енді айтылмады. Ертең ол сол екеуімен жеке-жеке сөйлесетін болып келістіңдер."
+              },
+              "fact": {
+                "en": "Precise signs help adults to agree. It is hard to argue about \"offended or not\", and easier about facts.",
+                "ru": "Точные признаки помогают взрослым договориться. О том, «обидно или нет», спорить можно долго, о фактах - труднее.",
+                "kk": "Нақты белгілер ересектердің келісуіне көмектеседі. «Ренжіді ме, жоқ па» деп ұзақ дауласуға болады, дерекпен дауласу қиын."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:35",
+          "title": {
+            "en": "Twenty boxes",
+            "ru": "Двадцать коробок",
+            "kk": "Жиырма қорап"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Serik has come twenty-five minutes early. He sits with his jacket on and looks at the toy shelf. Then he tells you himself: about Aktau, about the letter, about how for a month he has been rehearsing the conversation in the car.",
+            "ru": "Серик приехал на двадцать пять минут раньше. Он сидит в куртке и смотрит на полку с игрушками. Потом рассказывает сам: про Актау, про письмо, про то, что уже месяц репетирует этот разговор в машине.",
+            "kk": "Серік жиырма бес минут ерте келді. Күртесін шешпей, ойыншық сөресіне қарап отыр. Сосын өзі айта бастады: Ақтау туралы, хат туралы, бір айдан бері бұл әңгімені көлікте жаттап жүргені туралы."
+          },
+          "visitor": {
+            "id": "father",
+            "name": {
+              "en": "Serik, Aruzhan's father",
+              "ru": "Серик, папа Аружан",
+              "kk": "Серік, Аружанның әкесі"
+            },
+            "line": {
+              "en": "How do you tell a child that you're taking away their whole life?",
+              "ru": "Как сказать ребёнку, что забираешь у него всю его жизнь?",
+              "kk": "Балаға бүкіл өмірін тартып алып жатқаныңды қалай айтасың?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Not give away what she knows, and ask: \"What are you most afraid of hearing in reply?\"",
+                "ru": "Не выдать, что она знает, и спросить: «Что страшнее всего услышать в ответ?»",
+                "kk": "Оның білетінін айтпай: «Жауабында нені естуден ең қатты қорқасыз?» - деп сұрау"
+              },
+              "reply": {
+                "en": "That she'll say: \"Go alone.\" ...There. I've said it.",
+                "ru": "Что она скажет: «Езжай один». ...Вот. Сказал.",
+                "kk": "«Жалғыз кете бер» дегенінен. ...Міне. Айттым."
+              },
+              "feedback": {
+                "en": "He rubs his face with his hands. You know that she will not say this, and you cannot say that you know. Two secrets in one head: the head is aching.",
+                "ru": "Он трёт лицо ладонями. Ты знаешь, что она так не скажет, и не можешь сказать, что знаешь. Две чужие тайны в одной голове: голова гудит.",
+                "kk": "Ол бетін алақанымен уқалады. Оның олай айтпайтынын білесің, бірақ білетініңді айта алмайсың. Бір баста екі бөтен құпия: бас шуылдап тұр."
+              },
+              "fact": {
+                "en": "A psychologist often knows more than they may say. Keeping this inside is one of the hardest parts of the job.",
+                "ru": "Психолог часто знает больше, чем может сказать. Держать это в себе - одна из самых трудных частей работы.",
+                "kk": "Психолог көбіне айта алатынынан көп біледі. Мұны ішінде ұстау - жұмыстың ең қиын бөліктерінің бірі."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer to have this conversation here in fifteen minutes, all three together",
+                "ru": "Предложить провести этот разговор здесь, через пятнадцать минут, втроём",
+                "kk": "Бұл әңгімені осында, он бес минуттан кейін, үшеулеп өткізуді ұсыну"
+              },
+              "reply": {
+                "en": "Today? I'm not ready. ...Though I wasn't ready all month.",
+                "ru": "Сегодня? Я не готов. ...Хотя я весь месяц не готов.",
+                "kk": "Бүгін бе? Мен дайын емеспін. ...Бірақ ай бойы дайын болған жоқпын."
+              },
+              "feedback": {
+                "en": "He takes off his jacket, for the first time today. Then he asks for a glass of water, then for a second one. You move three chairs so that there is no table between anybody.",
+                "ru": "Он снимает куртку, впервые за день. Потом просит стакан воды, потом второй. Ты переставляешь три кресла так, чтобы стол никого не разделял.",
+                "kk": "Ол бүгін алғаш рет күртесін шешті. Сосын бір стақан су, тағы бір стақан су сұрады. Үш креслоны ешкімнің арасында үстел тұрмайтындай етіп қойдың."
+              },
+              "fact": {
+                "en": "Some conversations are easier to have near a third person who takes nobody's side. This is also the work of a psychologist.",
+                "ru": "Некоторые разговоры легче вести рядом с третьим, который ни на чьей стороне. Это тоже работа психолога.",
+                "kk": "Кейбір әңгімені ешкімнің жағында емес үшінші адамның қасында жүргізу оңай. Бұл да - психолог жұмысы."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "father",
+              "text": {
+                "en": "\"In the morning you asked how I sleep,\" he says. \"Nobody had asked me that for a long time.\"",
+                "ru": "«Утром вы спросили, как я сплю, - говорит он. - Меня об этом давно никто не спрашивал».",
+                "kk": "«Таңертең қалай ұйықтайтынымды сұрадыңыз, - деді ол. - Мұны менен көптен ешкім сұраған жоқ»."
+              }
+            },
+            {
+              "unless": "father",
+              "text": {
+                "en": "\"In the morning I was angry with you,\" he says. \"Then I drank tea with her. In silence. But together.\"",
+                "ru": "«Утром я на вас рассердился, - говорит он. - А потом мы с ней пили чай. Молча. Но вместе».",
+                "kk": "«Таңертең сізге ашуландым, - деді ол. - Сосын онымен шай іштік. Үнсіз. Бірақ бірге»."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "title": {
+            "en": "Three chairs",
+            "ru": "Три кресла",
+            "kk": "Үш кресло"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Her father says: \"Aruzhan, in January we...\" and stops. She looks at him, at you, at her trainers. The clock is ticking. Both of them know. It is only necessary that somebody should be first.",
+            "ru": "Папа говорит: «Аружан, в январе мы...» и замолкает. Она смотрит на него, на тебя, на свои кроссовки. Тикают часы. Знают оба. Нужно только, чтобы кто-то начал первым.",
+            "kk": "Әкесі: «Аружан, қаңтарда біз...» - деп тоқтап қалды. Ол әкесіне, саған, кроссовкасына қарады. Сағат тықылдап тұр. Екеуі де біледі. Тек біреуі бірінші бастауы керек."
+          },
+          "visitor": {
+            "id": "teen",
+            "name": {
+              "en": "Aruzhan, 15",
+              "ru": "Аружан, 15 лет",
+              "kk": "Аружан, 15 жаста"
+            },
+            "line": {
+              "en": "Dad. Twenty boxes for winter clothes? Really?",
+              "ru": "Пап. Двадцать коробок для зимних вещей? Серьёзно?",
+              "kk": "Әке. Қысқы киімге жиырма қорап па? Шынымен бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep silent and let them find the next words themselves",
+                "ru": "Промолчать и дать им самим найти следующие слова",
+                "kk": "Үндемей, келесі сөзді өздері табуына мүмкіндік беру"
+              },
+              "reply": {
+                "en": "Of course I know! Dad, you have tape on your sleeve.",
+                "ru": "Конечно, знаю! Пап, у тебя скотч на рукаве.",
+                "kk": "Әрине, білемін! Әке, жеңіңде скотч жабысып тұр ғой."
+              },
+              "feedback": {
+                "en": "It is forty seconds before they both laugh, and then both cry. They do not need an interpreter now, and this is the best that could happen. You move the box of tissues closer.",
+                "ru": "Проходит сорок секунд, и они оба смеются, а потом оба плачут. Переводчик им сейчас не нужен, и это лучшее, что могло случиться. Ты подвигаешь салфетки.",
+                "kk": "Қырық секундтан кейін екеуі де күлді, сосын екеуі де жылады. Қазір оларға аудармашы керек емес, болуы мүмкін ең жақсы нәрсе де осы. Сулықты жақынырақ жылжыттың."
+              },
+              "fact": {
+                "en": "The strongest thing a psychologist can do is sometimes to do nothing in time. This also has to be learned.",
+                "ru": "Иногда самое сильное, что может сделать психолог, - вовремя ничего не делать. Этому тоже учатся.",
+                "kk": "Психологтың кейде жасай алатын ең күшті ісі - дер кезінде ештеңе істемеу. Мұны да үйренеді."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Help with one sentence: \"It seems each of you was protecting the other\"",
+                "ru": "Помочь одной фразой: «Похоже, каждый из вас берёг другого»",
+                "kk": "Бір сөйлеммен көмектесу: «Екеуің де бір-біріңді аяған сияқтысыңдар»"
+              },
+              "reply": {
+                "en": "He was protecting me. With boxes. Dad, you're impossible.",
+                "ru": "Он меня берёг. Коробками. Пап, ну ты невозможный.",
+                "kk": "Ол мені аяған екен. Қораптармен. Әке, сен де бір қызықсың."
+              },
+              "feedback": {
+                "en": "Serik covers his eyes with his hand, and his shoulders are shaking. From laughter, it turns out. They agree on three things: the concert, the cat and the calls to Zhanel every Sunday.",
+                "ru": "Серик закрывает глаза рукой, плечи трясутся. Оказывается, от смеха. Они договариваются о трёх вещах: концерт, кот и звонки Жанель по воскресеньям.",
+                "kk": "Серік көзін қолымен жауып, иығы селкілдеп отыр. Күлкіден екен. Олар үш нәрсеге келісті: концерт, мысық және жексенбі сайын Жанельге қоңырау."
+              },
+              "fact": {
+                "en": "Behind a family quarrel there is often care that has gone astray. To name it aloud means to turn on the light.",
+                "ru": "За семейным молчанием часто стоит забота, которая заблудилась. Назвать её вслух - как включить свет.",
+                "kk": "Отбасындағы үнсіздіктің артында көбіне адасқан қамқорлық тұрады. Оны дауыстап атау - жарық қосқандай."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "title": {
+            "en": "The mistake",
+            "ru": "Ошибка",
+            "kk": "Қате"
+          },
+          "place": "office",
+          "situation": {
+            "en": "They have gone. And you remember: at the morning meeting you promised Altai's mother to send a list of children's clubs near their home by lunch. And forgot. Yerlan Saparovich is standing in the doorway with his cup, as if he had come on purpose.",
+            "ru": "Они ушли. И тут ты вспоминаешь: маме Алтая утром было обещано до обеда прислать список детских клубов рядом с домом. И забыто. Ерлан Сапарович стоит в дверях с чашкой, будто нарочно.",
+            "kk": "Олар кетті. Сол кезде есіңе түсті: Алтайдың анасына түске дейін үй жанындағы балалар клубтарының тізімін жіберуге уәде берген едің. Ұмытып кетіпсің. Ерлан Сапарұлы әдейі келгендей, есікте кесесін ұстап тұр."
+          },
+          "visitor": {
+            "id": "mentor",
+            "name": {
+              "en": "Yerlan Saparovich, senior psychologist",
+              "ru": "Ерлан Сапарович, старший психолог",
+              "kk": "Ерлан Сапарұлы, аға психолог"
+            },
+            "line": {
+              "en": "Twenty years ago I forgot a whole meeting. What is it with you?",
+              "ru": "Двадцать лет назад я забыл целую встречу. А у тебя что?",
+              "kk": "Жиырма жыл бұрын мен бүтін кездесуді ұмытып кеткенмін. Ал сенде не?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write to her right now, apologise without excuses and attach the list",
+                "ru": "Написать ей прямо сейчас, извиниться без оправданий и приложить список",
+                "kk": "Оған дәл қазір жазып, ақталмай кешірім сұрап, тізімді қосу"
+              },
+              "reply": {
+                "en": "Short and honest. And don't eat yourself up. It's not nourishing.",
+                "ru": "Коротко и честно. И не ешь себя. Это не питательно.",
+                "kk": "Қысқа әрі адал. Өзіңді өзің жеме. Одан тоймайсың."
+              },
+              "feedback": {
+                "en": "She answers with a photo: Altai is reading to Rex aloud. \"We didn't even notice.\" You did, though. In the diary there appears a new column: \"Promised\".",
+                "ru": "В ответ приходит фото: Алтай читает Рексу вслух. «А мы и не заметили». Зато у тебя в ежедневнике появляется новая колонка: «Обещано».",
+                "kk": "Жауап ретінде фото келді: Алтай Рекске дауыстап кітап оқып отыр. «Біз байқамаппыз да». Ал сенің күнделігіңде жаңа баған пайда болды: «Уәде берілді»."
+              },
+              "fact": {
+                "en": "Psychologists also make mistakes. Trust is destroyed not so much by the mistake as by silence about it.",
+                "ru": "Психологи тоже ошибаются. Доверие разрушает не столько ошибка, сколько молчание о ней.",
+                "kk": "Психологтар да қателеседі. Сенімді қатенің өзінен гөрі ол туралы үнсіздік бұзады."
+              },
+              "traits": [
+                "responsibility",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask him for fifteen minutes: to go through the day and find where the attention was lost",
+                "ru": "Попросить у него пятнадцать минут: разобрать день и найти, где потерялось внимание",
+                "kk": "Одан он бес минут сұрау: күнді талдап, зейіннің қай жерде жоғалғанын табу"
+              },
+              "reply": {
+                "en": "Sit down. Begin not with the mistake, but with what worked.",
+                "ru": "Садись. Начни не с ошибки, а с того, что получилось.",
+                "kk": "Отыр. Қатеден емес, не сәтті болғанынан баста."
+              },
+              "feedback": {
+                "en": "It turns out that there were five good decisions and one hole: after the morning meetings there was not a minute for notes. The list is sent at ten to six. The tea has been drunk by two.",
+                "ru": "Получается пять удачных решений и одна дыра: после утренних встреч не было ни минуты на записи. Список уходит без десяти шесть. Чай выпит на двоих.",
+                "kk": "Бес сәтті шешім және бір олқылық шықты: таңғы кездесулерден кейін жазып алуға бір минут та болмапты. Тізім алтыға он минут қалғанда кетті. Шай екеуге ішілді."
+              },
+              "fact": {
+                "en": "Psychologists have supervision: talks with an experienced colleague about difficult cases. It is normal at any age.",
+                "ru": "У психологов есть супервизия: разбор трудных случаев с опытным коллегой. Это нормально в любом возрасте.",
+                "kk": "Психологтарда супервизия бар: қиын жағдайларды тәжірибелі әріптеспен талдау. Бұл кез келген жаста қалыпты."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:55",
+          "title": {
+            "en": "The evening telephone",
+            "ru": "Вечерний телефон",
+            "kk": "Кешкі телефон"
+          },
+          "place": "line",
+          "situation": {
+            "en": "The helpline room is small and warm: two telephones, a lamp, a window with snow. From six to half past seven it is your turn. Yerlan Saparovich checks the headset and puts a packet of mints between the telephones.",
+            "ru": "Комната телефона доверия маленькая и тёплая: два аппарата, лампа, окно со снегом. С шести до половины восьмого твоя очередь. Ерлан Сапарович проверяет гарнитуру и кладёт между телефонами пачку мятных конфет.",
+            "kk": "Сенім телефоны бөлмесі кішкентай әрі жылы: екі аппарат, шам, қар жауған терезе. Алтыдан жеті жарымға дейін сенің кезегің. Ерлан Сапарұлы құлақаспапты тексеріп, телефондардың арасына жалбыз кәмпит қойды."
+          },
+          "visitor": {
+            "id": "mentor",
+            "name": {
+              "en": "Yerlan Saparovich, senior psychologist",
+              "ru": "Ерлан Сапарович, старший психолог",
+              "kk": "Ерлан Сапарұлы, аға психолог"
+            },
+            "line": {
+              "en": "Here you have only your voice. No face, no tea, no dinosaur. Shall we start?",
+              "ru": "Тут у тебя только голос. Ни лица, ни чая, ни динозавра. Начинаем?",
+              "kk": "Мұнда сенде тек дауыс бар. Не жүз, не шай, не динозавр жоқ. Бастаймыз ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Close your eyes for a minute and leave the day behind the door",
+                "ru": "На минуту закрыть глаза и оставить весь день за дверью",
+                "kk": "Бір минут көзіңді жұмып, бүкіл күнді есік сыртында қалдыру"
+              },
+              "reply": {
+                "en": "Right. The one who calls doesn't know that you've had a hard day.",
+                "ru": "Верно. Тот, кто звонит, не знает, что день был трудный.",
+                "kk": "Дұрыс. Қоңырау шалған адам күніңнің ауыр болғанын білмейді."
+              },
+              "feedback": {
+                "en": "You put the day on an imaginary shelf: Aruzhan, Altai, Serik, the group. The shelf creaks, but holds. Outside a bus goes by, and it becomes quiet.",
+                "ru": "Ты кладёшь день на воображаемую полку: Аружан, Алтай, Серик, группа. Полка скрипит, но держит. За окном проезжает автобус, и становится тихо.",
+                "kk": "Күнді ойдағы сөреге қойдың: Аружан, Алтай, Серік, топ. Сөре сықырлайды, бірақ ұстап тұр. Терезе сыртынан автобус өтіп, тыныш болды."
+              },
+              "fact": {
+                "en": "Switching between people is a separate skill. Everyone has their own ritual: a glass of water, a breath, a line in a notebook.",
+                "ru": "Переключаться между людьми - отдельное умение. У каждого свой ритуал: стакан воды, выдох, строчка в блокноте.",
+                "kk": "Адамнан адамға ауысу - бөлек дағды. Әркімнің өз рәсімі бар: бір стақан су, дем шығару, блокноттағы бір жол."
+              },
+              "traits": [
+                "resilience",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Go through the list by the telephone: whom to connect with if a person needs urgent help",
+                "ru": "Пройтись по списку у телефона: с кем соединять, если нужна срочная помощь",
+                "kk": "Телефон жанындағы тізімді қарау: шұғыл көмек керек болса, кіммен байланыстыру"
+              },
+              "reply": {
+                "en": "Good. In twenty years I needed it rarely. But I always knew where it was.",
+                "ru": "Хорошо. За двадцать лет он нужен был редко. Но я всегда знал, где он.",
+                "kk": "Жақсы. Жиырма жылда сирек керек болды. Бірақ қайда тұрғанын әрқашан білдім."
+              },
+              "feedback": {
+                "en": "One number turns out to be old, and you find the new one. Five minutes before the shift, not in the middle of a call. The first mint is yours, honestly earned.",
+                "ru": "Один номер оказывается старым, и ты находишь новый. За пять минут до смены, а не посреди звонка. Первая мятная конфета честно твоя.",
+                "kk": "Бір нөмір ескі болып шықты, жаңасын таптың. Қоңырау ортасында емес, ауысымға бес минут қалғанда. Бірінші жалбыз кәмпит адал саған тиді."
+              },
+              "fact": {
+                "en": "A helpline does not work alone: there are doctors, rescuers, social services nearby. The psychologist knows when to connect them.",
+                "ru": "Телефон доверия работает не один: рядом врачи, спасатели, социальные службы. Психолог знает, когда их подключить.",
+                "kk": "Сенім телефоны жалғыз істемейді: жанында дәрігер, құтқарушы, әлеуметтік қызмет бар. Психолог оларды қашан қосуды біледі."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:05",
+          "title": {
+            "en": "The first words",
+            "ru": "Первые слова",
+            "kk": "Алғашқы сөздер"
+          },
+          "place": "line",
+          "situation": {
+            "en": "The lamp on the telephone lights up. First breathing, then a boy's voice: \"Hello. I don't know whether one may call about a stupid thing.\" What will you say first?",
+            "ru": "На телефоне загорается лампочка. Сначала дыхание, потом мальчишеский голос: «Здравствуйте. Я не знаю, можно ли звонить по глупости». Что ты скажешь первым?",
+            "kk": "Телефонда шам жанды. Алдымен тыныс, сосын баланың даусы: «Сәлеметсіз бе. Болмашы нәрсе үшін қоңырау шалуға бола ма, білмеймін». Бірінші не айтасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check",
+                "ru": "Проверка",
+                "kk": "Тексеру"
+              },
+              "feedback": {
+                "en": "He has only just dared, and he is already being hurried. He may hang up. How can you show that there is time for him?",
+                "ru": "Он только решился, а его уже торопят. Может положить трубку. Как показать, что время для него есть?",
+                "kk": "Ол енді ғана батылы барды, ал оны асықтырып жатыр. Тұтқаны қоюы мүмкін. Оған уақыт бар екенін қалай көрсетуге болады?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Comfort",
+                "ru": "Утешение",
+                "kk": "Жұбату"
+              },
+              "feedback": {
+                "en": "You do not know yet what has happened, and you have already said that it is nothing. To him it is not nothing. Which phrase lets him go on?",
+                "ru": "Ты ещё не знаешь, что случилось, а уже сказано, что это ерунда. Для него нет. После какой фразы он сможет продолжить?",
+                "kk": "Не болғанын әлі білмейсің, ал «түк емес» деп айтып қойдың. Ол үшін олай емес. Қай сөзден кейін ол жалғастыра алады?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Invitation",
+                "ru": "Приглашение",
+                "kk": "Шақыру"
+              },
+              "feedback": {
+                "en": "He breathes out into the receiver. The \"stupid thing\" is that his best friend has not answered for three days. You talk for nine minutes, and he decides to call himself. Not to write, to call.",
+                "ru": "Он выдыхает в трубку. «Глупость» в том, что лучший друг три дня не отвечает. Вы говорите девять минут, и он решает позвонить сам. Не написать, а позвонить.",
+                "kk": "Ол тұтқаға дем шығарды. «Болмашы нәрсе» - жақын досы үш күннен бері жауап бермейді. Тоғыз минут сөйлестіңдер, ол өзі қоңырау шалуды шешті. Жазбай, қоңырау шалуды."
+              },
+              "fact": {
+                "en": "On a helpline there are no stupid reasons. People call about a quarrel, loneliness, an exam or simply to be heard.",
+                "ru": "Для телефона доверия нет глупых причин. Звонят из-за ссоры, одиночества, экзамена или просто чтобы услышали.",
+                "kk": "Сенім телефоны үшін болмашы себеп жоқ. Ұрыс, жалғыздық, емтихан үшін не жай ғана тыңдасын деп қоңырау шалады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Check: \"And what exactly has happened? Make it short\"",
+                  "ru": "Проверка: «А что именно случилось? Только коротко»",
+                  "kk": "Тексеру: «Нақты не болды? Тек қысқаша»"
+                },
+                "icon": "⏱️"
+              },
+              {
+                "text": {
+                  "en": "Comfort: \"Oh, that's nothing, it will all pass!\"",
+                  "ru": "Утешение: «Ой, это ерунда, всё пройдёт!»",
+                  "kk": "Жұбату: «Ой, бұл түк емес, бәрі өтеді!»"
+                },
+                "icon": "🎈"
+              },
+              {
+                "text": {
+                  "en": "Invitation: \"You may. If it worries you, it's not stupid. I'm listening\"",
+                  "ru": "Приглашение: «Можно. Если тебя это волнует, это не глупость. Я слушаю»",
+                  "kk": "Шақыру: «Болады. Сені мазаласа, болмашы емес. Тыңдап тұрмын»"
+                },
+                "icon": "👂"
+              }
+            ]
+          }
+        },
+        {
+          "time": "18:20",
+          "title": {
+            "en": "Fifty-one points",
+            "ru": "Пятьдесят один балл",
+            "kk": "Елу бір балл"
+          },
+          "place": "line",
+          "situation": {
+            "en": "The second call. A girl of seventeen speaks fast: a trial exam, fifty-one points, and she needed eighty. Her parents are in the next room, they think she is doing her homework. \"I've already closed the door. I don't know how to come out of it.\"",
+            "ru": "Второй звонок. Девушка лет семнадцати говорит быстро: пробный экзамен, пятьдесят один балл, а нужно восемьдесят. Родители в соседней комнате думают, что она делает уроки. «Я дверь закрыла. И не знаю, как теперь выйти».",
+            "kk": "Екінші қоңырау. Он жеті жастағы қыз тез сөйлейді: сынақ емтиханы, елу бір балл, ал сексен керек. Ата-анасы көрші бөлмеде, сабақ оқып отыр деп ойлайды. «Есікті жауып алдым. Енді қалай шығарымды білмеймін»."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Slow the conversation down: \"You've carried this alone all evening. What is the most frightening part?\"",
+                "ru": "Замедлить разговор: «Весь вечер ты несёшь это одна. Что тут самое страшное?»",
+                "kk": "Әңгімені баяулату: «Кеш бойы мұны жалғыз көтеріп жүрсің. Ең қорқыныштысы не?»"
+              },
+              "feedback": {
+                "en": "It turns out that it is not the points. It is her father's face, when he tries not to show. She cries, then blows her nose and says: \"Uh, it's easier. I'm opening the door.\" You can hear the handle.",
+                "ru": "Оказывается, не баллы. Папино лицо, когда он старается не показать. Она плачет, потом сморкается: «Уф, легче. Открываю дверь». В трубке слышно, как щёлкает ручка.",
+                "kk": "Балл емес екен. Әкесінің білдірмеуге тырысқан жүзі екен. Ол жылап алып, мұрнын сүртті: «Уһ, жеңілдеді. Есікті ашамын». Тұтқадан есік сырт еткені естілді."
+              },
+              "fact": {
+                "en": "Behind the words about marks there is often fear of losing somebody's love. First the fear is heard, and the plan comes later.",
+                "ru": "За словами об оценках часто прячется страх потерять чью-то любовь. Сначала слышат страх, план потом.",
+                "kk": "Баға туралы сөздің артында көбіне біреудің махаббатынан айырылу қорқынышы жатады. Алдымен қорқынышты тыңдайды, жоспар кейін."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask for facts: when is the real exam, what exactly did not work, and who can help",
+                "ru": "Спросить факты: когда настоящий экзамен, что не получилось и кто может помочь",
+                "kk": "Деректерді сұрау: нағыз емтихан қашан, нақты не шықпады, кім көмектесе алады"
+              },
+              "feedback": {
+                "en": "There are five months left. Two topics were lost almost completely, the others are fine. \"So it's not me that's stupid, it's two topics?\" She writes down what she will say to her parents. One sentence.",
+                "ru": "До экзамена пять месяцев. Две темы провалены почти целиком, остальные в порядке. «То есть это не я глупая, а две темы?» Она записывает, что скажет родителям. Одно предложение.",
+                "kk": "Емтиханға бес ай бар. Екі тақырып түгел дерлік шықпаған, қалғаны жақсы. «Демек, мен ақымақ емеспін, тек екі тақырып па?» Ол ата-анасына не айтарын жазып алды. Бір сөйлем."
+              },
+              "fact": {
+                "en": "A trial exam is a map: it shows where the gaps are. One result says nothing about what a person is worth.",
+                "ru": "Пробный экзамен - это карта: он показывает пробелы. О ценности человека один результат не говорит ничего.",
+                "kk": "Сынақ емтиханы - карта: ол олқылықты көрсетеді. Бір нәтиже адамның құндылығы туралы ештеңе айтпайды."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:40",
+          "title": {
+            "en": "Silence in the receiver",
+            "ru": "Тишина в трубке",
+            "kk": "Тұтқадағы тыныштық"
+          },
+          "place": "line",
+          "situation": {
+            "en": "The third call. Nobody speaks. Not a wrong number: you can hear breathing, a clock and a kettle far away. Ten seconds. Twenty. The mint in your mouth has melted.",
+            "ru": "Третий звонок. Никто не говорит. Это не ошибка номером: слышно дыхание, часы и где-то далеко чайник. Десять секунд. Двадцать. Мятная конфета во рту растаяла.",
+            "kk": "Үшінші қоңырау. Ешкім сөйлемейді. Нөмірден қателескен емес: тыныс, сағат және алыстан шәйнек естіледі. Он секунд. Жиырма. Аузыңдағы жалбыз кәмпит еріп кетті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say quietly: \"I hear you. You don't have to speak. I'm here for as long as you need\"",
+                "ru": "Тихо сказать: «Я тебя слышу. Говорить необязательно. Я здесь, сколько нужно»",
+                "kk": "Ақырын айту: «Сені естіп тұрмын. Сөйлеу міндетті емес. Қанша керек болса, осындамын»"
+              },
+              "feedback": {
+                "en": "Four minutes of somebody's clock. Then a very quiet \"thank you\", and the line breaks off. You do not know who it was. In the journal you write: \"Silence, 4 min. Said thank you.\"",
+                "ru": "Четыре минуты чужих часов. Потом очень тихое «спасибо», и гудки. Кто это был, ты не узнаешь. В журнале появляется строка: «Молчание, 4 мин. Сказали спасибо».",
+                "kk": "Төрт минут біреудің сағаты тықылдады. Сосын өте ақырын «рақмет», содан кейін гудок. Кім екенін білмейсің. Журналға: «Үнсіздік, 4 мин. Рақмет айтты», - деп жаздың."
+              },
+              "fact": {
+                "en": "On a helpline silent calls happen too. For some people it is a first step: to check that there is someone alive there.",
+                "ru": "На телефон доверия звонят и молча. Для кого-то это первый шаг: проверить, что там живой человек.",
+                "kk": "Сенім телефонына үндемей де қоңырау шалады. Біреулер үшін бұл - алғашқы қадам: онда тірі адам бар ма, тексеру."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer a way without words: \"Tap once for yes and twice for no. Is it all right like this?\"",
+                "ru": "Предложить способ без слов: «Один стук - да, два - нет. Так удобно?»",
+                "kk": "Сөзсіз тәсіл ұсыну: «Бір тықылдату - иә, екеу - жоқ. Осылай ыңғайлы ма?»"
+              },
+              "feedback": {
+                "en": "Tap. \"Are you safe now?\" Tap. \"Did something sad happen today?\" Tap, after a pause. Seven questions later a child's voice says: \"Our hamster died.\" And then they talk.",
+                "ru": "Стук. «Ты сейчас в безопасности?» Стук. «Сегодня случилось что-то грустное?» Пауза, стук. После седьмого вопроса детский голос говорит: «У нас умер хомяк». И дальше уже словами.",
+                "kk": "Тық. «Қазір қауіпсізсің бе?» Тық. «Бүгін мұңды бірдеңе болды ма?» Үнсіздік, тық. Жетінші сұрақтан кейін баланың даусы: «Атжалманымыз өліп қалды», - деді. Әрі қарай сөзбен айтты."
+              },
+              "fact": {
+                "en": "Not everybody can speak at once. A psychologist looks for a way that suits the person: a knock, a drawing, a message.",
+                "ru": "Не каждый может сразу говорить. Психолог ищет способ, удобный человеку: стук, рисунок, сообщение.",
+                "kk": "Бәрі бірден сөйлей алмайды. Психолог адамға ыңғайлы жол іздейді: тықылдату, сурет, хабарлама."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "title": {
+            "en": "Give me advice!",
+            "ru": "Дайте совет!",
+            "kk": "Кеңес беріңіз!"
+          },
+          "place": "line",
+          "situation": {
+            "en": "The fourth call. A grandmother, loud and worried: \"My grandson sits in his room with the computer. Tell me one word that I should say to him, and I'll say it. Only quickly, I have pies in the oven!\"",
+            "ru": "Четвёртый звонок. Бабушка, громкая и встревоженная: «Внук сидит в комнате с компьютером. Скажите мне одно слово, какое ему сказать, и я скажу. Только быстро, у меня пироги в духовке!»",
+            "kk": "Төртінші қоңырау. Даусы қатты, алаңдаулы әже: «Немерем бөлмесінде компьютермен отырады. Маған бір сөз айтыңызшы, соны айтайын. Тек тезірек, пеште бәлішім бар!»"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask: \"And what does he do there? When did you last sit next to him?\"",
+                "ru": "Спросить: «А что он там делает? Когда вы в последний раз сидели рядом?»",
+                "kk": "«Ал ол онда не істейді? Қасында соңғы рет қашан отырдыңыз?» - деп сұрау"
+              },
+              "feedback": {
+                "en": "A long pause, only the oven is humming. \"He builds some houses there. Draws them. I thought it was shooting.\" And then: \"You know, I'll take him a pie and ask him to show me.\"",
+                "ru": "Долгая пауза, только духовка гудит. «Дома какие-то строит. Рисует их. А я думала, стреляет». И потом: «Знаете, я отнесу ему пирог и попрошу показать».",
+                "kk": "Ұзақ үнсіздік, тек пеш гуілдейді. «Әлдеқандай үйлер салады екен. Сызады. Мен атысып отыр деп ойлаппын». Сосын: «Білесіз бе, бәліш апарып, көрсетуін сұраймын»."
+              },
+              "fact": {
+                "en": "There is no magic word. But a good question often leads a person to an answer they already had.",
+                "ru": "Волшебного слова нет. Но хороший вопрос часто приводит человека к ответу, который у него уже был.",
+                "kk": "Сиқырлы сөз жоқ. Бірақ жақсы сұрақ адамды көбіне өзінде бар жауапқа жеткізеді."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say: \"I have three words: 'What is that?' Only say them without a sigh\"",
+                "ru": "Сказать: «У меня есть три слова: а что это? Только говорите их без вздоха»",
+                "kk": "«Менде үш сөз бар: мынауың не нәрсе? Тек күрсінбей айтыңыз», - деу"
+              },
+              "feedback": {
+                "en": "She tries it aloud: the first time it sounds like an interrogation. The third time it is all right, she laughs herself. \"I'm going to say it. Oh, the pies!\" The line breaks off.",
+                "ru": "Она пробует вслух: в первый раз выходит допрос. На третий получается, она и сама смеётся. «Пойду скажу. Ой, пироги!» Гудки.",
+                "kk": "Ол дауыстап айтып көрді: бірінші рет тергеудей шықты. Үшіншісінде болды, өзі де күлді. «Барып айтайын. Ой, бәліштер!» Гудок."
+              },
+              "fact": {
+                "en": "The same words can close a door or open it: it depends on the tone. Tone can be trained, like a melody.",
+                "ru": "Одни и те же слова закрывают дверь или открывают: всё решает тон. Его можно тренировать, как мелодию.",
+                "kk": "Бір сөз есікті жабуы да, ашуы да мүмкін: бәрін үн шешеді. Оны әуен сияқты жаттықтыруға болады."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "title": {
+            "en": "Whose question is it?",
+            "ru": "Чей это вопрос?",
+            "kk": "Бұл кімнің сұрағы?"
+          },
+          "place": "line",
+          "situation": {
+            "en": "Before handing over the shift you look through the requests of the evening. A psychologist cannot answer everything. Which of these people has to be sent to another specialist?",
+            "ru": "Перед сдачей смены ты просматриваешь записи за вечер. Психолог отвечает не на всё. Кого из этих людей нужно направить к другому специалисту?",
+            "kk": "Ауысым тапсырар алдында кешкі жазбаларды қарап отырсың. Психолог бәріне жауап бермейді. Бұл адамдардың қайсысын басқа маманға жіберу керек?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The first one",
+                "ru": "Первого",
+                "kk": "Біріншісін"
+              },
+              "feedback": {
+                "en": "A quarrel and how to begin a talk is just your work. And who is asking about something that is prescribed by a doctor?",
+                "ru": "Ссора и то, как начать разговор, - как раз твоя работа. А кто спрашивает о том, что назначает врач?",
+                "kk": "Ұрыс пен әңгімені қалай бастау - дәл сенің жұмысың. Ал дәрігер тағайындайтын нәрсе туралы кім сұрап тұр?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The second one",
+                "ru": "Второго",
+                "kk": "Екіншісін"
+              },
+              "feedback": {
+                "en": "You call back: \"I can't advise on tablets, but I know whom to ask.\" And at the same time you ask since when he has not been sleeping. Two things can be true at once.",
+                "ru": "Ты перезваниваешь: «Про таблетки советовать не могу, но знаю, к кому обратиться». И заодно спрашиваешь, с каких пор не спится. Одно другому не мешает.",
+                "kk": "Қайта қоңырау шалдың: «Дәрі туралы кеңес бере алмаймын, бірақ кімге бару керегін білемін». Қашаннан бері ұйықтай алмай жүргенін де сұрадың. Бірі біріне кедергі емес."
+              },
+              "fact": {
+                "en": "A psychologist does not prescribe medicines: that is done by a doctor, for example a psychiatrist. These are different professions.",
+                "ru": "Психолог не назначает лекарства: это делает врач, например психиатр. Это разные профессии.",
+                "kk": "Психолог дәрі тағайындамайды: оны дәрігер, мысалы психиатр, жасайды. Бұл - әртүрлі мамандық."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The third one",
+                "ru": "Третьего",
+                "kk": "Үшіншісін"
+              },
+              "feedback": {
+                "en": "Today you have helped eight people with this already. Look for a question to which a psychologist has no right to give an answer.",
+                "ru": "С этим сегодня уже справились восемь человек из группы. Поищи вопрос, на который психолог не вправе отвечать сам.",
+                "kk": "Бүгін топтағы сегіз адамға осыған көмектестің. Психологтың өзі жауап беруге құқығы жоқ сұрақты ізде."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Call 1: wants to make peace with a friend and does not know how to begin",
+                  "ru": "Звонок 1: хочет помириться с другом и не знает, как начать",
+                  "kk": "1-қоңырау: досымен татуласқысы келеді, қалай бастарын білмейді"
+                },
+                "icon": "🤝"
+              },
+              {
+                "text": {
+                  "en": "Call 2: asks which tablets to take to sleep better",
+                  "ru": "Звонок 2: спрашивает, какие таблетки пить, чтобы лучше спать",
+                  "kk": "2-қоңырау: жақсы ұйықтау үшін қандай дәрі ішу керегін сұрайды"
+                },
+                "icon": "💊"
+              },
+              {
+                "text": {
+                  "en": "Call 3: worries before an exam and wants to be heard",
+                  "ru": "Звонок 3: волнуется перед экзаменом и хочет, чтобы выслушали",
+                  "kk": "3-қоңырау: емтихан алдында толқиды, тыңдағанын қалайды"
+                },
+                "icon": "📝"
+              }
+            ]
+          }
+        },
+        {
+          "time": "19:30",
+          "title": {
+            "en": "The shelf creaks",
+            "ru": "Полка скрипит",
+            "kk": "Сөре сықырлайды"
+          },
+          "place": "line",
+          "situation": {
+            "en": "You take off the headset. There are red marks on your ears. In the last hour and a half there were a friend, an exam, a silence and pies. Yerlan Saparovich looks at you attentively and does not ask \"well, how was it?\".",
+            "ru": "Ты снимаешь гарнитуру. На ушах красные следы. За полтора часа были друг, экзамен, тишина и пироги. Ерлан Сапарович внимательно смотрит и не спрашивает «ну как?».",
+            "kk": "Құлақаспапты шештің. Құлағыңда қызыл із қалды. Бір жарым сағатта дос, емтихан, тыныштық және бәліш болды. Ерлан Сапарұлы мұқият қарап, «қалай өтті?» деп сұрамады."
+          },
+          "visitor": {
+            "id": "mentor",
+            "name": {
+              "en": "Yerlan Saparovich, senior psychologist",
+              "ru": "Ерлан Сапарович, старший психолог",
+              "kk": "Ерлан Сапарұлы, аға психолог"
+            },
+            "line": {
+              "en": "Which one will you carry home if we don't put it down here now?",
+              "ru": "Кого ты унесёшь домой, если мы сейчас не положим это здесь?",
+              "kk": "Қазір осында қалдырмасақ, қайсысын үйге ала кетесің?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Tell him about the silence in the receiver: it is the one that does not let go",
+                "ru": "Рассказать про тишину в трубке: она не отпускает больше всего",
+                "kk": "Тұтқадағы тыныштық туралы айту: бәрінен қатты сол жібермей тұр"
+              },
+              "reply": {
+                "en": "They said \"thank you\". That means they'll find the number again.",
+                "ru": "Они сказали «спасибо». Значит, номер найдут ещё раз.",
+                "kk": "Ол «рақмет» деді. Демек, нөмірді тағы табады."
+              },
+              "feedback": {
+                "en": "He says nothing more. You both listen to the clock on the wall for a minute. The breathing in your ears becomes quieter. Not gone, but quieter.",
+                "ru": "Больше он ничего не говорит. Вы минуту слушаете часы на стене. Чужое дыхание в ушах становится тише. Не исчезает, но становится тише.",
+                "kk": "Ол басқа ештеңе айтқан жоқ. Бір минут қабырғадағы сағатты тыңдадыңдар. Құлақтағы бөтен тыныс бәсеңдеді. Жоғалған жоқ, бірақ бәсеңдеді."
+              },
+              "fact": {
+                "en": "After a shift psychologists talk with a colleague about hard calls, without names. It protects them from burning out.",
+                "ru": "После смены психологи обсуждают тяжёлые звонки с коллегой, без имён. Это защищает от выгорания.",
+                "kk": "Ауысымнан кейін психологтар ауыр қоңырауларды әріптесімен атын атамай талқылайды. Бұл күйіп кетуден қорғайды."
+              },
+              "traits": [
+                "resilience",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write down briefly what worked in each call, and close the journal",
+                "ru": "Коротко записать, что помогло в каждом звонке, и закрыть журнал",
+                "kk": "Әр қоңырауда не көмектескенін қысқа жазып, журналды жабу"
+              },
+              "reply": {
+                "en": "\"Slow down. Wait. Ask.\" That's the whole profession in three lines.",
+                "ru": "«Не торопить. Ждать. Спросить». Вся профессия в трёх строчках.",
+                "kk": "«Асықпау. Күту. Сұрау». Бүкіл мамандық үш жолда."
+              },
+              "feedback": {
+                "en": "The journal closes with a soft clap, as if somebody had put a full stop. One mint is left. Yerlan Saparovich breaks it in two, as a fair man.",
+                "ru": "Журнал закрывается с мягким хлопком, будто кто-то поставил точку. Осталась одна конфета. Ерлан Сапарович честно ломает её пополам.",
+                "kk": "Журнал нүкте қойғандай жұмсақ жабылды. Бір кәмпит қалды. Ерлан Сапарұлы оны адал екіге бөлді."
+              },
+              "fact": {
+                "en": "Short notes help to see one's own growth: a year later it is clear what one has learned.",
+                "ru": "Короткие записи помогают видеть свой рост: через год понятно, чему удалось научиться.",
+                "kk": "Қысқа жазбалар өз өсуіңді көруге көмектеседі: бір жылдан кейін не үйренгенің көрінеді."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "pause",
+              "text": {
+                "en": "It is strange, but there is still some strength left. Perhaps it is the duck's doing.",
+                "ru": "Странно, но силы ещё остались. Похоже, спасибо обеденной утке.",
+                "kk": "Қызық, әлі күш қалыпты. Түстегі үйрекке рақмет шығар."
+              }
+            },
+            {
+              "unless": "pause",
+              "text": {
+                "en": "The letters in the journal swim. In the whole day you have not once been alone with yourself for even ten minutes.",
+                "ru": "Буквы в журнале плывут. За весь день не было и десяти минут наедине с собой.",
+                "kk": "Журналдағы әріптер бұлдырап тұр. Күні бойы өзіңмен жалғыз он минут та болмадың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:45",
+          "title": {
+            "en": "The yellow hat",
+            "ru": "Жёлтая шапка",
+            "kk": "Сары бас киім"
+          },
+          "place": "group",
+          "situation": {
+            "en": "The group room is dark, eight chairs are still standing in a circle. On one of them somebody has forgotten a yellow hat with a pompom. You pick it up and something rustles inside. A slip of paper, folded very small.",
+            "ru": "В комнате для занятий темно, восемь стульев так и стоят кругом. На одном кто-то забыл жёлтую шапку с помпоном. Ты поднимаешь её, и внутри что-то шуршит. Листок, сложенный совсем мелко.",
+            "kk": "Топ бөлмесі қараңғы, сегіз орындық әлі шеңбер болып тұр. Біреуінде шашақты сары бас киім ұмыт қалыпты. Көтергеніңде, ішінде бірдеңе сыбдырлады. Кіп-кішкентай бүктелген қағаз."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put the note back, hang the hat on the hook and say nothing about what you have read",
+                "ru": "Положить записку обратно, повесить шапку на крючок и никому об этом не говорить",
+                "kk": "Жазбаны қайта салып, бас киімді ілгішке іліп, бұл туралы ешкімге айтпау"
+              },
+              "feedback": {
+                "en": "In a week the owner will take it and check with his fingers that the paper is in its place. You will both pretend that nothing has happened. This is also trust.",
+                "ru": "Через неделю хозяин заберёт её и нащупает, что бумажка на месте. Оба вы сделаете вид, что ничего не было. Это тоже доверие.",
+                "kk": "Бір аптадан кейін иесі алып, қағаздың орнында екенін саусағымен тексереді. Екеуің де ештеңе болмағандай боласыңдар. Бұл да - сенім."
+              },
+              "fact": {
+                "en": "Even good news about a client belongs to the client. A psychologist does not tell it without permission.",
+                "ru": "Даже хорошая новость о клиенте принадлежит клиенту. Без разрешения психолог её не рассказывает.",
+                "kk": "Клиент туралы жақсы жаңалық та клиенттікі. Психолог оны рұқсатсыз айтпайды."
+              },
+              "traits": [
+                "empathy",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Put an answer into the hat, also folded very small",
+                "ru": "Положить в шапку ответ, сложенный так же мелко",
+                "kk": "Бас киімге сондай кішкентай бүктелген жауап салу"
+              },
+              "feedback": {
+                "en": "\"Thank you. I was also afraid today. A little.\" You fold it eight times. The pompom looks as though it knew everything.",
+                "ru": "«Спасибо. Мне сегодня тоже было страшно. Немного». Ты складываешь листок восемь раз. Вид у помпона такой, будто он всё знает.",
+                "kk": "«Рақмет. Бүгін мен де қорықтым. Аздап». Қағазды сегіз рет бүктедің. Шашақтың түрі бәрін білетіндей."
+              },
+              "fact": {
+                "en": "A psychologist may say a little about their own feelings if it helps the other person, and not themselves.",
+                "ru": "Психолог может немного сказать о своих чувствах, если это помогает другому человеку, а не ему самому.",
+                "kk": "Психолог өз сезімі туралы аздап айта алады, егер бұл өзіне емес, басқа адамға көмектессе."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "circle",
+              "text": {
+                "en": "It is one more note, written after the class: \"It was of some use. A little. D.\"",
+                "ru": "Это ещё одна записка, написанная уже после занятия: «Польза есть. Немного. Д.»",
+                "kk": "Бұл - сабақтан кейін жазылған тағы бір жазба: «Пайдасы бар екен. Аздап. Д.»"
+              }
+            },
+            {
+              "unless": "circle",
+              "text": {
+                "en": "On the sheet are your rules of the circle, copied by hand. At the end a fourth one is added: \"Come next time too\".",
+                "ru": "На листке правила круга, переписанные от руки. В конце добавлено четвёртое: «Прийти и в следующий раз».",
+                "kk": "Қағазда қолмен көшірілген шеңбер ережелері. Соңында төртіншісі қосылыпты: «Келесіде де келу»."
+              }
+            }
+          ]
+        },
+        {
+          "time": "20:00",
+          "title": {
+            "en": "Twelve seconds",
+            "ru": "Двенадцать секунд",
+            "kk": "Он екі секунд"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Aruzhan has come running for her earphones: she left them on the armchair. Her father is waiting in the car downstairs with the hazard lights on. She is already at the door, but comes back and holds out her telephone.",
+            "ru": "Аружан прибежала за наушниками: забыла их на кресле. Папа ждёт внизу в машине с включённой аварийкой. Она уже у двери, но возвращается и протягивает телефон.",
+            "kk": "Аружан құлаққабын алуға жүгіріп келді: креслода ұмытып кетіпті. Әкесі төменде, көлікте, апаттық шамын қосып күтіп тұр. Ол есікке жетіп, қайта оралып, телефонын ұсынды."
+          },
+          "visitor": {
+            "id": "teen",
+            "name": {
+              "en": "Aruzhan, 15",
+              "ru": "Аружан, 15 лет",
+              "kk": "Аружан, 15 жаста"
+            },
+            "line": {
+              "en": "It's Zhanel and me. Twelve seconds. Only don't say that it's beautiful.",
+              "ru": "Это мы с Жанель. Двенадцать секунд. Только не говорите, что красиво.",
+              "kk": "Бұл Жанель екеуміз. Он екі секунд. Тек «әдемі» демеңізші."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Listen to the end and say: \"At the ninth second you can hear that you are smiling\"",
+                "ru": "Дослушать и сказать: «На девятой секунде слышно, что вы улыбаетесь»",
+                "kk": "Соңына дейін тыңдап: «Тоғызыншы секундта күлімсіреп тұрғандарың естіледі», - деу"
+              },
+              "reply": {
+                "en": "You can hear that?! ...Yes. Zhanel had hiccups there.",
+                "ru": "Это слышно?! ...Да. Там Жанель икнула.",
+                "kk": "Бұл естіле ме?! ...Иә. Онда Жанель ықылық атты."
+              },
+              "feedback": {
+                "en": "She plays it again, listens herself and laughs at the ninth second. Downstairs the car gives a short beep. \"That's dad. He's learning to be punctual.\" The stairs thunder.",
+                "ru": "Она включает ещё раз, слушает сама и смеётся на девятой секунде. Внизу коротко сигналит машина. «Это папа. Учится ждать». По лестнице грохочут шаги.",
+                "kk": "Ол қайта қосып, өзі тыңдап, тоғызыншы секундта күлді. Төменде көлік қысқа дыбыс берді. «Бұл әкем. Күтуді үйреніп жүр». Баспалдақта қадам дүрсілдеді."
+              },
+              "fact": {
+                "en": "Precise attention is worth more than general praise. A person understands: they were really heard.",
+                "ru": "Точное внимание дороже общей похвалы. Человек понимает: его правда слушали.",
+                "kk": "Нақты зейін жалпы мақтаудан қымбат. Адам өзін шынымен тыңдағанын түсінеді."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask: \"And how do you like it yourself?\"",
+                "ru": "Спросить: «А тебе самой как?»",
+                "kk": "«Ал өзіңе қалай?» - деп сұрау"
+              },
+              "reply": {
+                "en": "Me? ...Crooked. But alive. We'll have time to make it even.",
+                "ru": "Мне? ...Криво. Но живое. Выровнять успеем.",
+                "kk": "Маған ба? ...Қисық. Бірақ жанды. Түзетіп үлгереміз."
+              },
+              "feedback": {
+                "en": "\"We'll have time.\" This morning she had no such words. You write nothing down, simply stand for a minute in the empty doorway. It smells of snow and orange.",
+                "ru": "«Успеем». Утром такого слова у неё не было. Ты ничего не записываешь, просто стоишь минуту в пустых дверях. Пахнет снегом и апельсином.",
+                "kk": "«Үлгереміз». Таңертең оның мұндай сөзі жоқ еді. Ештеңе жазбай, бос есік алдында бір минут тұрдың. Қар мен апельсин иісі шығады."
+              },
+              "fact": {
+                "en": "The aim is not for a person to please the psychologist but to learn to trust their own judgement.",
+                "ru": "Цель не в том, чтобы понравиться психологу, а в том, чтобы научиться доверять собственной оценке.",
+                "kk": "Мақсат - психологқа ұнау емес, өз бағасына сенуді үйрену."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "20:15",
+          "title": {
+            "en": "What can be told",
+            "ru": "Что можно рассказать",
+            "kk": "Нені айтуға болады"
+          },
+          "place": "office",
+          "situation": {
+            "en": "A message from your sister: \"How was your day? Tell me, I'm interested!\" One wants very much to share it. Which of the answers can you send without breaking anybody's trust?",
+            "ru": "Сообщение от сестры: «Как твой день? Расскажи, интересно же!» Поделиться очень хочется. Какой из ответов можно отправить и ничьего доверия не нарушить?",
+            "kk": "Әпкеңнен хабарлама: «Күнің қалай өтті? Айтшы, қызық қой!» Бөліскің-ақ келеді. Ешкімнің сенімін бұзбай, қай жауапты жіберуге болады?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The first one",
+                "ru": "Первый",
+                "kk": "Біріншісін"
+              },
+              "feedback": {
+                "en": "A name, a school, a city: anyone will recognise her. Imagine that Aruzhan is reading this message. Which one would not hurt her?",
+                "ru": "Имя, школа, город: её узнает любой. Представь, что это сообщение читает Аружан. Какое бы её не задело?",
+                "kk": "Аты, мектебі, қаласы: кез келген адам таниды. Бұл хабарламаны Аружан оқып отыр деп елестет. Қайсысы оны ренжітпес еді?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The second one",
+                "ru": "Второй",
+                "kk": "Екіншісін"
+              },
+              "feedback": {
+                "en": "Your sister answers: \"With a dinosaur?! I always knew that you had a serious job.\" The secrets have stayed here. And the laughter can be taken home.",
+                "ru": "Сестра отвечает: «С динозавром?! Всегда знала, что работа у тебя серьёзная». Тайны остались здесь. А смех можно взять домой.",
+                "kk": "Әпкең жауап берді: «Динозаврмен бе?! Жұмысыңның маңызды екенін әрқашан білгенмін». Құпиялар осында қалды. Ал күлкіні үйге алып кетуге болады."
+              },
+              "fact": {
+                "en": "A psychologist may talk about their own feelings and the work in general, but not so that a real person can be recognised.",
+                "ru": "Психолог может говорить о своих чувствах и о работе в целом, но не так, чтобы узнали конкретного человека.",
+                "kk": "Психолог өз сезімі мен жұмысы туралы жалпы айта алады, бірақ нақты адамды танып қоятындай емес."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The third one",
+                "ru": "Третий",
+                "kk": "Үшіншісін"
+              },
+              "feedback": {
+                "en": "\"Only don't show it to anyone\" already means that something is wrong. Altai gave the drawing to you. Choose the one where there are no other people's secrets.",
+                "ru": "«Только никому не показывай» уже значит, что тут что-то не так. Алтай доверил рисунок тебе. Выбери ответ без чужих тайн.",
+                "kk": "«Тек ешкімге көрсетпе» дегеннің өзі бірдеңе дұрыс емесін білдіреді. Алтай суретті саған сеніп берді. Бөтен құпиясы жоқ жауапты таңда."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "To your sister",
+              "ru": "Сестре",
+              "kk": "Әпкеңе"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "A girl Aruzhan from school 5 is moving to Aktau, imagine!",
+                  "ru": "Девочка Аружан из пятой школы переезжает в Актау, представляешь!",
+                  "kk": "5-мектептен Аружан деген қыз Ақтауға көшеді екен, ойлашы!"
+                }
+              },
+              {
+                "text": {
+                  "en": "A hard day and a good one. I talked to a dinosaur and laughed a lot",
+                  "ru": "День трудный и хороший. Был разговор с динозавром и много смеха",
+                  "kk": "Күнім қиын да, жақсы да өтті. Динозаврмен сөйлесіп, көп күлдім"
+                }
+              },
+              {
+                "text": {
+                  "en": "I'll send you a child's drawing, only don't show it to anyone",
+                  "ru": "Пришлю тебе рисунок одного мальчика, только никому не показывай",
+                  "kk": "Бір баланың суретін жіберемін, тек ешкімге көрсетпе"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "20:30",
+          "title": {
+            "en": "Last tea",
+            "ru": "Последний чай",
+            "kk": "Соңғы шай"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Yerlan Saparovich is closing the windows. He has a habit: before leaving he puts all the chairs straight, even if tomorrow they will be moved again. One he leaves as it is, a little turned to the window.",
+            "ru": "Ерлан Сапарович закрывает окна. У него привычка: перед уходом ставить все стулья ровно, даже если завтра их снова сдвинут. Одно кресло он оставляет как есть, чуть повёрнутым к окну.",
+            "kk": "Ерлан Сапарұлы терезелерді жауып жүр. Оның әдеті бар: ертең қайта жылжытса да, кетер алдында барлық орындықты түзеп қояды. Бір креслоны сол қалпында, терезеге сәл бұрылған күйі қалдырды."
+          },
+          "visitor": {
+            "id": "mentor",
+            "name": {
+              "en": "Yerlan Saparovich, senior psychologist",
+              "ru": "Ерлан Сапарович, старший психолог",
+              "kk": "Ерлан Сапарұлы, аға психолог"
+            },
+            "line": {
+              "en": "I'm asked: aren't you tired of other people's troubles? What would you say?",
+              "ru": "Меня спрашивают: не устал от чужих бед? Что бы тут ответить?",
+              "kk": "Менен «бөтеннің қайғысынан шаршамадың ба?» деп сұрайды. Сен не айтар едің?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "\"I do get tired. But troubles come here together with the people who cope with them\"",
+                "ru": "«Устаю. Но вместе с бедами сюда приходят люди, которые с ними справляются»",
+                "kk": "«Шаршаймын. Бірақ қайғымен бірге оны жеңетін адамдар да келеді»"
+              },
+              "reply": {
+                "en": "I'll steal it. I'll say that I thought of it myself.",
+                "ru": "Украду. Скажу, что сам придумал.",
+                "kk": "Ұрлап аламын. Өзім ойлап таптым деймін."
+              },
+              "feedback": {
+                "en": "He writes it on the edge of a calendar. Then he gives you the last packet of mints: \"For the next shift.\" It seems to be a medal.",
+                "ru": "Он записывает это на краю календаря. Потом отдаёт тебе последнюю пачку мятных: «На следующую смену». Похоже, это медаль.",
+                "kk": "Ол мұны күнтізбенің шетіне жазып қойды. Сосын соңғы жалбыз кәмпитті берді: «Келесі ауысымға». Бұл медаль сияқты."
+              },
+              "fact": {
+                "en": "Psychologists go to a psychologist too. Looking after yourself is not a luxury here but a condition of good work.",
+                "ru": "Психологи и сами ходят к психологу. Забота о себе здесь не роскошь, а условие хорошей работы.",
+                "kk": "Психологтардың өздері де психологқа барады. Мұнда өзіңе қамқорлық - сән емес, жақсы жұмыстың шарты."
+              },
+              "traits": [
+                "resilience",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "\"I'd say: troubles are one thing, and the next step is another. We work with the step\"",
+                "ru": "«Беда - это одно, а следующий шаг - другое. Мы работаем с шагом»",
+                "kk": "«Қайғы - бір бөлек, келесі қадам - бір бөлек. Біз қадаммен жұмыс істейміз»"
+              },
+              "reply": {
+                "en": "With the step... Altai has his on Monday. Up to the crossroads.",
+                "ru": "С шагом... У Алтая он в понедельник. До перекрёстка.",
+                "kk": "Қадаммен... Алтайда ол дүйсенбіде. Қиылысқа дейін."
+              },
+              "feedback": {
+                "en": "You check it together: Altai: Monday, morning. Aruzhan: Saturday, rehearsal. Serik: to take the boxes out of the cupboard. Three steps, all small.",
+                "ru": "Вы сверяете вместе: Алтай - понедельник, утро. Аружан - суббота, репетиция. Серик - достать коробки из кладовки. Три шага, все маленькие.",
+                "kk": "Бірге тексердіңдер: Алтай - дүйсенбі, таң. Аружан - сенбі, дайындық. Серік - қораптарды қоймадан шығару. Үш қадам, бәрі кішкентай."
+              },
+              "fact": {
+                "en": "Big changes consist of small agreed steps. A psychologist helps to choose the first one, a possible one.",
+                "ru": "Большие перемены складываются из маленьких шагов. Психолог помогает выбрать первый, посильный.",
+                "kk": "Үлкен өзгеріс кішкентай қадамдардан құралады. Психолог қолдан келетін алғашқысын таңдауға көмектеседі."
+              },
+              "traits": [
+                "decisiveness",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "20:50",
+          "title": {
+            "en": "The bench by the pond",
+            "ru": "Скамейка у пруда",
+            "kk": "Тоған жанындағы орындық"
+          },
+          "place": "park",
+          "situation": {
+            "en": "The way home goes through the park. The lamps are on, the snow is coming down slowly, as if choosing a place. On the bench where you sat with Aruzhan there are two chestnuts lying side by side.",
+            "ru": "Дорога домой идёт через парк. Горят фонари, снег падает медленно, будто выбирает место. На скамейке, где вы сидели с Аружан, лежат рядом два каштана.",
+            "kk": "Үйге баратын жол саябақ арқылы өтеді. Шамдар жанып тұр, қар орын таңдағандай баяу жауады. Аружанмен отырған орындықта екі талшын қатар жатыр."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sit down for five minutes and listen to nobody",
+                "ru": "Присесть на пять минут и никого не слушать",
+                "kk": "Бес минутқа отырып, ешкімді тыңдамау"
+              },
+              "feedback": {
+                "en": "It is so quiet that you can hear the snow. Nobody's story, nobody's question. The duck swims up, remembers you, makes sure that there is no sandwich, and stays anyway.",
+                "ru": "Так тихо, что слышно снег. Ничьей истории, ничьего вопроса. Подплывает утка, убеждается, что бутерброда нет, и всё равно остаётся.",
+                "kk": "Тыныштығы сондай, қар естіледі. Ешкімнің әңгімесі де, сұрағы да жоқ. Үйрек жүзіп келіп, бутерброд жоғына көзі жетіп, бәрібір қалды."
+              },
+              "fact": {
+                "en": "Those who listen all day need silence as a singer needs a rest for the voice.",
+                "ru": "Тем, кто слушает весь день, тишина нужна так же, как певцу отдых для голоса.",
+                "kk": "Күні бойы тыңдайтын адамға тыныштық әншінің даусына демалыс керектей қажет."
+              },
+              "traits": [
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call your own father, simply so, without a reason",
+                "ru": "Позвонить своему папе, просто так, без повода",
+                "kk": "Өз әкеңе себепсіз, жай ғана қоңырау шалу"
+              },
+              "feedback": {
+                "en": "\"What's happened?\" he asks at once. \"Nothing. How are you?\" A pause. And then he talks for twenty minutes about tomatoes. They were the best twenty minutes of the evening.",
+                "ru": "«Что случилось?» - сразу спрашивает он. «Ничего. Ты как?» Пауза. А потом он двадцать минут рассказывает про рассаду. Лучшие двадцать минут вечера.",
+                "kk": "«Не болды?» - деп сұрады ол бірден. «Ештеңе. Өзің қалайсың?» Үнсіздік. Сосын жиырма минут көшет туралы айтты. Кештің ең жақсы жиырма минуты."
+              },
+              "fact": {
+                "en": "This profession also teaches you to hear your own family. Only at home you are not a psychologist but simply a close person.",
+                "ru": "Эта профессия учит слышать и своих. Только дома ты не психолог, а просто близкий человек.",
+                "kk": "Бұл мамандық өз жақындарыңды да естуді үйретеді. Тек үйде сен психолог емес, жай ғана жақын адамсың."
+              },
+              "traits": [
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Build a small snowy dinosaur on the bench and put the chestnuts in for eyes",
+                "ru": "Слепить на скамейке снежного динозаврика, а каштаны вставить вместо глаз",
+                "kk": "Орындықта қардан кішкентай динозавр жасап, талшыннан көз салу"
+              },
+              "feedback": {
+                "en": "It looks rather like a duck with a tail. The duck does not object. In the morning somebody will walk past, stop and smile. You will never find out who.",
+                "ru": "Похоже скорее на утку с хвостом. Утка не возражает. Утром кто-то пойдёт мимо, остановится и улыбнётся. Кто именно, ты так и не узнаешь.",
+                "kk": "Құйрығы бар үйрекке көбірек ұқсайды. Үйрек қарсы емес. Таңертең біреу өтіп бара жатып, тоқтап, күлімсірейді. Кім екенін білмейсің."
+              },
+              "fact": {
+                "en": "Often a psychologist does not learn how a story ended. One has to learn to let people go further by themselves.",
+                "ru": "Психолог часто не узнаёт, чем кончилась история. Приходится учиться отпускать людей дальше самих.",
+                "kk": "Психолог оқиғаның немен біткенін көбіне білмейді. Адамдарды әрі қарай өздері жүруге жіберуді үйрену керек."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
