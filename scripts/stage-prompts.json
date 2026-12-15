@@ -43,12 +43,16 @@
     },
     "visitors": {
       "student": "a Kazakh schoolboy about thirteen years old with short black hair, a navy school vest over a white shirt, navy trousers and a coral backpack",
-      "mother": "a Kazakh woman about forty with shoulder-length brown hair, a light blue coat, a white scarf, navy trousers and a small brown handbag"
+      "mother": "a Kazakh woman about forty with shoulder-length brown hair, a light blue coat, a white scarf, navy trousers and a small brown handbag",
+      "girl": "a Kazakh schoolgirl about twelve years old with two high black ponytails with yellow hair ties, a light blue blouse, a navy pleated skirt, white knee socks, black shoes and a big closed sketchbook under her arm",
+      "principal": "a strict but kind Kazakh woman of 55, a school principal with short wavy auburn hair, round golden glasses, an emerald green jacket with a brooch over a white blouse, a long dark grey skirt and black shoes",
+      "coach": "a cheerful sturdy Kazakh man of 45, a physical education teacher with a shaved head, a short black beard, a bright blue tracksuit with white stripes, white sneakers and a silver whistle on a coral cord around his neck"
     },
     "places": {
       "classroom": "a school maths classroom. In the middle of the wall a wide dark blue chalkboard with simple chalk drawings of a triangle, a circle and a graph line. A window on the left side, a shelf with globes and paper solids on the right side. Cream walls",
       "staffroom": "a cosy teachers' room. In the middle of the wall a window with a school yard and trees. A shelf with stacks of notebooks near the left door, a small cabinet with a kettle and cups near the right door. Peach walls",
-      "corridor": "a school corridor. A row of sky blue and yellow lockers along the wall, a notice board with blank children's drawings in the middle, a long wooden bench under it, a drinking fountain on the right. Light walls"
+      "corridor": "a school corridor. A row of sky blue and yellow lockers along the wall, a notice board with blank children's drawings in the middle, a long wooden bench under it, a drinking fountain on the right. Light walls",
+      "yard": "an outdoor school yard on a sunny day instead of a room: the wall is a blue sky with snowy mountains, a low three-storey cream school building with blue window frames in the middle, a basketball hoop on a pole on the right, an apple tree with a wooden bench under it on the left. The floor is flat light paving. No doors"
     }
   },
   "architect": {
@@ -57,12 +61,15 @@
     },
     "visitors": {
       "foreman": "a strong Kazakh man in his fifties, a building foreman with a grey moustache, a yellow safety helmet, an orange safety vest over a checked shirt, blue work trousers and brown boots",
-      "client": "a Kazakh woman in her forties, a client with black hair in a bun, an elegant coral dress with a white jacket and navy shoes"
+      "client": "a Kazakh woman in her forties, a client with black hair in a bun, an elegant coral dress with a white jacket and navy shoes",
+      "grandmother": "a lively Kazakh grandmother of 72 with white hair under a blue headscarf with a simple pattern, a green knitted vest over a cream dress, brown shoes and a wooden walking stick in one hand",
+      "skater": "a Kazakh girl of thirteen with a messy black ponytail, an orange cap turned backwards, an oversized white t-shirt, wide green trousers, navy sneakers and a short yellow skateboard under her arm"
     },
     "places": {
       "studio": "an architecture studio. In the middle of the wall a wide window with a blue sky and snowy mountains. A shelf with rolled drawings and small white house models near the left door, a pinned blueprint with a simple house drawing near the right door",
       "site": "an outdoor building site on a sunny day instead of a room: the wall is a blue sky with a few clouds, an unfinished concrete building with three floors in the middle, a yellow tower crane on the right, a small stack of bricks on the left. The floor is flat sandy ground. No doors",
-      "hall": "a presentation hall. In the middle by the wall a big white scale model of a city district on a low wide stand, above it a wide framed drawing of a modern building. Tall plants on both sides. Cream walls with a sky blue stripe"
+      "hall": "a presentation hall. In the middle by the wall a big white scale model of a city district on a low wide stand, above it a wide framed drawing of a modern building. Tall plants on both sides. Cream walls with a sky blue stripe",
+      "yard": "an outdoor old apartment courtyard on a sunny day instead of a room: the wall is a blue sky, two five-storey cream apartment houses with blue balconies in the middle, an old metal swing on the left, a big green tree with a round bench on the right, washing lines with colourful cloth. The floor is flat grey paving. No doors"
     }
   },
   "journalist": {
@@ -71,12 +78,16 @@
     },
     "visitors": {
       "editor": "a Kazakh man in his forties, a news editor with black hair, a short beard, rectangular glasses, a dark green sweater, brown trousers and a paper in his hand",
-      "elder": "a cheerful old Kazakh man with a short white beard, a navy embroidered skullcap, a long brown coat over a white shirt, grey trousers and black boots"
+      "elder": "a cheerful old Kazakh man with a short white beard, a navy embroidered skullcap, a long brown coat over a white shirt, grey trousers and black boots",
+      "cameraman": "a tall Kazakh man of 30, a cameraman with a ginger-brown beard, a grey knitted hat, a dark olive jacket with many pockets, black trousers, brown boots and a small black video camera in one hand",
+      "rescuer": "a Kazakh woman of 35, a rescuer with black hair in a tight ponytail, a bright orange rescue jacket with white reflective stripes, navy trousers, black boots and a small radio in one hand",
+      "blogger": "a young Kazakh man of 22, a blogger with bleached blond hair, a bright turquoise puffer jacket, white headphones around his neck, black jeans, yellow sneakers and a phone in one hand"
     },
     "places": {
       "newsroom": "a newsroom. In the middle of the wall three screens with simple weather, map and graph pictures. A shelf with cameras and magazines near the left door, a wall board with blank photos connected by coral thread near the right door. Light walls",
       "studio": "a small recording studio. In the middle of the wall a big round sky blue backdrop with a soft glow, two studio lamps on stands on the left and on the right, a camera on a tripod by the right side, soft navy sound panels on the walls",
-      "square": "an outdoor city square in Almaty on a sunny day instead of a room: the wall is a blue sky with snowy mountains, a simple fountain in the middle, green trees and a bench on the left, a small yellow coffee kiosk on the right. The floor is flat light paving. No doors"
+      "square": "an outdoor city square in Almaty on a sunny day instead of a room: the wall is a blue sky with snowy mountains, a simple fountain in the middle, green trees and a bench on the left, a small yellow coffee kiosk on the right. The floor is flat light paving. No doors",
+      "snow": "an outdoor snowy city street on a winter day instead of a room: the wall is a pale blue sky with snowy mountains, two low cream apartment houses with snow on the roofs on the left, a stopped yellow bus half covered with a snowdrift in the middle, a street lamp and white fir trees on the right. The floor is flat light snow. No doors"
     }
   },
   "civil-engineer": {
@@ -85,12 +96,15 @@
     },
     "visitors": {
       "worker": "a young Kazakh man, a construction worker with a yellow safety helmet, a green safety vest over a grey t-shirt, blue work trousers, brown boots and work gloves",
-      "chief": "a Kazakh woman in her fifties, a chief engineer with short grey hair, round glasses, a navy jacket over a white blouse, grey trousers and black shoes"
+      "chief": "a Kazakh woman in her fifties, a chief engineer with short grey hair, round glasses, a navy jacket over a white blouse, grey trousers and black shoes",
+      "driver": "a cheerful Kazakh man of 50, a concrete mixer truck driver with a black moustache, a red cap, a blue denim jacket over a yellow t-shirt, grey trousers and brown boots",
+      "inspector": "a serious Kazakh man of 40, a safety inspector with short black hair, rectangular glasses, a white safety helmet, a grey coat, black trousers, black shoes and a clipboard in one hand"
     },
     "places": {
       "office": "a structural engineering office. In the middle of the wall a wide pinned blueprint with a simple bridge drawing. A shelf with folders and a small bridge model near the left door, a window with a blue sky near the right door. Light walls",
       "site": "an outdoor bridge building site on a sunny day instead of a room: the wall is a blue sky with hills, an unfinished concrete bridge over a small river in the middle, a yellow excavator on the left, stacked steel beams on the right. The floor is flat sandy ground. No doors",
-      "lab": "a building materials testing lab. In the middle by the wall a big press machine squeezing a grey concrete cube, a shelf with rows of concrete cubes and cylinders on the left, a cabinet with measuring tools on the right. Soft blue walls"
+      "lab": "a building materials testing lab. In the middle by the wall a big press machine squeezing a grey concrete cube, a shelf with rows of concrete cubes and cylinders on the left, a cabinet with measuring tools on the right. Soft blue walls",
+      "trailer": "a construction site trailer office. In the middle of the wall a window with a blue sky and a yellow crane outside, a wall calendar with blank squares and a row of hooks with yellow and white helmets and an orange vest on the left side, a small cabinet with a kettle, cups and rolled drawings on the right side. Light wooden walls"
     }
   },
   "lawyer": {
@@ -99,12 +113,16 @@
     },
     "visitors": {
       "client": "a Kazakh woman in her thirties, a small cafe owner with brown hair in a bun, a mustard yellow dress with a white apron and brown shoes",
-      "partner": "a Kazakh man in his fifties, a senior lawyer with grey hair, a short grey beard, a dark green suit, a white shirt and black shoes"
+      "partner": "a Kazakh man in his fifties, a senior lawyer with grey hair, a short grey beard, a dark green suit, a white shirt and black shoes",
+      "seamstress": "a Kazakh woman about forty-five, a seamstress with dark brown hair in a braid around her head, a sky blue work apron over a cream blouse, a yellow measuring tape around her neck, a long brown skirt and black shoes",
+      "opponent": "a confident Kazakh man of 35, a company lawyer with slicked back black hair, an elegant light grey suit, a dark blue shirt without a tie, brown shoes and a slim black briefcase in one hand",
+      "judge": "a calm Kazakh woman of 50, a judge with black hair in a low neat bun, a long black judge's robe with a white collar, thin glasses and black shoes"
     },
     "places": {
       "office": "a law office. In the middle of the wall a wide window with a blue sky and city buildings. A tall bookcase with thick books in coral, blue and yellow near the left door, a small cabinet with golden scales of justice near the right door. Cream walls",
       "court": "a small courtroom. In the middle by the wall a high wooden judge's bench with a wooden gavel on it, above it a plain round golden emblem with scales. Wooden wall panels, tall windows on both sides",
-      "archive": "a document archive. Tall shelves full of colourful folders and boxes along the wall on the left and on the right, a small round window and a ladder in the middle. Soft yellow walls"
+      "archive": "a document archive. Tall shelves full of colourful folders and boxes along the wall on the left and on the right, a small round window and a ladder in the middle. Soft yellow walls",
+      "workshop": "a sewing workshop. In the middle by the wall a long table with two sewing machines and folded cloth, above it a shelf with big spools of thread in coral, blue and yellow. A tailor's dummy with an unfinished blue dress near the left door, rolls of fabric standing near the right door. Light yellow walls"
     }
   },
   "economist": {
@@ -113,12 +131,15 @@
     },
     "visitors": {
       "director": "a Kazakh woman in her fifties, a company director with short black hair, a white suit, a coral scarf and navy shoes",
-      "farmer": "a Kazakh man in his forties, a farmer who sells apples, with a tanned face, a straw hat, a checked red shirt, a green vest, blue jeans and brown boots"
+      "farmer": "a Kazakh man in his forties, a farmer who sells apples, with a tanned face, a straw hat, a checked red shirt, a green vest, blue jeans and brown boots",
+      "driver": "a Kazakh woman of 45, a city bus driver with black hair in a short ponytail, a navy cap, a light blue uniform shirt, a dark blue vest, navy trousers and black shoes",
+      "official": "a Kazakh man of 50, a city hall official with neat grey hair, a short moustache, a dark blue suit, a yellow tie, black shoes and a red folder under his arm"
     },
     "places": {
       "office": "an analyst's office. In the middle of the wall two wide screens with a simple bar chart and a line graph. A shelf with folders near the left door, a tall potted plant near the right door. Light walls",
       "meeting": "a company boardroom. In the middle of the wall one big screen with a simple pie chart, a window with city towers on the left side, a low cabinet with a water jug and cups on the right side. Soft blue walls",
-      "market": "an outdoor farmers' market on a sunny day instead of a room: the wall is a blue sky with snowy mountains, three market stalls with striped awnings and boxes of red apples, vegetables and watermelons. The floor is flat light paving. No doors"
+      "market": "an outdoor farmers' market on a sunny day instead of a room: the wall is a blue sky with snowy mountains, three market stalls with striped awnings and boxes of red apples, vegetables and watermelons. The floor is flat light paving. No doors",
+      "stop": "an outdoor bus stop at the edge of a city on a sunny day instead of a room: the wall is a blue sky with snowy mountains, a small glass bus shelter with a bench in the middle, a yellow city bus seen from the side on the right, apple trees and a low fence on the left. The floor is flat light paving. No doors"
     }
   },
   "nurse": {
@@ -127,12 +148,16 @@
     },
     "visitors": {
       "boy": "a Kazakh boy about eight years old, a patient with short black hair, yellow pyjamas with small stars, a white bandage on one arm and blue slippers",
-      "doctor": "a Kazakh woman in her forties, a doctor with black hair in a bun, glasses, a white medical coat over a coral blouse, navy trousers and white shoes"
+      "doctor": "a Kazakh woman in her forties, a doctor with black hair in a bun, glasses, a white medical coat over a coral blouse, navy trousers and white shoes",
+      "mother": "a tired young Kazakh mother of 28 with black hair in a messy bun, a big soft coral cardigan over a white t-shirt, blue jeans, beige slippers and a cloth bag with a toy rabbit over her shoulder",
+      "teen": "a Kazakh girl of fourteen, a hospital patient with a short black bob haircut with one dyed blue strand, a yellow hoodie, grey sports trousers, a white plaster cast on one leg, a white sneaker on the other foot and one crutch under her arm",
+      "senior": "a Kazakh woman of 58, a senior nurse with short grey curly hair, light blue medical scrubs, a navy knitted vest, reading glasses on a cord around her neck and white shoes"
     },
     "places": {
       "post": "a nurses' station in a children's hospital. In the middle of the wall a big board with blank colourful cards and magnets. A glass cabinet with medicine boxes near the left door, a shelf with folders and a telephone near the right door. Mint walls",
       "ward": "a bright children's hospital ward. Two small beds with blue and yellow blankets stand along the wall on the left and on the right, a window with a blue sky and painted clouds in the middle, a small shelf with toys under the window. Cream walls",
-      "treatment": "a treatment room in a hospital. A medical couch on the right side, a metal trolley with bandages and cotton in the middle, a sink with a mirror and a cabinet on the left side. Soft blue walls"
+      "treatment": "a treatment room in a hospital. A medical couch on the right side, a metal trolley with bandages and cotton in the middle, a sink with a mirror and a cabinet on the left side. Soft blue walls",
+      "corridor": "a children's hospital corridor. In the middle of the wall a wide window with a blue sky and green trees, a row of low yellow seats under it. A wheelchair near the left door, a fish tank with small colourful fish on a white cabinet near the right door. Mint walls with a white stripe"
     }
   },
   "psychologist": {
@@ -141,12 +166,15 @@
     },
     "visitors": {
       "teen": "a Kazakh girl about fifteen years old with long black hair, an oversized grey hoodie, blue jeans and white sneakers",
-      "father": "a Kazakh man in his forties, a worried father with short black hair, a dark blue jacket over a white t-shirt, brown trousers and black shoes"
+      "father": "a Kazakh man in his forties, a worried father with short black hair, a dark blue jacket over a white t-shirt, brown trousers and black shoes",
+      "boy": "a Kazakh boy about nine years old with a round face, short brown hair, a striped green and white sweater, blue shorts, white socks, red sneakers and a small green toy dinosaur in one hand",
+      "mentor": "a calm Kazakh man of 60, an experienced psychologist with a neat white beard, grey hair, a brown knitted cardigan over a light blue shirt, dark green trousers and brown shoes"
     },
     "places": {
       "office": "a cosy psychologist's office. In the middle of the wall a window with light curtains and green trees. A bookshelf with a plant and a small lamp near the left door, a calm framed picture of hills near the right door. Soft peach walls",
       "group": "a group session room in a youth centre. In the middle of the wall a big board with blank colourful paper hearts and faces, a shelf with board games and pencils on the left side, big colourful cushions stacked by the wall on the right side. Light yellow walls",
-      "park": "a quiet city park on a sunny day instead of a room: the wall is a blue sky, big green trees, a pond with reeds in the middle, a wooden bench on the left, a street lamp on the right. The floor is a flat light path. No doors"
+      "park": "a quiet city park on a sunny day instead of a room: the wall is a blue sky, big green trees, a pond with reeds in the middle, a wooden bench on the left, a street lamp on the right. The floor is a flat light path. No doors",
+      "line": "a helpline room in a youth centre. In the middle of the wall a wide window with an evening blue sky and small city lights, under it a long low cabinet with two blue telephones and a warm yellow lamp. A shelf with plants near the left door, a board with blank paper notes near the right door. Soft blue walls"
     }
   }
 }

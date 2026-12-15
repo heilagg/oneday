@@ -1,13 +1,14 @@
 /**
  * Brings pictures drawn by hand in any image tool into the game.
  *
- * 1. node scripts/art-inbox.mjs prepare programmer tester cafe
- *    writes one ready message with all the descriptions and samples of the style to art-inbox/programmer.
+ * 1. node scripts/art-inbox.mjs prepare programmer
+ *    writes one ready message with the descriptions of all missing pictures and samples of the style to art-inbox/programmer.
  * 2. Draw the pictures and save them to the same folder as tester.png, cafe.png.
  * 3. node scripts/art-inbox.mjs import programmer
  *    cuts out the background, puts all poses on one line at one scale, saves the result to public/stage
  *    and draws preview.png, where every pose can be checked by eye.
  */
+import { existsSync } from "node:fs";
 import { mkdir, readdir, writeFile } from "node:fs/promises";
 import { join, parse } from "node:path";
 import sharp from "sharp"; // installed together with Next.js
@@ -30,22 +31,30 @@ const PLACE = { width: 1536, height: 1024 };
 const CHARACTER_INTRO =
   "Landscape format 3:2. The attached sample with 8 poses shows the art style and the layout: keep the same pixel size, proportions, outlines and the same 8 poses in the same order. Draw a NEW character, do not copy the clothes or the face from the sample.";
 const PLACE_INTRO =
-  "Landscape format 3:2. The attached sample with an empty room shows the art style: keep the same pixel size, outlines, colours and the same height of the floor line. Draw a NEW place, do not copy the furniture from the sample.";
+  "Landscape format 3:2. The attached sample with an empty place shows the art style: keep the same pixel size, outlines, colours and the same height of the floor line. Draw a NEW place, do not copy the furniture from the sample.";
+
+/** A room is a good sample for a room, and a street for a street. The pictures of the same career come first. */
+function findPlaceSample(id) {
+  const isOutdoor = (text) => text.includes("outdoor");
+  const wanted = isOutdoor(careers[career].places[id]);
+  const all = [career, ...Object.keys(careers)].flatMap((from) =>
+    Object.entries(careers[from].places).map(([placeId, text]) => ({ text, file: getStageFile(from, placeId) })),
+  );
+  return all.find(({ text, file }) => isOutdoor(text) === wanted && existsSync(file)).file;
+}
 
 async function prepare() {
   await mkdir(inbox, { recursive: true });
-  const samples = {
-    character: Object.keys(careers[career].visitors)[0],
-    place: Object.keys(careers[career].places)[0],
-  };
-  for (const [name, id] of Object.entries(samples)) {
-    const picture = sharp(getStageFile(career, id));
-    if (name === "character") picture.flatten({ background: "#ff00ff" });
-    await picture.png().toFile(join(inbox, `sample-${name}.png`));
-  }
+  const isMissing = ({ id }) => !existsSync(getStageFile(career, id));
+  const wanted = jobs.filter(ids.length > 0 ? ({ id }) => ids.includes(id) : isMissing);
+  if (wanted.length === 0) return console.log(`${career}: all pictures are ready`);
+
+  const character = getStageFile(career, Object.keys(careers[career].visitors)[0]);
+  await sharp(character).flatten({ background: "#ff00ff" }).png().toFile(join(inbox, "sample-character.png"));
+  const place = wanted.find(({ isSheet }) => !isSheet);
+  if (place) await sharp(findPlaceSample(place.id)).png().toFile(join(inbox, "sample-place.png"));
 
   // One message for the whole set: the common rules are written once, then comes the list of pictures.
-  const wanted = jobs.filter(({ id }) => ids.includes(id));
   const isSubject = (line) => /^(Character|Place): /.test(line);
   const rules = [true, false].flatMap((isSheet) => {
     const job = wanted.find((each) => each.isSheet === isSheet);

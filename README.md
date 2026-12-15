@@ -63,7 +63,7 @@ Dates that change every year are marked as approximate and link to the official 
 - `src/lib/stage-engine.ts` draws the scene on a canvas: walking, sitting, talking, camera and evening light. It tells the page where the camera is, so speech bubbles and buttons follow the characters. If pictures fail to load, the day continues without them.
 - With "reduce motion" enabled, characters do not move and the text appears at once. Screen readers get the full text without waiting for typing.
 - The pictures were drawn once with `scripts/generate-stage.mjs` from the descriptions in `scripts/stage-prompts.json`. Only this script needs an `OPENAI_API_KEY`; the site never uses it.
-- Pictures can also be drawn by hand in any image tool. `node scripts/art-inbox.mjs prepare <career> <picture ids>` writes descriptions and style samples to `art-inbox/<career>`, and `node scripts/art-inbox.mjs import <career>` cuts out the background, aligns the poses and saves the result to `public/stage`.
+- Pictures can also be drawn by hand in any image tool. `node scripts/art-inbox.mjs prepare <career>` writes one message with the descriptions of all missing pictures and style samples to `art-inbox/<career>`, and `node scripts/art-inbox.mjs import <career>` cuts out the background, aligns the poses and saves the result to `public/stage`.
 
 ## Project structure
 
