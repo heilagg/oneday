@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import type { Lang } from "@/i18n";
 import architect from "@/data/stories/architect.json";
 import civilEngineer from "@/data/stories/civil-engineer.json";
@@ -10,7 +12,7 @@ import programmer from "@/data/stories/programmer.json";
 import psychologist from "@/data/stories/psychologist.json";
 import teacher from "@/data/stories/teacher.json";
 import traitsJson from "@/data/traits.json";
-import { DAY_TIMES, isTask, type CareerStories, type Condition, type Scene, type TraitTexts } from "./simulator";
+import { DAY_TIMES, isTask, type CareerStories, type Condition, type Scene, type Story, type TraitTexts } from "./simulator";
 import { getStage } from "./stages";
 
 /** All stories are written in advance. To add a career, add its file here. */
@@ -104,13 +106,19 @@ function check(careerId: string, { keyTraits, stories }: CareerStories) {
   }
 }
 
+/** A story is shown only when all its places and people are drawn. This runs at build time, so new pictures need a new build. */
+function isDrawn(careerId: string, { scenes }: Story) {
+  const ids = new Set(scenes.flatMap(({ place, visitor }) => (visitor ? [place, visitor.id] : [place])));
+  return [...ids].every((id) => existsSync(join(process.cwd(), "public", "stage", careerId, `${id}.webp`)));
+}
+
 export const hasStories = (careerId: string) => careerId in files;
 
 export function getStories(careerId: string, lang: Lang): CareerStories | null {
   if (!hasStories(careerId)) return null;
   const stories = addTimes(localize(files[careerId], lang) as CareerStories);
   check(careerId, stories);
-  return stories;
+  return { ...stories, stories: stories.stories.filter((story) => isDrawn(careerId, story)) };
 }
 
 export const getTraitTexts = (lang: Lang) => localize(traitsJson, lang) as TraitTexts;
