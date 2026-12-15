@@ -2,7 +2,7 @@
  * Brings pictures drawn by hand in any image tool into the game.
  *
  * 1. node scripts/art-inbox.mjs prepare programmer tester cafe
- *    writes a ready description for every picture and samples of the style to art-inbox/programmer.
+ *    writes one ready message with all the descriptions and samples of the style to art-inbox/programmer.
  * 2. Draw the pictures and save them to the same folder as tester.png, cafe.png.
  * 3. node scripts/art-inbox.mjs import programmer
  *    cuts out the background, puts all poses on one line at one scale, saves the result to public/stage
@@ -27,6 +27,11 @@ const SHEET = { columns: 4, rows: 2 };
 const STANDING = 444;
 const PLACE = { width: 1536, height: 1024 };
 
+const CHARACTER_INTRO =
+  "Landscape format 3:2. The attached sample with 8 poses shows the art style and the layout: keep the same pixel size, proportions, outlines and the same 8 poses in the same order. Draw a NEW character, do not copy the clothes or the face from the sample.";
+const PLACE_INTRO =
+  "Landscape format 3:2. The attached sample with an empty room shows the art style: keep the same pixel size, outlines, colours and the same height of the floor line. Draw a NEW place, do not copy the furniture from the sample.";
+
 async function prepare() {
   await mkdir(inbox, { recursive: true });
   const samples = {
@@ -38,13 +43,24 @@ async function prepare() {
     if (name === "character") picture.flatten({ background: "#ff00ff" });
     await picture.png().toFile(join(inbox, `sample-${name}.png`));
   }
-  for (const { id, prompt, isSheet } of jobs.filter((job) => ids.includes(job.id))) {
-    const intro = isSheet
-      ? "Draw one new picture in landscape format 3:2. The attached picture shows the art style and the layout: keep the same pixel size, proportions, outlines and the same 8 poses in the same order. Draw a NEW character, do not copy the clothes or the face from the sample."
-      : "Draw one new picture in landscape format 3:2. The attached picture shows the art style: keep the same pixel size, outlines, colours and the same height of the floor line. Draw a NEW place, do not copy the furniture from the sample.";
-    await writeFile(join(inbox, `${id}.txt`), `${intro}\n\n${prompt}\n`);
-    console.log(`${id}.txt + sample-${isSheet ? "character" : "place"}.png`);
-  }
+
+  // One message for the whole set: the common rules are written once, then comes the list of pictures.
+  const wanted = jobs.filter(({ id }) => ids.includes(id));
+  const isSubject = (line) => /^(Character|Place): /.test(line);
+  const rules = [true, false].flatMap((isSheet) => {
+    const job = wanted.find((each) => each.isSheet === isSheet);
+    if (!job) return [];
+    const common = job.prompt.split("\n").filter((line) => !isSubject(line));
+    return [[isSheet ? "RULES FOR CHARACTERS" : "RULES FOR PLACES", isSheet ? CHARACTER_INTRO : PLACE_INTRO, ...common].join("\n")];
+  });
+  const list = wanted.map(({ prompt }, i) => `PICTURE ${i + 1}. ${prompt.split("\n").find(isSubject)}`);
+  const message = [
+    `I need ${wanted.length} separate pictures for one game. Draw them one at a time: every picture is its own image file, never put two of them into one image. Draw PICTURE 1 now. When I write "next", draw the following one by the same rules, looking at the attached samples again.`,
+    ...rules,
+    ...list,
+  ];
+  await writeFile(join(inbox, "all.txt"), `${message.join("\n\n")}\n`);
+  console.log(`all.txt: ${wanted.map(({ id }) => id).join(", ")}`);
 }
 
 /** Reads a picture and decides for every pixel whether it belongs to a character. */
