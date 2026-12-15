@@ -48,7 +48,7 @@ const LEVEL_MEANING: Record<Level, string> = {
   weak: "this career is probably not the best match, and that is a useful discovery",
 };
 
-export function verdictPrompt(career: Career, level: Level, choices: Choice[]): string {
+export function verdictPrompt(career: Career, level: Level, choices: Choice[], lang: Lang): string {
   return `A student has just played a simulated day as: ${career.title.en}.
 Overall result, already decided: ${LEVEL_MEANING[level]}. Your text must agree with it.
 
@@ -60,5 +60,7 @@ Write the conclusion to the student:
 - "explanation": 3-4 sentences on why this career does or does not suit them, based on specific choices and feelings from the list. Do not mention "fit" or any numbers.
 - "strengths": 2-3 short phrases on what their choices showed.
 - "consider": 1-2 sentences on a side of the job to think about honestly.
-- "next": one small free step they can take this week to learn more.`;
+- "next": one small free step they can take this week to learn more.
+
+Before answering, check every sentence against this rule: ${LANGUAGE_RULES[lang]}`;
 }

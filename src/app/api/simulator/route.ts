@@ -42,7 +42,9 @@ async function createDay(llm: LLMProvider, system: string, career: Career): Prom
         schemaName: "scene",
         schema: sceneDetailsSchema,
       });
-      return { title, situation: scene.situation, options: shuffle(scene.options) };
+      // The interface shows the time itself, so drop it if the model adds it anyway.
+      const cleanTitle = title.replace(/^\d{1,2}:\d{2}[\s.,:–-]*/, "");
+      return { title: cleanTitle, situation: scene.situation, options: shuffle(scene.options) };
     }),
   );
   return { scenes };
@@ -69,7 +71,7 @@ export async function POST(request: Request) {
 
     const verdict = await llm.generateJson({
       system,
-      prompt: verdictPrompt(career, getLevel(body.choices), body.choices),
+      prompt: verdictPrompt(career, getLevel(body.choices), body.choices, body.lang),
       schemaName: "verdict",
       schema: verdictSchema,
     });
