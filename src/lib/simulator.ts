@@ -42,7 +42,6 @@ export type CareerStories = {
 
 export type TraitTexts = Record<Trait, { icon: string; name: string; strength: string; grow: string }>;
 
-export type Choice = { traits: Trait[]; feeling: Feeling };
 export type Result = { level: Level; strengths: Trait[]; grow?: Trait };
 
 const ENJOYMENT: Record<Feeling, number> = { liked: 1, neutral: 0.5, disliked: 0 };
@@ -50,16 +49,15 @@ const ENJOYMENT: Record<Feeling, number> = { liked: 1, neutral: 0.5, disliked: 0
 /**
  * Turns the choices of one day into a result. Half of the match is how many key traits
  * of the career the player showed, compared with the best possible day in this story.
- * The other half is how much they enjoyed the work, because skills can be learned.
+ * The other half is how much they liked the whole day, because skills can be learned.
  */
-export function getResult(keyTraits: Trait[], story: Story, choices: Choice[]): Result {
+export function getResult(keyTraits: Trait[], story: Story, choices: Option[], feeling: Feeling): Result {
   const countKey = (traits: Trait[]) => traits.filter((trait) => keyTraits.includes(trait)).length;
   const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
 
   const shown = sum(choices.map(({ traits }) => countKey(traits)));
   const best = sum(story.scenes.map(({ options }) => Math.max(...options.map(({ traits }) => countKey(traits)))));
-  const enjoyment = sum(choices.map(({ feeling }) => ENJOYMENT[feeling])) / choices.length;
-  const score = (shown / best + enjoyment) / 2;
+  const score = (shown / best + ENJOYMENT[feeling]) / 2;
 
   const counts = new Map<Trait, number>();
   for (const trait of choices.flatMap(({ traits }) => traits)) counts.set(trait, (counts.get(trait) ?? 0) + 1);

@@ -49,7 +49,7 @@ Dates that change every year are marked as approximate and link to the official 
 
 1. `src/data/stories/<career>.json` holds the stories of a career in three languages. A story has 5 scenes with 2-3 options. Every option has feedback, an honest fact about the job and the traits it shows.
 2. `src/data/traits.json` describes 8 common traits: attention to detail, analytical thinking, empathy, communication, resilience, responsibility, decisiveness and creativity.
-3. `getResult` in `src/lib/simulator.ts` builds the result. Half of the match is how many key traits of the career the player showed, the other half is how much they enjoyed each situation, because skills can be learned. The texts for strengths, advice and the match are ready-made.
+3. `getResult` in `src/lib/simulator.ts` builds the result. Half of the match is how many key traits of the career the player showed, the other half is how much they liked the whole day, because skills can be learned. The texts for strengths, advice and the match are ready-made.
 4. `src/lib/stories.ts` checks the data: a missing translation or an unknown picture or trait stops the build.
 
 ### The animated stage

@@ -8,8 +8,8 @@ import {
   FEELINGS,
   getResult,
   type CareerStories,
-  type Choice,
   type Feeling,
+  type Option,
   type Story,
   type TraitTexts,
 } from "@/lib/simulator";
@@ -48,9 +48,11 @@ const revealOnMount = (element: HTMLElement | null) => {
 };
 
 export function Simulator({ lang, t, career, stories, traits }: Props) {
-  // No story: the player is choosing one. All scenes answered: the day is over.
+  // No story: the player is choosing one. All scenes answered: the day is over,
+  // and the result appears after the question about the whole day.
   const [story, setStory] = useState<Story | null>(null);
-  const [choices, setChoices] = useState<Choice[]>([]);
+  const [choices, setChoices] = useState<Option[]>([]);
+  const [feeling, setFeeling] = useState<Feeling | null>(null);
   const [picked, setPicked] = useState<number | null>(null);
   const [step, setStep] = useState<Step>("situation");
   const [skipped, setSkipped] = useState(false);
@@ -72,18 +74,14 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
   const finishFeedback = useCallback(() => setFeedbackDone(true), []);
 
   /** Opens the scene that follows the given choices. */
-  function openScene(newStory: Story | null, newChoices: Choice[]) {
+  function openScene(newStory: Story | null, newChoices: Option[]) {
     setStory(newStory);
     setChoices(newChoices);
+    setFeeling(null);
     setPicked(null);
     setStep("situation");
     setSkipped(false);
     setFeedbackDone(false);
-  }
-
-  function rateScene(feeling: Feeling) {
-    if (!scene || picked === null) return;
-    openScene(story, [...choices, { traits: scene.options[picked].traits, feeling }]);
   }
 
   const translationNote = t.translationNote && <p className="mt-3 text-sm text-muted">{t.translationNote}</p>;
@@ -104,7 +102,7 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
             careerId={career.id}
             stage={stage}
             scene={scene}
-            sceneIndex={sceneIndex}
+            sceneIndex={Math.min(sceneIndex, DAY_TIMES.length - 1)}
             talking={talking}
             // Visitors are happy when they feel heard.
             cheering={feedbackDone && Boolean(option?.traits.includes("empathy"))}
@@ -195,19 +193,12 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
                   <span className="block font-bold">{t.fact}</span>
                   {option.fact}
                 </p>
-                <p className="mt-6 font-bold">{t.feel}</p>
-                <div className="mt-3 grid grid-cols-3 gap-2">
-                  {FEELINGS.map((feeling) => (
-                    <button
-                      key={feeling}
-                      onClick={() => rateScene(feeling)}
-                      className="cursor-pointer rounded-xl border-2 border-line px-0 py-3 text-xs font-semibold hover:border-brand hover:bg-mist sm:text-base"
-                    >
-                      <span aria-hidden className="mb-1 block text-3xl">{FEELING_ICONS[feeling]}</span>
-                      {t[feeling]}
-                    </button>
-                  ))}
-                </div>
+                <button
+                  onClick={() => openScene(story, [...choices, option])}
+                  className={`mt-5 w-full cursor-pointer sm:w-auto ${primaryButton}`}
+                >
+                  {sceneIndex + 1 < story.scenes.length ? t.next : t.finish}
+                </button>
               </section>
             )}
           </div>
@@ -217,8 +208,31 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
     );
   }
 
-  if (story && stories) {
-    const result = getResult(stories.keyTraits, story, choices);
+  if (story && !feeling) {
+    return withStage(
+      <div className={`sky-4 p-5 sm:p-8 ${corners}`}>
+        <p className="font-medium">{t.dayOver}</p>
+        <h2 ref={focusOnMount} tabIndex={-1} className="mt-2 text-2xl font-extrabold outline-none sm:text-3xl">
+          {t.feel}
+        </h2>
+        <div className="mt-5 grid max-w-2xl grid-cols-3 gap-2 sm:gap-3">
+          {FEELINGS.map((item) => (
+            <button
+              key={item}
+              onClick={() => setFeeling(item)}
+              className="cursor-pointer rounded-2xl border-2 border-transparent bg-white px-0 py-4 text-sm font-semibold hover:border-brand sm:text-base"
+            >
+              <span aria-hidden className="mb-1 block text-4xl">{FEELING_ICONS[item]}</span>
+              {t[item]}
+            </button>
+          ))}
+        </div>
+      </div>,
+    );
+  }
+
+  if (story && stories && feeling) {
+    const result = getResult(stories.keyTraits, story, choices, feeling);
 
     return (
       <div className="rise">
@@ -230,14 +244,6 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
             <span className="block text-lg font-medium">{t.verdictTitle}</span>
             <span className="mt-1 block text-3xl font-extrabold sm:text-5xl">{t.match[result.level]}</span>
           </h2>
-          <ol className="mt-6 flex flex-wrap gap-2">
-            {choices.map((choice, i) => (
-              <li key={DAY_TIMES[i]} className="rounded-xl bg-white px-3 py-2 text-sm font-semibold">
-                {DAY_TIMES[i]} <span aria-hidden>{FEELING_ICONS[choice.feeling]}</span>
-                <span className="sr-only">{t[choice.feeling]}</span>
-              </li>
-            ))}
-          </ol>
         </div>
 
         <p className="mt-8 max-w-3xl text-lg leading-relaxed">{stories.match[result.level]}</p>
