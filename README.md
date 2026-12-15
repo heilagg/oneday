@@ -14,8 +14,8 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 ## Features
 
 - **One day in a career (AI simulator).** Pick a career and live through 5 work situations from morning to evening. Make decisions, get instant feedback, say how each moment felt and find out whether the job suits you, with an explanation.
-- **Career catalog.** 6 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
-- **University cards.** 5 universities in Kazakhstan and 3 abroad (Turkey, South Korea, Czechia). Foreign universities include a step-by-step admission plan for citizens of Kazakhstan: language exam, documents, scholarships, timing and visa.
+- **Career catalog.** 10 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
+- **University cards.** 8 universities in Kazakhstan and 5 abroad (Turkey, South Korea, Czechia, China, Hungary). Foreign universities include a step-by-step admission plan for citizens of Kazakhstan: language exam, documents, scholarships, timing and visa.
 - **Three languages.** All interface and content is available in English, Russian and Kazakh. The simulator also answers in the selected language.
 - **Works without AI too.** If the API key is missing or the AI fails, the simulator explains what happened and offers an example day written in advance.
 

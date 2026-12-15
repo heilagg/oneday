@@ -262,5 +262,126 @@
         "demoTiming": { "en": "May to July", "ru": "Май - июль", "kk": "Мамыр - шілде" }
       }
     ]
+  },
+  {
+    "id": "enu",
+    "country": "KZ",
+    "website": "https://enu.kz",
+    "name": { "en": "L.N. Gumilyov Eurasian National University (ENU)", "ru": "Евразийский национальный университет им. Л.Н. Гумилёва (ЕНУ)", "kk": "Л.Н. Гумилев атындағы Еуразия ұлттық университеті (ЕҰУ)" },
+    "city": { "en": "Astana", "ru": "Астана", "kk": "Астана" },
+    "about": { "en": "A large national university in the capital, with everything from journalism and architecture to IT and law. Future architects and journalists take creative exams here.", "ru": "Большой национальный университет в столице, где есть почти всё: от журналистики и архитектуры до IT и права. Будущие архитекторы и журналисты сдают здесь творческие экзамены.", "kk": "Елордадағы ірі ұлттық университет, мұнда журналистика мен сәулеттен бастап IT мен құқыққа дейін дерлік бәрі бар. Болашақ сәулетшілер мен журналистер осында шығармашылық емтихан тапсырады." },
+    "demo": {
+      "tuition": { "en": "1,700,000 KZT", "ru": "1 700 000 ₸", "kk": "1 700 000 ₸" },
+      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" },
+      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+    }
+  },
+  {
+    "id": "kaznmu",
+    "country": "KZ",
+    "website": "https://kaznmu.edu.kz",
+    "name": { "en": "Asfendiyarov Kazakh National Medical University (KazNMU)", "ru": "Казахский национальный медицинский университет им. С.Д. Асфендиярова (КазНМУ)", "kk": "С.Ж. Асфендияров атындағы Қазақ ұлттық медицина университеті (ҚазҰМУ)" },
+    "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
+    "about": { "en": "The oldest medical university in Kazakhstan. It trains doctors, nurses, pharmacists and other health workers. Besides the UNT, applicants take a special exam.", "ru": "Старейший медицинский вуз Казахстана. Готовит врачей, медсестёр, фармацевтов и других медиков. Кроме ЕНТ, поступающие сдают специальный экзамен.", "kk": "Қазақстандағы ең көне медицина университеті. Дәрігерлерді, мейіргерлерді, фармацевтерді және басқа да медицина мамандарын даярлайды. ҰБТ-дан бөлек, талапкерлер арнайы емтихан тапсырады." },
+    "demo": {
+      "tuition": { "en": "2,000,000 KZT", "ru": "2 000 000 ₸", "kk": "2 000 000 ₸" },
+      "score": { "en": "UNT: 80 of 140", "ru": "ЕНТ: 80 из 140", "kk": "ҰБТ: 140-тан 80" },
+      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+    }
+  },
+  {
+    "id": "kaznpu",
+    "country": "KZ",
+    "website": "https://abaiuniversity.edu.kz",
+    "name": { "en": "Abai Kazakh National Pedagogical University (KazNPU)", "ru": "Казахский национальный педагогический университет им. Абая (КазНПУ)", "kk": "Абай атындағы Қазақ ұлттық педагогикалық университеті (ҚазҰПУ)" },
+    "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
+    "about": { "en": "The country's main university for future teachers, founded in 1928. It also trains psychologists. Future teachers take a special exam besides the UNT.", "ru": "Главный вуз страны для будущих учителей, основан в 1928 году. Здесь готовят и психологов. Будущие учителя, кроме ЕНТ, сдают специальный экзамен.", "kk": "Болашақ мұғалімдерге арналған елдегі басты университет, 1928 жылы құрылған. Мұнда психологтар да даярланады. Болашақ мұғалімдер ҰБТ-дан бөлек арнайы емтихан тапсырады." },
+    "demo": {
+      "tuition": { "en": "1,300,000 KZT", "ru": "1 300 000 ₸", "kk": "1 300 000 ₸" },
+      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" },
+      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+    }
+  },
+  {
+    "id": "tsinghua",
+    "country": "CN",
+    "website": "https://international.join-tsinghua.edu.cn",
+    "scholarshipUrl": "https://www.campuschina.org",
+    "name": { "en": "Tsinghua University", "ru": "Университет Цинхуа", "kk": "Цинхуа университеті" },
+    "city": { "en": "Beijing", "ru": "Пекин", "kk": "Бейжің" },
+    "about": { "en": "One of the two most famous universities in China, especially strong in engineering and architecture. Most bachelor's programmes are in Chinese and the competition is very high.", "ru": "Один из двух самых известных вузов Китая, особенно сильный в инженерии и архитектуре. Большинство программ бакалавриата на китайском, конкурс очень высокий.", "kk": "Қытайдағы ең танымал екі университеттің бірі, әсіресе инженерия мен сәулетте мықты. Бакалавриат бағдарламаларының көбі қытай тілінде, бәсеке өте жоғары." },
+    "demo": {
+      "tuition": { "en": "4,000 USD", "ru": "4 000 $", "kk": "4 000 $" },
+      "score": { "en": "HSK 5 and strong exam results", "ru": "HSK 5 и высокие результаты экзаменов", "kk": "HSK 5 және жоғары емтихан нәтижелері" },
+      "deadline": { "en": "28 February", "ru": "28 февраля", "kk": "28 ақпан" }
+    },
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": { "en": "Learn Chinese and take the HSK exam. The university asks for at least HSK 5 for programmes in Chinese, plus an English certificate. This takes years, so start early.", "ru": "Учи китайский и сдай экзамен HSK. Для программ на китайском вуз просит не ниже HSK 5 и ещё сертификат по английскому. На это уходят годы, поэтому начинай рано.", "kk": "Қытай тілін үйреніп, HSK емтиханын тапсыр. Қытай тіліндегі бағдарламаларға университет кемінде HSK 5 және ағылшын тілі сертификатын сұрайды. Бұған жылдар кетеді, сондықтан ерте баста." },
+        "demoTiming": { "en": "Start in grade 8 or 9", "ru": "Начать в 8-9 классе", "kk": "8-9-сыныпта бастау" }
+      },
+      {
+        "type": "documents",
+        "text": { "en": "Check the rules about age: the university asks applicants to be 18 by 1 September. Collect your passport, grades with a translation, olympiad diplomas and the results of exams such as SAT.", "ru": "Проверь требование к возрасту: вуз просит, чтобы к 1 сентября тебе было 18 лет. Собери загранпаспорт, оценки с переводом, дипломы олимпиад и результаты экзаменов, например SAT.", "kk": "Жасқа қойылатын талапты тексер: университет 1 қыркүйекке дейін 18 жасқа толуды сұрайды. Шетелдік паспортты, аудармасы бар бағаларды, олимпиада дипломдарын және SAT сияқты емтихан нәтижелерін жина." },
+        "demoTiming": { "en": "September to November", "ru": "Сентябрь - ноябрь", "kk": "Қыркүйек - қараша" }
+      },
+      {
+        "type": "apply",
+        "text": { "en": "Apply on the university's website for international students. There are two rounds, and applicants go through an assessment, for example an interview.", "ru": "Подай заявку на сайте вуза для иностранных студентов. Есть два раунда, и поступающих оценивают дополнительно, например на собеседовании.", "kk": "Университеттің шетелдік студенттерге арналған сайтында өтініш бер. Екі кезең бар, талапкерлер қосымша бағалаудан, мысалы сұхбаттан өтеді." },
+        "demoTiming": { "en": "October to February", "ru": "Октябрь - февраль", "kk": "Қазан - ақпан" }
+      },
+      {
+        "type": "funding",
+        "text": { "en": "Apply for the Chinese Government Scholarship through the Embassy of China and put Tsinghua as your first choice. The university also has its own scholarship for first-year students.", "ru": "Подай на стипендию правительства Китая через посольство КНР и укажи Цинхуа первым выбором. У вуза есть и своя стипендия для первокурсников.", "kk": "ҚХР елшілігі арқылы Қытай үкіметінің шәкіртақысына өтініш беріп, бірінші таңдау ретінде Цинхуаны көрсет. Университеттің бірінші курс студенттеріне арналған өз шәкіртақысы да бар." },
+        "demoTiming": { "en": "November to April", "ru": "Ноябрь - апрель", "kk": "Қараша - сәуір" }
+      },
+      {
+        "type": "visa",
+        "text": { "en": "With the admission notice, apply for a student visa at the Chinese embassy or visa centre. After arrival, register and get a residence permit.", "ru": "С уведомлением о зачислении подай на учебную визу в посольство или визовый центр Китая. После приезда пройди регистрацию и оформи вид на жительство.", "kk": "Қабылдау туралы хабарламамен Қытай елшілігіне немесе виза орталығына оқу визасына өтініш бер. Келген соң тіркеліп, тұруға рұқсат ал." },
+        "demoTiming": { "en": "June to August", "ru": "Июнь - август", "kk": "Маусым - тамыз" }
+      }
+    ]
+  },
+  {
+    "id": "debrecen",
+    "country": "HU",
+    "website": "https://edu.unideb.hu",
+    "scholarshipUrl": "https://stipendiumhungaricum.hu",
+    "name": { "en": "University of Debrecen", "ru": "Дебреценский университет", "kk": "Дебрецен университеті" },
+    "city": { "en": "Debrecen", "ru": "Дебрецен", "kk": "Дебрецен" },
+    "about": { "en": "One of the largest universities in Hungary, with many programmes in English: medicine, nursing, engineering, IT and psychology. Students from Kazakhstan can apply for a Hungarian state scholarship.", "ru": "Один из крупнейших вузов Венгрии, где много программ на английском: медицина, сестринское дело, инженерия, IT, психология. Ребята из Казахстана могут подать на стипендию правительства Венгрии.", "kk": "Венгриядағы ең ірі университеттердің бірі, ағылшын тіліндегі бағдарламалары көп: медицина, мейіргер ісі, инженерия, IT, психология. Қазақстандықтар Венгрия үкіметінің шәкіртақысына өтініш бере алады." },
+    "demo": {
+      "tuition": { "en": "6,000 USD, medicine costs more", "ru": "6 000 $, медицина дороже", "kk": "6 000 $, медицина қымбатырақ" },
+      "score": { "en": "IELTS 5.5 and an entrance exam", "ru": "IELTS 5.5 и вступительный экзамен", "kk": "IELTS 5.5 және түсу емтиханы" },
+      "deadline": { "en": "15 June", "ru": "15 июня", "kk": "15 маусым" }
+    },
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": { "en": "Bring your English to level B2 and take IELTS or TOEFL iBT. Teaching in English means you do not need Hungarian to start.", "ru": "Доведи английский до уровня B2 и сдай IELTS или TOEFL iBT. Обучение на английском, поэтому венгерский для начала не нужен.", "kk": "Ағылшын тілін B2 деңгейіне жеткізіп, IELTS немесе TOEFL iBT тапсыр. Оқу ағылшын тілінде, сондықтан бастау үшін венгр тілі қажет емес." },
+        "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
+      },
+      {
+        "type": "funding",
+        "text": { "en": "Apply for Stipendium Hungaricum, the Hungarian state scholarship. It covers tuition and adds a monthly stipend. You need to be 18 by the end of August and to be nominated by the Kazakh side too, so read both sets of rules.", "ru": "Подай на Stipendium Hungaricum, стипендию правительства Венгрии. Она покрывает обучение и даёт ежемесячную выплату. К концу августа должно исполниться 18 лет, а ещё нужна номинация от казахстанской стороны, поэтому читай правила обеих сторон.", "kk": "Венгрия үкіметінің Stipendium Hungaricum шәкіртақысына өтініш бер. Ол оқу ақысын жабады және ай сайын төлем береді. Тамыз соңына дейін 18 жасқа толуың керек, әрі Қазақстан тарапынан ұсынылуың қажет, сондықтан екі жақтың да ережесін оқы." },
+        "demoTiming": { "en": "November to 15 January", "ru": "Ноябрь - 15 января", "kk": "Қараша - 15 қаңтар" }
+      },
+      {
+        "type": "apply",
+        "text": { "en": "If you pay for your studies yourself, apply directly on the university website. Many programmes, especially medical ones, have an entrance exam or interview.", "ru": "Если учишься платно, подай заявку прямо на сайте вуза. На многих программах, особенно медицинских, есть вступительный экзамен или собеседование.", "kk": "Ақылы оқысаң, өтінішті тікелей университет сайтында бер. Көп бағдарламада, әсіресе медицинада, түсу емтиханы немесе сұхбат бар." },
+        "demoTiming": { "en": "January to June", "ru": "Январь - июнь", "kk": "Қаңтар - маусым" }
+      },
+      {
+        "type": "documents",
+        "text": { "en": "Prepare your passport, grades and school certificate with a translation, a motivation letter and a medical certificate.", "ru": "Подготовь загранпаспорт, оценки и аттестат с переводом, мотивационное письмо и медицинскую справку.", "kk": "Шетелдік паспортты, аудармасы бар бағалар мен аттестатты, мотивациялық хатты және медициналық анықтаманы дайында." },
+        "demoTiming": { "en": "October to June", "ru": "Октябрь - июнь", "kk": "Қазан - маусым" }
+      },
+      {
+        "type": "visa",
+        "text": { "en": "With the admission letter, apply for a student residence permit at the Hungarian consulate. Do it as soon as you get the letter, because it can take weeks.", "ru": "С письмом о зачислении подай в консульство Венгрии на студенческий вид на жительство. Сделай это сразу после письма: оформление может занять несколько недель.", "kk": "Қабылдау хатымен Венгрия консулдығына студенттік тұруға рұқсатқа өтініш бер. Мұны хат келген бойда жаса: рәсімдеу бірнеше аптаға созылуы мүмкін." },
+        "demoTiming": { "en": "July to August", "ru": "Июль - август", "kk": "Шілде - тамыз" }
+      }
+    ]
   }
 ]

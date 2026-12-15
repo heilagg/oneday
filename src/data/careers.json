@@ -20,7 +20,7 @@
       { "en": "Keep medical records", "ru": "Вести медицинские записи", "kk": "Медициналық құжаттарды жүргізу" }
     ],
     "entSubjects": ["biology", "chemistry"],
-    "universityIds": ["kaznu", "nu", "charles"]
+    "universityIds": ["kaznmu", "kaznu", "nu", "charles", "debrecen"]
   },
   {
     "id": "programmer",
@@ -43,7 +43,7 @@
       { "en": "Discuss with the team what to build next", "ru": "Обсуждать с командой, что делать дальше", "kk": "Әрі қарай не жасау керегін командамен талқылау" }
     ],
     "entSubjects": ["math", "informatics"],
-    "universityIds": ["kbtu", "aitu", "nu", "kaznu", "satbayev", "metu", "yonsei", "charles"]
+    "universityIds": ["kbtu", "aitu", "nu", "kaznu", "enu", "satbayev", "metu", "yonsei", "charles", "tsinghua", "debrecen"]
   },
   {
     "id": "civil-engineer",
@@ -66,7 +66,7 @@
       { "en": "Agree on deadlines and budget with contractors", "ru": "Согласовывать сроки и бюджет с подрядчиками", "kk": "Мердігерлермен мерзім мен бюджетті келісу" }
     ],
     "entSubjects": ["math", "physics"],
-    "universityIds": ["satbayev", "nu", "metu", "yonsei"]
+    "universityIds": ["satbayev", "enu", "nu", "metu", "yonsei", "tsinghua", "debrecen"]
   },
   {
     "id": "teacher",
@@ -94,7 +94,7 @@
       "ru": "Эта пара для учителей математики. Для других школьных предметов пары другие: например, будущие учителя биологии сдают биологию и химию.",
       "kk": "Бұл жұп математика мұғалімдеріне арналған. Басқа мектеп пәндерінде жұптар бөлек: мысалы, болашақ биология мұғалімдері биология мен химия тапсырады."
     },
-    "universityIds": ["kaznu", "metu", "charles"]
+    "universityIds": ["kaznpu", "enu", "metu", "charles"]
   },
   {
     "id": "lawyer",
@@ -117,7 +117,7 @@
       { "en": "Represent clients in talks or in court", "ru": "Представлять клиентов на переговорах или в суде", "kk": "Келіссөзде немесе сотта клиенттің мүддесін қорғау" }
     ],
     "entSubjects": ["world-history", "law-basics"],
-    "universityIds": ["kaznu", "charles"]
+    "universityIds": ["kaznu", "enu", "charles"]
   },
   {
     "id": "economist",
@@ -140,6 +140,68 @@
       { "en": "Present conclusions in simple words", "ru": "Простыми словами представлять выводы", "kk": "Қорытындыны қарапайым тілмен таныстыру" }
     ],
     "entSubjects": ["math", "geography"],
-    "universityIds": ["kbtu", "kaznu", "nu", "metu", "yonsei", "charles"]
+    "universityIds": ["kbtu", "kaznu", "enu", "nu", "metu", "yonsei", "charles", "tsinghua"]
+  },
+  {
+    "id": "architect",
+    "icon": "🏛️",
+    "title": { "en": "Architect", "ru": "Архитектор", "kk": "Сәулетші" },
+    "summary": { "en": "Designs buildings and spaces where people feel good.", "ru": "Придумывает здания и пространства, в которых людям хорошо.", "kk": "Адамдарға жайлы ғимараттар мен кеңістіктерді ойлап табады." },
+    "description": { "en": "An architect turns an idea into a building. They study the site and what people need, draw sketches, make a 3D model and prepare drawings for the builders. Beauty is only half of the job: the building also has to be safe, warm, affordable and within the rules. An architect works with engineers, clients and the city all the time.", "ru": "Архитектор превращает идею в здание. Он изучает участок и то, что нужно людям, рисует эскизы, делает 3D-модель и готовит чертежи для строителей. Красота - только половина дела: здание должно быть безопасным, тёплым, по бюджету и по нормам. Архитектор постоянно работает вместе с инженерами, заказчиками и городом.", "kk": "Сәулетші идеяны ғимаратқа айналдырады. Ол жер телімін және адамдарға не керегін зерттейді, эскиз салады, 3D-модель жасап, құрылысшыларға сызба дайындайды. Әдемілік - істің жартысы ғана: ғимарат қауіпсіз, жылы, бюджетке және нормаларға сай болуы керек. Сәулетші инженерлермен, тапсырыс берушілермен және қаламен үнемі бірге жұмыс істейді." },
+    "tasks": [
+      { "en": "Visit the site and find out what the client needs", "ru": "Осматривать участок и выяснять, что нужно заказчику", "kk": "Жер телімін көріп, тапсырыс берушіге не керегін анықтау" },
+      { "en": "Draw sketches and build 3D models", "ru": "Рисовать эскизы и строить 3D-модели", "kk": "Эскиз салып, 3D-модель жасау" },
+      { "en": "Prepare drawings together with engineers", "ru": "Готовить чертежи вместе с инженерами", "kk": "Инженерлермен бірге сызба дайындау" },
+      { "en": "Check that the construction follows the project", "ru": "Проверять, что стройка идёт по проекту", "kk": "Құрылыстың жобаға сай жүруін тексеру" }
+    ],
+    "entSubjects": [],
+    "entNote": { "en": "Creative exams are taken at the university. For architecture they usually test drawing and spatial thinking, so check the programme of the university you choose.", "ru": "Творческие экзамены сдают в самом вузе. На архитектуре обычно проверяют рисунок и пространственное мышление, поэтому посмотри программу экзамена своего вуза.", "kk": "Шығармашылық емтихандар университеттің өзінде тапсырылады. Сәулетке түсерде әдетте сурет салу мен кеңістікті ойлау тексеріледі, сондықтан таңдаған университетіңнің емтихан бағдарламасын қара." },
+    "universityIds": ["enu", "satbayev", "metu", "yonsei", "tsinghua", "debrecen"]
+  },
+  {
+    "id": "psychologist",
+    "icon": "🧠",
+    "title": { "en": "Psychologist", "ru": "Психолог", "kk": "Психолог" },
+    "summary": { "en": "Helps people understand themselves and get through hard times.", "ru": "Помогает людям понять себя и справиться с трудностями.", "kk": "Адамдарға өзін түсінуге және қиындықты еңсеруге көмектеседі." },
+    "description": { "en": "A psychologist listens, asks careful questions and helps a person find their own way out of a problem. They work in schools, clinics, companies and crisis centres. It is also a science: psychologists run tests, study research and keep records. They do not prescribe medicine, that is the job of a psychiatrist, who is a doctor.", "ru": "Психолог слушает, задаёт бережные вопросы и помогает человеку самому найти выход. Он работает в школах, клиниках, компаниях и кризисных центрах. Это ещё и наука: психологи проводят тесты, читают исследования и ведут записи. Лекарства психолог не назначает, это делает психиатр, а он врач.", "kk": "Психолог тыңдайды, абайлап сұрақ қояды және адамға шешімді өзі табуға көмектеседі. Ол мектепте, емханада, компанияда және дағдарыс орталықтарында жұмыс істейді. Бұл ғылым да: психологтар тест өткізеді, зерттеулерді оқиды, жазба жүргізеді. Дәріні психолог емес, психиатр тағайындайды, ал ол - дәрігер." },
+    "tasks": [
+      { "en": "Hold one-to-one meetings", "ru": "Проводить личные консультации", "kk": "Жеке кеңес беру" },
+      { "en": "Run tests and interpret the results", "ru": "Проводить тесты и разбирать результаты", "kk": "Тест өткізіп, нәтижесін талдау" },
+      { "en": "Lead group sessions and workshops", "ru": "Вести групповые занятия и тренинги", "kk": "Топтық сабақтар мен тренингтер жүргізу" },
+      { "en": "Keep records and protect people's privacy", "ru": "Вести записи и хранить тайну клиентов", "kk": "Жазба жүргізіп, адамдардың құпиясын сақтау" }
+    ],
+    "entSubjects": ["biology", "geography"],
+    "universityIds": ["kaznu", "enu", "kaznpu", "metu", "yonsei", "charles", "debrecen"]
+  },
+  {
+    "id": "nurse",
+    "icon": "💉",
+    "title": { "en": "Nurse", "ru": "Медсестра / медбрат", "kk": "Мейіргер" },
+    "summary": { "en": "Stays next to the patient and notices changes first.", "ru": "Находится рядом с пациентом и первой замечает перемены.", "kk": "Науқастың қасында болып, өзгерісті бірінші байқайды." },
+    "description": { "en": "A nurse spends more time with patients than anyone else in the hospital. They give medicines, do injections, change bandages, check vital signs and calm people down. If something goes wrong, the nurse is often the first to notice and call the doctor. The work has shifts and needs attention, strength and kindness. You can start after a medical college or study for a bachelor's degree at a university.", "ru": "Медсестра или медбрат проводит с пациентами больше времени, чем кто-либо в больнице. Нужно давать лекарства, делать уколы и перевязки, следить за состоянием и успокаивать. Если что-то идёт не так, часто именно они замечают это первыми и зовут врача. Работа сменная, в ней нужны внимание, силы и доброта. Начать можно после медицинского колледжа или учиться на бакалавра в вузе.", "kk": "Мейіргер ауруханада науқастармен бәрінен көп уақыт өткізеді. Ол дәрі береді, екпе салады, таңғыш ауыстырады, науқастың жағдайын бақылап, оны тыныштандырады. Бірдеңе дұрыс болмаса, көбіне мейіргер бірінші байқап, дәрігерді шақырады. Жұмыс ауысыммен жүреді, мұнда зейін, күш және мейірім керек. Медициналық колледжден кейін бастауға немесе университетте бакалавриатта оқуға болады." },
+    "tasks": [
+      { "en": "Give medicines and injections as the doctor ordered", "ru": "Давать лекарства и делать уколы по назначению врача", "kk": "Дәрігердің тағайындауымен дәрі беріп, екпе салу" },
+      { "en": "Check temperature, pulse and blood pressure", "ru": "Измерять температуру, пульс и давление", "kk": "Дене қызуын, тамыр соғысын және қан қысымын өлшеу" },
+      { "en": "Care for patients after operations", "ru": "Ухаживать за пациентами после операций", "kk": "Отадан кейін науқастарға күтім жасау" },
+      { "en": "Explain to families how to care for a patient at home", "ru": "Объяснять семье, как ухаживать за больным дома", "kk": "Науқасқа үйде қалай күтім жасау керегін отбасына түсіндіру" }
+    ],
+    "entSubjects": ["biology", "chemistry"],
+    "universityIds": ["kaznmu", "kaznu", "debrecen"]
+  },
+  {
+    "id": "journalist",
+    "icon": "🎙️",
+    "title": { "en": "Journalist", "ru": "Журналист", "kk": "Журналист" },
+    "summary": { "en": "Finds out what really happened and tells people about it.", "ru": "Выясняет, что произошло на самом деле, и рассказывает людям.", "kk": "Шын мәнінде не болғанын анықтап, адамдарға жеткізеді." },
+    "description": { "en": "A journalist looks for stories that matter, talks to people and checks facts from several sources. Then they turn it all into a text, a video, a podcast or a post. The news does not wait, so you often work fast and not always from 9 to 6. The main value is trust: one unchecked fact can ruin a good story.", "ru": "Журналист ищет важные истории, разговаривает с людьми и проверяет факты по нескольким источникам. Потом превращает всё это в текст, видео, подкаст или пост. Новости не ждут, поэтому работать часто приходится быстро и не всегда с 9 до 6. Главная ценность - доверие: один непроверенный факт может испортить хорошую историю.", "kk": "Журналист маңызды оқиғаларды іздейді, адамдармен сөйлеседі және деректерді бірнеше дереккөзден тексереді. Содан кейін мұның бәрін мәтінге, бейнеге, подкастқа немесе постқа айналдырады. Жаңалық күтпейді, сондықтан көбіне тез және әрдайым 9-дан 6-ға дейін емес жұмыс істеуге тура келеді. Ең басты құндылық - сенім: тексерілмеген бір дерек жақсы материалды бұзуы мүмкін." },
+    "tasks": [
+      { "en": "Find topics and people to talk to", "ru": "Искать темы и героев", "kk": "Тақырып пен кейіпкер іздеу" },
+      { "en": "Do interviews and ask uncomfortable questions", "ru": "Брать интервью и задавать неудобные вопросы", "kk": "Сұхбат алып, қолайсыз сұрақтар қою" },
+      { "en": "Check facts in several sources", "ru": "Проверять факты в нескольких источниках", "kk": "Деректерді бірнеше дереккөзден тексеру" },
+      { "en": "Write texts and edit video", "ru": "Писать тексты и монтировать видео", "kk": "Мәтін жазып, бейне монтаждау" }
+    ],
+    "entSubjects": [],
+    "entNote": { "en": "Creative exams are taken at the university. For journalism this is usually a written work and an interview, so check the programme of the university you choose.", "ru": "Творческие экзамены сдают в самом вузе. На журналистике это обычно письменная работа и собеседование, поэтому посмотри программу экзамена своего вуза.", "kk": "Шығармашылық емтихандар университеттің өзінде тапсырылады. Журналистикада бұл әдетте жазба жұмысы мен сұхбат, сондықтан таңдаған университетіңнің емтихан бағдарламасын қара." },
+    "universityIds": ["kaznu", "enu", "yonsei", "tsinghua", "charles"]
   }
 ]

@@ -24,6 +24,8 @@ export default async function CareerPage({ params }: Props) {
   const { lang, t } = getI18n(langParam);
   const career = getCareer(id);
   if (!career) notFound();
+  // Creative programmes have exams at the university instead of UNT profile subjects.
+  const isCreative = career.entSubjects.length === 0;
 
   return (
     <>
@@ -77,9 +79,10 @@ export default async function CareerPage({ params }: Props) {
                   <span className="rounded-lg bg-mist px-3 py-2">{subjects[subject][lang]}</span>
                 </span>
               ))}
+              {isCreative && <span className="rounded-lg bg-mist px-3 py-2">{t.careers.creativeExams}</span>}
             </p>
             {career.entNote && <p className="mt-3">{career.entNote[lang]}</p>}
-            <p className="mt-3 text-muted">{t.careers.compulsory}</p>
+            <p className="mt-3 text-muted">{isCreative ? t.careers.compulsoryCreative : t.careers.compulsory}</p>
           </section>
           <section>
             <h2 className="text-2xl font-bold">{t.careers.where}</h2>

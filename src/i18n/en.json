@@ -10,18 +10,20 @@
     "title": "Try a career for a day",
     "lead": "Choosing a major in grades 9-11? Live through a working day, make the decisions yourself and see if the job feels right.",
     "pick": "Whose day do you want to live?",
-    "careersTitle": "Compare 6 careers",
+    "careersTitle": "Compare 10 careers",
     "careersText": "What people really do at work and which UNT subjects you need.",
     "universitiesTitle": "Find a university",
-    "universitiesText": "5 universities in Kazakhstan and 3 abroad, with step-by-step admission plans."
+    "universitiesText": "8 universities in Kazakhstan and 5 abroad, with step-by-step admission plans."
   },
   "careers": {
     "title": "Careers",
-    "lead": "Six careers explained in plain words, with the UNT subjects each one needs.",
+    "lead": "Ten careers explained in plain words, with the UNT subjects each one needs.",
     "what": "What they do",
     "tasks": "Typical tasks",
     "subjects": "UNT profile subjects",
     "compulsory": "Everyone also takes: History of Kazakhstan, Mathematical literacy and Reading literacy.",
+    "creativeExams": "Two creative exams",
+    "compulsoryCreative": "On the UNT itself you take only History of Kazakhstan and Reading literacy.",
     "where": "Where to study",
     "try": "Live this day",
     "tryText": "5 situations, about 5 minutes. See if this job feels like you.",
@@ -29,7 +31,7 @@
   },
   "universities": {
     "title": "Universities",
-    "lead": "Where you can study the six careers, at home and abroad.",
+    "lead": "Where you can study these careers, at home and abroad.",
     "all": "All",
     "kz": "Kazakhstan",
     "abroad": "Abroad",
@@ -44,7 +46,7 @@
     "timing": "When",
     "scholarship": "Scholarship website",
     "back": "All universities",
-    "countries": { "KZ": "Kazakhstan", "TR": "Turkey", "KR": "South Korea", "CZ": "Czechia" },
+    "countries": { "KZ": "Kazakhstan", "TR": "Turkey", "KR": "South Korea", "CZ": "Czechia", "CN": "China", "HU": "Hungary" },
     "steps": { "language": "Language", "documents": "Documents", "funding": "Grants and scholarships", "apply": "Application", "visa": "Visa and arrival" }
   },
   "sim": {

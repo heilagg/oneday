@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Lang } from "@/i18n";
 import { careers } from "@/lib/data";
 
-/** Six career tiles. `section` decides where a tile leads. */
+/** Career tiles. `section` decides where a tile leads. */
 export function CareerGrid({ lang, section }: { lang: Lang; section: "careers" | "simulator" }) {
   return (
     <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

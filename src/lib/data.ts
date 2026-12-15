@@ -4,7 +4,7 @@ import subjectsJson from "@/data/subjects.json";
 import universitiesJson from "@/data/universities.json";
 
 export type SubjectId = keyof typeof subjectsJson;
-export type Country = "KZ" | "TR" | "KR" | "CZ";
+export type Country = "KZ" | "TR" | "KR" | "CZ" | "CN" | "HU";
 export type StepType = "language" | "documents" | "funding" | "apply" | "visa";
 
 export type Career = {
@@ -14,6 +14,7 @@ export type Career = {
   summary: Localized;
   description: Localized;
   tasks: Localized[];
+  /** UNT profile subjects. Empty for creative programmes. */
   entSubjects: SubjectId[];
   entNote?: Localized;
   universityIds: string[];
