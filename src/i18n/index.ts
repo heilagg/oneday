@@ -2,9 +2,9 @@ import { notFound } from "next/navigation";
 import en from "./en.json";
 import ru from "./ru.json";
 import kk from "./kk.json";
+import { LANGS, type Lang } from "./langs";
 
-export const LANGS = ["en", "ru", "kk"] as const;
-export type Lang = (typeof LANGS)[number];
+export { LANGS, type Lang };
 export type Dictionary = typeof en;
 
 /** A text stored in all three languages inside the JSON data files. */
