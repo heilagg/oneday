@@ -1,0 +1,62 @@
+{
+  "doctor": {
+    "heroes": { "hero": "a young Kazakh woman doctor with a dark brown ponytail, white medical coat over a light blue top, navy trousers, white shoes and a coral stethoscope" },
+    "visitors": {
+      "grandmother": "a kind Kazakh grandmother with a white headscarf, a coral knitted cardigan, a long navy skirt and brown shoes",
+      "nurse": "a young Kazakh man, a hospital nurse with short black hair, light blue medical scrubs, white shoes and a yellow folder under his arm"
+    },
+    "places": {
+      "office": "a doctor's office in a clinic in Almaty. In the middle of the wall a wide window with a blue morning sky and snowy mountains. A bookshelf with folders near the left door, an eye test poster with simple shapes and a potted plant near the right door",
+      "xray": "an X-ray and examination room in a clinic. In the middle of the wall one big light box with a glowing blue chest X-ray. A medical examination couch on the right side, a cabinet with test tubes and a small sink on the left side. Soft blue walls",
+      "ward": "a bright hospital ward. Two neat hospital beds with white pillows and sky blue blankets stand along the wall on the left and on the right, a drip stand next to one of them, a window with light curtains in the middle, a small bedside table with coral flowers"
+    }
+  },
+  "programmer": {
+    "heroes": { "hero": "a young Kazakh man, a programmer with messy black hair, round glasses, a warm yellow hoodie, navy jeans and white sneakers" },
+    "visitors": {
+      "teamlead": "a Kazakh woman in her thirties, a team lead with a black bob haircut, a coral blazer over a white top, navy trousers and white shoes",
+      "client": "a Kazakh man in his forties, a shop owner with short greying hair and a small moustache, a light blue shirt, a brown vest and grey trousers"
+    },
+    "places": {
+      "office": "a modern IT office. In the middle of the wall a wide window with a blue sky and city towers. A shelf with books, a robot toy and a plant near the left door, a cork board with blank colourful sticky notes near the right door",
+      "meeting": "a meeting room in an IT company. In the middle of the wall a big whiteboard with simple coloured boxes connected by arrows. A coffee machine on a low cabinet on the left side, a tall potted plant on the right side. Soft yellow walls",
+      "server": "a server room. Four tall navy server racks with small blinking coloured lights along the wall, neat coloured cables between them, one wall screen with a simple line graph in the middle. Deep blue walls, cool light"
+    }
+  },
+  "teacher": {
+    "heroes": { "hero": "a young Kazakh woman, a school teacher with long black hair in a low braid, a mustard yellow cardigan over a white blouse, a long navy skirt and brown shoes" },
+    "visitors": {
+      "student": "a Kazakh schoolboy about thirteen years old with short black hair, a navy school vest over a white shirt, navy trousers and a coral backpack",
+      "mother": "a Kazakh woman about forty with shoulder-length brown hair, a light blue coat, a white scarf, navy trousers and a small brown handbag"
+    },
+    "places": {
+      "classroom": "a school maths classroom. In the middle of the wall a wide dark blue chalkboard with simple chalk drawings of a triangle, a circle and a graph line. A window on the left side, a shelf with globes and paper solids on the right side. Cream walls",
+      "staffroom": "a cosy teachers' room. In the middle of the wall a window with a school yard and trees. A shelf with stacks of notebooks near the left door, a small cabinet with a kettle and cups near the right door. Peach walls",
+      "corridor": "a school corridor. A row of sky blue and yellow lockers along the wall, a notice board with blank children's drawings in the middle, a long wooden bench under it, a drinking fountain on the right. Light walls"
+    }
+  },
+  "architect": {
+    "heroes": { "hero": "a young Kazakh man, an architect with neat dark brown hair, a navy turtleneck, a sand-coloured jacket, grey trousers, brown shoes and a rolled blueprint under his arm" },
+    "visitors": {
+      "foreman": "a strong Kazakh man in his fifties, a building foreman with a grey moustache, a yellow safety helmet, an orange safety vest over a checked shirt, blue work trousers and brown boots",
+      "client": "a Kazakh woman in her forties, a client with black hair in a bun, an elegant coral dress with a white jacket and navy shoes"
+    },
+    "places": {
+      "studio": "an architecture studio. In the middle of the wall a wide window with a blue sky and snowy mountains. A shelf with rolled drawings and small white house models near the left door, a pinned blueprint with a simple house drawing near the right door",
+      "site": "an outdoor building site on a sunny day instead of a room: the wall is a blue sky with a few clouds, an unfinished concrete building with three floors in the middle, a yellow tower crane on the right, a small stack of bricks on the left. The floor is flat sandy ground. No doors",
+      "hall": "a presentation hall. In the middle by the wall a big white scale model of a city district on a low wide stand, above it a wide framed drawing of a modern building. Tall plants on both sides. Cream walls with a sky blue stripe"
+    }
+  },
+  "journalist": {
+    "heroes": { "hero": "a young Kazakh woman, a journalist with short wavy black hair, a light blue denim jacket over a white t-shirt, navy trousers, coral sneakers and a small microphone in her hand" },
+    "visitors": {
+      "editor": "a Kazakh man in his forties, a news editor with black hair, a short beard, rectangular glasses, a dark green sweater, brown trousers and a paper in his hand",
+      "elder": "a cheerful old Kazakh man with a short white beard, a navy embroidered skullcap, a long brown coat over a white shirt, grey trousers and black boots"
+    },
+    "places": {
+      "newsroom": "a newsroom. In the middle of the wall three screens with simple weather, map and graph pictures. A shelf with cameras and magazines near the left door, a wall board with blank photos connected by coral thread near the right door. Light walls",
+      "studio": "a small recording studio. In the middle of the wall a big round sky blue backdrop with a soft glow, two studio lamps on stands on the left and on the right, a camera on a tripod by the right side, soft navy sound panels on the walls",
+      "square": "an outdoor city square in Almaty on a sunny day instead of a room: the wall is a blue sky with snowy mountains, a simple fountain in the middle, green trees and a bench on the left, a small yellow coffee kiosk on the right. The floor is flat light paving. No doors"
+    }
+  }
+}
