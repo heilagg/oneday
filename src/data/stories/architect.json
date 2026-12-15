@@ -1,0 +1,484 @@
+{
+  "keyTraits": [
+    "creativity",
+    "analysis",
+    "communication",
+    "attention"
+  ],
+  "match": {
+    "strong": {
+      "en": "An architect's work seems close to you. It means turning people's wishes into space and defending an idea against money, norms and gravity, and today that suited you. The way to your own building is long, but people will live inside your drawings.",
+      "ru": "Похоже, работа архитектора тебе близка. В ней нужно превращать желания людей в пространство и защищать идею от бюджета, норм и силы тяжести, и сегодня тебе это подошло. Путь к своему зданию долгий, зато внутри твоих чертежей будут жить люди.",
+      "kk": "Сәулетшінің жұмысы саған жақын сияқты. Мұнда адамдардың тілегін кеңістікке айналдырып, идеяны бюджеттен, нормадан және ауырлық күшінен қорғау керек, бүгін бұл саған сай келді. Өз ғимаратыңа жол ұзақ, бірақ сенің сызбаларыңның ішінде адамдар өмір сүреді."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some raise doubts. Next to architecture there are interior design, landscape, city planning, 3D modelling and engineering. Think about which you liked more: inventing, calculating or persuading.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то вызывает сомнения. Рядом с архитектурой есть дизайн интерьера, ландшафт, градостроительство, 3D-моделирование и инженерия. Подумай, что понравилось больше: придумывать, рассчитывать или убеждать.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі күмән тудырады. Сәулеттің жанында интерьер дизайны, ландшафт, қала құрылысы, 3D модельдеу мен инженерия бар. Не көбірек ұнағанын ойлан: ойлап табу ма, есептеу ме, әлде сендіру ме."
+    },
+    "weak": {
+      "en": "Plans, corrections and approvals probably are not for you, and it is good to find out early. A love of beautiful places can live in travel, photography or design. Look at your strengths below.",
+      "ru": "Чертежи, правки и согласования - скорее всего, не твоё, и хорошо узнать об этом рано. Любовь к красивым местам может жить в путешествиях, фотографии или дизайне. Посмотри на свои сильные стороны ниже.",
+      "kk": "Сызба, түзету мен келісу саған сай емес сияқты, мұны ерте білген жақсы. Әдемі жерлерге деген сүйіспеншілік саяхатта, фотода не дизайнда өмір сүре алады. Төмендегі мықты жақтарыңа қара."
+    }
+  },
+  "explore": [
+    {
+      "en": "Architecture usually has a creative exam: start drawing from life now, at least fifteen minutes a day.",
+      "ru": "На архитектуру обычно сдают творческий экзамен: начни рисовать с натуры уже сейчас, хотя бы пятнадцать минут в день.",
+      "kk": "Сәулетке әдетте шығармашылық емтихан тапсырады: қазірден бастап күніне кемінде он бес минут табиғаттан сурет сал."
+    },
+    {
+      "en": "Look through \"Architecture: Form, Space, and Order\" by Francis Ching: almost the whole book is drawings.",
+      "ru": "Полистай «Архитектура: форма, пространство, композиция» Фрэнсиса Чинга: почти вся книга состоит из рисунков.",
+      "kk": "Фрэнсис Чингтің «Architecture: Form, Space, and Order» (орысша «Архитектура: форма, пространство, композиция») кітабын парақтап шық: кітаптың көбі сурет."
+    },
+    {
+      "en": "Measure your room and draw its plan on squared paper. Then move one wall and see what changes.",
+      "ru": "Измерь свою комнату и начерти её план на клетчатой бумаге. Потом передвинь одну стену и посмотри, что изменится.",
+      "kk": "Бөлмеңді өлшеп, торкөз қағазға жоспарын сыз. Сосын бір қабырғаны жылжытып, не өзгеретінін көр."
+    }
+  ],
+  "stories": [
+    {
+      "id": "library",
+      "title": {
+        "en": "A library for everyone",
+        "ru": "Библиотека для всех",
+        "kk": "Бәріне арналған кітапхана"
+      },
+      "summary": {
+        "en": "A tree, a wall and a client who wants everything at once.",
+        "ru": "Дерево, стена и заказчица, которая хочет всё сразу.",
+        "kk": "Ағаш, қабырға және бәрін бірден қалайтын тапсырыс беруші."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "Three wishes",
+            "ru": "Три желания",
+            "kk": "Үш тілек"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "You are an architect in Almaty, and you are designing a district library. In the morning client Dinara comes to the studio. She wants a glass wall, a low price and for the old tree in the yard to stay. Together it does not work out.",
+            "ru": "Ты архитектор в Алматы и проектируешь районную библиотеку. Утром в бюро приходит заказчица Динара. Она хочет стеклянную стену, низкую цену и чтобы старое дерево во дворе осталось. Всё вместе не складывается.",
+            "kk": "Сен Алматыдағы сәулетшісің, аудандық кітапхана жобалап жатырсың. Таңертең бюроға тапсырыс беруші Динара келді. Ол шыны қабырға, төмен баға және ауладағы кәрі ағаштың қалғанын қалайды. Бәрі бірге келмей тұр."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "Surely you will think of something. You are an artist!",
+              "ru": "Вы же что-нибудь придумаете. Вы же художник!",
+              "kk": "Бірдеңе ойлап табасыз ғой. Сіз суретшісіз ғой!"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask what matters most: who will come here and why",
+                "ru": "Расспросить, что важнее всего: кто сюда придёт и зачем",
+                "kk": "Ең маңыздысы не екенін сұрау: мұнда кім, не үшін келеді"
+              },
+              "feedback": {
+                "en": "It turns out that grandmothers with grandchildren will come in the mornings and students in the evenings. The tree is more important than the glass. The conversation takes an hour and a half.",
+                "ru": "Оказывается, утром сюда придут бабушки с внуками, а вечером студенты. Дерево важнее стекла. Разговор занимает полтора часа.",
+                "kk": "Таңертең мұнда немерелерімен әжелер, кешке студенттер келеді екен. Ағаш шыныдан маңыздырақ. Әңгіме бір жарым сағатқа созылды."
+              },
+              "fact": {
+                "en": "Architects ask questions for a long time before they draw the first line. People often name a solution and not what they really need.",
+                "ru": "Прежде чем провести первую линию, архитекторы долго задают вопросы. Люди часто называют решение, а не то, что им на самом деле нужно.",
+                "kk": "Алғашқы сызықты сызбас бұрын сәулетшілер ұзақ сұрайды. Адамдар көбіне шын қажеттісін емес, дайын шешімді айтады."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw three quick sketches right in front of her",
+                "ru": "Сделать при ней три быстрых эскиза",
+                "kk": "Көзінше үш жылдам эскиз сызу"
+              },
+              "feedback": {
+                "en": "In the third one the building bends around the tree like a hug. Dinara claps her hands. You do not know yet whether such a wall can be built for this money.",
+                "ru": "На третьем здание огибает дерево, будто обнимает. Динара хлопает в ладоши. Можно ли построить такую стену за эти деньги, пока неизвестно.",
+                "kk": "Үшінші эскизде ғимарат ағашты құшақтағандай айналып өтеді. Динара қол шапалақтады. Мұндай қабырғаны осы ақшаға салуға бола ма, әзірге белгісіз."
+              },
+              "fact": {
+                "en": "A sketch made by hand sells an idea faster than any program. That is why architects still draw.",
+                "ru": "Эскиз от руки объясняет идею быстрее любой программы. Поэтому архитекторы до сих пор рисуют.",
+                "kk": "Қолмен салынған эскиз идеяны кез келген бағдарламадан тез түсіндіреді. Сондықтан сәулетшілер әлі күнге дейін сурет салады."
+              },
+              "traits": [
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Honestly show what each wish costs",
+                "ru": "Честно показать, сколько стоит каждое желание",
+                "kk": "Әр тілектің қанша тұратынын ашық көрсету"
+              },
+              "feedback": {
+                "en": "The glass wall eats almost a third of the budget. Dinara is upset, but she thanks you for the truth. The mood in the studio is cooler than in the morning.",
+                "ru": "Стеклянная стена съедает почти треть бюджета. Динара расстроена, но благодарит за правду. Атмосфера в бюро уже прохладнее, чем утром.",
+                "kk": "Шыны қабырға бюджеттің үштен біріне жуығын жеп қояды екен. Динара ренжіп қалды, бірақ шындық үшін рахмет айтты. Бюродағы көңіл күй таңғыдан салқындау."
+              },
+              "fact": {
+                "en": "An architect is an artist with a calculator. Beauty that nobody can pay for stays on paper.",
+                "ru": "Архитектор - это художник с калькулятором. Красота, за которую некому заплатить, остаётся на бумаге.",
+                "kk": "Сәулетші - калькуляторы бар суретші. Ешкім ақшасын төлей алмайтын сұлулық қағазда қалады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The stubborn corner",
+            "ru": "Упрямый угол",
+            "kk": "Қыңыр бұрыш"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Two quiet hours at the laptop. In the model everything is beautiful, except for one corner: the ramp for wheelchairs and prams does not fit. Without it the library will not be for everyone.",
+            "ru": "Два тихих часа за ноутбуком. В модели всё красиво, кроме одного угла: туда не помещается пандус для колясок. Без него библиотека будет не для всех.",
+            "kk": "Ноутбук алдындағы екі тыныш сағат. Модельде бәрі әдемі, тек бір бұрыштан басқасы: онда арбаларға арналған пандус сыймай тұр. Онсыз кітапхана бәріне арналмайды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Turn the ramp into the main entrance for everyone",
+                "ru": "Сделать пандус главным входом для всех",
+                "kk": "Пандусты бәріне ортақ басты кіреберіске айналдыру"
+              },
+              "feedback": {
+                "en": "The stairs disappear, and everybody goes up one gentle path along the tree. It is the best idea of the day. But you have to redraw the whole first floor.",
+                "ru": "Лестница исчезает, и все поднимаются по одной пологой дорожке вдоль дерева. Это лучшая идея дня. Но первый этаж приходится перечертить целиком.",
+                "kk": "Баспалдақ жойылды, бәрі ағашты жағалаған бір жатық жолмен көтеріледі. Бұл - күннің ең жақсы идеясы. Бірақ бірінші қабатты түгел қайта сызуға тура келді."
+              },
+              "fact": {
+                "en": "A good solution often grows out of a limit. Architects even say that a difficult site is better than an empty field.",
+                "ru": "Хорошее решение часто вырастает из ограничения. Некоторые архитекторы говорят, что сложный участок интереснее пустого поля.",
+                "kk": "Жақсы шешім көбіне шектеуден туады. Кейбір сәулетшілер қиын учаске бос даладан қызықтырақ дейді."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Move the walls by centimetres until the ramp fits",
+                "ru": "Сдвигать стены по сантиметру, пока пандус не поместится",
+                "kk": "Пандус сыйғанша қабырғаларды сантиметрлеп жылжыту"
+              },
+              "feedback": {
+                "en": "After forty versions it fits. The storeroom has become so narrow that a trolley with books hardly gets through. Your eyes are tired, but the norm is met.",
+                "ru": "С сорокового варианта он помещается. Кладовая стала такой узкой, что тележка с книгами едва проезжает. Глаза устали, но норма соблюдена.",
+                "kk": "Қырқыншы нұсқада сыйды. Қойма сондай тарылып, кітап арбасы әрең өтеді. Көз шаршады, бірақ норма сақталды."
+              },
+              "fact": {
+                "en": "A large part of the work is small movements of lines. From the outside it looks boring, and it decides whether a place will be convenient.",
+                "ru": "Большая часть работы - мелкие сдвиги линий. Со стороны это скучно, а от них зависит, будет ли место удобным.",
+                "kk": "Жұмыстың көбі - сызықтарды аздап жылжыту. Сырттан қарағанда қызықсыз, бірақ жердің ыңғайлы болуы соған байланысты."
+              },
+              "traits": [
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call a friend who uses a wheelchair and ask for advice",
+                "ru": "Позвонить знакомому, который ездит на коляске, и попросить совета",
+                "kk": "Арбамен жүретін танысқа қоңырау шалып, кеңес сұрау"
+              },
+              "feedback": {
+                "en": "He says that the main trouble is usually not the ramp but a heavy door. Nobody had thought about it. Now there are two problems instead of one.",
+                "ru": "Он говорит, что главная беда обычно не пандус, а тяжёлая дверь. О ней никто не думал. Теперь вместо одной задачи две.",
+                "kk": "Ол басты қиындық көбіне пандус емес, ауыр есік екенін айтты. Ол туралы ешкім ойламаған. Енді бір мәселенің орнына екеу болды."
+              },
+              "fact": {
+                "en": "It is impossible to imagine everything yourself. The best buildings are made by those who ask their future users.",
+                "ru": "Всё представить самому невозможно. Лучшие здания получаются у тех, кто спрашивает будущих посетителей.",
+                "kk": "Бәрін өзің елестету мүмкін емес. Ең жақсы ғимарат болашақ келушілерден сұрайтын адамнан шығады."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Dust and a helmet",
+            "ru": "Пыль и каска",
+            "kk": "Шаң мен каска"
+          },
+          "place": "site",
+          "situation": {
+            "en": "At noon you are at the building site of another project, a school. Foreman Marat shows you a wall: it has been built forty centimetres to the left. The bricks are already standing, and the team is proud of their speed.",
+            "ru": "В обед ты на стройке другого проекта, школы. Прораб Марат показывает стену: её построили на сорок сантиметров левее. Кладка уже готова, и бригада гордится скоростью.",
+            "kk": "Түсте басқа жобаның, мектептің құрылысындасың. Прораб Марат қабырғаны көрсетті: оны қырық сантиметр солға қалап қойыпты. Кірпіш қаланып бітті, бригада жылдамдығына мақтанып тұр."
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "Forty centimetres, who will notice? Let's leave it.",
+              "ru": "Сорок сантиметров, кто заметит? Давайте оставим.",
+              "kk": "Қырық сантиметрді кім байқайды? Қалдырайықшы."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check what this wall affects and insist on rebuilding it",
+                "ru": "Проверить, на что влияет стена, и настоять на переделке",
+                "kk": "Бұл қабырға неге әсер ететінін тексеріп, қайта қалауды талап ету"
+              },
+              "feedback": {
+                "en": "Because of it the emergency exit would be too narrow. Marat swears quietly and gives the order. The team loses two days and does not say goodbye to you.",
+                "ru": "Из-за неё аварийный выход стал бы слишком узким. Марат тихо вздыхает и даёт команду. Бригада теряет два дня и с тобой не прощается.",
+                "kk": "Соның кесірінен апаттық шығу жолы тым тар болар еді. Марат ақырын күрсініп, бұйрық берді. Бригада екі күн жоғалтты, сенімен қоштаспады да."
+              },
+              "fact": {
+                "en": "What seems a trifle in a drawing can save lives in a fire. An architect has to be unpleasant sometimes.",
+                "ru": "То, что на чертеже кажется мелочью, при пожаре спасает жизни. Иногда архитектору приходится быть неудобным.",
+                "kk": "Сызбада ұсақ көрінген нәрсе өрт кезінде өмір сақтайды. Кейде сәулетшіге ұнамсыз болуға тура келеді."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Look together for a way to keep the wall and move the door",
+                "ru": "Вместе поискать, как оставить стену и передвинуть дверь",
+                "kk": "Қабырғаны қалдырып, есікті жылжыту жолын бірге іздеу"
+              },
+              "feedback": {
+                "en": "You draw on a piece of plasterboard. Marat offers a better place for the door than you do. The change has to be agreed with the fire engineer tomorrow.",
+                "ru": "Вы рисуете прямо на куске гипсокартона. Марат предлагает место для двери лучше твоего. Завтра изменение нужно согласовать с инженером по пожарной безопасности.",
+                "kk": "Гипсокартонның бір кесегіне сызып отырсыңдар. Марат есікке сенікінен жақсырақ орын ұсынды. Ертең өзгерісті өрт қауіпсіздігі инженерімен келісу керек."
+              },
+              "fact": {
+                "en": "Builders know things that are not taught at university. Those who argue with them as equals learn faster.",
+                "ru": "Строители знают то, чему не учат в университете. Быстрее учится тот, кто говорит с ними на равных.",
+                "kk": "Құрылысшылар университетте үйретпейтін нәрсені біледі. Олармен тең сөйлесетін адам тезірек үйренеді."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Agree for now and recheck the drawings in the evening",
+                "ru": "Пока согласиться и вечером перепроверить чертежи",
+                "kk": "Әзірге келісіп, кешке сызбаларды қайта тексеру"
+              },
+              "feedback": {
+                "en": "The work goes on, and everyone is in a good mood. In the evening you find that the emergency exit is too narrow. Now not only the wall but also a window has to be redone.",
+                "ru": "Работа идёт, настроение у всех хорошее. Вечером выясняется, что аварийный выход стал слишком узким. Теперь переделывать нужно и стену, и окно.",
+                "kk": "Жұмыс жүріп жатыр, бәрінің көңілі көтеріңкі. Кешке апаттық шығу жолы тарылып қалғаны анықталды. Енді қабырғаны да, терезені де қайта жасау керек."
+              },
+              "fact": {
+                "en": "A mistake on paper costs nothing, at the building site it costs a lot, and after the opening it costs enormously.",
+                "ru": "Ошибка на бумаге почти ничего не стоит, на стройке стоит дорого, а после открытия - очень дорого.",
+                "kk": "Қағаздағы қате түк тұрмайды, құрылыста қымбатқа түседі, ал ашылғаннан кейін өте қымбат."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Defending the idea",
+            "ru": "Защита идеи",
+            "kk": "Идеяны қорғау"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "A hall with a big model of the district. Dinara has brought two people from the city administration. They like the library, but they ask to remove the tree: then there will be room for twelve cars.",
+            "ru": "Зал с большим макетом района. Динара привела двух сотрудников акимата. Библиотека им нравится, но дерево просят убрать: тогда поместится двенадцать машин.",
+            "kk": "Ауданның үлкен макеті бар зал. Динара әкімдіктен екі қызметкер ертіп келді. Кітапхана оларға ұнады, бірақ ағашты алып тастауды сұрап отыр: сонда он екі көлік сыяды."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "I am for the tree. But I need arguments, not only feelings.",
+              "ru": "Я за дерево. Но мне нужны доводы, а не только чувства.",
+              "kk": "Мен ағаш жағындамын. Бірақ маған тек сезім емес, дәлел керек."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show the shade: how hot the yard will be without the tree",
+                "ru": "Показать тень: насколько жарче двор будет без дерева",
+                "kk": "Көлеңкені көрсету: ағашсыз аула қаншалықты ыстық болатынын"
+              },
+              "feedback": {
+                "en": "On the screen the yard becomes red without the tree. The officials look at each other. They agree to leave it, but ask you to find at least six parking places.",
+                "ru": "На экране двор без дерева становится красным. Сотрудники акимата переглядываются. Они согласны его оставить, но просят найти хотя бы шесть мест для машин.",
+                "kk": "Экранда ағашсыз аула қып-қызыл болды. Әкімдік қызметкерлері бір-біріне қарады. Олар ағашты қалдыруға келісті, бірақ кемінде алты көлік орнын табуды сұрады."
+              },
+              "fact": {
+                "en": "Beauty is easier to defend with numbers: shade, noise, the number of steps. This is also an architect's language.",
+                "ru": "Красоту легче защищать цифрами: тень, шум, количество шагов. Это тоже язык архитектора.",
+                "kk": "Сұлулықты санмен қорғау жеңілірек: көлеңке, шу, қадам саны. Бұл да - сәулетшінің тілі."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tell how a grandmother will read to her grandson under this tree",
+                "ru": "Рассказать, как бабушка будет читать внуку под этим деревом",
+                "kk": "Осы ағаштың астында әже немересіне кітап оқитынын айтып беру"
+              },
+              "feedback": {
+                "en": "It becomes quiet. One of the guests remembers the yard of his childhood. The tree stays, although a question about money is asked right after that.",
+                "ru": "Становится тихо. Один из гостей вспоминает двор своего детства. Дерево остаётся, хотя сразу после этого звучит вопрос о деньгах.",
+                "kk": "Бәрі тынып қалды. Қонақтардың бірі бала күнгі ауласын есіне алды. Ағаш қалатын болды, бірақ содан кейін бірден ақша туралы сұрақ қойылды."
+              },
+              "fact": {
+                "en": "People do not buy square metres, they buy a future life. An architect has to be able to tell stories.",
+                "ru": "Людям важны не квадратные метры, а будущая жизнь в них. Архитектору нужно уметь рассказывать истории.",
+                "kk": "Адамдарға шаршы метр емес, ондағы болашақ өмір маңызды. Сәулетші әңгіме айта білуі керек."
+              },
+              "traits": [
+                "empathy",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Agree to six places, and fight for the tree alone",
+                "ru": "Сразу уступить шесть мест, но дерево отстоять",
+                "kk": "Алты орынды бірден беріп, бірақ ағашты қорғап қалу"
+              },
+              "feedback": {
+                "en": "The deal is made in five minutes. The yard will be smaller than you dreamed. In the evening you think that you could have asked for more.",
+                "ru": "Договориться удаётся за пять минут. Двор получится меньше, чем в мечтах. Вечером приходит мысль, что можно было просить больше.",
+                "kk": "Бес минутта келісім болды. Аула армандағандай үлкен болмайды. Кешке көбірек сұрауға болатын еді деген ой келді."
+              },
+              "fact": {
+                "en": "Any building is a compromise. The skill is to understand what must not be given away.",
+                "ru": "Любое здание - это компромисс. Мастерство в том, чтобы понимать, чего отдавать нельзя.",
+                "kk": "Кез келген ғимарат - ымыра. Шеберлік - нені беруге болмайтынын түсінуде."
+              },
+              "traits": [
+                "decisiveness",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The evening line",
+            "ru": "Вечерняя линия",
+            "kk": "Кешкі сызық"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The studio is almost empty. Tomorrow the project goes for approval: thirty sheets. And you have just seen how the light from the window falls on the model, and a new idea has come.",
+            "ru": "Бюро почти опустело. Завтра проект уходит на согласование: тридцать листов. И тут ты видишь, как свет из окна ложится на макет, и появляется новая идея.",
+            "kk": "Бюро босап қалды. Ертең жоба келісуге кетеді: отыз парақ. Дәл осы кезде терезеден түскен жарықтың макетке қалай түскенін көріп, жаңа идея келді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check all thirty sheets and leave the idea for later",
+                "ru": "Проверить все тридцать листов, а идею отложить",
+                "kk": "Отыз парақтың бәрін тексеріп, идеяны кейінге қалдыру"
+              },
+              "feedback": {
+                "en": "On sheet 17 a door opens into a wall. Good that you looked. The idea is written on a sticky note and waits for its time.",
+                "ru": "На листе 17 дверь открывается прямо в стену. Хорошо, что это нашлось сегодня. Идея записана на стикере и ждёт своего часа.",
+                "kk": "17-парақта есік қабырғаға қарай ашылады екен. Мұның бүгін табылғаны жақсы болды. Идея стикерге жазылып, өз уақытын күтіп тұр."
+              },
+              "fact": {
+                "en": "Such doors really do happen, even with famous architects. Checking is not the enemy of creativity but its insurance.",
+                "ru": "Такие двери действительно встречаются, даже в больших проектах. Проверка не враг творчества, а его страховка.",
+                "kk": "Мұндай есіктер шынымен болады, тіпті үлкен жобаларда да. Тексеру - шығармашылықтың жауы емес, сақтандыруы."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw the new idea while it is alive",
+                "ru": "Нарисовать новую идею, пока она живая",
+                "kk": "Жаңа идея ұмытылмай тұрғанда сызып алу"
+              },
+              "feedback": {
+                "en": "A narrow window catches the sunset and puts a stripe of light on the reading room floor. It is already ten in the evening, and the sheets have been checked only halfway.",
+                "ru": "Узкое окно ловит закат и кладёт полосу света на пол читального зала. Уже десять вечера, а листы проверены только наполовину.",
+                "kk": "Тар терезе күн батқандағы жарықты ұстап, оқу залының еденіне жарық жолақ түсіреді. Кешкі сағат он болды, ал парақтардың жартысы ғана тексерілді."
+              },
+              "fact": {
+                "en": "Ideas do not come by schedule. Many architects carry a small notebook with them all their lives.",
+                "ru": "Идеи не приходят по расписанию. Многие архитекторы всю жизнь носят с собой маленький блокнот.",
+                "kk": "Идеялар кесте бойынша келмейді. Көп сәулетші өмір бойы өзімен кішкентай блокнот алып жүреді."
+              },
+              "traits": [
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask a colleague to check with you, and leave together at eight",
+                "ru": "Попросить коллегу проверить вместе и уйти вдвоём в восемь",
+                "kk": "Әріптестен бірге тексеруді сұрап, сегізде бірге қайту"
+              },
+              "feedback": {
+                "en": "Two pairs of eyes find three mistakes and one funny one: a tree inside the toilet. Tomorrow you will check a project for your colleague.",
+                "ru": "Две пары глаз находят три ошибки и одну смешную: дерево внутри туалета. Завтра ты проверишь проект в ответ.",
+                "kk": "Екі жұп көз үш қате мен бір күлкілі қате тапты: дәретхананың ішінде ағаш тұр. Ертең сен де оның жобасын тексересің."
+              },
+              "fact": {
+                "en": "In films an architect is a lonely genius. In life a building is made by a team, and the names of most of them are unknown.",
+                "ru": "В кино архитектор - одинокий гений. В жизни здание делает команда, и большинство имён никто не узнает.",
+                "kk": "Кинода сәулетші - жалғыз данышпан. Өмірде ғимаратты команда жасайды, көбінің есімін ешкім білмейді."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,13 @@
 import type { Lang } from "@/i18n";
+import architect from "@/data/stories/architect.json";
 import civilEngineer from "@/data/stories/civil-engineer.json";
 import doctor from "@/data/stories/doctor.json";
 import economist from "@/data/stories/economist.json";
+import journalist from "@/data/stories/journalist.json";
 import lawyer from "@/data/stories/lawyer.json";
 import nurse from "@/data/stories/nurse.json";
 import programmer from "@/data/stories/programmer.json";
+import psychologist from "@/data/stories/psychologist.json";
 import teacher from "@/data/stories/teacher.json";
 import traitsJson from "@/data/traits.json";
 import { DAY_TIMES, type CareerStories, type TraitTexts } from "./simulator";
@@ -19,6 +22,9 @@ const files: Record<string, unknown> = {
   lawyer,
   economist,
   nurse,
+  psychologist,
+  architect,
+  journalist,
 };
 
 /** Replaces every { en, ru, kk } object with the text in one language. */

@@ -1,0 +1,497 @@
+{
+  "keyTraits": [
+    "attention",
+    "communication",
+    "analysis",
+    "decisiveness"
+  ],
+  "match": {
+    "strong": {
+      "en": "A journalist's work seems close to you. It means asking uncomfortable questions, checking every word and writing fast, and today that suited you. This work is restless, but not a single day repeats itself.",
+      "ru": "Похоже, работа журналиста тебе близка. В ней нужно задавать неудобные вопросы, проверять каждое слово и писать быстро, и сегодня тебе это подошло. Работа беспокойная, зато дни в ней не повторяются.",
+      "kk": "Журналистің жұмысы саған жақын сияқты. Мұнда ыңғайсыз сұрақ қойып, әр сөзді тексеріп, тез жазу керек, бүгін бұл саған сай келді. Жұмыс мазасыз, бірақ бір күні екіншісіне ұқсамайды."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some raise doubts. Journalism has many faces: podcasts, data, photography, editing, science news without any rush. Think about what you liked more: people, facts or words.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то вызывает сомнения. У журналистики много лиц: подкасты, данные, фото, редактура, новости науки без всякой спешки. Подумай, что понравилось больше: люди, факты или слова.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі күмән тудырады. Журналистиканың түрі көп: подкаст, деректер, фото, редакциялау, асықпай жазылатын ғылым жаңалықтары. Не көбірек ұнағанын ойлан: адамдар ма, фактілер ме, әлде сөз бе."
+    },
+    "weak": {
+      "en": "Deadlines and calls to strangers probably are not for you, and that is normal. The habit of checking facts will help you anywhere, especially on the internet. Look at your strengths below.",
+      "ru": "Дедлайны и звонки незнакомым людям - скорее всего, не твоё, и это нормально. Привычка проверять факты пригодится везде, особенно в интернете. Посмотри на свои сильные стороны ниже.",
+      "kk": "Дедлайн мен бейтаныс адамдарға қоңырау шалу саған сай емес сияқты, бұл қалыпты жағдай. Фактіні тексеру әдеті барлық жерде, әсіресе интернетте керек болады. Төмендегі мықты жақтарыңа қара."
+    }
+  },
+  "explore": [
+    {
+      "en": "Journalism usually has a creative exam: write one short text every day and read it aloud.",
+      "ru": "На журналистику обычно сдают творческий экзамен: пиши каждый день один короткий текст и читай его вслух.",
+      "kk": "Журналистикаға әдетте шығармашылық емтихан тапсырады: күн сайын бір қысқа мәтін жазып, оны дауыстап оқы."
+    },
+    {
+      "en": "Read \"On Writing Well\" by William Zinsser: how to write simply and not lose yourself.",
+      "ru": "Почитай «Как писать хорошо» Уильяма Зинсера: как писать просто и не терять себя.",
+      "kk": "Уильям Зинсердің «On Writing Well» (орысша «Как писать хорошо») кітабын оқы: қарапайым жазып, өзіңді жоғалтпау туралы."
+    },
+    {
+      "en": "Look at factcheck.kz and try to check one piece of news from your chat in the same way.",
+      "ru": "Загляни на factcheck.kz и попробуй так же проверить одну новость из своего чата.",
+      "kk": "factcheck.kz сайтына кіріп, өз чатыңдағы бір жаңалықты дәл солай тексеріп көр."
+    }
+  ],
+  "stories": [
+    {
+      "id": "fountain",
+      "title": {
+        "en": "The dry fountain",
+        "ru": "Сухой фонтан",
+        "kk": "Құрғақ субұрқақ"
+      },
+      "summary": {
+        "en": "Officially everything works. But there is no water.",
+        "ru": "По документам всё работает. А воды нет.",
+        "kk": "Құжат бойынша бәрі істейді. Ал су жоқ."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "The morning meeting",
+            "ru": "Утренняя планёрка",
+            "kk": "Таңғы жиналыс"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "You are a journalist at a city news site in Almaty. Editor Yerlan reads out a letter: the square has been repaired, but the fountain is dry. \"A small topic,\" says someone. You have until six in the evening.",
+            "ru": "Ты журналист городского сайта новостей в Алматы. Редактор Ерлан зачитывает письмо: площадь отремонтировали, а фонтан сухой. «Мелкая тема», - говорит кто-то. Текст нужен к шести вечера.",
+            "kk": "Сен Алматыдағы қалалық жаңалықтар сайтының журналисісің. Редактор Ерлан хат оқып берді: алаң жөнделген, ал субұрқақ құрғақ. «Ұсақ тақырып», - деді біреу. Мәтін кешкі алтыға керек."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "Will you take it? And where will you begin?",
+              "ru": "Возьмётесь? И с чего начнёте?",
+              "kk": "Аласыз ба? Неден бастайсыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Look for documents: how much was spent on the repair",
+                "ru": "Поискать документы: сколько потратили на ремонт",
+                "kk": "Құжат іздеу: жөндеуге қанша ақша кеткенін"
+              },
+              "feedback": {
+                "en": "In the open purchases there is a contract: the fountain was \"fully repaired\" in May. The topic is no longer small. An hour has passed, and you have not yet talked to anyone.",
+                "ru": "В открытых госзакупках есть договор: фонтан «полностью отремонтирован» в мае. Тема уже не мелкая. Прошёл час, а поговорить ещё ни с кем не удалось.",
+                "kk": "Ашық мемлекеттік сатып алуда шарт бар: субұрқақ мамырда «толық жөнделген». Тақырып енді ұсақ емес. Бір сағат өтті, ал әлі ешкіммен сөйлеспедің."
+              },
+              "fact": {
+                "en": "A lot is open to everyone: contracts, budgets, reports. A journalist is often the one who was not too lazy to read them.",
+                "ru": "Многое открыто для всех: договоры, бюджеты, отчёты. Журналист - это часто тот, кто не поленился их прочитать.",
+                "kk": "Көп нәрсе бәріне ашық: шарттар, бюджеттер, есептер. Журналист - көбіне соларды ерінбей оқыған адам."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Go to the square at once and look with your own eyes",
+                "ru": "Сразу поехать на площадь и посмотреть своими глазами",
+                "kk": "Бірден алаңға барып, өз көзімен көру"
+              },
+              "feedback": {
+                "en": "By half past nine you are already there. You have photos, dust on your sneakers and three people who want to talk. What the documents say is not yet known.",
+                "ru": "В половине десятого ты уже на месте. Есть фотографии, пыль на кедах и трое желающих поговорить. Что написано в документах, пока неизвестно.",
+                "kk": "Тоғыз жарымда сол жердесің. Фото, кедыдағы шаң және сөйлескісі келетін үш адам бар. Құжатта не жазылғаны әзірге белгісіз."
+              },
+              "fact": {
+                "en": "News lives in the street, not on the screen. Those who arrive first see what will be tidied up in an hour.",
+                "ru": "Новости живут на улице, а не на экране. Кто приехал первым, видит то, что через час уже приберут.",
+                "kk": "Жаңалық экранда емес, көшеде өмір сүреді. Бірінші келген адам бір сағаттан кейін жиналып қалатынды көреді."
+              },
+              "traits": [
+                "decisiveness",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Suggest an unusual form: one day in the life of a dry fountain",
+                "ru": "Предложить необычную форму: один день из жизни сухого фонтана",
+                "kk": "Ерекше форма ұсыну: құрғақ субұрқақ өмірінен бір күн"
+              },
+              "feedback": {
+                "en": "Yerlan laughs: \"It will be read.\" The idea is bright, but a joke has to rest on facts, and you have none of them yet.",
+                "ru": "Ерлан смеётся: «Такое прочитают». Идея яркая, но шутка должна стоять на фактах, а их пока нет.",
+                "kk": "Ерлан күлді: «Мұндайды оқиды». Идея жарқын, бірақ әзіл фактіге сүйенуі керек, ал ол әзірге жоқ."
+              },
+              "fact": {
+                "en": "Thousands of pieces of news come out every day. Form decides whether yours will be opened, and facts decide whether it will be trusted.",
+                "ru": "Каждый день выходят тысячи новостей. Форма решает, откроют ли твою, а факты - поверят ли ей.",
+                "kk": "Күн сайын мыңдаған жаңалық шығады. Сенікін ашатын-ашпайтынын форма, ал сенетін-сенбейтінін фактілер шешеді."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Seit ata",
+            "ru": "Сеит ата",
+            "kk": "Сейіт ата"
+          },
+          "place": "square",
+          "situation": {
+            "en": "On the square by the dry fountain sits Seit ata in his best skullcap. He comes here every day and, it seems, has been waiting for someone to ask. He has been talking for ten minutes already, and not about the fountain.",
+            "ru": "На площади у сухого фонтана тебя встречает Сеит ата в нарядной тюбетейке. Он приходит сюда каждый день и, кажется, давно ждал, что его спросят. Он говорит уже десять минут, и пока не о фонтане.",
+            "kk": "Алаңда, құрғақ субұрқақтың жанында сені сәнді тақия киген Сейіт ата қарсы алды. Ол мұнда күн сайын келеді, біреудің сұрағанын көптен күтіп жүрген сияқты. Он минуттан бері сөйлеп тұр, әзірге субұрқақ туралы емес."
+          },
+          "visitor": {
+            "id": "elder",
+            "name": {
+              "en": "Seit ata, resident",
+              "ru": "Сеит ата, житель района",
+              "kk": "Сейіт ата, аудан тұрғыны"
+            },
+            "line": {
+              "en": "I met my wife by this fountain. In 1971. Write that down!",
+              "ru": "У этого фонтана я встретил жену. В семьдесят первом. Запишите!",
+              "kk": "Осы субұрқақтың жанында әйеліммен таныстым. Жетпіс бірінші жылы. Жазып алыңыз!"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Listen to the story to the end",
+                "ru": "Дослушать историю до конца",
+                "kk": "Әңгімесін соңына дейін тыңдау"
+              },
+              "feedback": {
+                "en": "In the twentieth minute he shows a photo: he, she and the fountain full of water. It will be the heart of your text. You are late for the call to the city service.",
+                "ru": "На двадцатой минуте он достаёт фотографию: он, она и фонтан, полный воды. Это станет сердцем текста. Звонок в городскую службу откладывается.",
+                "kk": "Жиырмасыншы минутта ол фото шығарды: өзі, жары және суға толы субұрқақ. Бұл мәтіннің жүрегі болады. Қалалық қызметке қоңырау шалу кейінге қалды."
+              },
+              "fact": {
+                "en": "People remember not numbers but someone's story. For it you need time, and time is what a journalist never has.",
+                "ru": "Запоминаются не цифры, а чья-то история. Для неё нужно время, а его у журналиста вечно нет.",
+                "kk": "Есте сан емес, біреудің оқиғасы қалады. Оған уақыт керек, ал журналистің уақыты әрдайым жетпейді."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Politely ask for details: since when has there been no water?",
+                "ru": "Вежливо уточнить: с какого дня нет воды?",
+                "kk": "Сыпайы нақтылау: су қай күннен бері жоқ?"
+              },
+              "feedback": {
+                "en": "He remembers exactly: since his granddaughter's birthday, 2 June. So the fountain worked for less than a month after the repair. Seit ata did not finish his story and is a little sad.",
+                "ru": "Он помнит точно: со дня рождения внучки, со второго июня. Значит, после ремонта фонтан проработал меньше месяца. Историю Сеит ата не закончил и немного погрустнел.",
+                "kk": "Ол дәл біледі: немересінің туған күнінен, екінші маусымнан бері. Демек жөндеуден кейін субұрқақ бір айға жетпей тоқтаған. Сейіт ата әңгімесін аяқтай алмай, сәл мұңайып қалды."
+              },
+              "fact": {
+                "en": "One exact date is worth ten emotional words. The trick is to get it without offending a person.",
+                "ru": "Одна точная дата стоит десяти эмоциональных слов. Искусство в том, чтобы узнать её и не обидеть человека.",
+                "kk": "Бір нақты күн он эмоциялы сөзге тұрады. Өнер - оны адамды ренжітпей білу."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer to record him on video by the fountain",
+                "ru": "Предложить записать его на видео у фонтана",
+                "kk": "Оны субұрқақ жанында видеоға түсіруді ұсыну"
+              },
+              "feedback": {
+                "en": "Seit ata straightens his back and speaks like an actor. The video is wonderful, though the wind blows into the microphone, and half of the words have to be put in subtitles.",
+                "ru": "Сеит ата выпрямляется и говорит как актёр. Видео чудесное, правда, в микрофон дует ветер, и половину слов придётся дать субтитрами.",
+                "kk": "Сейіт ата бойын тіктеп, актёр сияқты сөйледі. Видео тамаша шықты, бірақ микрофонға жел соғып, сөздің жартысын субтитрмен беруге тура келеді."
+              },
+              "fact": {
+                "en": "A journalist today writes, films, edits and records sound. You can begin with any one of these skills.",
+                "ru": "Сегодня журналист и пишет, и снимает, и монтирует, и записывает звук. Начать можно с любого из этих навыков.",
+                "kk": "Бүгінде журналист жазады, түсіреді, монтаждайды, дыбыс жазады. Осы дағдылардың кез келгенінен бастауға болады."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Two versions",
+            "ru": "Две версии",
+            "kk": "Екі нұсқа"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "You are back in the newsroom. The city service writes: \"The fountain works normally.\" Seit ata and your photos say the opposite. A rival site is already writing about the square.",
+            "ru": "Ты снова в редакции. Городская служба пишет: «Фонтан работает в штатном режиме». Сеит ата и твои снимки говорят обратное. Сайт конкурентов уже пишет про площадь.",
+            "kk": "Сен қайтадан редакциядасың. Қалалық қызмет: «Субұрқақ қалыпты режимде жұмыс істейді», - деп жазды. Сейіт ата мен суреттерің керісінше айтады. Бәсекелес сайт алаң туралы жазып та жатыр."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Send your photos to the service and ask for an explanation",
+                "ru": "Отправить снимки в службу и попросить объяснения",
+                "kk": "Қызметке суреттерді жіберіп, түсініктеме сұрау"
+              },
+              "feedback": {
+                "en": "An hour later they call: the pump is broken, and they themselves did not know it. The rivals came out first, but with the words \"works normally\".",
+                "ru": "Через час оттуда звонят: сломан насос, и они сами об этом не знали. Конкуренты выходят первыми, но со словами «работает в штатном режиме».",
+                "kk": "Бір сағаттан кейін олар қоңырау шалды: сорғы бұзылған, мұны өздері де білмепті. Бәсекелестер бірінші шығарды, бірақ «қалыпты режимде жұмыс істейді» деген сөзбен."
+              },
+              "fact": {
+                "en": "The other side must always have a chance to answer. Sometimes it changes the whole story.",
+                "ru": "Другой стороне всегда нужно дать возможность ответить. Иногда это меняет всю историю.",
+                "kk": "Екінші тарапқа әрдайым жауап беру мүмкіндігін беру керек. Кейде бұл бүкіл оқиғаны өзгертеді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Find the engineer who signed the repair papers",
+                "ru": "Найти инженера, который подписал документы о ремонте",
+                "kk": "Жөндеу құжатына қол қойған инженерді табу"
+              },
+              "feedback": {
+                "en": "After five calls he picks up. He talks about the old pipes for a long time and asks not to give his name. Now you have to think how to use it honestly.",
+                "ru": "После пяти звонков он берёт трубку. Долго рассказывает про старые трубы и просит не называть его имя. Теперь нужно решить, как честно это использовать.",
+                "kk": "Бес қоңыраудан кейін ол тұтқаны көтерді. Ескі құбырлар туралы ұзақ айтып, есімін атамауды сұрады. Енді мұны қалай адал пайдалану керегін ойлау қажет."
+              },
+              "fact": {
+                "en": "Protecting a source is one of the strictest rules of the profession. If you promised not to name a person, you keep your word.",
+                "ru": "Защита источника - одно из самых строгих правил профессии. Если имя обещано не называть, слово держат.",
+                "kk": "Дереккөзді қорғау - мамандықтың ең қатаң ережелерінің бірі. Есімін атамауға уәде берсең, сөзіңде тұрасың."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Publish a short piece now: the photo and two versions",
+                "ru": "Выпустить короткую заметку сейчас: фото и две версии",
+                "kk": "Қазір қысқа хабар шығару: фото және екі нұсқа"
+              },
+              "feedback": {
+                "en": "You are first, and the note gathers a thousand views in half an hour. Then the service calls: the pump is broken. You have to add an update, and not everyone will read it.",
+                "ru": "Заметка выходит первой и за полчаса собирает тысячу просмотров. Потом звонят из службы: сломан насос. Приходится дописывать, и прочтут это уже не все.",
+                "kk": "Хабар бірінші шығып, жарты сағатта мың қаралым жинады. Сосын қызметтен қоңырау шалды: сорғы бұзылған. Толықтыруға тура келді, оны бәрі оқи бермейді."
+              },
+              "fact": {
+                "en": "Speed and accuracy argue every day. A mistake is read by thousands, and the correction by dozens.",
+                "ru": "Скорость и точность спорят каждый день. Ошибку читают тысячи, а исправление десятки.",
+                "kk": "Жылдамдық пен дәлдік күн сайын таласады. Қатені мыңдап оқиды, ал түзетуді ондап қана."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "One sentence",
+            "ru": "Одно предложение",
+            "kk": "Бір сөйлем"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "In the studio you are recording the sound for the video. Yerlan reads the text over your shoulder and stops at one sentence: \"The money was wasted.\" It sounds strong. Is it a fact?",
+            "ru": "В студии ты записываешь звук для видео. Ерлан читает текст через плечо и останавливается на одном предложении: «Деньги потратили впустую». Звучит сильно. Но факт ли это?",
+            "kk": "Студияда видеоға дыбыс жазып отырсың. Ерлан мәтінді иығыңнан асыра оқып, бір сөйлемге тоқтады: «Ақша босқа жұмсалды». Әсерлі естіледі. Бірақ бұл факт пе?"
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "Can you prove this? If not, we will both answer for it.",
+              "ru": "Вы можете это доказать? Если нет, отвечать будем оба.",
+              "kk": "Мұны дәлелдей аласыз ба? Әйтпесе екеуіміз де жауап береміз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Replace it with facts: the sum, the date of repair, the date of the breakdown",
+                "ru": "Заменить фактами: сумма, дата ремонта, дата поломки",
+                "kk": "Фактімен алмастыру: сома, жөндеу күні, бұзылған күні"
+              },
+              "feedback": {
+                "en": "Three dry numbers in a row sound even stronger. The reader will make the conclusion. The recording has to be made again from the beginning.",
+                "ru": "Три сухие цифры подряд звучат даже сильнее. Вывод сделает читатель. Запись приходится делать заново с самого начала.",
+                "kk": "Қатар тұрған үш құрғақ сан тіпті әсерлірек естіледі. Қорытындыны оқырман жасайды. Жазбаны басынан қайта жасауға тура келді."
+              },
+              "fact": {
+                "en": "The difference between a fact and an opinion is the most important thing here. One careless word can lead to court.",
+                "ru": "Разница между фактом и мнением здесь важнее всего. Одно неосторожное слово может довести до суда.",
+                "kk": "Мұнда ең маңыздысы - факт пен пікірдің айырмасы. Бір абайсыз сөз сотқа жеткізуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give this thought to Seit ata: let it be his quote",
+                "ru": "Отдать эту мысль Сеиту ата: пусть это будет его цитата",
+                "kk": "Бұл ойды Сейіт атаға беру: оның сөзі болсын"
+              },
+              "feedback": {
+                "en": "You call him, and he says it even better: \"They repaired it for a photo.\" The quote is alive. You have to read it back to him and get his agreement.",
+                "ru": "Ты звонишь ему, и он говорит ещё лучше: «Починили для фотографии». Цитата живая. Её нужно прочитать ему ещё раз и получить согласие.",
+                "kk": "Оған қоңырау шалдың, ол бұдан да жақсы айтты: «Суретке түсу үшін жөндеген». Сөзі тірі. Оны өзіне қайта оқып беріп, келісімін алу керек."
+              },
+              "fact": {
+                "en": "Putting words into someone's mouth is forbidden. Asking and hearing them is the job itself.",
+                "ru": "Вкладывать слова в чужие уста нельзя. Спросить и услышать их - это и есть работа.",
+                "kk": "Біреудің аузына сөз салуға болмайды. Сұрап, естіп алу - жұмыстың өзі."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Defend the sentence: people feel exactly this way",
+                "ru": "Отстаивать предложение: люди чувствуют именно так",
+                "kk": "Сөйлемді қорғау: адамдар дәл солай сезінеді"
+              },
+              "feedback": {
+                "en": "You argue for ten minutes. Yerlan respects your passion, but he crosses the sentence out. It hurts, and an hour later you see that the text has become more honest.",
+                "ru": "Спор длится десять минут. Ерлан уважает твой напор, но предложение вычёркивает. Обидно, а через час видно, что текст стал честнее.",
+                "kk": "Дау он минутқа созылды. Ерлан табандылығыңды құрметтейді, бірақ сөйлемді сызып тастады. Өкінішті, ал бір сағаттан кейін мәтіннің адалырақ болғаны көрінді."
+              },
+              "fact": {
+                "en": "An editor crosses out your favourite phrases almost every day. You have to learn not to take it as an insult.",
+                "ru": "Редактор вычёркивает любимые фразы почти каждый день. Приходится учиться не принимать это как обиду.",
+                "kk": "Редактор сүйікті сөйлемдеріңді күн сайын дерлік сызады. Мұны реніш деп қабылдамауды үйрену керек."
+              },
+              "traits": [
+                "decisiveness",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Published",
+            "ru": "Опубликовано",
+            "kk": "Жарияланды"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "At six the text came out. By seven the city service promises to change the pump. There are two hundred comments: thanks, jokes and a few angry ones. One of them is about you personally.",
+            "ru": "Текст выходит в шесть. Почти сразу городская служба обещает заменить насос. Под статьёй уже двести комментариев: благодарности, шутки и несколько злых. Один из них лично о тебе.",
+            "kk": "Мәтін алтыда шықты. Көп ұзамай қалалық қызмет сорғыны ауыстыруға уәде берді. Мақаланың астында екі жүз пікір бар: алғыс, әзіл және бірнеше ашулы сөз. Біреуі тікелей сен туралы."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "Good work. The small topic turned out not so small. What will you do now?",
+              "ru": "Хорошая работа. Мелкая тема оказалась не мелкой. Что теперь?",
+              "kk": "Жақсы жұмыс. Ұсақ тақырып ұсақ болмай шықты. Енді не істейсіз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Close the comments, they will be there tomorrow",
+                "ru": "Закрыть комментарии, завтра они никуда не денутся",
+                "kk": "Пікірлерді жабу, олар ертең де сол жерде болады"
+              },
+              "feedback": {
+                "en": "You walk home past the square. The fountain is still dry, but two workers are already standing next to it. You have missed a message from a reader with a new topic.",
+                "ru": "Дорога домой идёт мимо площади. Фонтан пока сухой, но рядом уже стоят двое рабочих. Сообщение читателя с новой темой остаётся без ответа до утра.",
+                "kk": "Үйге қайтар жол алаңның қасынан өтеді. Субұрқақ әлі құрғақ, бірақ жанында екі жұмысшы тұр. Оқырманның жаңа тақырып туралы хабарламасы таңға дейін жауапсыз қалды."
+              },
+              "fact": {
+                "en": "Journalists get unpleasant messages more often than people in many other jobs. They learn to separate useful criticism from noise.",
+                "ru": "Журналистам пишут неприятное чаще, чем людям многих других профессий. Они учатся отделять полезную критику от шума.",
+                "kk": "Журналистерге көп мамандық иелеріне қарағанда жағымсыз хабарлама жиі келеді. Олар пайдалы сынды шудан ажыратуды үйренеді."
+              },
+              "traits": [
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read the comments and answer those with real questions",
+                "ru": "Прочитать комментарии и ответить тем, кто задаёт настоящие вопросы",
+                "kk": "Пікірлерді оқып, нақты сұрақ қойғандарға жауап беру"
+              },
+              "feedback": {
+                "en": "In the 140th comment someone points out a mistake in the name of the street. You correct it and thank them. It takes an hour, and the angry comment still stings a little.",
+                "ru": "В сто сороковом комментарии кто-то замечает ошибку в названии улицы. Ты исправляешь её и благодаришь. На это уходит час, а злой комментарий всё равно немного задевает.",
+                "kk": "Жүз қырқыншы пікірде біреу көше атауындағы қатені байқапты. Оны түзетіп, рахмет айттың. Бұған бір сағат кетті, ал ашулы пікір бәрібір сәл тиіп кетті."
+              },
+              "fact": {
+                "en": "Readers are the strictest editors. A corrected mistake adds more trust than a hidden one.",
+                "ru": "Читатели - самые строгие редакторы. Исправленная ошибка добавляет доверия, а спрятанная его убивает.",
+                "kk": "Оқырмандар - ең қатал редактор. Түзетілген қате сенім қосады, ал жасырылғаны оны жояды."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write in the calendar: check the pump in a week",
+                "ru": "Записать в календарь: через неделю проверить насос",
+                "kk": "Күнтізбеге жазып қою: бір аптадан кейін сорғыны тексеру"
+              },
+              "feedback": {
+                "en": "A week later there is water. Seit ata sends you a photo: he is alone, but he is smiling. It becomes the best ending of the story.",
+                "ru": "Через неделю вода есть. Сеит ата присылает снимок: он один, но улыбается. Лучшего финала для этой истории не придумать.",
+                "kk": "Бір аптадан кейін су бар. Сейіт ата фото жіберді: ол жалғыз, бірақ күліп тұр. Бұл оқиғаға бұдан жақсы соңы жоқ."
+              },
+              "fact": {
+                "en": "Promises are easily given on the day of publication. Those who come back and check are the ones who change something.",
+                "ru": "В день публикации обещания дают легко. Что-то меняет тот, кто возвращается и проверяет.",
+                "kk": "Жарияланған күні уәде оңай беріледі. Қайта келіп тексеретін адам ғана бірдеңені өзгертеді."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
