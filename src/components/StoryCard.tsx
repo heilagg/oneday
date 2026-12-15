@@ -102,14 +102,14 @@ export function StoryCard({ t, card, crossed, onChoose }: Props) {
   return (
     <ul className="flex w-full max-w-2xl justify-center gap-2 sm:gap-6">
       {card.items.map((each, i) => (
-        <li key={each.text} className={`deal w-1/3 max-w-44 landscape:short:max-w-28 ${["-rotate-3", "rotate-1", "rotate-3"][i % 3]}`}>
+        <li key={each.text} className={`deal w-1/3 min-w-0 max-w-44 landscape:short:max-w-28 ${["-rotate-3", "rotate-1", "rotate-3"][i % 3]}`}>
           <button
             onClick={() => setOpened(i)}
             disabled={crossed.includes(i)}
             className={`${paper} ${marker} w-full rounded-2xl p-2 enabled:hover:-translate-y-2 enabled:hover:border-brand sm:p-3`}
           >
             {picture(each, "aspect-square w-full", "text-5xl sm:text-7xl landscape:short:text-5xl")}
-            <span className="mt-2 block font-bold leading-tight sm:text-lg landscape:short:mt-1 landscape:short:text-sm">{each.text.split(": ")[0]}</span>
+            <span className="mt-2 block text-sm font-bold leading-tight wrap-break-word hyphens-auto sm:text-lg landscape:short:mt-1 landscape:short:text-sm">{each.text.split(": ")[0]}</span>
           </button>
         </li>
       ))}

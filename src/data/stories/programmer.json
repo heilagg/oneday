@@ -636,6 +636,3345 @@
           ]
         }
       ]
+    },
+    {
+      "id": "release",
+      "title": {
+        "en": "Release at six",
+        "ru": "Релиз в шесть",
+        "kk": "Сағат алтыдағы релиз"
+      },
+      "summary": {
+        "en": "The whole city will see your work tonight: a tester who breaks everything, a courier in gloves, one lost tenge and a big button.",
+        "ru": "Вечером твою работу увидит весь город: тестировщица, которая всё ломает, курьер в перчатках, потерянный тенге и одна большая кнопка.",
+        "kk": "Кешке жұмысыңды бүкіл қала көреді: бәрін бұзатын тестілеуші, қолғап киген курьер, жоғалған бір теңге және бір үлкен батырма."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "09:00",
+          "title": {
+            "en": "Nine hours left",
+            "ru": "Осталось девять часов",
+            "kk": "Тоғыз сағат қалды"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You work on a food delivery app in Almaty. Today at six in the evening a new feature goes out to everyone: the group order. Friends order together, and the app splits the bill itself. The splitting is your part, and it is not finished.",
+            "ru": "Ты работаешь над приложением доставки еды в Алматы. Сегодня в шесть вечера у всех появится новая функция: общий заказ. Друзья заказывают вместе, а счёт приложение делит само. Деление счёта - твоя часть, и она ещё не готова.",
+            "kk": "Сен Алматыдағы тамақ жеткізу қосымшасымен жұмыс істейсің. Бүгін кешкі алтыда бәрінде жаңа функция пайда болады: ортақ тапсырыс. Достар бірге тапсырыс береді, ал есепті қосымша өзі бөледі. Есепті бөлу - сенің бөлігің, ол әлі дайын емес."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "Good morning! Nine hours until the release. Where will you start?",
+              "ru": "Доброе утро! До релиза девять часов. С чего начнёшь?",
+              "kk": "Қайырлы таң! Релизге тоғыз сағат қалды. Неден бастайсың?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write the checks first: how the bill must be split for two, three and seven people",
+                "ru": "Сначала написать проверки: как должен делиться счёт на двоих, троих и семерых",
+                "kk": "Алдымен тексерулер жазу: есеп екіге, үшке, жетіге қалай бөлінуі керек"
+              },
+              "reply": {
+                "en": "An hour for checks? All right. I like to sleep at night.",
+                "ru": "Час на проверки? Хорошо. Я люблю спать по ночам.",
+                "kk": "Тексеруге бір сағат па? Жарайды. Мен түнде ұйықтағанды жақсы көремін."
+              },
+              "feedback": {
+                "en": "By ten there is nothing to show yet, only a list of checks, and all of them are red. But now the computer itself will tell you when something breaks.",
+                "ru": "К десяти показать ещё нечего: есть только список проверок, и все они красные. Зато теперь компьютер сам скажет, если что-то сломается.",
+                "kk": "Сағат онға дейін көрсететін ештеңе жоқ: тек тексерулер тізімі, бәрі қызыл. Есесіне енді бірдеңе бұзылса, компьютердің өзі айтады."
+              },
+              "fact": {
+                "en": "Programmers write programs that check other programs. They are called tests, and on serious projects there may be as many of them as the code itself.",
+                "ru": "Программисты пишут программы, которые проверяют другие программы. Их называют тестами, и в серьёзных проектах их бывает не меньше, чем самого кода.",
+                "kk": "Бағдарламашылар басқа бағдарламаларды тексеретін бағдарламалар жазады. Олар тест деп аталады, күрделі жобаларда олар кодтың өзінен кем болмайды."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "sets": "tests"
+            },
+            {
+              "text": {
+                "en": "Finish the feature first and leave the checks for later",
+                "ru": "Сначала дописать саму функцию, а проверки оставить на потом",
+                "kk": "Алдымен функцияның өзін аяқтап, тексеруді кейінге қалдыру"
+              },
+              "reply": {
+                "en": "Fast. Only \"later\" has a habit of never coming.",
+                "ru": "Быстро. Только у «потом» есть привычка не наступать.",
+                "kk": "Тез екен. Бірақ «кейіннің» келмей қоятын әдеті бар."
+              },
+              "feedback": {
+                "en": "By ten the bill is already being split on the screen, and it looks wonderful. Whether it is split correctly, nobody knows yet.",
+                "ru": "К десяти счёт уже делится прямо на экране, и выглядит это чудесно. Правильно ли он делится, пока не знает никто.",
+                "kk": "Сағат онда есеп экранда бөлініп тұрды, көрінісі керемет. Дұрыс бөлініп жатыр ма, оны әзірше ешкім білмейді."
+              },
+              "fact": {
+                "en": "Working fast and seeing the result at once is one of the joys of this job. The bill for haste often comes a few hours later.",
+                "ru": "Быстро сделать и сразу увидеть результат - одна из радостей этой работы. Счёт за спешку часто приходит через несколько часов.",
+                "kk": "Тез жасап, нәтижесін бірден көру - осы жұмыстың бір қуанышы. Асығыстықтың есебі көбіне бірнеше сағаттан кейін келеді."
+              },
+              "traits": [
+                "decisiveness",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "09:20",
+          "title": {
+            "en": "The one who breaks everything",
+            "ru": "Та, кто всё ломает",
+            "kk": "Бәрін бұзатын адам"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zhanel is a tester. Her job is to find mistakes before the users do. She has come with her phone and a very pleased face. She has named the group order with twenty smileys, and the app has closed.",
+            "ru": "Жанель - тестировщица. Её работа - находить ошибки раньше пользователей. Она подходит с телефоном и очень довольным лицом. Она назвала общий заказ двадцатью смайликами, и приложение закрылось.",
+            "kk": "Жанель - тестілеуші. Оның жұмысы - қателерді пайдаланушылардан бұрын табу. Ол телефонын ұстап, өте риза болып келді. Ортақ тапсырысқа жиырма смайликтен ат қойған екен, қосымша жабылып қалыпты."
+          },
+          "visitor": {
+            "id": "tester",
+            "name": {
+              "en": "Zhanel, tester",
+              "ru": "Жанель, тестировщица",
+              "kk": "Жанель, тестілеуші"
+            },
+            "line": {
+              "en": "I broke it again! Are you happy? I am very happy.",
+              "ru": "Я опять всё сломала! Радуешься? Я вот очень.",
+              "kk": "Мен тағы да бұздым! Қуанып тұрсың ба? Мен қатты қуандым."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask her to repeat it slowly, step by step",
+                "ru": "Попросить её повторить всё медленно, шаг за шагом",
+                "kk": "Бәрін баяу, қадамдап қайталауын өтіну"
+              },
+              "reply": {
+                "en": "Look: smiley, smiley, smiley... and bang!",
+                "ru": "Смотри: смайлик, смайлик, смайлик... и бах!",
+                "kk": "Қара: смайлик, смайлик, смайлик... тарс!"
+              },
+              "feedback": {
+                "en": "It turns out that the twentieth smiley is to blame: the name is too long. Ten minutes are gone, but you know exactly where to look.",
+                "ru": "Виноват двадцатый смайлик: название слишком длинное. Десять минут прошло, зато теперь точно известно, где искать.",
+                "kk": "Кінәлі жиырмасыншы смайлик екен: атауы тым ұзын. Он минут кетті, бірақ енді қайдан іздеу керегі анық."
+              },
+              "fact": {
+                "en": "If a mistake can be repeated, it is half fixed. The worst ones appear once a week and never in front of you.",
+                "ru": "Если ошибку можно повторить, она наполовину исправлена. Хуже всего те, что появляются раз в неделю и никогда при тебе.",
+                "kk": "Қатені қайталауға болса, оның жартысы түзелді деген сөз. Ең жаманы - аптасына бір рет, онда да сенің көзіңше емес шығатындары."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Thank her, write it down and first finish your own part",
+                "ru": "Поблагодарить, записать и сначала закончить свою часть",
+                "kk": "Рақмет айтып, жазып қойып, алдымен өз бөлігіңді аяқтау"
+              },
+              "reply": {
+                "en": "Fine. But I will remind you. Every hour.",
+                "ru": "Ладно. Но я буду напоминать. Каждый час.",
+                "kk": "Жарайды. Бірақ есіңе саламын. Сағат сайын."
+              },
+              "feedback": {
+                "en": "The note goes onto the board, and you return to the bill. An hour later a message comes from Zhanel with one smiley. She does not forget anything.",
+                "ru": "Записка отправляется на доску, а ты возвращаешься к счёту. Через час от Жанель приходит сообщение из одного смайлика. Она ничего не забывает.",
+                "kk": "Жазба тақтаға ілінді, сен есепке қайта оралдың. Бір сағаттан кейін Жанельден бір ғана смайлик келді. Ол ештеңені ұмытпайды."
+              },
+              "fact": {
+                "en": "You cannot fix everything at once. Teams keep a common list of tasks and argue every day about what is more important.",
+                "ru": "Починить всё сразу нельзя. У команд есть общий список задач, и каждый день они спорят, что важнее.",
+                "kk": "Бәрін бірден жөндеу мүмкін емес. Командаларда ортақ тапсырмалар тізімі болады, күн сайын қайсысы маңызды деп таласады."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "09:40",
+          "title": {
+            "en": "Where is the mistake?",
+            "ru": "Где ошибка?",
+            "kk": "Қате қайда?"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You try the splitting on three friends: the order is 6,000 tenge, so each should pay 2,000. The app shows 1,500. Here are the steps of your program in plain words. Find the one to blame.",
+            "ru": "Ты пробуешь деление на трёх друзьях: заказ на 6000 тенге, значит, с каждого по 2000. А приложение показывает 1500. Вот шаги твоей программы простыми словами. Найди виноватый.",
+            "kk": "Бөлуді үш доспен байқап көрдің: тапсырыс 6000 теңге, демек әрқайсысына 2000-нан. Ал қосымша 1500 көрсетіп тұр. Міне, бағдарламаңның қадамдары қарапайым сөзбен. Кінәлісін тап."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Step 1: the sum is wrong",
+                "ru": "Шаг 1: сумма неправильная",
+                "kk": "1-қадам: сома дұрыс емес"
+              },
+              "feedback": {
+                "en": "You check: 6,000, everything is right. Try to do the steps by hand for three friends, one after another.",
+                "ru": "Проверяем: 6000, всё верно. Попробуй пройти шаги вручную для трёх друзей, один за другим.",
+                "kk": "Тексердің: 6000, бәрі дұрыс. Қадамдарды үш дос үшін қолмен, бірінен соң бірін орындап көр."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Step 3: it always divides by 4, even if there are three friends",
+                "ru": "Шаг 3: он всегда делит на 4, даже если друзей трое",
+                "kk": "3-қадам: дос үшеу болса да, ол әрқашан 4-ке бөледі"
+              },
+              "feedback": {
+                "en": "A forgotten four from the first draft. You replace it with the number from step 2, and the screen shows 2,000. One line, and what a relief.",
+                "ru": "Забытая четвёрка из самого первого черновика. Ты заменяешь её числом из шага 2, и на экране появляется 2000. Одна строка, а сколько облегчения.",
+                "kk": "Ең алғашқы нобайдан қалып қойған төрттік. Оны 2-қадамдағы санмен ауыстырдың, экранда 2000 шықты. Бір ғана жол, ал қандай жеңілдік."
+              },
+              "fact": {
+                "en": "A program does exactly what is written, not what you meant. Half of the work is finding the difference.",
+                "ru": "Программа делает ровно то, что написано, а не то, что имелось в виду. Половина работы - найти разницу.",
+                "kk": "Бағдарлама сен ойлағанды емес, дәл жазылғанды орындайды. Жұмыстың жартысы - сол айырманы табу."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "Counting the friends or showing the result",
+                "ru": "Подсчёт друзей или показ результата",
+                "kk": "Достарды санау не нәтижені көрсету"
+              },
+              "feedback": {
+                "en": "This step works: there are three friends and everyone sees a number. But is it the right one? Do the steps by hand with 6,000.",
+                "ru": "Этот шаг работает: друзей трое, и каждый видит число. Только то ли это число? Пройди шаги вручную с 6000.",
+                "kk": "Бұл қадам жұмыс істейді: дос үшеу, әрқайсысы бір сан көреді. Бірақ ол дұрыс сан ба? Қадамдарды 6000-мен қолмен орындап көр."
+              },
+              "traits": [],
+              "items": [
+                1,
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "The steps of the program",
+              "ru": "Шаги программы",
+              "kk": "Бағдарламаның қадамдары"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "1. Add up the prices of all dishes",
+                  "ru": "1. Сложить цены всех блюд",
+                  "kk": "1. Барлық тағамның бағасын қосу"
+                }
+              },
+              {
+                "text": {
+                  "en": "2. Count the friends in the order",
+                  "ru": "2. Посчитать друзей в заказе",
+                  "kk": "2. Тапсырыстағы достарды санау"
+                }
+              },
+              {
+                "text": {
+                  "en": "3. Divide the sum by 4",
+                  "ru": "3. Разделить сумму на 4",
+                  "kk": "3. Соманы 4-ке бөлу"
+                }
+              },
+              {
+                "text": {
+                  "en": "4. Show everyone their share",
+                  "ru": "4. Показать каждому его долю",
+                  "kk": "4. Әркімге өз үлесін көрсету"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "10:00",
+          "title": {
+            "en": "Ten minutes standing up",
+            "ru": "Десять минут стоя",
+            "kk": "Түрегеп тұрып он минут"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Every morning the team meets for ten minutes, and nobody sits down, so that it ends quickly. Everyone says what they are doing and what is in the way. You are an hour behind the plan. Nobody has noticed yet.",
+            "ru": "Каждое утро команда собирается на десять минут, и все стоят, чтобы не затягивать. Каждый говорит, что делает и что мешает. Ты отстаёшь от плана на час. Пока этого никто не заметил.",
+            "kk": "Күн сайын таңертең команда он минутқа жиналады, созылып кетпесін деп бәрі түрегеп тұрады. Әркім не істеп жатқанын, не кедергі екенін айтады. Сен жоспардан бір сағат артта қалдың. Мұны әзірше ешкім байқаған жоқ."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "Next. How is the splitting? Are we in time?",
+              "ru": "Дальше. Как деление счёта? Успеваем?",
+              "kk": "Келесі. Есеп бөлу қалай? Үлгереміз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say it as it is: you are an hour behind and need help with the smileys",
+                "ru": "Сказать как есть: отставание на час, и нужна помощь со смайликами",
+                "kk": "Шынын айту: бір сағат артта қалдың, смайликтер жағынан көмек керек"
+              },
+              "reply": {
+                "en": "Thank you for telling me now and not at five. I will take the smileys.",
+                "ru": "Спасибо, что говоришь сейчас, а не в пять вечера. Смайлики беру на себя.",
+                "kk": "Кешкі бесте емес, қазір айтқаныңа рақмет. Смайликтерді өзім аламын."
+              },
+              "feedback": {
+                "en": "Somebody whistles quietly, but nobody laughs. There is one task less. Your ears are a little red.",
+                "ru": "Кто-то тихо присвистывает, но никто не смеётся. Одной задачей становится меньше. Уши немного горят.",
+                "kk": "Біреу ақырын ысқырып қойды, бірақ ешкім күлген жоқ. Бір тапсырма азайды. Құлағың сәл қызарды."
+              },
+              "fact": {
+                "en": "Being late is normal in this job. Hiding it is not: others build their plans on your words.",
+                "ru": "Отставать в этой работе - обычное дело. Скрывать это - нет: на твои слова опираются чужие планы.",
+                "kk": "Бұл жұмыста кешігу - үйреншікті жағдай. Оны жасыру олай емес: өзгелердің жоспары сенің сөзіңе сүйенеді."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ],
+              "sets": "honest"
+            },
+            {
+              "text": {
+                "en": "Say that everything is under control and catch up at lunch",
+                "ru": "Сказать, что всё под контролем, и нагнать в обед",
+                "kk": "Бәрі бақылауда деп, түскі үзілісте қуып жету"
+              },
+              "reply": {
+                "en": "Great! Then nobody worries. Next!",
+                "ru": "Отлично! Значит, никто не волнуется. Дальше!",
+                "kk": "Тамаша! Демек, ешкім уайымдамайды. Келесі!"
+              },
+              "feedback": {
+                "en": "The meeting ends in eight minutes. Only you know about the hour. It sits next to you and looks at the clock.",
+                "ru": "Встреча заканчивается за восемь минут. Про отставание знаешь только ты. Теперь этот час сидит рядом и смотрит на часы.",
+                "kk": "Жиналыс сегіз минутта бітті. Бір сағат туралы тек сен білесің. Енді ол қасыңда отырып, сағатқа қарап қояды."
+              },
+              "fact": {
+                "en": "Optimism is the most common mistake in plans. Experienced programmers multiply their first guess by two.",
+                "ru": "Оптимизм - самая частая ошибка в планах. Опытные программисты свою первую оценку умножают на два.",
+                "kk": "Жоспардағы ең жиі қате - оптимизм. Тәжірибелі бағдарламашылар алғашқы бағасын екіге көбейтеді."
+              },
+              "traits": [
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:20",
+          "title": {
+            "en": "Confetti",
+            "ru": "Конфетти",
+            "kk": "Конфетти"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Arsen draws how the app looks. He opens his laptop with the face of a person who has brought a present. When the bill is split, coloured paper flies across the screen. It is beautiful. It is at least three hours of work.",
+            "ru": "Арсен рисует, как выглядит приложение. Он открывает ноутбук с видом человека, который принёс подарок. Когда счёт разделён, по экрану летят цветные бумажки. Это красиво. И это минимум три часа работы.",
+            "kk": "Арсен қосымшаның көрінісін салады. Ол сыйлық әкелген адамдай ноутбугін ашты. Есеп бөлінгенде экранда түрлі түсті қағаздар ұшады. Әдемі. Бірақ бұл кемінде үш сағаттық жұмыс."
+          },
+          "visitor": {
+            "id": "designer",
+            "name": {
+              "en": "Arsen, designer",
+              "ru": "Арсен, дизайнер",
+              "kk": "Арсен, дизайнер"
+            },
+            "line": {
+              "en": "People remember how they felt! Nobody remembers a grey window.",
+              "ru": "Люди запоминают свои чувства! Серое окошко не запомнит никто.",
+              "kk": "Адам өз сезімін есте сақтайды! Сұр терезені ешкім есіне алмайды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Offer a simple version: one smile that jumps once",
+                "ru": "Предложить простой вариант: одна улыбка, которая прыгает один раз",
+                "kk": "Қарапайым нұсқасын ұсыну: бір рет секіретін бір күлкі"
+              },
+              "reply": {
+                "en": "One smile... With eyebrows? All right, with eyebrows!",
+                "ru": "Одна улыбка... С бровями? Ладно, с бровями!",
+                "kk": "Бір күлкі... Қасымен бе? Жарайды, қасымен!"
+              },
+              "feedback": {
+                "en": "It takes twenty minutes. The smile raises its eyebrows, and even Aigerim stops by to look. Arsen still sighs for his confetti.",
+                "ru": "Уходит двадцать минут. Улыбка поднимает брови, и посмотреть подходит даже Айгерим. Арсен всё равно вздыхает о своих бумажках.",
+                "kk": "Жиырма минут кетті. Күлкі қасын көтереді, тіпті Айгерім де қарауға келді. Арсен бәрібір қағаздарын ойлап күрсінеді."
+              },
+              "fact": {
+                "en": "Good ideas often come from limits. \"What can we do in twenty minutes?\" is one of the most creative questions at work.",
+                "ru": "Хорошие идеи часто рождаются из ограничений. «Что можно сделать за двадцать минут?» - один из самых творческих вопросов на работе.",
+                "kk": "Жақсы ойлар көбіне шектеуден туады. «Жиырма минутта не істеуге болады?» - жұмыстағы ең шығармашыл сұрақтардың бірі."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say that today only the bill matters, and put the confetti on the list for next week",
+                "ru": "Сказать, что сегодня важен только счёт, а конфетти записать на следующую неделю",
+                "kk": "Бүгін тек есеп маңызды деп, конфеттиді келесі аптаға жазу"
+              },
+              "reply": {
+                "en": "Next week... I have heard that song before.",
+                "ru": "Следующая неделя... Эту песню я уже слышал.",
+                "kk": "Келесі апта... Бұл әнді бұрын да естігенмін."
+              },
+              "feedback": {
+                "en": "He closes the laptop a little louder than usual. You have three hours back. The confetti is fourth on the list.",
+                "ru": "Он закрывает ноутбук чуть громче обычного. Три часа спасены. Конфетти записано четвёртым в списке.",
+                "kk": "Ол ноутбугін әдеттегіден сәл қаттырақ жапты. Үш сағат үнемделді. Конфетти тізімде төртінші болып тұр."
+              },
+              "fact": {
+                "en": "Saying no to a good idea is harder than to a bad one. In every release there are more ideas thrown out than left in.",
+                "ru": "Отказать хорошей идее труднее, чем плохой. В каждом релизе выброшенных идей больше, чем оставшихся.",
+                "kk": "Жақсы ойға жоқ деу жаман ойдан гөрі қиын. Әр релизде қалғанынан гөрі шығарып тасталған ой көп."
+              },
+              "traits": [
+                "decisiveness",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:45",
+          "title": {
+            "en": "Three letters",
+            "ru": "Три сообщения",
+            "kk": "Үш хабарлама"
+          },
+          "place": "office",
+          "situation": {
+            "en": "While you were talking, three messages about mistakes came from the testing phones. There is time for only one before lunch. Read them and choose which one cannot wait until tomorrow.",
+            "ru": "Пока шёл разговор, с тестовых телефонов пришли три сообщения об ошибках. До обеда хватит времени только на одну. Прочитай и выбери ту, что не может ждать до завтра.",
+            "kk": "Сөйлесіп тұрғанда, сынақ телефондарынан қате туралы үш хабарлама келді. Түске дейін тек біреуіне уақыт жетеді. Оқып шығып, ертеңге қалдыруға болмайтынын таңда."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Message 1: it must look neat",
+                "ru": "Сообщение 1: всё должно быть аккуратно",
+                "kk": "1-хабарлама: бәрі ұқыпты көрінуі керек"
+              },
+              "feedback": {
+                "en": "Neat is good. But nobody will lose anything because of a corner. Which of the messages can cost people money?",
+                "ru": "Аккуратно - это хорошо. Но из-за уголка никто ничего не потеряет. Какое из сообщений может стоить людям денег?",
+                "kk": "Ұқыптылық жақсы. Бірақ бұрыш үшін ешкім ештеңе жоғалтпайды. Қай хабарлама адамдарға ақшаға түсуі мүмкін?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Message 2: people will pay twice",
+                "ru": "Сообщение 2: люди заплатят дважды",
+                "kk": "2-хабарлама: адамдар екі рет төлейді"
+              },
+              "feedback": {
+                "en": "After the first press the button now falls asleep until the answer comes. It is a small change, but your hands are a bit cold: this could have gone out at six.",
+                "ru": "Теперь после первого нажатия кнопка засыпает, пока не придёт ответ. Правка небольшая, но руки немного холодеют: это могло выйти в шесть вечера.",
+                "kk": "Енді бірінші басқаннан кейін батырма жауап келгенше ұйықтап қалады. Түзету шағын, бірақ қолың сәл мұздап кетті: бұл кешкі алтыда шығып кетуі мүмкін еді."
+              },
+              "fact": {
+                "en": "Mistakes with money and personal data are always fixed first. People can forgive an ugly button, but not a lost salary.",
+                "ru": "Ошибки с деньгами и личными данными всегда чинят первыми. Некрасивую кнопку люди простят, а пропавшие деньги нет.",
+                "kk": "Ақша мен жеке деректерге қатысты қателерді әрқашан бірінші жөндейді. Ұсқынсыз батырманы адамдар кешіреді, жоғалған ақшаны кешірмейді."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Message 3: a slow picture annoys people",
+                "ru": "Сообщение 3: тормозящая картинка раздражает",
+                "kk": "3-хабарлама: баяу сурет адамның жынына тиеді"
+              },
+              "feedback": {
+                "en": "It does, but the order will still arrive. Read the other messages again: after which of them will angry people call the bank?",
+                "ru": "Раздражает, но заказ всё равно приедет. Перечитай остальные: после какого из них рассерженные люди позвонят в банк?",
+                "kk": "Рас, бірақ тапсырыс бәрібір келеді. Қалғандарын қайта оқы: қайсысынан кейін ашулы адамдар банкке қоңырау шалады?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Message 1: on an old tablet the corner of the button is not round",
+                  "ru": "Сообщение 1: на старом планшете у кнопки не закруглён уголок",
+                  "kk": "1-хабарлама: ескі планшетте батырманың бұрышы дөңгеленбеген"
+                },
+                "icon": "📐"
+              },
+              {
+                "text": {
+                  "en": "Message 2: if you press \"Pay\" twice, the money is taken twice",
+                  "ru": "Сообщение 2: если нажать «Оплатить» дважды, деньги спишутся два раза",
+                  "kk": "2-хабарлама: «Төлеу» батырмасын екі рет бассаң, ақша екі рет алынады"
+                },
+                "icon": "💸"
+              },
+              {
+                "text": {
+                  "en": "Message 3: the jumping picture is slow on one phone",
+                  "ru": "Сообщение 3: прыгающая картинка тормозит на одном телефоне",
+                  "kk": "3-хабарлама: секіретін сурет бір телефонда баяу"
+                },
+                "icon": "🐌"
+              }
+            ]
+          }
+        },
+        {
+          "time": "11:10",
+          "title": {
+            "en": "Somebody else's code",
+            "ru": "Чужой код",
+            "kk": "Біреудің коды"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You need a piece of code that sends an invitation to friends. An AI assistant writes it in ten seconds: forty lines, and it even seems to work. Three of the lines you do not understand at all.",
+            "ru": "Нужен кусок кода, который отправляет друзьям приглашение. ИИ-помощник пишет его за десять секунд: сорок строк, и кажется, даже работает. Три строки из них тебе совсем не понятны.",
+            "kk": "Достарға шақыру жіберетін код керек. ЖИ-көмекші оны он секундта жазып берді: қырық жол, тіпті жұмыс істейтін сияқты. Соның үш жолын мүлдем түсінбейсің."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go through it line by line until everything is clear",
+                "ru": "Разобрать построчно, пока всё не станет понятно",
+                "kk": "Бәрі түсінікті болғанша жол-жолымен талдау"
+              },
+              "feedback": {
+                "en": "One of the three lines sends the invitation to the whole phone book. You delete it and sit for a minute looking at the wall.",
+                "ru": "Одна из трёх строк отправляет приглашение всей телефонной книге. Ты удаляешь её и минуту сидишь, глядя в стену.",
+                "kk": "Үш жолдың бірі шақыруды бүкіл телефон кітапшасына жібереді екен. Оны өшіріп, бір минут қабырғаға қарап отырып қалдың."
+              },
+              "fact": {
+                "en": "AI helpers are a normal tool today, and they really are fast. But it is the person who sends the code who answers for it.",
+                "ru": "ИИ-помощники сегодня обычный инструмент, и они правда быстрые. Но отвечает за код человек, который его отправил.",
+                "kk": "ЖИ-көмекшілер бүгінде үйреншікті құрал, олар шынымен жылдам. Бірақ код үшін оны жіберген адам жауап береді."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Send it to Aigerim and say honestly which lines you do not understand",
+                "ru": "Отправить Айгерим и честно написать, какие строки непонятны",
+                "kk": "Айгерімге жіберіп, қай жолдар түсініксіз екенін ашық жазу"
+              },
+              "feedback": {
+                "en": "She answers with three question marks and then comes over. Together you find a line that writes to the whole phone book. Her tea gets cold.",
+                "ru": "Она отвечает тремя вопросительными знаками, а потом приходит сама. Вдвоём вы находите строку, которая пишет всей телефонной книге. Её чай остывает.",
+                "kk": "Ол үш сұрақ белгісімен жауап беріп, кейін өзі келді. Екеулеп бүкіл телефон кітапшасына жазатын жолды таптыңдар. Оның шайы суып қалды."
+              },
+              "fact": {
+                "en": "\"I don't understand this\" is a useful phrase at work. It saves more hours than any clever trick.",
+                "ru": "«Я этого не понимаю» - полезная фраза на работе. Она экономит больше часов, чем любая хитрость.",
+                "kk": "«Мен мұны түсінбеймін» - жұмыстағы пайдалы сөз. Ол кез келген айладан көп сағат үнемдейді."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write your own short version of ten lines",
+                "ru": "Написать свой короткий вариант на десять строк",
+                "kk": "Өзіңнің он жолдық қысқа нұсқаңды жазу"
+              },
+              "feedback": {
+                "en": "It takes forty minutes, and it can do less. But every line is yours, and the code is as clear as a recipe for tea.",
+                "ru": "Уходит сорок минут, и умеет он меньше. Зато каждая строка твоя, и код понятен, как рецепт чая.",
+                "kk": "Қырық минут кетті, мүмкіндігі де аз. Есесіне әр жолы сенікі, коды шай демдегендей түсінікті."
+              },
+              "fact": {
+                "en": "Simple code is valued more than clever code. In a year somebody will read it, and most often that somebody is you.",
+                "ru": "Простой код ценят выше, чем хитрый. Через год его кто-то будет читать, и чаще всего это ты.",
+                "kk": "Қарапайым код айлакер кодтан жоғары бағаланады. Бір жылдан кейін оны біреу оқиды, көбіне ол сен боласың."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:35",
+          "title": {
+            "en": "Fourteen comments",
+            "ru": "Четырнадцать замечаний",
+            "kk": "Он төрт ескерту"
+          },
+          "place": "office",
+          "situation": {
+            "en": "No code goes to the users until another programmer has read it. Aigerim has read yours. Under it there are fourteen comments. The first one is only one word long: \"Why?\"",
+            "ru": "Код не попадает к пользователям, пока его не прочитал другой программист. Твой прочитала Айгерим. Под ним четырнадцать замечаний. Первое состоит из одного слова: «Зачем?»",
+            "kk": "Басқа бағдарламашы оқымайынша, код пайдаланушыларға шықпайды. Сенікін Айгерім оқып шықты. Астында он төрт ескерту тұр. Біріншісі бір ғана сөз: «Неге?»"
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "Don't be afraid, half of them are small things. The other half are not.",
+              "ru": "Не пугайся, половина - мелочи. А вот вторая половина нет.",
+              "kk": "Қорықпа, жартысы - ұсақ-түйек. Ал екінші жартысы олай емес."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Breathe out and go through all fourteen one by one",
+                "ru": "Выдохнуть и пройти все четырнадцать по порядку",
+                "kk": "Терең дем алып, он төртін де ретімен қарап шығу"
+              },
+              "reply": {
+                "en": "Good. The seventh one is my favourite.",
+                "ru": "Хорошо. Седьмое моё любимое.",
+                "kk": "Жақсы. Жетіншісі - менің сүйіктім."
+              },
+              "feedback": {
+                "en": "Eleven are fair, two are a matter of taste. The seventh saves you from a real trouble. The code becomes shorter by a third.",
+                "ru": "Одиннадцать справедливы, два - дело вкуса. Седьмое спасает от настоящей беды. Код становится на треть короче.",
+                "kk": "Он бірі орынды, екеуі - талғам мәселесі. Жетіншісі нағыз пәледен құтқарды. Код үштен біріне қысқарды."
+              },
+              "fact": {
+                "en": "Comments are about the code, not about you. It takes everybody about a year to really believe it.",
+                "ru": "Замечания - про код, а не про тебя. Чтобы по-настоящему в это поверить, всем нужно примерно год.",
+                "kk": "Ескертулер - саған емес, кодқа айтылған. Бұған шын сену үшін әркімге бір жылдай уақыт керек."
+              },
+              "traits": [
+                "resilience",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Agree with most of them, but defend two of your decisions",
+                "ru": "Согласиться с большинством, но два своих решения отстоять",
+                "kk": "Көбімен келісіп, бірақ екі шешіміңді қорғау"
+              },
+              "reply": {
+                "en": "Convince me. You have three minutes.",
+                "ru": "Убеди меня. У тебя три минуты.",
+                "kk": "Мені сендір. Үш минутың бар."
+              },
+              "feedback": {
+                "en": "You draw two boxes and an arrow on a napkin. She accepts one decision and breaks the other with a single question. Fair.",
+                "ru": "Ты рисуешь на салфетке два квадрата и стрелку. Одно решение она принимает, а второе рушит единственным вопросом. Честно.",
+                "kk": "Майлыққа екі төртбұрыш пен бір жебе салдың. Ол бір шешімді қабылдады, екіншісін бір ғана сұрақпен құлатты. Әділ."
+              },
+              "fact": {
+                "en": "Arguing about a solution is part of the work. The one who has the better arguments wins, not the one who is older.",
+                "ru": "Спорить о решении - часть работы. Побеждает тот, у кого лучше доводы, а не тот, кто старше.",
+                "kk": "Шешім туралы таласу - жұмыстың бір бөлігі. Үлкені емес, дәлелі мықтысы жеңеді."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:00",
+          "title": {
+            "en": "The cafe across the street",
+            "ru": "Кафе через дорогу",
+            "kk": "Жолдың арғы бетіндегі кафе"
+          },
+          "place": "cafe",
+          "situation": {
+            "en": "You go to the cafe across the street: this is where the first group orders will arrive. Marat, the owner, has already hung up a poster: \"Today from six, order together!\" There is no way back.",
+            "ru": "Ты идёшь в кафе через дорогу: именно сюда придут первые общие заказы. Владелец Марат уже повесил плакат «Сегодня с шести - заказывайте вместе!». Пути назад нет.",
+            "kk": "Жолдың арғы бетіндегі кафеге бардың: алғашқы ортақ тапсырыстар осында келеді. Иесі Марат «Бүгін алтыдан бастап бірге тапсырыс беріңіздер!» деген плакатты іліп те қойыпты. Кері жол жоқ."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Marat, cafe owner",
+              "ru": "Марат, владелец кафе",
+              "kk": "Марат, кафе иесі"
+            },
+            "line": {
+              "en": "You know how I split bills now? On a napkin. With a pen. It leaks.",
+              "ru": "Знаете, как я сейчас делю счета? На салфетке. Ручкой. Она течёт.",
+              "kk": "Қазір есепті қалай бөлетінімді білесіз бе? Майлықта. Қаламмен. Сиясы ағады."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask to stand by the till for fifteen minutes and simply watch",
+                "ru": "Попроситься на пятнадцать минут к кассе и просто посмотреть",
+                "kk": "Он бес минут кассаның жанында тұрып, жай ғана бақылауға рұқсат сұрау"
+              },
+              "reply": {
+                "en": "Stand here. Only don't touch the pies.",
+                "ru": "Стойте тут. Только пирожки не трогайте.",
+                "kk": "Мына жерде тұрыңыз. Тек бәліштерге тиіспеңіз."
+              },
+              "feedback": {
+                "en": "In fifteen minutes three companies argue about who had tea. Nobody splits equally: everyone wants to pay for their own. You write it down in big letters.",
+                "ru": "За пятнадцать минут три компании спорят, кто пил чай. Поровну не делит никто: каждый хочет платить за своё. Ты записываешь это большими буквами.",
+                "kk": "Он бес минутта үш топ шайды кім ішкенін таласып шешті. Ешкім теңдей бөлмейді: әркім өзінікін төлегісі келеді. Мұны үлкен әріппен жазып алдың."
+              },
+              "fact": {
+                "en": "Fifteen minutes next to a real person often give more than a week of guessing in the office.",
+                "ru": "Пятнадцать минут рядом с живым человеком часто дают больше, чем неделя догадок в офисе.",
+                "kk": "Нағыз адамның жанындағы он бес минут көбіне кеңседегі бір апталық болжамнан көп береді."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Show him the new screen on your phone and let him press",
+                "ru": "Показать ему новый экран на своём телефоне и дать понажимать",
+                "kk": "Жаңа экранды телефоныңнан көрсетіп, өзіне бастырып көру"
+              },
+              "reply": {
+                "en": "And where do I choose who had tea?",
+                "ru": "А где тут выбрать, кто пил чай?",
+                "kk": "Ал шайды кім ішкенін қай жерден таңдаймын?"
+              },
+              "feedback": {
+                "en": "He presses for a minute and gets lost at the third step. It hurts a little. But this step has to be renamed, and it takes one minute.",
+                "ru": "Он нажимает минуту и теряется на третьем шаге. Немного обидно. Зато этот шаг нужно просто переименовать, а это минута.",
+                "kk": "Ол бір минуттай басып, үшінші қадамда адасып қалды. Сәл ренжітеді. Бірақ бұл қадамның атын өзгертсе болды, оған бір минут кетеді."
+              },
+              "fact": {
+                "en": "If a person does not understand a button, it is the button that is wrong, not the person.",
+                "ru": "Если человек не понимает кнопку, виновата кнопка, а не человек.",
+                "kk": "Адам батырманы түсінбесе, кінәлі адам емес, батырма."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:20",
+          "title": {
+            "en": "Gloves",
+            "ru": "Перчатки",
+            "kk": "Қолғап"
+          },
+          "place": "cafe",
+          "situation": {
+            "en": "By the counter courier Sanat is waiting for an order. His phone has a crack across the whole screen, and he has gloves on. He has heard who you are and looks at you as if you were a doctor without a queue.",
+            "ru": "У стойки ждёт заказ курьер Санат. На телефоне трещина через весь экран, на руках перчатки. Он услышал, кто ты, и смотрит на тебя, как на врача без очереди.",
+            "kk": "Сөре жанында курьер Санат тапсырыс күтіп тұр. Телефонының экранында ұзын сызат, қолында қолғап. Ол сенің кім екеніңді естіп қойып, кезексіз жолыққан дәрігерге қарағандай қарап тұр."
+          },
+          "visitor": {
+            "id": "courier",
+            "name": {
+              "en": "Sanat, courier",
+              "ru": "Санат, курьер",
+              "kk": "Санат, курьер"
+            },
+            "line": {
+              "en": "May I say something? Your button \"Picked up\" is for ants, not for people.",
+              "ru": "Можно я скажу? Ваша кнопка «Забрал» - для муравьёв, а не для людей.",
+              "kk": "Бір нәрсе айтайын ба? Сіздің «Алдым» батырмаңыз адамға емес, құмырсқаға арналған."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask him to show how he does it on the street, in gloves",
+                "ru": "Попросить показать, как он делает это на улице, в перчатках",
+                "kk": "Көшеде, қолғаппен қалай істейтінін көрсетуін өтіну"
+              },
+              "reply": {
+                "en": "Come out with me. One... two... third time. See?",
+                "ru": "Пойдёмте на улицу. Раз... два... с третьего. Видите?",
+                "kk": "Далаға шығайық. Бір... екі... үшінші ретте. Көрдіңіз бе?"
+              },
+              "feedback": {
+                "en": "Outside it is cold, and the sun turns the screen into a mirror. He gets there on the third try while the pizza grows cold. You take a picture of his hand with the phone.",
+                "ru": "На улице холодно, а солнце превращает экран в зеркало. Он попадает с третьего раза, пока остывает пицца. Ты фотографируешь его руку с телефоном.",
+                "kk": "Далада суық, күн экранды айнаға айналдырып тұр. Пицца суып жатқанда, ол үшінші ретте әрең басты. Телефон ұстаған қолын суретке түсіріп алдың."
+              },
+              "fact": {
+                "en": "The same app lives in different worlds: in a warm office and on a bicycle in the snow.",
+                "ru": "Одно и то же приложение живёт в разных мирах: в тёплом офисе и на велосипеде в снегу.",
+                "kk": "Бір қосымша әртүрлі әлемде өмір сүреді: жылы кеңседе және қардағы велосипедте."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ],
+              "sets": "asked"
+            },
+            {
+              "text": {
+                "en": "Thank him and promise to pass it to the team after the release",
+                "ru": "Поблагодарить и пообещать передать команде после релиза",
+                "kk": "Рақмет айтып, релизден кейін командаға жеткізуге уәде беру"
+              },
+              "reply": {
+                "en": "After the release. All right. I will be waiting. Third year already.",
+                "ru": "После релиза. Ладно. Подожду. Третий год жду.",
+                "kk": "Релизден кейін. Жарайды. Күтемін. Үшінші жыл күтіп жүрмін."
+              },
+              "feedback": {
+                "en": "He takes the pizza and leaves. Today there really is no time. But the words about the third year stay with you until the evening.",
+                "ru": "Он забирает пиццу и уходит. Сегодня времени правда нет. Но слова про третий год остаются с тобой до вечера.",
+                "kk": "Ол пиццасын алып кетті. Бүгін шынымен уақыт жоқ. Бірақ үшінші жыл деген сөз кешке дейін ойыңнан шықпайды."
+              },
+              "fact": {
+                "en": "Requests from the people who complain quietly are lost most often. A good team looks for them on purpose.",
+                "ru": "Чаще всего теряются просьбы тех, кто жалуется тихо. Хорошая команда ищет их специально.",
+                "kk": "Көбіне үндемей шағымданатын адамдардың өтініші жоғалып кетеді. Жақсы команда оларды әдейі іздейді."
+              },
+              "traits": [
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:35",
+          "title": {
+            "en": "Who had the tea?",
+            "ru": "Кто пил чай?",
+            "kk": "Шайды кім ішті?"
+          },
+          "place": "cafe",
+          "situation": {
+            "en": "Marat puts in front of you a napkin with a bill for three friends. The waiter counted it by hand, in a hurry. Your app will check such bills by itself in the evening, and now it is your turn. Find the line with the mistake.",
+            "ru": "Марат кладёт перед тобой салфетку со счётом для трёх друзей. Официант считал вручную и в спешке. Вечером такое будет проверять приложение, а пока твоя очередь. Найди строку с ошибкой.",
+            "kk": "Марат алдыңа үш достың есебі жазылған майлық қойды. Даяшы қолмен, асығыс санаған. Кешке мұндайды қосымша тексереді, ал қазір сенің кезегің. Қатесі бар жолды тап."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Anya's line",
+                "ru": "Строка Ани",
+                "kk": "Аняның жолы"
+              },
+              "feedback": {
+                "en": "2,400 and 400 is exactly 2,800. Check the others the same way: start with the biggest number.",
+                "ru": "2400 и 400 - ровно 2800. Проверь остальных так же: начинай с самого большого числа.",
+                "kk": "2400 бен 400 - дәл 2800. Қалғандарын да солай тексер: ең үлкен саннан баста."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Yerlan's line",
+                "ru": "Строка Ерлана",
+                "kk": "Ерланның жолы"
+              },
+              "feedback": {
+                "en": "1,900 and 400 is 2,300, everything is right. There is a line where three numbers are added.",
+                "ru": "1900 и 400 - это 2300, всё верно. Есть строка, где складывают три числа.",
+                "kk": "1900 бен 400 - 2300, бәрі дұрыс. Үш санды қосатын жол бар."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Dana's line: it should be 2,350",
+                "ru": "Строка Даны: должно быть 2350",
+                "kk": "Дананың жолы: 2350 болуы керек"
+              },
+              "feedback": {
+                "en": "Marat looks at the napkin, then at the waiter, then at the pies. \"A hundred tenge here, a hundred there,\" he says. \"That's how my holiday gets lost.\"",
+                "ru": "Марат смотрит на салфетку, потом на официанта, потом на пирожки. «Сто тенге тут, сто тенге там, - говорит он. - Так и теряется мой отпуск».",
+                "kk": "Марат майлыққа, сосын даяшыға, сосын бәліштерге қарады. «Мұнда жүз теңге, анда жүз теңге, - деді ол. - Демалысым осылай жоғалады»."
+              },
+              "fact": {
+                "en": "Programs are loved not because they are clever, but because they do not get tired by the hundredth bill.",
+                "ru": "Программы любят не за ум, а за то, что на сотом счёте они не устают.",
+                "kk": "Бағдарламаларды ақылы үшін емес, жүзінші есепте де шаршамайтыны үшін жақсы көреді."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "A napkin, in tenge",
+              "ru": "Салфетка, в тенге",
+              "kk": "Майлық, теңгемен"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Anya: pizza 2,400 + tea 400 = 2,800",
+                  "ru": "Аня: пицца 2400 + чай 400 = 2800",
+                  "kk": "Аня: пицца 2400 + шай 400 = 2800"
+                }
+              },
+              {
+                "text": {
+                  "en": "Yerlan: lagman 1,900 + tea 400 = 2,300",
+                  "ru": "Ерлан: лагман 1900 + чай 400 = 2300",
+                  "kk": "Ерлан: лағман 1900 + шай 400 = 2300"
+                }
+              },
+              {
+                "text": {
+                  "en": "Dana: salad 1,600 + tea 400 + pie 350 = 2,250",
+                  "ru": "Дана: салат 1600 + чай 400 + пирожок 350 = 2250",
+                  "kk": "Дана: салат 1600 + шай 400 + бәліш 350 = 2250"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "13:00",
+          "title": {
+            "en": "Twenty minutes for lunch",
+            "ru": "Двадцать минут на обед",
+            "kk": "Түскі асқа жиырма минут"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Five hours are left. In the kitchen the team is laughing at something and plov is warming up. On your screen the cursor blinks in the middle of an unfinished line. Your eyes feel as if there were sand in them.",
+            "ru": "Осталось пять часов. На кухне команда над чем-то смеётся и греется плов. На экране мигает курсор посреди недописанной строки. В глазах будто песок.",
+            "kk": "Бес сағат қалды. Ас үйде команда бірдеңеге күліп жатыр, палау жылып тұр. Экранда аяқталмаған жолдың ортасында курсор жыпылықтайды. Көзіңе құм құйылғандай."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go to the others and eat plov",
+                "ru": "Пойти к остальным и поесть плова",
+                "kk": "Басқаларға барып, палау жеу"
+              },
+              "feedback": {
+                "en": "Somebody tells how he once switched off the lights in half of a building with one command. You laugh until you cry. And between the jokes Arsen mentions something useful about the screen.",
+                "ru": "Кто-то рассказывает, как одной командой выключил свет в половине здания. Ты смеёшься до слёз. А между шутками Арсен говорит кое-что полезное про экран.",
+                "kk": "Біреу бір команда беріп, ғимараттың жартысының жарығын өшіріп алғанын айтты. Көзіңнен жас аққанша күлдің. Әзіл арасында Арсен экран туралы пайдалы бір нәрсе айтып қалды."
+              },
+              "fact": {
+                "en": "A programmer is not a person alone in a dark room. Most of the time it is a team, and half of the news is told at lunch.",
+                "ru": "Программист - это не одиночка в тёмной комнате. Чаще всего это команда, и половину новостей рассказывают за обедом.",
+                "kk": "Бағдарламашы - қараңғы бөлмедегі жалғыз адам емес. Көбіне ол - команда, жаңалықтың жартысын түскі аста айтады."
+              },
+              "traits": [
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Go for a walk around the block without a phone",
+                "ru": "Обойти квартал пешком, без телефона",
+                "kk": "Телефонсыз кварталды жаяу айналып шығу"
+              },
+              "feedback": {
+                "en": "At the second corner the solution to the unfinished line comes by itself. You almost run back. The plov is gone, but there is an apple.",
+                "ru": "На втором углу решение для недописанной строки приходит само. Обратно ты почти бежишь. Плова уже нет, зато есть яблоко.",
+                "kk": "Екінші бұрышта аяқталмаған жолдың шешімі өзі келді. Кері қарай жүгіре жаздадың. Палау таусылыпты, бірақ алма бар."
+              },
+              "fact": {
+                "en": "A break is part of the work. The brain continues to think about the task while you are looking at the trees.",
+                "ru": "Перерыв - часть работы. Мозг продолжает думать над задачей, пока ты смотришь на деревья.",
+                "kk": "Үзіліс - жұмыстың бөлігі. Сен ағаштарға қарап тұрғанда, ми тапсырманы ойлай береді."
+              },
+              "traits": [
+                "resilience",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Finish the line and eat a sandwich over the keyboard",
+                "ru": "Дописать строку и съесть бутерброд над клавиатурой",
+                "kk": "Жолды аяқтап, пернетақта үстінде бутерброд жеу"
+              },
+              "feedback": {
+                "en": "The line is finished, and so is one more. There are crumbs under the letter \"K\". Towards four o'clock your head starts to hum.",
+                "ru": "Строка дописана, и ещё одна тоже. Под буквой «К» теперь крошки. Ближе к четырём голова начинает гудеть.",
+                "kk": "Жол аяқталды, тағы біреуі де. Енді «К» әрпінің астында нан қиқымы жатыр. Сағат төртке таман басың гуілдей бастады."
+              },
+              "fact": {
+                "en": "On release day many people do this. If every day is like this, it is not heroism any more, it is a bad plan.",
+                "ru": "В день релиза так делают многие. Если так каждый день, это уже не героизм, а плохой план.",
+                "kk": "Релиз күні көп адам осылай істейді. Күн сайын осылай болса, бұл ерлік емес, нашар жоспар."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "if": "tests",
+          "title": {
+            "en": "The red line",
+            "ru": "Красная строка",
+            "kk": "Қызыл жол"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The checks you wrote in the morning are running: green, green, green... red. A bill of 1,000 tenge for three friends. Three shares of 333 give 999. Somewhere in your program one tenge disappears, and the computer has noticed it before any person.",
+            "ru": "Бегут проверки, написанные утром: зелёная, зелёная, зелёная... красная. Счёт на 1000 тенге, трое друзей. Три доли по 333 дают 999. Где-то в программе пропадает один тенге, и компьютер заметил это раньше людей.",
+            "kk": "Таңертең жазылған тексерулер жүріп жатыр: жасыл, жасыл, жасыл... қызыл. Есеп 1000 теңге, дос үшеу. 333-тен үш үлес 999 болады. Бағдарламаның бір жерінде бір теңге жоғалады, мұны адамдардан бұрын компьютер байқады."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Look at how banks and shops solve the same problem",
+                "ru": "Посмотреть, как эту же задачу решают банки и магазины",
+                "kk": "Банктер мен дүкендер осы мәселені қалай шешетінін қарау"
+              },
+              "feedback": {
+                "en": "The problem is as old as money itself. One person simply pays one tenge more, and the main thing is that the sum is exact. Nobody but you has seen this mistake.",
+                "ru": "Задача стара, как сами деньги. Один человек просто платит на тенге больше, главное, чтобы сумма сошлась. Этой ошибки не увидел никто, кроме тебя.",
+                "kk": "Бұл мәселе ақшаның өзіндей көне. Бір адам бір теңге артық төлейді, ең бастысы - сома дәл шықса болды. Бұл қатені сенен басқа ешкім көрген жоқ."
+              },
+              "fact": {
+                "en": "Almost every problem has already been solved by somebody. Knowing how to search is as important as knowing how to write code.",
+                "ru": "Почти каждую задачу кто-то уже решал. Уметь искать так же важно, как уметь писать код.",
+                "kk": "Әр мәселені дерлік біреу бұрын шешкен. Іздей білу код жаза білумен бірдей маңызды."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Think up your own rule: the extra tenge is paid by the one who started the order",
+                "ru": "Придумать своё правило: лишний тенге платит тот, кто начал заказ",
+                "kk": "Өз ережеңді ойлап табу: артық теңгені тапсырысты бастаған адам төлейді"
+              },
+              "feedback": {
+                "en": "Simple and easy to explain. You write it next to the code in plain words. Arsen offers to draw a tiny crown for that person.",
+                "ru": "Просто и легко объяснить. Ты записываешь это рядом с кодом обычными словами. Арсен предлагает нарисовать такому человеку крошечную корону.",
+                "kk": "Қарапайым әрі түсіндіруге оңай. Мұны кодтың жанына жай сөзбен жазып қойдың. Арсен ондай адамға кішкентай тәж салып беруді ұсынды."
+              },
+              "fact": {
+                "en": "Many rules in programs were simply invented by somebody at their desk. It is important to write down why.",
+                "ru": "Многие правила в программах кто-то просто придумал за своим столом. Важно записать почему.",
+                "kk": "Бағдарламалардағы көп ережені біреу өз үстелінде отырып ойлап тапқан. Неге олай екенін жазып қою маңызды."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:30",
+          "unless": "tests",
+          "title": {
+            "en": "The lost tenge",
+            "ru": "Потерянный тенге",
+            "kk": "Жоғалған теңге"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zhanel puts three coins on your desk and is silent. Then she shows the screen: a bill of 1,000 tenge, three friends, three shares of 333. Together that is 999. One tenge has disappeared inside your program. It is four and a half hours until the release.",
+            "ru": "Жанель кладёт тебе на стол три монеты и молчит. Потом показывает экран: счёт на 1000 тенге, трое друзей, три доли по 333. Вместе 999. Один тенге пропал внутри твоей программы. До релиза четыре с половиной часа.",
+            "kk": "Жанель үстеліңе үш тиын қойып, үндемей тұр. Сосын экранды көрсетті: есеп 1000 теңге, дос үшеу, 333-тен үш үлес. Барлығы 999. Бір теңге сенің бағдарламаңның ішінде жоғалған. Релизге төрт жарым сағат қалды."
+          },
+          "visitor": {
+            "id": "tester",
+            "name": {
+              "en": "Zhanel, tester",
+              "ru": "Жанель, тестировщица",
+              "kk": "Жанель, тестілеуші"
+            },
+            "line": {
+              "en": "One tenge. And tomorrow there will be ten thousand bills. Count it yourself.",
+              "ru": "Один тенге. А завтра будет десять тысяч счетов. Посчитай.",
+              "kk": "Бір теңге. Ал ертең он мың есеп болады. Өзің санап көр."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Stop everything and write the checks now, the ones put off in the morning",
+                "ru": "Всё отложить и написать проверки сейчас, те самые, утренние",
+                "kk": "Бәрін қоя тұрып, таңертең кейінге қалдырған тексерулерді қазір жазу"
+              },
+              "reply": {
+                "en": "At last! I will bring you tea.",
+                "ru": "Наконец-то! Я принесу тебе чаю.",
+                "kk": "Ақыры! Саған шай әкеліп беремін."
+              },
+              "feedback": {
+                "en": "An hour goes by, and the checks find one more mistake: with seven friends two tenge are lost. It was cheaper in the morning. But now it is calm.",
+                "ru": "Уходит час, и проверки находят ещё одну ошибку: с семью друзьями теряются два тенге. Утром это обошлось бы дешевле. Зато теперь спокойно.",
+                "kk": "Бір сағат кетті, тексерулер тағы бір қате тапты: жеті доспен екі теңге жоғалады екен. Таңертең бұл арзанға түсер еді. Есесіне енді тыныш."
+              },
+              "fact": {
+                "en": "The later a mistake is found, the more it costs. In the morning it is a minute, after the release it is an apology to the users.",
+                "ru": "Чем позже нашли ошибку, тем она дороже. Утром это минута, после релиза - извинения перед пользователями.",
+                "kk": "Қате неғұрлым кеш табылса, соғұрлым қымбат. Таңертең ол - бір минут, релизден кейін - пайдаланушылардан кешірім сұрау."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sit down together and go through the strangest bills by hand",
+                "ru": "Сесть вместе и вручную перебрать самые странные счета",
+                "kk": "Бірге отырып, ең оғаш есептерді қолмен тексеріп шығу"
+              },
+              "reply": {
+                "en": "A bill for zero? For one person? For a hundred people? I have been waiting for this all my life.",
+                "ru": "Счёт на ноль? На одного? На сто человек? Я ждала этого всю жизнь.",
+                "kk": "Нөлге есеп пе? Бір адамға ма? Жүз адамға ма? Мен мұны өмір бойы күттім."
+              },
+              "feedback": {
+                "en": "In half an hour you find two more lost tenge and one pizza for minus three people. It is fun and a little scary.",
+                "ru": "За полчаса вы находите ещё два пропавших тенге и одну пиццу на минус трёх человек. Весело и немного страшно.",
+                "kk": "Жарты сағатта тағы екі жоғалған теңге мен минус үш адамға арналған бір пицца таптыңдар. Көңілді әрі сәл қорқынышты."
+              },
+              "fact": {
+                "en": "Testers are paid for their imagination: they think of what no normal person would do, and somebody always does it.",
+                "ru": "Тестировщикам платят за воображение: они придумывают то, чего нормальный человек не сделает, а кто-нибудь всегда делает.",
+                "kk": "Тестілеушілерге қиялы үшін төлейді: олар қалыпты адам істемейтін нәрсені ойлап табады, ал біреу оны бәрібір істейді."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "title": {
+            "en": "A thousand for three",
+            "ru": "Тысяча на троих",
+            "kk": "Үш адамға мың теңге"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Now the rule has to be explained to the program. Three people, 1,000 tenge, nobody can pay half a tenge, and no one must be offended. Which way of splitting is right?",
+            "ru": "Теперь правило нужно объяснить программе. Трое, 1000 тенге, половинку тенге заплатить нельзя, и обидно быть никому не должно. Какой способ деления правильный?",
+            "kk": "Енді ережені бағдарламаға түсіндіру керек. Үш адам, 1000 теңге, жарты теңге төлеуге болмайды, ешкім ренжімеуі керек. Бөлудің қай жолы дұрыс?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "333 each",
+                "ru": "Всем по 333",
+                "kk": "Бәріне 333-тен"
+              },
+              "feedback": {
+                "en": "That is 999. Marat will be one tenge short with every bill. Find the line that gives exactly a thousand.",
+                "ru": "Получается 999. С каждого счёта Марату будет не хватать одного тенге. Найди строку, которая даёт ровно тысячу.",
+                "kk": "Бұл 999 болады. Әр есептен Маратқа бір теңге жетпей қалады. Дәл мың шығатын жолды тап."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "334 + 333 + 333: exactly a thousand",
+                "ru": "334 + 333 + 333: ровно тысяча",
+                "kk": "334 + 333 + 333: дәл мың"
+              },
+              "feedback": {
+                "en": "The sum is exact, and the difference is only one tenge. All the checks turn green, one after another. It is nicer than confetti.",
+                "ru": "Сумма сходится, а разница всего в один тенге. Проверки одна за другой становятся зелёными. Это приятнее любого конфетти.",
+                "kk": "Сома дәл шығады, айырмасы бар болғаны бір теңге. Тексерулер бірінен соң бірі жасыл болып жатыр. Бұл кез келген конфеттиден жағымды."
+              },
+              "fact": {
+                "en": "In programs money is usually counted in whole numbers. Fractions are rounded, and it is on the rounding that small sums get lost.",
+                "ru": "Деньги в программах обычно считают целыми числами. Дроби округляются, и именно на округлении теряются мелкие суммы.",
+                "kk": "Бағдарламаларда ақшаны әдетте бүтін сандармен есептейді. Бөлшектер дөңгелектенеді, ұсақ сомалар дәл сол жерде жоғалады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Let someone pay more, the main thing is that there is enough",
+                "ru": "Пусть кто-то заплатит больше, главное, чтобы хватило",
+                "kk": "Біреу көбірек төлесін, ең бастысы - жетсе болды"
+              },
+              "feedback": {
+                "en": "It is enough, but it is not honest: people pay more than they should. The sum must be exactly a thousand and almost equal for everybody.",
+                "ru": "Хватит-то хватит, но это нечестно: люди переплатят. Нужно ровно тысяча и почти поровну для всех.",
+                "kk": "Жетуін жетеді, бірақ әділ емес: адамдар артық төлейді. Дәл мың болуы және бәріне дерлік тең болуы керек."
+              },
+              "traits": [],
+              "items": [
+                2,
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "1,000 tenge, three friends",
+              "ru": "1000 тенге, трое друзей",
+              "kk": "1000 теңге, үш дос"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "333 + 333 + 333",
+                  "ru": "333 + 333 + 333",
+                  "kk": "333 + 333 + 333"
+                }
+              },
+              {
+                "text": {
+                  "en": "334 + 333 + 333",
+                  "ru": "334 + 333 + 333",
+                  "kk": "334 + 333 + 333"
+                }
+              },
+              {
+                "text": {
+                  "en": "334 + 334 + 334",
+                  "ru": "334 + 334 + 334",
+                  "kk": "334 + 334 + 334"
+                }
+              },
+              {
+                "text": {
+                  "en": "1000 + 0 + 0",
+                  "ru": "1000 + 0 + 0",
+                  "kk": "1000 + 0 + 0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "14:15",
+          "title": {
+            "en": "It works for me",
+            "ru": "У меня работает",
+            "kk": "Менде жұмыс істейді"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zhanel says that the bill does not open on her phone. You open it on yours: everything is fine. She tries again: an empty screen. You try again: everything is fine. This is the most famous conversation in all of IT.",
+            "ru": "Жанель говорит, что у неё счёт не открывается. Ты открываешь у себя: всё в порядке. Она пробует ещё раз: пустой экран. Ты ещё раз: всё в порядке. Это самый знаменитый разговор во всём IT.",
+            "kk": "Жанель өзінде есеп ашылмайтынын айтты. Өзіңде ашып көрдің: бәрі дұрыс. Ол қайталап көрді: бос экран. Сен де қайталадың: бәрі дұрыс. Бұл - бүкіл IT-дегі ең атақты әңгіме."
+          },
+          "visitor": {
+            "id": "tester",
+            "name": {
+              "en": "Zhanel, tester",
+              "ru": "Жанель, тестировщица",
+              "kk": "Жанель, тестілеуші"
+            },
+            "line": {
+              "en": "Only don't say it. Don't you dare say \"it works for me\".",
+              "ru": "Только не говори этого. Не смей говорить «у меня работает».",
+              "kk": "Тек соны айтпа. «Менде жұмыс істейді» деуші болма."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put the two phones side by side and compare everything: language, time, version",
+                "ru": "Положить телефоны рядом и сравнить всё: язык, время, версию",
+                "kk": "Екі телефонды қатар қойып, бәрін салыстыру: тілін, уақытын, нұсқасын"
+              },
+              "reply": {
+                "en": "My phone is in Kazakh. And yours?",
+                "ru": "У меня телефон на казахском. А у тебя?",
+                "kk": "Менің телефонымда қазақ тілі. Ал сенікінде ше?"
+              },
+              "feedback": {
+                "en": "There it is: in Kazakh the word is longer and pushes the bill off the screen. A quarter of an hour of boring comparison, and the ghost is caught.",
+                "ru": "Вот оно: на казахском слово длиннее и выталкивает счёт за край экрана. Четверть часа скучного сравнения, и привидение поймано.",
+                "kk": "Міне, гәп осында: қазақша сөз ұзынырақ, сондықтан есепті экраннан ығыстырып жіберген. Он бес минут қызықсыз салыстыру - елес ұсталды."
+              },
+              "fact": {
+                "en": "When one and the same thing behaves differently, programmers look for the difference. It is always there, sometimes in a very silly place.",
+                "ru": "Если одно и то же ведёт себя по-разному, программисты ищут отличие. Оно всегда есть, иногда в самом глупом месте.",
+                "kk": "Бір нәрсе екі түрлі жұмыс істесе, бағдарламашылар айырмасын іздейді. Ол әрқашан бар, кейде ең күлкілі жерде."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give her your chair and watch how she does it",
+                "ru": "Уступить ей своё место и смотреть, как она это делает",
+                "kk": "Оған орныңды беріп, қалай істейтінін бақылау"
+              },
+              "reply": {
+                "en": "I press here, then here... and look, there is nothing!",
+                "ru": "Нажимаю сюда, потом сюда... и смотри, ничего!",
+                "kk": "Мұнда басамын, сосын мұнда... қара, ештеңе жоқ!"
+              },
+              "feedback": {
+                "en": "On the third time you notice: her phone is in Kazakh, and the long word has pushed the bill off the screen. Your own phone would never have shown it.",
+                "ru": "На третий раз ты замечаешь: телефон у неё на казахском, и длинное слово вытолкнуло счёт за край. Твой собственный телефон никогда бы этого не показал.",
+                "kk": "Үшінші ретте байқадың: оның телефоны қазақша екен, ұзын сөз есепті экраннан шығарып жіберіпті. Өз телефоның мұны ешқашан көрсетпес еді."
+              },
+              "fact": {
+                "en": "An app in three languages has to be checked three times. A word that is short in one language can take up half of the screen in another.",
+                "ru": "Приложение на трёх языках нужно проверять трижды. Слово, короткое в одном языке, в другом занимает пол-экрана.",
+                "kk": "Үш тілдегі қосымшаны үш рет тексеру керек. Бір тілде қысқа сөз екінші тілде экранның жартысын алуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:35",
+          "title": {
+            "en": "What must not be shared",
+            "ru": "Чем нельзя делиться",
+            "kk": "Бөлісуге болмайтын нәрсе"
+          },
+          "place": "server",
+          "situation": {
+            "en": "Your code goes into the common storage, where the whole team can see it, and one part of it will even be open to everybody on the internet. Before that you look through the settings file. One line must not get there. Which one?",
+            "ru": "Твой код отправляется в общее хранилище: его видит вся команда, а часть открыта вообще всему интернету. Перед этим ты просматриваешь файл настроек. Одна строка попасть туда не должна. Какая?",
+            "kk": "Кодың ортақ қоймаға жіберіледі: оны бүкіл команда көреді, ал бір бөлігі тіпті бүкіл интернетке ашық. Алдымен баптаулар файлын қарап шықтың. Бір жол онда түспеуі керек. Қайсысы?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The name or the colour",
+                "ru": "Название или цвет",
+                "kk": "Атауы не түсі"
+              },
+              "feedback": {
+                "en": "Everybody will see them in the app anyway, there is no secret here. Look for something with which a stranger could open a door.",
+                "ru": "Их и так увидят все в приложении, секрета тут нет. Поищи то, чем чужой человек мог бы открыть дверь.",
+                "kk": "Оларды бәрібір бәрі қосымшадан көреді, құпиясы жоқ. Бөтен адам есік аша алатындай нәрсені ізде."
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The password: it is the key to all the orders and addresses",
+                "ru": "Пароль: это ключ ко всем заказам и адресам",
+                "kk": "Құпиясөз: ол - барлық тапсырыс пен мекенжайдың кілті"
+              },
+              "feedback": {
+                "en": "You move the password to a protected place, and it is changed just in case. Aigerim sends a thumbs up and asks who came up with \"plov\". Silence in the chat.",
+                "ru": "Ты переносишь пароль в защищённое место, и на всякий случай его меняют. Айгерим ставит палец вверх и спрашивает, кто придумал «plov». В чате тишина.",
+                "kk": "Құпиясөзді қорғалған жерге көшірдің, оны қауіпсіздік үшін ауыстырды. Айгерім бас бармақ белгісін қойып, «plov» дегенді кім ойлап тапқанын сұрады. Чатта тыныштық."
+              },
+              "fact": {
+                "en": "Passwords forgotten in open code are found by robots within minutes. This happens to beginners and to large companies.",
+                "ru": "Пароли, забытые в открытом коде, роботы находят за минуты. Такое случается и с новичками, и с большими компаниями.",
+                "kk": "Ашық кодта ұмытылған құпиясөздерді роботтар санаулы минутта табады. Бұл жаңадан бастағандарда да, ірі компанияларда да болады."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "The languages",
+                "ru": "Языки",
+                "kk": "Тілдер"
+              },
+              "feedback": {
+                "en": "There is nothing secret in the list of languages. Think: which line would you not say aloud on a bus?",
+                "ru": "В списке языков нет ничего секретного. Подумай: какую строку ты не скажешь вслух в автобусе?",
+                "kk": "Тілдер тізімінде құпия ештеңе жоқ. Ойланып көр: қай жолды автобуста дауыстап айтпас едің?"
+              },
+              "traits": [],
+              "items": [
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Settings",
+              "ru": "Настройки",
+              "kk": "Баптаулар"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Name: Group order",
+                  "ru": "Название: Общий заказ",
+                  "kk": "Атауы: Ортақ тапсырыс"
+                }
+              },
+              {
+                "text": {
+                  "en": "Button colour: yellow",
+                  "ru": "Цвет кнопки: жёлтый",
+                  "kk": "Батырма түсі: сары"
+                }
+              },
+              {
+                "text": {
+                  "en": "Database password: plov-2026",
+                  "ru": "Пароль от базы данных: plov-2026",
+                  "kk": "Дерекқор құпиясөзі: plov-2026"
+                }
+              },
+              {
+                "text": {
+                  "en": "Languages: Kazakh, Russian, English",
+                  "ru": "Языки: казахский, русский, английский",
+                  "kk": "Тілдер: қазақ, орыс, ағылшын"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "14:55",
+          "title": {
+            "en": "The cold second",
+            "ru": "Холодная секунда",
+            "kk": "Мұздай бір секунд"
+          },
+          "place": "server",
+          "situation": {
+            "en": "You delete old trial orders: one command, Enter. And then you see that it was the wrong window. The trial orders of the whole team have disappeared: Zhanel prepared them for two days. Real orders are safe, they live separately. But your heart is somewhere in your heels.",
+            "ru": "Ты удаляешь старые пробные заказы: одна команда, Enter. И тут видишь, что окно было не то. Пропали пробные заказы всей команды: Жанель готовила их два дня. Настоящие целы, они живут отдельно. Но сердце уже где-то в пятках.",
+            "kk": "Ескі сынақ тапсырыстарын өшіріп жатырсың: бір команда, Enter. Сол кезде терезенің басқа екенін көрдің. Бүкіл команданың сынақ тапсырыстары жоғалды: Жанель оларды екі күн дайындаған. Нағыз тапсырыстар аман, олар бөлек тұрады. Бірақ жүрегің тас төбеңе шықты."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write to everybody at once: \"I deleted the trial orders. I am bringing them back\"",
+                "ru": "Сразу написать всем: «Пробные заказы удалились по моей вине. Возвращаю»",
+                "kk": "Бірден бәріне жазу: «Сынақ тапсырыстары менің қатемнен өшіп кетті. Қайтарып жатырмын»"
+              },
+              "feedback": {
+                "en": "Aigerim replies in ten seconds: there is a copy from last night. In twenty minutes everything is back. Zhanel sends a skull and then a heart.",
+                "ru": "Айгерим отвечает через десять секунд: есть ночная копия. Через двадцать минут всё на месте. Жанель присылает череп, а потом сердечко.",
+                "kk": "Айгерім он секундта жауап берді: түнгі көшірмесі бар екен. Жиырма минутта бәрі орнына келді. Жанель бас сүйек, сосын жүрекше жіберді."
+              },
+              "fact": {
+                "en": "Sooner or later every programmer deletes something wrong. Teams do not ask \"who?\", they ask \"where is the copy?\"",
+                "ru": "Рано или поздно каждый программист удаляет что-то не то. В хороших командах спрашивают не «кто?», а «где копия?».",
+                "kk": "Ерте ме, кеш пе, әр бағдарламашы қате нәрсені өшіреді. Жақсы командада «кім?» деп емес, «көшірмесі қайда?» деп сұрайды."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ],
+              "sets": "told"
+            },
+            {
+              "text": {
+                "en": "First quietly find the copy and bring everything back, then tell",
+                "ru": "Сначала тихо найти копию и всё вернуть, а потом рассказать",
+                "kk": "Алдымен көшірмесін тыныш тауып, бәрін қайтарып, содан кейін айту"
+              },
+              "feedback": {
+                "en": "For forty minutes you look for the copy alone. Meanwhile Zhanel restarts her phone three times and thinks she is going mad. Then you explain. She does not find it funny at once.",
+                "ru": "Сорок минут ты ищешь копию в одиночку. Жанель за это время трижды перезагружает телефон и думает, что сходит с ума. Потом ты объясняешь. Смешно ей становится не сразу.",
+                "kk": "Қырық минут көшірмені жалғыз іздедің. Жанель осы уақытта телефонын үш рет қайта қосып, есінен адасып жатқандай болды. Сосын түсіндірдің. Оған бірден күлкілі болған жоқ."
+              },
+              "fact": {
+                "en": "While you keep silent about a mistake, others are looking for its cause somewhere else. An hour of silence costs the whole team an hour.",
+                "ru": "Пока ты молчишь об ошибке, другие ищут причину не там. Час молчания стоит часа всей команде.",
+                "kk": "Қате туралы үндемей жүргеніңде, басқалар себебін басқа жерден іздейді. Бір сағат үнсіздік бүкіл командаға бір сағатқа түседі."
+              },
+              "traits": [
+                "decisiveness",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:15",
+          "title": {
+            "en": "Just one button",
+            "ru": "Всего одна кнопка",
+            "kk": "Бар болғаны бір батырма"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Marat has come in person, with a box of pies. He has had an idea on the way: tips for the waiter, straight in the group order. Today. \"It is only one button,\" he says. Behind this button there are about three days of work.",
+            "ru": "Марат приходит сам, с коробкой пирожков. По дороге у него появилась идея: чаевые официанту прямо в общем заказе. Сегодня. «Это же всего одна кнопка», - говорит он. За этой кнопкой дня три работы.",
+            "kk": "Марат бір қорап бәлішпен өзі келді. Жолда ойына идея түсіпті: даяшыға шайпұл тікелей ортақ тапсырыста. Бүгін. «Бар болғаны бір батырма ғой», - дейді ол. Ол батырманың артында үш күндік жұмыс тұр."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Marat, cafe owner",
+              "ru": "Марат, владелец кафе",
+              "kk": "Марат, кафе иесі"
+            },
+            "line": {
+              "en": "My waiters will kiss you. Well, they will shake your hand. Will you do it?",
+              "ru": "Мои официанты вас расцелуют. Ну, руку пожмут. Сделаете?",
+              "kk": "Даяшыларым сізді сүйіп алады. Жарайды, қолыңызды қысады. Жасайсыз ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Draw for him everything that is hidden behind the button, and offer next week",
+                "ru": "Нарисовать ему всё, что спрятано за кнопкой, и предложить следующую неделю",
+                "kk": "Батырманың артында не жасырылғанын сызып көрсетіп, келесі аптаны ұсыну"
+              },
+              "reply": {
+                "en": "Taxes, cards, returns... And I thought it was a button. All right, next week.",
+                "ru": "Налоги, карты, возвраты... А я думал, кнопка. Ладно, следующая неделя.",
+                "kk": "Салық, карталар, қайтарымдар... Ал мен батырма деп ойлаппын. Жарайды, келесі апта."
+              },
+              "feedback": {
+                "en": "He takes the drawing with him and leaves the pies. The release stays on time. In the calendar for Monday there is now the word \"tips\".",
+                "ru": "Рисунок он забирает с собой, а пирожки оставляет. Релиз не сдвигается. В календаре на понедельник появляется слово «чаевые».",
+                "kk": "Ол суретті өзімен алып кетті, бәліштерді қалдырды. Релиз кейінге қалмады. Күнтізбеде дүйсенбіге «шайпұл» деген сөз пайда болды."
+              },
+              "fact": {
+                "en": "Explaining why a simple thing is not simple is a separate skill. Programmers who can do it are worth their weight in gold.",
+                "ru": "Объяснить, почему простое не такое простое, - отдельное умение. Программистов, которые это умеют, ценят на вес золота.",
+                "kk": "Қарапайым нәрсенің неге оңай емес екенін түсіндіру - жеке дағды. Мұны істей алатын бағдарламашыларды алтындай бағалайды."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Find a simple way for today: a line \"Thank the waiter\", without money, just a kind word",
+                "ru": "Найти простой способ на сегодня: строка «Поблагодарить официанта», без денег, просто доброе слово",
+                "kk": "Бүгінге қарапайым жол табу: «Даяшыға рақмет айту» деген жол, ақшасыз, бір сөзбен"
+              },
+              "reply": {
+                "en": "A thank-you without money? Hm. They will like it. I will like it too.",
+                "ru": "Спасибо без денег? Хм. Им понравится. Мне тоже.",
+                "kk": "Ақшасыз рақмет пе? Һм. Оларға ұнайды. Маған да."
+              },
+              "feedback": {
+                "en": "Forty minutes of work, and under the bill there is a line where one can write a kind word. It is not what he asked for, but he is smiling.",
+                "ru": "Сорок минут работы, и под счётом появляется строка, где можно написать доброе слово. Это не то, что он просил, но он улыбается.",
+                "kk": "Қырық минут жұмыс - есептің астында жылы сөз жазатын жол пайда болды. Бұл оның сұрағаны емес, бірақ ол күлімсіреп тұр."
+              },
+              "fact": {
+                "en": "Clients come with a ready answer, for example a button. It is worth asking which problem they want to solve.",
+                "ru": "Заказчики приходят с готовым ответом, например с кнопкой. Полезно спросить, какую проблему они хотят решить.",
+                "kk": "Тапсырыс берушілер дайын жауаппен келеді, мысалы батырмамен. Қандай мәселені шешкісі келетінін сұраған пайдалы."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "if": "asked",
+          "title": {
+            "en": "A guest with a video",
+            "ru": "Гость с видео",
+            "kk": "Видеосы бар қонақ"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The door opens, and courier Sanat looks in. Nobody expected him. You went outside with him at noon, and he has been thinking about it all day. He has filmed three friends: all of them are trying to hit the button \"Picked up\" in gloves. One does it with his nose.",
+            "ru": "Открывается дверь, и заглядывает курьер Санат. Его никто не ждал. Днём вы выходили вместе на улицу, и с тех пор он об этом думает. Он снял на видео трёх друзей: все пытаются попасть по кнопке «Забрал» в перчатках. Один делает это носом.",
+            "kk": "Есік ашылып, курьер Санат бас сұқты. Оны ешкім күткен жоқ. Түсте екеуің далаға шыққансыңдар, содан бері ол осыны ойлап жүр. Үш досын видеоға түсіріпті: бәрі қолғаппен «Алдым» батырмасын баспақ болып әуре. Біреуі мұрнымен басады."
+          },
+          "visitor": {
+            "id": "courier",
+            "name": {
+              "en": "Sanat, courier",
+              "ru": "Санат, курьер",
+              "kk": "Санат, курьер"
+            },
+            "line": {
+              "en": "You asked how it is on the street. Here, I have collected it for you.",
+              "ru": "Вы спрашивали, как это на улице. Вот, собрал для вас.",
+              "kk": "Көшеде қалай екенін сұрап едіңіз. Міне, сізге жинап әкелдім."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Call Arsen and watch the video together with Sanat",
+                "ru": "Позвать Арсена и посмотреть видео вместе с Санатом",
+                "kk": "Арсенді шақырып, видеоны Санатпен бірге көру"
+              },
+              "reply": {
+                "en": "That one, with the nose, is my brother.",
+                "ru": "Вот этот, который носом, - мой брат.",
+                "kk": "Мынау, мұрнымен басып тұрған, - менің інім."
+              },
+              "feedback": {
+                "en": "Arsen laughs, then stops laughing and takes out a pencil. In ten minutes there are three buttons on paper. Sanat leaves with a pie and a straight back.",
+                "ru": "Арсен смеётся, потом перестаёт и достаёт карандаш. Через десять минут на бумаге три варианта кнопки. Санат уходит с пирожком и прямой спиной.",
+                "kk": "Арсен күлді, сосын күлкісін тыйып, қарындашын алды. Он минутта қағазда үш батырма пайда болды. Санат бәліш алып, кеудесін тік ұстап кетті."
+              },
+              "fact": {
+                "en": "The best ideas are often brought by users, if at least once somebody has really listened to them.",
+                "ru": "Лучшие идеи часто приносят пользователи, если их хотя бы раз по-настоящему выслушали.",
+                "kk": "Ең жақсы ойларды көбіне пайдаланушылар әкеледі, тек оларды бір рет болса да шын тыңдау керек."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask him exactly where the finger misses, and mark it on the screen",
+                "ru": "Расспросить, куда именно попадает палец, и отметить на экране",
+                "kk": "Саусақ нақты қайда тиетінін сұрап, экранға белгілеу"
+              },
+              "reply": {
+                "en": "Always lower. The thumb slides down, see?",
+                "ru": "Всегда ниже. Большой палец съезжает, видите?",
+                "kk": "Әрқашан төменірек. Бас бармақ сырғып кетеді, көрдіңіз бе?"
+              },
+              "feedback": {
+                "en": "You put eleven marks on the screen. Almost all of them are lower than the button. So it is not only small, it is in the wrong place.",
+                "ru": "На экране одиннадцать отметок, и почти все ниже кнопки. Значит, она не просто мелкая, она ещё и не на месте.",
+                "kk": "Экранда он бір белгі, бәрі дерлік батырмадан төмен. Демек, ол кішкентай ғана емес, орны да дұрыс емес."
+              },
+              "fact": {
+                "en": "Programmers call this data: not \"I think\" but \"eleven out of eleven\". It is hard to argue with that.",
+                "ru": "Программисты называют это данными: не «мне кажется», а «одиннадцать из одиннадцати». С этим трудно спорить.",
+                "kk": "Бағдарламашылар мұны деректер дейді: «меніңше» емес, «он бірден он бір». Онымен дауласу қиын."
+              },
+              "traits": [
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:40",
+          "unless": "asked",
+          "title": {
+            "en": "Fourteen complaints",
+            "ru": "Четырнадцать жалоб",
+            "kk": "Он төрт шағым"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zhanel prints out messages from the couriers and lays them on your keyboard. Fourteen people in one day write the same thing: \"I can't hit the button in gloves.\" One of the messages is from Sanat. You have met him today, by the counter.",
+            "ru": "Жанель распечатывает сообщения курьеров и кладёт тебе прямо на клавиатуру. Четырнадцать человек за день пишут одно и то же: «В перчатках не попасть по кнопке». Одно из сообщений от Саната. Сегодня у стойки он говорил тебе об этом сам.",
+            "kk": "Жанель курьерлердің хабарламаларын басып шығарып, тура пернетақтаңа қойды. Бір күнде он төрт адам бір нәрсені жазған: «Қолғаппен батырманы баса алмаймын». Біреуі Санаттан. Бүгін сөре жанында ол мұны саған өзі айтқан еді."
+          },
+          "visitor": {
+            "id": "tester",
+            "name": {
+              "en": "Zhanel, tester",
+              "ru": "Жанель, тестировщица",
+              "kk": "Жанель, тестілеуші"
+            },
+            "line": {
+              "en": "This one writes every month. For three years. Shall we wait for the fourth?",
+              "ru": "Вот этот пишет каждый месяц. Третий год. Подождём четвёртого?",
+              "kk": "Мынау ай сайын жазады. Үшінші жыл. Төртіншісін күтеміз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write to Sanat yourself: \"You were right. We are doing it today\"",
+                "ru": "Ответить Санату: «Вы были правы. Делаем сегодня»",
+                "kk": "Санатқа өзің жазу: «Сіздікі дұрыс еді. Бүгін жасаймыз»"
+              },
+              "reply": {
+                "en": "Now that is an answer. I will check it in ski gloves.",
+                "ru": "Вот это ответ. Я проверю в лыжных перчатках.",
+                "kk": "Міне, жауап деп осыны айт. Шаңғы қолғабымен тексеремін."
+              },
+              "feedback": {
+                "en": "Sanat reads it at once and does not answer for a long time. Then he sends a photo: a thumb in a glove, up. Arsen is already drawing new buttons.",
+                "ru": "Санат читает сразу и долго не отвечает. Потом присылает фото: большой палец в перчатке, вверх. Арсен уже рисует новые кнопки.",
+                "kk": "Санат бірден оқып, ұзақ жауап бермеді. Сосын сурет жіберді: қолғаптағы бас бармақ, жоғары. Арсен жаңа батырмаларды салып жатыр."
+              },
+              "fact": {
+                "en": "A person who complains for the third year has not given up on you yet. The silent ones have already gone.",
+                "ru": "Человек, который жалуется третий год, ещё верит в тебя. Молчаливые уже ушли.",
+                "kk": "Үшінші жыл шағымданып жүрген адам саған әлі сенеді. Үндемегендері кетіп қалған."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Count how many orders are late because of it and take the numbers to Aigerim",
+                "ru": "Посчитать, сколько заказов из-за этого опаздывает, и показать цифры Айгерим",
+                "kk": "Осыдан қанша тапсырыс кешігетінін санап, Айгерімге көрсету"
+              },
+              "reply": {
+                "en": "Numbers? Good. People shout, numbers convince.",
+                "ru": "Цифры? Хорошо. Люди кричат, а цифры убеждают.",
+                "kk": "Сандар ма? Жақсы. Адамдар айқайлайды, ал сандар сендіреді."
+              },
+              "feedback": {
+                "en": "Each courier loses about four minutes a day. Multiplied by all of them, it is two working days. Aigerim reads it and says only one word: \"Today\".",
+                "ru": "Каждый курьер теряет минуты четыре в день. Если умножить на всех, выходит два рабочих дня. Айгерим читает и говорит одно слово: «Сегодня».",
+                "kk": "Әр курьер күніне төрт минуттай жоғалтады. Бәріне көбейтсе, екі жұмыс күні шығады. Айгерім оқып, бір ғана сөз айтты: «Бүгін»."
+              },
+              "fact": {
+                "en": "A small inconvenience multiplied by thousands of people becomes a big one. This is how priorities are counted.",
+                "ru": "Маленькое неудобство, умноженное на тысячи людей, становится большим. Так и считают, что важнее.",
+                "kk": "Мыңдаған адамға көбейтілген шағын қолайсыздық үлкенге айналады. Маңыздысын осылай есептейді."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:00",
+          "title": {
+            "en": "Three buttons",
+            "ru": "Три кнопки",
+            "kk": "Үш батырма"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Arsen has drawn three versions of the button for couriers. They work on the street: gloves, bright sun, a phone in one hand. There is time to put in only one before the release. Which one?",
+            "ru": "Арсен нарисовал три варианта кнопки для курьеров. Они работают на улице: перчатки, яркое солнце, телефон в одной руке. До релиза успеваем вставить только один. Какой?",
+            "kk": "Арсен курьерлерге арналған батырманың үш нұсқасын салды. Олар көшеде жұмыс істейді: қолғап, жарық күн, телефон бір қолда. Релизге дейін тек біреуін қоюға үлгереміз. Қайсысын?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Button A",
+                "ru": "Кнопка А",
+                "kk": "А батырмасы"
+              },
+              "feedback": {
+                "en": "In the office it is the most beautiful. But in the sun light grey on white simply disappears. Imagine yourself on a bicycle and look again.",
+                "ru": "В офисе она самая красивая. Но на солнце светло-серое на белом просто исчезает. Представь себя на велосипеде и посмотри ещё раз.",
+                "kk": "Кеңседе ол ең әдемісі. Бірақ күн астында ақтағы ашық сұр мүлдем көрінбей кетеді. Өзіңді велосипедте елестетіп, қайта қара."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Button B",
+                "ru": "Кнопка Б",
+                "kk": "Б батырмасы"
+              },
+              "feedback": {
+                "en": "The glove hits it on the first try, even without looking. Arsen sighs: \"It is not elegant.\" Then he thinks of the gloves again. \"But it is kind.\"",
+                "ru": "Перчатка попадает с первого раза, даже не глядя. Арсен вздыхает: «Не изящно». Потом ещё раз вспоминает перчатки. «Зато по-доброму».",
+                "kk": "Қолғап бірінші реттен-ақ, қарамай-ақ тиеді. Арсен күрсінді: «Сәнді емес». Сосын қолғаптарды тағы есіне алды. «Бірақ мейірімді»."
+              },
+              "fact": {
+                "en": "Big buttons and clear contrast help everybody: people with poor sight, tired people and people in a hurry. This is called accessibility.",
+                "ru": "Крупные кнопки и ясный контраст помогают всем: тем, кто плохо видит, тем, кто устал, и тем, кто спешит. Это называют доступностью.",
+                "kk": "Үлкен батырма мен айқын контраст бәріне көмектеседі: нашар көретінге де, шаршағанға да, асыққанға да. Мұны қолжетімділік дейді."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Button C",
+                "ru": "Кнопка В",
+                "kk": "В батырмасы"
+              },
+              "feedback": {
+                "en": "It is easy to hit. But what does a star mean: \"picked up\", \"I like it\" or \"holiday\"? Look for a button that explains itself.",
+                "ru": "Попасть легко. Но что значит звёздочка: «забрал», «нравится» или «праздник»? Поищи кнопку, которая объясняет себя сама.",
+                "kk": "Басу оңай. Бірақ жұлдызша нені білдіреді: «алдым» ба, «ұнайды» ма, әлде «мереке» ме? Өзін өзі түсіндіретін батырманы ізде."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Button A: thin light grey letters on white, very elegant",
+                  "ru": "Кнопка А: тонкие светло-серые буквы на белом, очень изящная",
+                  "kk": "А батырмасы: ақ фондағы жіңішке ашық сұр әріптер, өте сәнді"
+                },
+                "icon": "🤍"
+              },
+              {
+                "text": {
+                  "en": "Button B: dark letters on yellow, the full width of the screen, at the very bottom",
+                  "ru": "Кнопка Б: тёмные буквы на жёлтом, во всю ширину экрана, в самом низу",
+                  "kk": "Б батырмасы: сары фондағы қара әріптер, экранның бүкіл енімен, ең төменде"
+                },
+                "icon": "💛"
+              },
+              {
+                "text": {
+                  "en": "Button C: big and bright, but with only a star instead of a word",
+                  "ru": "Кнопка В: большая и яркая, но вместо слова только звёздочка",
+                  "kk": "В батырмасы: үлкен әрі жарқын, бірақ сөздің орнына тек жұлдызша"
+                },
+                "icon": "⭐"
+              }
+            ]
+          }
+        },
+        {
+          "time": "16:20",
+          "title": {
+            "en": "Go or stop?",
+            "ru": "Выпускаем или нет?",
+            "kk": "Шығарамыз ба, жоқ па?"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "An hour and forty minutes. One rare mistake is left: if the internet disappears right at the moment of splitting, the screen freezes. It happens once in five hundred orders. There is no time to fix it properly. Aigerim closes the door of the meeting room.",
+            "ru": "Час сорок до релиза. Осталась одна редкая ошибка: если интернет пропадает прямо в момент деления, экран зависает. Такое бывает раз на пятьсот заказов. Починить как следует уже не успеть. Айгерим закрывает дверь переговорной.",
+            "kk": "Релизге бір сағат қырық минут. Бір сирек қате қалды: дәл бөлу сәтінде интернет жоғалса, экран қатып қалады. Бұл бес жүз тапсырыста бір рет болады. Дұрыстап жөндеуге үлгермейміз. Айгерім келіссөз бөлмесінің есігін жапты."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "This is your part, so I am asking you. What do we do?",
+              "ru": "Это твоя часть, поэтому спрашиваю тебя. Что делаем?",
+              "kk": "Бұл сенің бөлігің, сондықтан сенен сұраймын. Не істейміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Release it, but first only for every tenth user",
+                "ru": "Выпускать, но сначала только для каждого десятого",
+                "kk": "Шығару, бірақ алдымен тек әр оныншы адамға"
+              },
+              "reply": {
+                "en": "Careful. I like it. Marat's cafe goes into the first tenth.",
+                "ru": "Осторожно. Мне нравится. Кафе Марата включаем в первую десятую часть.",
+                "kk": "Абайлап. Маған ұнайды. Мараттың кафесі алғашқы ондыққа кіреді."
+              },
+              "feedback": {
+                "en": "It is boring and reliable. If something breaks, it will break for a few and not for the whole city. Now you have to choose the first lucky ones.",
+                "ru": "Скучно и надёжно. Если что-то сломается, то у немногих, а не у всего города. Осталось выбрать первых счастливчиков.",
+                "kk": "Қызықсыз әрі сенімді. Бірдеңе бұзылса, бүкіл қалада емес, аздаған адамда бұзылады. Енді алғашқы бақыттыларды таңдау қалды."
+              },
+              "fact": {
+                "en": "Big companies almost always do it like this: first one percent of people, then ten, and only then everyone.",
+                "ru": "Большие компании почти всегда так и делают: сначала один процент людей, потом десять и только потом все.",
+                "kk": "Ірі компаниялар әрдайым дерлік осылай істейді: алдымен адамдардың бір пайызы, сосын оны, содан кейін ғана бәрі."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ],
+              "sets": "part"
+            },
+            {
+              "text": {
+                "en": "Release it for everybody, but add an honest message: \"The connection is lost, the order is saved\"",
+                "ru": "Выпускать для всех, но добавить честное сообщение: «Связь пропала, заказ сохранён»",
+                "kk": "Бәріне шығару, бірақ адал хабарлама қосу: «Байланыс үзілді, тапсырыс сақталды»"
+              },
+              "reply": {
+                "en": "So they will know what is happening. All right. I will sit next to you tonight.",
+                "ru": "То есть люди поймут, что происходит. Хорошо. Вечером сижу рядом с тобой.",
+                "kk": "Яғни адамдар не болып жатқанын түсінеді. Жақсы. Кешке қасыңда отырамын."
+              },
+              "feedback": {
+                "en": "The decision is brave. The whole city will press your button at once. You check the saving of the order four times.",
+                "ru": "Решение смелое. Твою кнопку разом нажмёт весь город. Сохранение заказа ты проверяешь четыре раза.",
+                "kk": "Батыл шешім. Батырмаңды бүкіл қала бірден басады. Тапсырыстың сақталуын төрт рет тексердің."
+              },
+              "fact": {
+                "en": "There are no programs without mistakes. The question is whether you know about them and whether people are warned.",
+                "ru": "Программ без ошибок не бывает. Вопрос в том, знаешь ли ты о них и предупреждены ли люди.",
+                "kk": "Қатесіз бағдарлама болмайды. Мәселе - олар туралы білесің бе және адамдарға ескертілді ме."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:40",
+          "title": {
+            "en": "What to tell a person",
+            "ru": "Что сказать человеку",
+            "kk": "Адамға не айту керек"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The connection is lost, the pizza is ordered, the person is hungry and nervous. They will see one short message on the screen, and you are the one who writes it. Which one will you choose?",
+            "ru": "Связь пропала, пицца заказана, человек голоден и нервничает. На экране он увидит одно короткое сообщение, и пишешь его ты. Какое выберешь?",
+            "kk": "Байланыс үзілді, пиццаға тапсырыс берілді, адам аш әрі мазасыз. Ол экраннан бір қысқа хабарлама көреді, оны сен жазасың. Қайсысын таңдайсың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "\"Error 504: gateway timeout\"",
+                "ru": "«Ошибка 504: gateway timeout»",
+                "kk": "«504 қатесі: gateway timeout»"
+              },
+              "feedback": {
+                "en": "For a programmer everything is clear here. For a hungry person it is a spell from a film about wizards. What do they want to know most of all?",
+                "ru": "Программисту всё понятно. А для голодного человека это заклинание из фильма о волшебниках. Что он хочет узнать больше всего?",
+                "kk": "Бағдарламашыға бәрі түсінікті. Ал аш адам үшін бұл сиқыршылар туралы кинодағы дуадай. Ол ең алдымен нені білгісі келеді?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "\"The internet is gone. Your order is saved, we will try again in a minute\"",
+                "ru": "«Пропал интернет. Заказ сохранён, через минуту попробуем ещё раз»",
+                "kk": "«Интернет үзілді. Тапсырысың сақталды, бір минуттан кейін қайта көреміз»"
+              },
+              "feedback": {
+                "en": "What happened, is everything all right, and what next: three answers in two sentences. Zhanel switches off the internet, reads it and nods.",
+                "ru": "Что случилось, всё ли в порядке и что дальше: три ответа в двух предложениях. Жанель выключает интернет, читает и кивает.",
+                "kk": "Не болды, бәрі дұрыс па, әрі қарай не болады: екі сөйлемде үш жауап. Жанель интернетті өшіріп, оқып, басын изеді."
+              },
+              "fact": {
+                "en": "Words in an app are also part of the work. Sometimes one good sentence saves a hundred calls to support.",
+                "ru": "Слова в приложении - тоже часть работы. Иногда одна хорошая фраза избавляет от сотни звонков в поддержку.",
+                "kk": "Қосымшадағы сөздер де - жұмыстың бөлігі. Кейде бір жақсы сөйлем қолдау қызметіне келетін жүз қоңыраудан құтқарады."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "\"Oops! Something went wrong :(\"",
+                "ru": "«Ой! Что-то пошло не так :(»",
+                "kk": "«Ой! Бірдеңе дұрыс болмады :(»"
+              },
+              "feedback": {
+                "en": "It sounds friendly, but the main thing is missing: what about the pizza? Choose the message after which one can breathe out.",
+                "ru": "Звучит мило, но главного нет: что с пиццей? Выбери сообщение, после которого можно выдохнуть.",
+                "kk": "Жылы естіледі, бірақ ең бастысы жоқ: пицца не болды? Оқығаннан кейін жеңіл тыныстайтын хабарламаны таңда."
+              },
+              "traits": []
+            }
+          ]
+        },
+        {
+          "time": "17:00",
+          "title": {
+            "en": "Only two pixels",
+            "ru": "Всего два пикселя",
+            "kk": "Бар болғаны екі пиксель"
+          },
+          "place": "office",
+          "situation": {
+            "en": "From five o'clock nothing in the code may be changed: the team calls it a freeze. At one minute past five Arsen appears. The smile on the screen stands two pixels too far to the left. He has not been able to think about anything else since lunch.",
+            "ru": "С пяти часов в коде ничего нельзя менять: в команде это называют заморозкой. В пять часов одну минуту появляется Арсен. Улыбка на экране стоит на два пикселя левее, чем надо. С обеда он не может думать ни о чём другом.",
+            "kk": "Сағат бестен бастап кодта ештеңені өзгертуге болмайды: командада мұны «мұздату» дейді. Бесті бір минут өткенде Арсен пайда болды. Экрандағы күлкі керегінен екі пиксель солда тұр. Түстен бері ол басқа ештеңе ойлай алмай жүр."
+          },
+          "visitor": {
+            "id": "designer",
+            "name": {
+              "en": "Arsen, designer",
+              "ru": "Арсен, дизайнер",
+              "kk": "Арсен, дизайнер"
+            },
+            "line": {
+              "en": "Two pixels. One second of work. Nobody will even know!",
+              "ru": "Два пикселя. Секунда работы. Никто даже не узнает!",
+              "kk": "Екі пиксель. Бір секундтық жұмыс. Ешкім білмей де қалады!"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say no: the freeze is the same for everyone",
+                "ru": "Отказать: заморозка одна для всех",
+                "kk": "Жоқ деу: мұздату бәріне бірдей"
+              },
+              "reply": {
+                "en": "You have a heart of stone. A correct stone.",
+                "ru": "У тебя каменное сердце. Правильный такой камень.",
+                "kk": "Сенің жүрегің тас. Бірақ дұрыс тас."
+              },
+              "feedback": {
+                "en": "He sits down next to you and looks at the smile with suffering. On Monday it will move. Today it stays where it has been checked forty times.",
+                "ru": "Он садится рядом и страдальчески смотрит на улыбку. В понедельник она подвинется. Сегодня стоит там, где её проверили сорок раз.",
+                "kk": "Ол қасыңа отырып, күлкіге қиналып қарап қалды. Дүйсенбіде ол жылжиды. Бүгін қырық рет тексерілген жерінде тұра береді."
+              },
+              "fact": {
+                "en": "The most famous failures often began with the words \"it is only one small change\". That is why teams agree on a freeze.",
+                "ru": "Самые громкие поломки часто начинались со слов «тут всего одна мелочь». Поэтому команды и договариваются о заморозке.",
+                "kk": "Ең атышулы ақаулар көбіне «бар болғаны бір ұсақ өзгеріс» деген сөзден басталған. Сондықтан командалар мұздату туралы келіседі."
+              },
+              "traits": [
+                "responsibility",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Aigerim aloud and move it only if all the checks are run again",
+                "ru": "Спросить Айгерим вслух и подвинуть, только если прогнать все проверки заново",
+                "kk": "Айгерімнен дауыстап сұрап, барлық тексеруді қайта жүргізген соң ғана жылжыту"
+              },
+              "reply": {
+                "en": "She said yes! She sighed, but she said yes!",
+                "ru": "Она сказала «да»! Вздохнула, но сказала!",
+                "kk": "Ол «иә» деді! Күрсінді, бірақ «иә» деді!"
+              },
+              "feedback": {
+                "en": "A second for the change and twenty-five minutes for the checks. Everything is green. Arsen shines, and you have twenty-five minutes less.",
+                "ru": "Секунда на правку и двадцать пять минут на проверки. Всё зелёное. Арсен сияет, а у тебя на двадцать пять минут меньше.",
+                "kk": "Өзгеріске бір секунд, тексеруге жиырма бес минут кетті. Бәрі жасыл. Арсен жайнап отыр, ал сенің жиырма бес минутың жоқ."
+              },
+              "fact": {
+                "en": "The change itself is usually cheap. What costs money is making sure that it has not broken anything else.",
+                "ru": "Сама правка обычно дешёвая. Дорого стоит убедиться, что она не сломала ничего другого.",
+                "kk": "Өзгерістің өзі әдетте арзан. Қымбаты - оның басқа ештеңені бұзбағанына көз жеткізу."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:30",
+          "title": {
+            "en": "Before the start",
+            "ru": "Перед запуском",
+            "kk": "Іске қосар алдында"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Half an hour is left. On the wall hangs a list that the team follows before every release. Somebody has rewritten it by hand, and now two steps are in the wrong order. Which step stands too early?",
+            "ru": "Осталось полчаса. На стене висит список, по которому команда идёт перед каждым релизом. Кто-то переписал его от руки, и теперь два шага перепутаны. Какой шаг стоит слишком рано?",
+            "kk": "Жарты сағат қалды. Қабырғада команда әр релиз алдында орындайтын тізім ілулі тұр. Оны біреу қолмен көшіріпті, енді екі қадамның орны ауысып кеткен. Қай қадам тым ерте тұр?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Step 1 or 2: checks and a copy can wait",
+                "ru": "Шаг 1 или 2: проверки и копия подождут",
+                "kk": "1 не 2-қадам: тексеру мен көшірме күте тұрады"
+              },
+              "feedback": {
+                "en": "They are in the right place: first make sure, then keep a way back. Think about who must not be the first to see a broken screen.",
+                "ru": "Они на месте: сначала убедиться, потом оставить путь назад. Подумай, кто не должен увидеть сломанный экран первым.",
+                "kk": "Олар өз орнында: алдымен көз жеткізіп, сосын кері жол қалдыру керек. Бұзылған экранды ең бірінші кім көрмеуі тиіс екенін ойла."
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Step 3: people get it before we have tried it ourselves",
+                "ru": "Шаг 3: люди получат это раньше, чем мы попробуем сами",
+                "kk": "3-қадам: өзіміз байқап көрмей тұрып адамдарға беріп қоямыз"
+              },
+              "feedback": {
+                "en": "You swap the two lines with a marker. Six phones are lying on the table, and all six split the same imaginary pizza. It works.",
+                "ru": "Ты меняешь две строки местами маркером. На столе лежат шесть телефонов, и все шесть делят одну воображаемую пиццу. Работает.",
+                "kk": "Маркермен екі жолдың орнын ауыстырдың. Үстелде алты телефон жатыр, алтауы да бір ойдан шығарған пиццаны бөліп жатыр. Жұмыс істейді."
+              },
+              "fact": {
+                "en": "Pilots, surgeons and programmers all use checklists. Not because they forget, but because on an important day everyone is nervous.",
+                "ru": "Списками пользуются и пилоты, и хирурги, и программисты. Не потому, что забывчивые, а потому, что в важный день волнуются все.",
+                "kk": "Тізімді ұшқыштар да, хирургтар да, бағдарламашылар да қолданады. Ұмытшақ болғаннан емес, маңызды күні бәрі толқитындықтан."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "Step 4: our own phones are not needed",
+                "ru": "Шаг 4: свои телефоны не нужны",
+                "kk": "4-қадам: өз телефондарымыздың керегі жоқ"
+              },
+              "feedback": {
+                "en": "They are needed, and even very much. The question is only when: before everyone gets it, or after?",
+                "ru": "Нужны, и даже очень. Вопрос только когда: до того, как это получат все, или после?",
+                "kk": "Керек, тіпті өте керек. Мәселе тек қашан екенінде: бәріне бергенге дейін бе, әлде кейін бе?"
+              },
+              "traits": [],
+              "items": [
+                3
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Release list",
+              "ru": "Список релиза",
+              "kk": "Релиз тізімі"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "1. Run all the checks",
+                  "ru": "1. Прогнать все проверки",
+                  "kk": "1. Барлық тексеруді жүргізу"
+                }
+              },
+              {
+                "text": {
+                  "en": "2. Save a copy of the data",
+                  "ru": "2. Сохранить копию данных",
+                  "kk": "2. Деректердің көшірмесін сақтау"
+                }
+              },
+              {
+                "text": {
+                  "en": "3. Switch it on for people",
+                  "ru": "3. Включить для людей",
+                  "kk": "3. Адамдарға қосу"
+                }
+              },
+              {
+                "text": {
+                  "en": "4. Try it on our own phones",
+                  "ru": "4. Попробовать на своих телефонах",
+                  "kk": "4. Өз телефондарымызда байқап көру"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "17:45",
+          "title": {
+            "en": "Suspiciously quiet",
+            "ru": "Подозрительно тихо",
+            "kk": "Күдікті тыныштық"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zhanel sits down on the edge of your desk. For the first time today she has nothing to show. She has pressed everything that can be pressed, and the app has not closed once. Fifteen minutes are left.",
+            "ru": "Жанель садится на край твоего стола. Впервые за день ей нечего показать. Она нажала всё, что нажимается, и приложение ни разу не закрылось. Осталось пятнадцать минут.",
+            "kk": "Жанель үстеліңнің шетіне отырды. Бүгін алғаш рет оның көрсететін ештеңесі жоқ. Басылатынның бәрін басып шықты, қосымша бір рет те жабылмады. Он бес минут қалды."
+          },
+          "visitor": {
+            "id": "tester",
+            "name": {
+              "en": "Zhanel, tester",
+              "ru": "Жанель, тестировщица",
+              "kk": "Жанель, тестілеуші"
+            },
+            "line": {
+              "en": "I can't find anything. Do you understand how scary that is?",
+              "ru": "Я ничего не могу найти. Понимаешь, как это страшно?",
+              "kk": "Ештеңе таба алмай отырмын. Мұның қандай қорқынышты екенін түсінесің бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Tell her that you are scared too, and that she has done everything she could",
+                "ru": "Признаться, что тебе тоже страшно, и сказать, что она сделала всё возможное",
+                "kk": "Өзіңнің де қорқып тұрғаныңды мойындап, оның қолынан келгеннің бәрін істегенін айту"
+              },
+              "reply": {
+                "en": "Really? You look like a refrigerator. A calm one.",
+                "ru": "Правда? А с виду ты холодильник. Спокойный такой.",
+                "kk": "Шын ба? Сырттай қарағанда мұздатқыш сияқтысың. Сабырлы."
+              },
+              "feedback": {
+                "en": "You both laugh louder than the joke deserves. The fear does not go away, but now there are two people carrying it.",
+                "ru": "Вы смеётесь громче, чем заслуживает шутка. Страх не уходит, но теперь его несут двое.",
+                "kk": "Екеуің әзілге тұрмайтындай қатты күлдіңдер. Қорқыныш кеткен жоқ, бірақ енді оны екі адам көтеріп тұр."
+              },
+              "fact": {
+                "en": "Before a release almost everybody is nervous, even people with twenty years of experience. They just know with whom to talk about it.",
+                "ru": "Перед релизом волнуются почти все, даже люди с двадцатилетним опытом. Просто они знают, с кем об этом поговорить.",
+                "kk": "Релиз алдында бәрі дерлік толқиды, тіпті жиырма жыл тәжірибесі барлар да. Олар тек бұл туралы кіммен сөйлесу керегін біледі."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Go once more together through the main path: order, split, pay",
+                "ru": "Ещё раз вместе пройти главный путь: заказать, разделить, оплатить",
+                "kk": "Негізгі жолды тағы бір рет бірге өту: тапсырыс беру, бөлу, төлеу"
+              },
+              "reply": {
+                "en": "Order... split... pay. Boring. Beautifully boring!",
+                "ru": "Заказать... разделить... оплатить. Скучно. Прекрасно скучно!",
+                "kk": "Тапсырыс... бөлу... төлеу. Қызықсыз. Тамаша қызықсыз!"
+              },
+              "feedback": {
+                "en": "Seven minutes, three steps, not one surprise. She writes \"checked\" and the time, and underlines it twice.",
+                "ru": "Семь минут, три шага, ни одного сюрприза. Она пишет «проверено» и время и подчёркивает два раза.",
+                "kk": "Жеті минут, үш қадам, бірде-бір тосын жайт жоқ. Ол «тексерілді» деп уақытын жазып, астын екі рет сызды."
+              },
+              "fact": {
+                "en": "Ninety people out of a hundred walk along one main path. Rare mistakes can be forgiven, but this path must always work.",
+                "ru": "Девяносто человек из ста идут одним главным путём. Редкие ошибки простят, но этот путь должен работать всегда.",
+                "kk": "Жүз адамның тоқсаны бір негізгі жолмен жүреді. Сирек қатені кешірер, бірақ бұл жол әрқашан жұмыс істеуі керек."
+              },
+              "traits": [
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "told",
+              "text": {
+                "en": "By the way, she has put a sticker on the server: \"Look at the window. Look again.\" She says that your honest message saved her evening.",
+                "ru": "Кстати, на сервере теперь её наклейка: «Посмотри на окно. Посмотри ещё раз». Она говорит, что твоё честное сообщение спасло ей вечер.",
+                "kk": "Айтпақшы, серверде енді оның жапсырмасы тұр: «Терезеге қара. Тағы бір қара». Ол адал хабарламаң кешін құтқарғанын айтты."
+              }
+            },
+            {
+              "unless": "told",
+              "text": {
+                "en": "She still checks every few minutes whether her trial orders are in place. After today's forty minutes of silence she believes only her own eyes.",
+                "ru": "Она до сих пор каждые несколько минут проверяет, на месте ли её пробные заказы. После сегодняшних сорока минут молчания она верит только своим глазам.",
+                "kk": "Ол әлі де бірнеше минут сайын сынақ тапсырыстарының орнында екенін тексереді. Бүгінгі қырық минут үнсіздіктен кейін тек өз көзіне сенеді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:00",
+          "title": {
+            "en": "The big button",
+            "ru": "Большая кнопка",
+            "kk": "Үлкен батырма"
+          },
+          "place": "office",
+          "situation": {
+            "en": "It is six o'clock. Everyone has come to your desk, even the accountant with her cup of tea. On the screen there is one button: \"Release\". Aigerim moves the mouse towards you.",
+            "ru": "Шесть часов. У твоего стола собрались все, пришла даже бухгалтер с чашкой чая. На экране одна кнопка: «Выпустить». Айгерим пододвигает мышку к тебе.",
+            "kk": "Сағат алты. Үстеліңнің жанына бәрі жиналды, тіпті бухгалтер де шайын ұстап келді. Экранда бір батырма: «Шығару». Айгерім тінтуірді саған қарай жылжытты."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "It is your part. You press it.",
+              "ru": "Это твоя часть. Тебе и нажимать.",
+              "kk": "Бұл сенің бөлігің. Өзің бас."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask everyone to count down aloud: three, two, one",
+                "ru": "Попросить всех посчитать вслух: три, два, один",
+                "kk": "Бәрінен дауыстап санауды өтіну: үш, екі, бір"
+              },
+              "reply": {
+                "en": "Three! Two! The accountant is the loudest! One!",
+                "ru": "Три! Два! Бухгалтер громче всех! Один!",
+                "kk": "Үш! Екі! Бухгалтер бәрінен қатты! Бір!"
+              },
+              "feedback": {
+                "en": "The button is pressed. Nothing explodes, and nothing changes at all. Somebody claps uncertainly. Then everyone claps.",
+                "ru": "Кнопка нажата. Ничего не взрывается и вообще ничего не меняется. Кто-то неуверенно хлопает. Потом хлопают все.",
+                "kk": "Батырма басылды. Ештеңе жарылған жоқ, мүлдем ештеңе өзгермеді. Біреу сенімсіздеу шапалақ соқты. Сосын бәрі шапалақтады."
+              },
+              "fact": {
+                "en": "Programmers rarely see their work in people's hands. That is why small holidays on the release day really matter.",
+                "ru": "Программисты редко видят свою работу у людей в руках. Поэтому маленькие праздники в день релиза правда важны.",
+                "kk": "Бағдарламашылар өз жұмысын адамдардың қолынан сирек көреді. Сондықтан релиз күнгі шағын мерекелер шынымен маңызды."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Open the graphs first, and only then press",
+                "ru": "Сначала открыть графики и только потом нажать",
+                "kk": "Алдымен графиктерді ашып, содан кейін ғана басу"
+              },
+              "reply": {
+                "en": "Eyes on the graphs. That is how it should be.",
+                "ru": "Глаза на графиках. Так и надо.",
+                "kk": "Көзің графикте. Дұрысы осы."
+              },
+              "feedback": {
+                "en": "You press and look at the green line. A minute. Two. It trembles and goes up: the first real people are there.",
+                "ru": "Ты нажимаешь и смотришь на зелёную линию. Минута. Две. Она вздрагивает и ползёт вверх: там первые живые люди.",
+                "kk": "Басып, жасыл сызыққа қарап отырсың. Бір минут. Екі. Ол дір етіп, жоғары көтерілді: алғашқы нағыз адамдар келді."
+              },
+              "fact": {
+                "en": "The release is not the end of the work but the beginning of the most interesting part: now you can see what people really do.",
+                "ru": "Релиз - не конец работы, а начало самого интересного: теперь видно, что люди делают на самом деле.",
+                "kk": "Релиз - жұмыстың соңы емес, ең қызығының басы: енді адамдардың шын мәнінде не істейтіні көрінеді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "honest",
+              "text": {
+                "en": "\"In the morning you said honestly that we were late,\" she adds quietly. \"That is exactly why we are in time.\"",
+                "ru": "«Утром от тебя прозвучало честное \"не успеваем\", - добавляет она тихо. - Именно поэтому мы успели».",
+                "kk": "«Таңертең үлгермей жатқанымызды ашық айттың, - деп қосты ол ақырын. - Дәл сондықтан үлгердік»."
+              }
+            },
+            {
+              "unless": "honest",
+              "text": {
+                "en": "You have caught up with that morning hour, but only you know how. Your shoulders are like wood.",
+                "ru": "Тот утренний час удалось нагнать, но чего это стоило, знаешь только ты. Плечи как деревянные.",
+                "kk": "Таңғы бір сағатты қуып жеттің, бірақ неге түскенін тек сен білесің. Иығың ағаштай қатып қалған."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:10",
+          "if": "part",
+          "title": {
+            "en": "The first lucky ones",
+            "ru": "Первые счастливчики",
+            "kk": "Алғашқы бақыттылар"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Only every tenth person can see the new button, so it is quiet. At 18:14 the first group order arrives: four friends, two pizzas and one green tea. The bill is split, to the tenge. You have never been so glad about somebody else's pizza.",
+            "ru": "Новую кнопку видит только каждый десятый, поэтому тихо. В 18:14 приходит первый общий заказ: четверо друзей, две пиццы и один зелёный чай. Счёт поделён до тенге. Никогда ещё чужая пицца так не радовала.",
+            "kk": "Жаңа батырманы тек әр оныншы адам көреді, сондықтан тыныш. 18:14-те алғашқы ортақ тапсырыс келді: төрт дос, екі пицца және бір көк шай. Есеп теңгесіне дейін бөлінді. Бөтен біреудің пиццасына ешқашан бұлай қуанған емессің."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Compare the first thirty orders by hand with what the program counted",
+                "ru": "Сверить вручную первые тридцать заказов с тем, что посчитала программа",
+                "kk": "Алғашқы отыз тапсырысты бағдарлама есебімен қолмен салыстыру"
+              },
+              "feedback": {
+                "en": "Thirty out of thirty. In one of them seven people split a single ice cream. You check it twice, simply out of respect.",
+                "ru": "Тридцать из тридцати. В одном из них семеро делят одно мороженое. Его ты проверяешь дважды, просто из уважения.",
+                "kk": "Отыздың отызы да дұрыс. Біреуінде жеті адам бір балмұздақты бөліпті. Оны құрметпен екі рет тексердің."
+              },
+              "fact": {
+                "en": "A small start gives time to look carefully. With thirty orders you can check each one, with thirty thousand you cannot.",
+                "ru": "Маленький старт даёт время всмотреться. Тридцать заказов можно проверить по одному, тридцать тысяч уже нет.",
+                "kk": "Шағын бастама мұқият қарауға уақыт береді. Отыз тапсырысты бір-бірлеп тексеруге болады, отыз мыңды - жоқ."
+              },
+              "traits": [
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read what the first people write in the reviews",
+                "ru": "Почитать, что первые люди пишут в отзывах",
+                "kk": "Алғашқы адамдардың пікірлерін оқу"
+              },
+              "feedback": {
+                "en": "\"Finally nobody owes anybody.\" \"Where is the button for grandma, she has no phone?\" You write down the second one. Nobody in the team had thought about grandma.",
+                "ru": "«Наконец-то никто никому не должен». «А где кнопка для бабушки, у неё нет телефона?» Второй отзыв ты записываешь. О бабушке в команде никто не подумал.",
+                "kk": "«Ақыры ешкім ешкімге қарыз емес». «Ал әжеме арналған батырма қайда, оның телефоны жоқ?» Екіншісін жазып алдың. Әже туралы командада ешкім ойламаған."
+              },
+              "fact": {
+                "en": "A review is a short letter from a person you will never meet. It is worth reading even the angry ones.",
+                "ru": "Отзыв - это короткое письмо от человека, которого ты никогда не встретишь. Читать стоит даже сердитые.",
+                "kk": "Пікір - сен ешқашан кездеспейтін адамнан келген қысқа хат. Ашулыларын да оқыған жөн."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:10",
+          "unless": "part",
+          "title": {
+            "en": "The whole city at once",
+            "ru": "Весь город сразу",
+            "kk": "Бүкіл қала бірден"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Everybody can see the new button, and everybody presses it. In ten minutes there are eight hundred group orders. The line on the graph does not rise, it jumps. The server answers more and more slowly, like a person who is asked eight hundred questions at once.",
+            "ru": "Новую кнопку видят все, и все её нажимают. За десять минут восемьсот общих заказов. Линия на графике не растёт, а прыгает. Сервер отвечает всё медленнее, как человек, которому задали восемьсот вопросов сразу.",
+            "kk": "Жаңа батырманы бәрі көріп тұр, бәрі басып жатыр. Он минутта сегіз жүз ортақ тапсырыс. Графиктегі сызық өспейді, секіреді. Сервер барған сайын баяу жауап береді, бірден сегіз жүз сұрақ қойылған адам сияқты."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Switch on two spare servers at once",
+                "ru": "Сразу включить два запасных сервера",
+                "kk": "Бірден екі қосалқы серверді қосу"
+              },
+              "feedback": {
+                "en": "In three minutes it becomes easier to breathe, both for the server and for you. The evening will cost the company more, and you write down why.",
+                "ru": "Через три минуты дышать становится легче, и серверу, и тебе. Вечер обойдётся компании дороже, и ты записываешь почему.",
+                "kk": "Үш минуттан кейін серверге де, саған да тыныс алу жеңілдеді. Бұл кеш компанияға қымбатырақ түседі, неге екенін жазып қойдың."
+              },
+              "fact": {
+                "en": "Servers are rented almost like taxis: in an hour of need you can take more of them and then let them go.",
+                "ru": "Серверы арендуют почти как такси: в трудный час можно взять больше, а потом отпустить.",
+                "kk": "Серверлерді такси сияқты жалға алады: қиын сәтте көбірек алып, кейін босатуға болады."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Find out which question to the server is the slowest, and make it shorter",
+                "ru": "Найти, на какой вопрос сервер отвечает дольше всего, и сократить его",
+                "kk": "Сервер қай сұраққа ең ұзақ жауап беретінін тауып, соны қысқарту"
+              },
+              "feedback": {
+                "en": "It turns out that each order loads the entire menu with all the pictures. You remove the pictures, and the line becomes calm. Eleven long minutes.",
+                "ru": "Оказывается, каждый заказ загружает всё меню со всеми картинками. Ты убираешь картинки, и линия успокаивается. Одиннадцать долгих минут.",
+                "kk": "Әр тапсырыс бүкіл мәзірді барлық суретімен жүктейді екен. Суреттерді алып тастадың, сызық тынышталды. Он бір ұзақ минут."
+              },
+              "fact": {
+                "en": "When everything is slow, usually one place is to blame. Finding it is like being a detective, but with graphs instead of footprints.",
+                "ru": "Когда тормозит всё, виновато обычно одно место. Искать его - как работа сыщика, только вместо следов графики.",
+                "kk": "Бәрі баяулағанда, әдетте бір ғана жер кінәлі. Оны іздеу тергеушінің жұмысына ұқсайды, тек іздің орнына - графиктер."
+              },
+              "traits": [
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:35",
+          "title": {
+            "en": "What is it trying to say?",
+            "ru": "Что он хочет сказать?",
+            "kk": "Ол не айтқысы келеді?"
+          },
+          "place": "server",
+          "situation": {
+            "en": "In the server room it is cold and noisy. On the wall three screens show how the service feels, minute by minute. Everything would be fine, but one of the three is calling for help. Which one?",
+            "ru": "В серверной холодно и шумно. Три экрана на стене показывают, как чувствует себя сервис, минута за минутой. Всё было бы хорошо, но один из трёх зовёт на помощь. Который?",
+            "kk": "Сервер бөлмесі суық әрі шулы. Қабырғадағы үш экран сервистің жағдайын минут сайын көрсетіп тұр. Бәрі жақсы болар еді, бірақ үшеуінің бірі көмекке шақырып тұр. Қайсысы?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "The orders: there are more and more of them",
+                "ru": "Заказы: их всё больше",
+                "kk": "Тапсырыстар: көбейіп барады"
+              },
+              "feedback": {
+                "en": "It is evening, people are hungry, so this is good news. Look for numbers that grow much faster than the orders do.",
+                "ru": "Вечер, люди голодны, так что это хорошая новость. Поищи числа, которые растут намного быстрее заказов.",
+                "kk": "Кеш, адамдар аш, сондықтан бұл - жақсы жаңалық. Тапсырыстан әлдеқайда тез өсіп жатқан сандарды ізде."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "The errors: from zero to thirty-eight in four minutes",
+                "ru": "Ошибки: от нуля до тридцати восьми за четыре минуты",
+                "kk": "Қателер: төрт минутта нөлден отыз сегізге дейін"
+              },
+              "feedback": {
+                "en": "The orders grow a little, and the errors grow many times over. So something is broken for real people right now. You run back to the office.",
+                "ru": "Заказов чуть больше, а ошибок больше во много раз. Значит, прямо сейчас что-то сломано у живых людей. Ты бежишь обратно в офис.",
+                "kk": "Тапсырыс сәл ғана өсті, ал қателер әлденеше есе көбейді. Демек, дәл қазір нағыз адамдарда бірдеңе бұзылып тұр. Кеңсеге қарай жүгірдің."
+              },
+              "fact": {
+                "en": "One number says little. It is important to see how it changes and what is happening next to it.",
+                "ru": "Одно число говорит мало. Важно видеть, как оно меняется и что происходит рядом.",
+                "kk": "Бір сан аз нәрсе айтады. Оның қалай өзгеретінін және қасында не болып жатқанын көру маңызды."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "The temperature: it has gone up",
+                "ru": "Температура: она поднялась",
+                "kk": "Температура: көтеріліп кетті"
+              },
+              "feedback": {
+                "en": "By one degree, and then it came back. The server will not even notice. Compare the first and the last number in each row.",
+                "ru": "На один градус, а потом вернулась. Сервер этого даже не заметит. Сравни первое и последнее число в каждом ряду.",
+                "kk": "Бір градусқа ғана, сосын қайта түсті. Сервер мұны байқамайды да. Әр қатардағы бірінші және соңғы санды салыстыр."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Orders per minute: 40, 46, 51, 55",
+                  "ru": "Заказов в минуту: 40, 46, 51, 55",
+                  "kk": "Минутына тапсырыс: 40, 46, 51, 55"
+                },
+                "icon": "🍕"
+              },
+              {
+                "text": {
+                  "en": "Errors per minute: 0, 1, 9, 38",
+                  "ru": "Ошибок в минуту: 0, 1, 9, 38",
+                  "kk": "Минутына қате: 0, 1, 9, 38"
+                },
+                "icon": "⚠️"
+              },
+              {
+                "text": {
+                  "en": "Temperature in the room: 19, 19, 20, 19",
+                  "ru": "Температура в комнате: 19, 19, 20, 19",
+                  "kk": "Бөлме температурасы: 19, 19, 20, 19"
+                },
+                "icon": "🌡️"
+              }
+            ]
+          }
+        },
+        {
+          "time": "18:45",
+          "if": "honest",
+          "title": {
+            "en": "An old friend from 2019",
+            "ru": "Старый знакомый из 2019 года",
+            "kk": "2019 жылғы ескі таныс"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Everyone is looking for the mistake. It is not the smileys: Aigerim repaired them in the morning, when you asked for help. The errors come only from old phones that have not been updated since 2019. For their owners the bill does not open at all.",
+            "ru": "Ошибку ищут все. Это не смайлики: их Айгерим починила ещё утром, после твоей просьбы о помощи. Ошибки идут только со старых телефонов, которые не обновляли с 2019 года. У их владельцев счёт вообще не открывается.",
+            "kk": "Қатені бәрі іздеп жатыр. Бұл смайликтер емес: оларды Айгерім таңертең, сен көмек сұраған соң жөндеген. Қателер тек 2019 жылдан бері жаңартылмаған ескі телефондардан келіп жатыр. Иелерінде есеп мүлдем ашылмайды."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "We have time to think, but not much. Switch it off or fix it live?",
+              "ru": "Подумать время есть, но немного. Выключаем или чиним на ходу?",
+              "kk": "Ойлануға уақыт бар, бірақ аз. Өшіреміз бе, әлде жұмыс үстінде жөндейміз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Switch the new button off for these phones and repair it calmly",
+                "ru": "Выключить новую кнопку для этих телефонов и спокойно починить",
+                "kk": "Бұл телефондарда жаңа батырманы өшіріп, асықпай жөндеу"
+              },
+              "reply": {
+                "en": "Done. They order in the old way for now. Breathe.",
+                "ru": "Готово. Пока заказывают по-старому. Дыши.",
+                "kk": "Дайын. Әзірше бұрынғыша тапсырыс береді. Тыныс ал."
+              },
+              "feedback": {
+                "en": "The errors fall to zero in a minute. Nobody is left without dinner. In forty minutes the repaired version is ready, and nobody is shouting.",
+                "ru": "За минуту ошибки падают до нуля. Без ужина не остаётся никто. Через сорок минут исправленная версия готова, и никто не кричал.",
+                "kk": "Бір минутта қателер нөлге түсті. Ешкім кешкі ассыз қалған жоқ. Қырық минутта жөнделген нұсқасы дайын болды, ешкім айқайлаған да жоқ."
+              },
+              "fact": {
+                "en": "To step back is not to lose. Good teams prepare a way back before they go forward.",
+                "ru": "Отступить - не значит проиграть. Хорошие команды готовят путь назад раньше, чем идут вперёд.",
+                "kk": "Шегіну - жеңілу емес. Жақсы командалар алға баспас бұрын кері жолды дайындап қояды."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ],
+              "sets": "off"
+            },
+            {
+              "text": {
+                "en": "Repair it live: you already see the line",
+                "ru": "Чинить на ходу: строка уже видна",
+                "kk": "Жұмыс үстінде жөндеу: қай жол екені көрініп тұр"
+              },
+              "reply": {
+                "en": "Then I will read over your shoulder. Four eyes.",
+                "ru": "Тогда я читаю через плечо. В четыре глаза.",
+                "kk": "Онда мен иығыңнан қарап оқимын. Төрт көз."
+              },
+              "feedback": {
+                "en": "One old word that old phones do not understand. Twelve minutes, two pairs of eyes, all the checks are green. About thirty people have managed to get angry.",
+                "ru": "Одно новое слово, которого старые телефоны не понимают. Двенадцать минут, две пары глаз, все проверки зелёные. Человек тридцать успели рассердиться.",
+                "kk": "Ескі телефондар түсінбейтін бір жаңа сөз екен. Он екі минут, екі жұп көз, барлық тексеру жасыл. Отыздай адам ашуланып үлгерді."
+              },
+              "fact": {
+                "en": "Many people in the world use old phones. Remembering them is part of the job, even if everyone in the office has a new one.",
+                "ru": "В мире у многих людей старые телефоны. Помнить о них - часть работы, даже если в офисе у всех новые.",
+                "kk": "Әлемде көп адам ескі телефон қолданады. Кеңседе бәрінде жаңасы болса да, оларды ұмытпау - жұмыстың бөлігі."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:45",
+          "unless": "honest",
+          "title": {
+            "en": "The twentieth smiley",
+            "ru": "Двадцатый смайлик",
+            "kk": "Жиырмасыншы смайлик"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Everyone is looking for the mistake, and you already know it. People are giving their orders names made of smileys, and at the twentieth the app closes. It is the same thing that Zhanel showed in the morning. At the meeting you said that everything was under control, so nobody took it.",
+            "ru": "Ошибку ищут все, а ты её уже знаешь. Люди называют общие заказы смайликами, и на двадцатом приложение закрывается. То самое, что утром показала Жанель. На встрече прозвучало «всё под контролем», и задачу никто не взял.",
+            "kk": "Қатені бәрі іздеп жатыр, ал сен оны біліп тұрсың. Адамдар ортақ тапсырыстарына смайликтерден ат қойып жатыр, жиырмасыншысында қосымша жабылады. Таңертең Жанель көрсеткен қатенің дәл өзі. Жиналыста «бәрі бақылауда» делінген, сондықтан оны ешкім алмады."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "So we knew about it since the morning. We will talk later. What now?",
+              "ru": "То есть с утра мы об этом знали. Поговорим позже. Что сейчас?",
+              "kk": "Демек, таңертеңнен білген екенбіз. Кейін сөйлесеміз. Қазір не істейміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say \"it is my fault\", switch off the names of orders and repair it calmly",
+                "ru": "Сказать «это моя вина», отключить названия заказов и спокойно починить",
+                "kk": "«Бұл менің кінәм» деп, тапсырыс атауларын өшіріп, асықпай жөндеу"
+              },
+              "reply": {
+                "en": "Thank you for saying it. Switched off. Now repair it.",
+                "ru": "Спасибо, что говоришь прямо. Отключено. Теперь чини.",
+                "kk": "Тура айтқаныңа рақмет. Өшірілді. Енді жөнде."
+              },
+              "feedback": {
+                "en": "The errors stop in a minute. Orders live without names for half an hour, and nobody suffers much. Your cheeks burn for longer than that.",
+                "ru": "Через минуту ошибок больше нет. Полчаса заказы живут без названий, и никто особо не страдает. Щёки горят дольше.",
+                "kk": "Бір минутта қателер тоқтады. Тапсырыстар жарты сағат атаусыз тұрды, ешкім онша қиналған жоқ. Ал бетің одан ұзақ дуылдады."
+              },
+              "fact": {
+                "en": "\"It is my fault, here is what I am doing\" is the shortest way out of almost any trouble at work.",
+                "ru": "«Это моя вина, вот что я делаю» - самый короткий выход почти из любой рабочей беды.",
+                "kk": "«Бұл менің кінәм, міне, не істеп жатырмын» - жұмыстағы кез келген пәледен шығудың ең қысқа жолы."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ],
+              "sets": "off"
+            },
+            {
+              "text": {
+                "en": "Repair it at once: shorten long names to nineteen signs",
+                "ru": "Чинить сразу: обрезать длинные названия до девятнадцати знаков",
+                "kk": "Бірден жөндеу: ұзын атауларды он тоғыз таңбаға қысқарту"
+              },
+              "reply": {
+                "en": "Zhanel checks, I read. You write. Go.",
+                "ru": "Жанель проверяет, я читаю. Ты пишешь. Поехали.",
+                "kk": "Жанель тексереді, мен оқимын. Сен жазасың. Кеттік."
+              },
+              "feedback": {
+                "en": "Fifteen minutes of silence and typing. It works. Zhanel does not say \"I told you so\". She only puts one smiley on your desk, drawn on paper.",
+                "ru": "Пятнадцать минут тишины и стука клавиш. Работает. Жанель не говорит «я же говорила». Она просто кладёт тебе на стол один смайлик, нарисованный на бумаге.",
+                "kk": "Он бес минут тыныштық пен пернелер тықылы. Жұмыс істеді. Жанель «айттым ғой» деген жоқ. Тек үстеліңе қағазға салынған бір смайлик қойды."
+              },
+              "fact": {
+                "en": "Small mistakes that were put off like to come back at the worst moment. That is why they are written down where everybody can see them.",
+                "ru": "Отложенные мелкие ошибки любят возвращаться в самый неподходящий момент. Поэтому их записывают там, где видят все.",
+                "kk": "Кейінге қалдырылған ұсақ қателер ең қолайсыз сәтте қайтып келуді жақсы көреді. Сондықтан оларды бәрі көретін жерге жазады."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "19:15",
+          "title": {
+            "en": "The gentleman with the napkin",
+            "ru": "Дедушка с салфеткой",
+            "kk": "Майлық ұстаған ата"
+          },
+          "place": "cafe",
+          "situation": {
+            "en": "You run over to the cafe to see it with your own eyes. At four tables people are bending over their phones and laughing: nobody is arguing about tea. But in the corner sits an old man with his grandchildren. He has an old push-button phone, and he is writing on a napkin.",
+            "ru": "Ты забегаешь в кафе, чтобы увидеть всё своими глазами. За четырьмя столами люди склонились над телефонами и смеются: про чай не спорит никто. А в углу сидит дедушка с внуками. У него кнопочный телефон, и он пишет на салфетке.",
+            "kk": "Бәрін өз көзіңмен көру үшін кафеге жүгіріп бардың. Төрт үстелде адамдар телефонға үңіліп, күліп отыр: шай туралы ешкім дауласпайды. Ал бұрышта немерелерімен бір ата отыр. Оның батырмалы телефоны бар, майлыққа жазып отыр."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Marat, cafe owner",
+              "ru": "Марат, владелец кафе",
+              "kk": "Марат, кафе иесі"
+            },
+            "line": {
+              "en": "It works! Like a Swiss watch! Only what do I do with that grandfather?",
+              "ru": "Работает! Как швейцарские часы! Только что мне делать с тем дедушкой?",
+              "kk": "Жұмыс істейді! Швейцар сағатындай! Тек ана атаға не істеймін?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sit down with the old man and ask how he would like to do it",
+                "ru": "Подсесть к дедушке и спросить, как было бы удобно ему",
+                "kk": "Атаның қасына отырып, оған қалай ыңғайлы болатынын сұрау"
+              },
+              "reply": {
+                "en": "Look, he is showing you photos of his dog!",
+                "ru": "Смотрите-ка, он вам уже собаку на фото показывает!",
+                "kk": "Қараңызшы, ол сізге итінің суретін көрсетіп жатыр!"
+              },
+              "feedback": {
+                "en": "He wants a paper with big letters, and his grandson to press the buttons. So one phone for the whole table is enough. You write down this idea on his napkin.",
+                "ru": "Ему нужен листок с крупными буквами, а нажимать может внук. Значит, хватит одного телефона на весь стол. Эту мысль ты записываешь на его же салфетке.",
+                "kk": "Оған үлкен әріппен жазылған қағаз керек, ал батырманы немересі баса алады. Демек, бүкіл үстелге бір телефон жетеді. Бұл ойды соның майлығына жазып алдың."
+              },
+              "fact": {
+                "en": "Not everybody has a new phone, good eyes and fast internet. Good programs leave room for such people too.",
+                "ru": "Не у всех есть новый телефон, хорошее зрение и быстрый интернет. Хорошие программы оставляют место и для таких людей.",
+                "kk": "Жаңа телефон, жақсы көз, жылдам интернет бәрінде бірдей жоқ. Жақсы бағдарламалар ондай адамдарға да орын қалдырады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Suggest that the waiter enters the order, and the bills are printed on paper",
+                "ru": "Предложить, чтобы заказ вводил официант, а доли печатались на бумаге",
+                "kk": "Тапсырысты даяшы енгізіп, үлестер қағазға басылып шығуын ұсыну"
+              },
+              "reply": {
+                "en": "On paper? And the pen will retire? I agree!",
+                "ru": "На бумаге? И ручка уйдёт на пенсию? Согласен!",
+                "kk": "Қағазға ма? Сонда қалам зейнетке шыға ма? Келісемін!"
+              },
+              "feedback": {
+                "en": "Marat's old printer buzzes and gives out three neat pieces of paper. The old man puts his in his breast pocket, like a ticket.",
+                "ru": "Старый принтер Марата жужжит и выдаёт три аккуратных листочка. Свой дедушка убирает в нагрудный карман, как билет.",
+                "kk": "Мараттың ескі принтері ызыңдап, үш ұқыпты қағаз шығарды. Ата өзінікін билет сияқты төс қалтасына салып қойды."
+              },
+              "fact": {
+                "en": "The best solution is not always a new button. Sometimes it is an old printer and a kind waiter.",
+                "ru": "Лучшее решение - не всегда новая кнопка. Иногда это старый принтер и добрый официант.",
+                "kk": "Ең жақсы шешім әрқашан жаңа батырма емес. Кейде ол - ескі принтер мен мейірімді даяшы."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "19:35",
+          "title": {
+            "en": "From the first try",
+            "ru": "С первого раза",
+            "kk": "Бірінші реттен"
+          },
+          "place": "cafe",
+          "situation": {
+            "en": "Sanat comes in from the cold, snow on his helmet. He takes the bag, pulls out his phone and presses the yellow button in his glove, without looking. Once. He stops and looks at the screen, as if it had said hello to him.",
+            "ru": "С холода заходит Санат, на шлеме снег. Он берёт пакет, достаёт телефон и нажимает жёлтую кнопку прямо в перчатке, не глядя. Один раз. Останавливается и смотрит на экран, будто тот с ним поздоровался.",
+            "kk": "Суықтан Санат кірді, дулығасында қар. Ол пакетті алып, телефонын шығарып, сары батырманы қолғаппен, қарамай-ақ басты. Бір рет. Тоқтап, экранға ол сәлем бергендей қарап қалды."
+          },
+          "visitor": {
+            "id": "courier",
+            "name": {
+              "en": "Sanat, courier",
+              "ru": "Санат, курьер",
+              "kk": "Санат, курьер"
+            },
+            "line": {
+              "en": "From the first try! In gloves! Do you know how many minutes that is in a winter?",
+              "ru": "С первого раза! В перчатках! Знаете, сколько это минут за зиму?",
+              "kk": "Бірінші реттен! Қолғаппен! Қыс бойы бұл қанша минут екенін білесіз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask what else gets in his way on the road",
+                "ru": "Спросить, что ещё мешает ему в дороге",
+                "kk": "Жолда тағы не кедергі болатынын сұрау"
+              },
+              "reply": {
+                "en": "The map. It shows me roads where there is only snow.",
+                "ru": "Карта. Она ведёт туда, где вместо дороги снег.",
+                "kk": "Карта. Ол жолдың орнына қар жатқан жерге апарады."
+              },
+              "feedback": {
+                "en": "He talks for three minutes, and you have the plan for a month. Then his phone beeps, and he runs, without even zipping up his jacket.",
+                "ru": "Он говорит три минуты, а планов набирается на месяц. Потом телефон пищит, и он убегает, даже не застегнув куртку.",
+                "kk": "Ол үш минут сөйледі, ал жоспар бір айға жететін болды. Сосын телефоны шыр етіп, күртесін де ілмей жүгіріп кетті."
+              },
+              "fact": {
+                "en": "Work on an app never ends: every answer brings a new question. Some people get tired of it, and some people love it.",
+                "ru": "Работа над приложением не кончается: каждый ответ приносит новый вопрос. Кого-то это утомляет, а кто-то именно за это её и любит.",
+                "kk": "Қосымшамен жұмыс бітпейді: әр жауап жаңа сұрақ әкеледі. Біреуді бұл шаршатады, ал біреу дәл осысы үшін жақсы көреді."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Simply be glad together with him and treat him to hot tea",
+                "ru": "Просто порадоваться вместе с ним и угостить горячим чаем",
+                "kk": "Онымен бірге қуанып, ыстық шай беру"
+              },
+              "reply": {
+                "en": "Tea? For a courier? What a day!",
+                "ru": "Чай? Курьеру? Вот это день!",
+                "kk": "Шай ма? Курьерге ме? Міне, күн!"
+              },
+              "feedback": {
+                "en": "He drinks it standing, in four gulps. For these two minutes nobody is hurrying anywhere. You will remember this evening for a long time.",
+                "ru": "Он пьёт стоя, в четыре глотка. Эти две минуты никто никуда не спешит. Такой вечер запоминается надолго.",
+                "kk": "Ол түрегеп тұрып, төрт жұтып ішті. Осы екі минутта ешкім ешқайда асыққан жоқ. Мұндай кеш ұзақ есте қалады."
+              },
+              "fact": {
+                "en": "A yellow button is a small thing. But the work becomes yours when you know at least one person whose day is better because of it.",
+                "ru": "Жёлтая кнопка - мелочь. Но работа становится своей, когда знаешь хотя бы одного человека, которому с ней легче.",
+                "kk": "Сары батырма - ұсақ нәрсе. Бірақ сол арқылы күні жеңілдеген бір адамды білсең де, жұмыс өзіңдікі болып кетеді."
+              },
+              "traits": [
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "asked",
+              "text": {
+                "en": "\"This is the video, yes?\" he asks. \"My brother will tell everyone that it is his nose.\"",
+                "ru": "«Это из-за того видео, да? - спрашивает он. - Брат теперь всем расскажет, что это его нос».",
+                "kk": "«Бұл анау видеодан ғой, иә? - деп сұрады ол. - Інім енді бәріне «менің мұрнымның арқасы» деп айтатын болады»."
+              }
+            },
+            {
+              "unless": "asked",
+              "text": {
+                "en": "\"I thought nobody reads my messages,\" he says. \"Three years I was writing as if into a well.\"",
+                "ru": "«Думал, мои сообщения никто не читает, - говорит он. - Три года писал как в колодец».",
+                "kk": "«Хабарламаларымды ешкім оқымайды деп ойлағанмын, - деді ол. - Үш жыл құдыққа жазғандай болдым»."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:55",
+          "title": {
+            "en": "The story of one mistake",
+            "ru": "История одной ошибки",
+            "kk": "Бір қатенің тарихы"
+          },
+          "place": "office",
+          "situation": {
+            "en": "After every failure the team writes a short note so that it does not happen again. The whole company will read it. The last sentence is left, the conclusion. Which one will help others the most?",
+            "ru": "После каждой поломки команда пишет короткую заметку, чтобы это не повторилось. Её прочитает вся компания. Осталось последнее предложение, вывод. Какой вывод поможет другим больше всего?",
+            "kk": "Әр ақаудан кейін команда қайталанбауы үшін қысқа жазба жазады. Оны бүкіл компания оқиды. Соңғы сөйлемі, қорытындысы қалды. Қай қорытынды басқаларға ең көп көмектеседі?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "\"One programmer was not careful enough. They should try harder\"",
+                "ru": "«Один программист был невнимателен. Нужно больше стараться»",
+                "kk": "«Бір бағдарламашы мұқият болмады. Көбірек тырысу керек»"
+              },
+              "feedback": {
+                "en": "Everybody will be ashamed, and nobody will know what to do. Tomorrow another tired person will make the same mistake. Look for a conclusion that can be carried out.",
+                "ru": "Всем станет стыдно, и никто не узнает, что делать. Завтра ту же ошибку сделает другой уставший человек. Поищи вывод, который можно выполнить.",
+                "kk": "Бәрі ұялады, бірақ не істеу керегін ешкім білмейді. Ертең дәл осы қатені басқа шаршаған адам жасайды. Орындауға болатын қорытындыны ізде."
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "\"It was bad luck. It happens\"",
+                "ru": "«Просто не повезло. Бывает»",
+                "kk": "«Жай ғана жолымыз болмады. Болады ғой»"
+              },
+              "feedback": {
+                "en": "It does happen, and it will happen again. The note should answer one question: what will we do differently?",
+                "ru": "Бывает, и будет ещё. Заметка должна отвечать на один вопрос: что мы сделаем по-другому?",
+                "kk": "Болады, тағы да болады. Жазба бір сұраққа жауап беруі керек: нені басқаша істейміз?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "\"We had no check for this. We have added it, and now it runs before every release\"",
+                "ru": "«У нас не было такой проверки. Мы её добавили, и теперь она запускается перед каждым релизом»",
+                "kk": "«Бізде мұндай тексеру болмаған. Оны қостық, енді ол әр релиз алдында іске қосылады»"
+              },
+              "feedback": {
+                "en": "Four lines, no names, one new check. In the morning three teams will copy it for themselves. The mistake has become useful.",
+                "ru": "Четыре строки, ни одного имени, одна новая проверка. Утром её скопируют себе три другие команды. Ошибка стала полезной.",
+                "kk": "Төрт жол, бірде-бір есім жоқ, бір жаңа тексеру. Таңертең оны үш команда өзіне көшіріп алады. Қате пайдалы болды."
+              },
+              "fact": {
+                "en": "Such notes are written without looking for the guilty one. If people are punished for mistakes, they start hiding them.",
+                "ru": "Такие заметки пишут без поиска виноватых. Если за ошибки наказывать, их начинают прятать.",
+                "kk": "Мұндай жазбаларды кінәлі іздемей жазады. Қате үшін жазаласа, адамдар оны жасыра бастайды."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ],
+              "right": true
+            }
+          ]
+        },
+        {
+          "time": "20:10",
+          "title": {
+            "en": "What about next time?",
+            "ru": "А в следующий раз?",
+            "kk": "Ал келесі жолы ше?"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "The office is almost empty. Aigerim brings two cups of tea and closes her laptop for the first time today. Next month the team begins something new: an app for school canteens. Somebody has to lead it from the first day.",
+            "ru": "Офис почти пуст. Айгерим приносит две чашки чая и впервые за день закрывает ноутбук. Через месяц команда начинает новое дело: приложение для школьных столовых. Кто-то должен вести его с первого дня.",
+            "kk": "Кеңсе бос дерлік. Айгерім екі кесе шай әкеліп, бүгін алғаш рет ноутбугін жапты. Келесі айда команда жаңа іс бастайды: мектеп асханаларына арналған қосымша. Оны бірінші күннен бастап біреу жүргізуі керек."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, тимлид"
+            },
+            "line": {
+              "en": "Less code, more people. Would you like to try?",
+              "ru": "Меньше кода, больше людей. Хочешь попробовать?",
+              "kk": "Код азырақ, адам көбірек. Байқап көргің келе ме?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Agree, and ask for a week to talk to the schools first",
+                "ru": "Согласиться и попросить неделю, чтобы сначала поговорить со школами",
+                "kk": "Келісіп, алдымен мектептермен сөйлесуге бір апта сұрау"
+              },
+              "reply": {
+                "en": "First people, then code. You learned that today, didn't you?",
+                "ru": "Сначала люди, потом код. Это ведь сегодняшний урок?",
+                "kk": "Алдымен адамдар, сосын код. Бұл бүгінгі сабақ, иә?"
+              },
+              "feedback": {
+                "en": "It is a little scary: there will be meetings, plans and other people's mistakes. In the notebook a new page begins with the word \"Canteen\".",
+                "ru": "Немного страшно: будут встречи, планы и чужие ошибки. В блокноте новая страница начинается словом «Столовая».",
+                "kk": "Сәл қорқынышты: жиналыстар, жоспарлар және өзгелердің қателері болады. Блокнотта жаңа бет «Асхана» деген сөзден басталды."
+              },
+              "fact": {
+                "en": "Some programmers grow into leaders: they write less code and help others more. It is a different profession, though it looks the same from outside.",
+                "ru": "Часть программистов вырастает в руководителей: меньше пишет код, больше помогает другим. Это уже другая профессия, хотя со стороны похожа.",
+                "kk": "Кейбір бағдарламашылар басшы болып өседі: аз код жазып, басқаларға көбірек көмектеседі. Бұл сырттай ұқсағанымен, басқа мамандық."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Thank her and say honestly that you want to go deeper into code for now",
+                "ru": "Поблагодарить и честно сказать, что пока хочется глубже уйти в код",
+                "kk": "Рақмет айтып, әзірше кодқа тереңірек енгің келетінін ашық айту"
+              },
+              "reply": {
+                "en": "Good. I need somebody who knows why one tenge disappears.",
+                "ru": "Хорошо. Мне нужен тот, кто знает, куда девается один тенге.",
+                "kk": "Жақсы. Маған бір теңгенің қайда жоғалатынын білетін адам керек."
+              },
+              "feedback": {
+                "en": "She is not offended at all. She writes your name next to the most difficult task of the spring. You are both satisfied.",
+                "ru": "Она совсем не обижается. И записывает твоё имя рядом с самой трудной задачей весны. Довольны оба.",
+                "kk": "Ол мүлдем ренжіген жоқ. Көктемнің ең қиын тапсырмасының жанына сенің атыңды жазып қойды. Екеуің де ризасыңдар."
+              },
+              "fact": {
+                "en": "You can grow without becoming a boss. Experienced engineers who solve difficult problems are valued no less.",
+                "ru": "Расти можно и не становясь начальником. Опытных инженеров, которые решают трудные задачи, ценят не меньше.",
+                "kk": "Бастық болмай-ақ өсуге болады. Күрделі мәселелерді шешетін тәжірибелі инженерлер де кем бағаланбайды."
+              },
+              "traits": [
+                "analysis"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "off",
+              "text": {
+                "en": "\"You were not afraid to press 'off' today,\" she says. \"That is rarer than writing good code.\"",
+                "ru": "«Сегодня тебе хватило духу нажать \"выключить\", - говорит она. - Это встречается реже, чем хороший код».",
+                "kk": "«Бүгін \"өшіру\" батырмасын басуға батылың жетті, - деді ол. - Бұл жақсы кодтан да сирек кездеседі»."
+              }
+            },
+            {
+              "unless": "off",
+              "text": {
+                "en": "\"You repair things fast under fire,\" she says. \"Next time let us try to do it without the fire.\"",
+                "ru": "«Под огнём ты чинишь быстро, - говорит она. - В следующий раз давай попробуем без огня».",
+                "kk": "«Қысылтаяңда тез жөндейсің, - деді ол. - Келесі жолы соны қысылтаяңсыз істеп көрейік»."
+              }
+            }
+          ]
+        },
+        {
+          "time": "20:30",
+          "title": {
+            "en": "A letter from the ninth grade",
+            "ru": "Письмо из девятого класса",
+            "kk": "Тоғызыншы сыныптан хат"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Zhanel is already in her coat, but she comes back: among the complaints she has found a letter that is not a complaint. \"Hello! I am in the ninth grade. My friends and I split our pizza today without a quarrel. How can I learn to make things like that?\"",
+            "ru": "Жанель уже в пальто, но возвращается: среди жалоб ей попалось письмо, в котором никто не жалуется. «Здравствуйте! Я учусь в девятом классе. Сегодня мы с друзьями впервые поделили пиццу без ссоры. Как научиться делать такое?»",
+            "kk": "Жанель пальтосын киіп қойған еді, қайтып келді: шағымдардың арасынан шағым емес хат тауыпты. «Сәлеметсіз бе! Мен тоғызыншы сыныпта оқимын. Бүгін достарыммен пиццаны алғаш рет ұрыссыз бөлістік. Осындай нәрсені жасауды қалай үйренуге болады?»"
+          },
+          "visitor": {
+            "id": "tester",
+            "name": {
+              "en": "Zhanel, tester",
+              "ru": "Жанель, тестировщица",
+              "kk": "Жанель, тестілеуші"
+            },
+            "line": {
+              "en": "Will you answer? I would write: \"Break everything!\" But I am not sure it helps.",
+              "ru": "Ответишь? Я бы написала: «Ломай всё!» Но не уверена, что это поможет.",
+              "kk": "Жауап бересің бе? Мен «Бәрін бұз!» деп жазар едім. Бірақ көмектесетініне сенімді емеспін."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Advise to begin with something small and their own: a quiz or a page about the class",
+                "ru": "Посоветовать начать с маленького и своего: викторины или страницы о классе",
+                "kk": "Кішкентай, өз ісінен бастауға кеңес беру: викторина не сынып туралы бет"
+              },
+              "reply": {
+                "en": "And let them send it to me. I will break it with love!",
+                "ru": "И пусть пришлёт мне. Сломаю с любовью!",
+                "kk": "Маған да жіберсін. Жақсы көріп бұзып беремін!"
+              },
+              "feedback": {
+                "en": "You write that the first program is always ugly and always the favourite one. An answer comes in a minute: \"Can it be about cats?\" It can.",
+                "ru": "Ты пишешь, что первая программа всегда некрасивая и всегда любимая. Ответ приходит через минуту: «А можно про котов?» Можно.",
+                "kk": "Алғашқы бағдарлама әрқашан ұсқынсыз, бірақ ең сүйікті болатынын жаздың. Бір минутта жауап келді: «Мысықтар туралы болса бола ма?» Болады."
+              },
+              "fact": {
+                "en": "You can start without a powerful computer and without a university: there are many free lessons, and a first page takes one evening.",
+                "ru": "Начать можно без мощного компьютера и без университета: бесплатных уроков много, а на первую страницу хватит одного вечера.",
+                "kk": "Қуатты компьютерсіз, университетсіз-ақ бастауға болады: тегін сабақ көп, ал алғашқы бетке бір кеш жетеді."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tell honestly about today: the lost tenge, the wrong window and how the team helped",
+                "ru": "Честно рассказать про сегодня: потерянный тенге, не то окно и как помогла команда",
+                "kk": "Бүгін туралы ашық айту: жоғалған теңге, басқа терезе және команданың көмегі"
+              },
+              "reply": {
+                "en": "And about me. Write that I was right about everything.",
+                "ru": "И про меня. Напиши, что я была права во всём.",
+                "kk": "Мен туралы да. Бәрінде менікі дұрыс болғанын жаз."
+              },
+              "feedback": {
+                "en": "The letter turns out long. The answer is short: \"I thought programmers never make mistakes. Then I can do it too.\" You read it twice.",
+                "ru": "Письмо получается длинным. Ответ короткий: «Я думал, программисты не ошибаются. Тогда и у меня получится». Ты перечитываешь его два раза.",
+                "kk": "Хат ұзақ болып шықты. Жауабы қысқа: «Бағдарламашылар қателеспейді деп ойлайтынмын. Онда менің де қолымнан келеді екен». Оны екі рет оқып шықтың."
+              },
+              "fact": {
+                "en": "Almost everyone in this profession sometimes feels that the others know more. It is not a sign that you have chosen the wrong thing.",
+                "ru": "Почти каждому в этой профессии иногда кажется, что остальные знают больше. Это не знак, что выбрано не то дело.",
+                "kk": "Бұл мамандықта әркімге дерлік кейде басқалар көбірек біледі деп көрінеді. Бұл қате таңдау жасадың дегенді білдірмейді."
+              },
+              "traits": [
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "20:50",
+          "title": {
+            "en": "Lights out",
+            "ru": "Гаснет свет",
+            "kk": "Жарық сөнеді"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The day is over. On the graph there is a calm green line: somewhere in the city people are splitting bills and do not even think about you. The office is quiet. Only your lamp and the server behind the wall are still awake.",
+            "ru": "День закончился. На графике спокойная зелёная линия: где-то в городе люди делят счета и даже не вспоминают о тебе. В офисе тихо. Не спят только твоя лампа и сервер за стеной.",
+            "kk": "Күн аяқталды. Графикте тыныш жасыл сызық: қаланың бір жерінде адамдар есеп бөліп жатыр, сен туралы ойламайды да. Кеңсе тыныш. Тек сенің шамың мен қабырғаның арғы жағындағы сервер ояу."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write three lines for tomorrow so that the head is free",
+                "ru": "Записать три строки на завтра, чтобы освободить голову",
+                "kk": "Басың босау үшін ертеңге үш жол жазып қою"
+              },
+              "feedback": {
+                "en": "\"Map for Sanat. One phone per table. Two pixels for Arsen.\" You read it and smile. The lamp goes out.",
+                "ru": "«Карта для Саната. Один телефон на стол. Два пикселя Арсену». Ты перечитываешь и улыбаешься. Лампа гаснет.",
+                "kk": "«Санатқа карта. Үстелге бір телефон. Арсенге екі пиксель». Қайта оқып, күлімсіредің. Шам сөнді."
+              },
+              "fact": {
+                "en": "Work in your head does not switch off with the computer. What is written down lets go more easily.",
+                "ru": "Работа в голове не выключается вместе с компьютером. То, что записано, отпускает легче.",
+                "kk": "Бастағы жұмыс компьютермен бірге сөнбейді. Жазылып қойған нәрсе тезірек жібереді."
+              },
+              "traits": [
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Walk home through the evening city without headphones",
+                "ru": "Пройтись домой по вечернему городу без наушников",
+                "kk": "Кешкі қаламен үйге құлаққапсыз жаяу қайту"
+              },
+              "feedback": {
+                "en": "Snow is falling. At the crossing stands a courier in a white helmet. He presses something on his phone once, in his glove, and drives on.",
+                "ru": "Падает снег. На перекрёстке стоит курьер в белом шлеме. Он нажимает что-то на телефоне, один раз, в перчатке, и едет дальше.",
+                "kk": "Қар жауып тұр. Қиылыста ақ дулығалы курьер тұр. Ол телефонында бірдеңені қолғаппен бір рет басып, әрі қарай кетті."
+              },
+              "fact": {
+                "en": "Programmers sit a lot, so walks, sport and sleep are not a luxury here but part of the job.",
+                "ru": "Программисты много сидят, поэтому прогулки, спорт и сон здесь не роскошь, а часть работы.",
+                "kk": "Бағдарламашылар көп отырады, сондықтан серуен, спорт және ұйқы мұнда сән-салтанат емес, жұмыстың бөлігі."
+              },
+              "traits": [
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Open your own small project for ten minutes, just for pleasure",
+                "ru": "На десять минут открыть свой маленький проект, просто для радости",
+                "kk": "Он минутқа өзіңнің шағын жобаңды ашу, тек рақат үшін"
+              },
+              "feedback": {
+                "en": "It is a program that chooses which film to watch. It has exactly one user, and it is always late for bed. Ten minutes become forty.",
+                "ru": "Это программа, которая выбирает, какой фильм посмотреть. Пользователь у неё ровно один, и спать он всегда ложится поздно. Десять минут превращаются в сорок.",
+                "kk": "Бұл - қай фильмді көруді таңдайтын бағдарлама. Оның бар-жоғы бір пайдаланушысы бар, ол әрқашан кеш ұйықтайды. Он минут қырыққа созылды."
+              },
+              "fact": {
+                "en": "Many well-known programs began as somebody's evening toy. But nobody is obliged to write code in the evenings.",
+                "ru": "Многие известные программы начинались как чья-то вечерняя игрушка. Но писать код по вечерам никто не обязан.",
+                "kk": "Көп белгілі бағдарлама біреудің кешкі ойыншығы болып басталған. Бірақ кешке код жазуға ешкім міндетті емес."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "tests",
+              "text": {
+                "en": "The morning checks are still running by themselves, once an hour. All green. You can really go home.",
+                "ru": "Утренние проверки до сих пор бегут сами, раз в час. Все зелёные. Домой можно уходить спокойно.",
+                "kk": "Таңғы тексерулер әлі сағат сайын өздігінен жүріп жатыр. Бәрі жасыл. Үйге алаңсыз қайтуға болады."
+              }
+            },
+            {
+              "unless": "tests",
+              "text": {
+                "en": "On the desk are Zhanel's three coins. Tomorrow you will begin with the checks. This time really from the beginning.",
+                "ru": "На столе лежат три монеты Жанель. Завтра день начнётся с проверок. В этот раз правда с самого начала.",
+                "kk": "Үстелде Жанельдің үш тиыны жатыр. Ертеңгі күн тексеруден басталады. Бұл жолы шынымен басынан."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
