@@ -1,0 +1,485 @@
+{
+  "keyTraits": [
+    "empathy",
+    "communication",
+    "creativity",
+    "responsibility"
+  ],
+  "match": {
+    "strong": {
+      "en": "A teacher's work seems close to you. It means seeing each person in a noisy class and looking for new ways to explain, and today that suited you. It is a tiring job, but few others change people's lives so directly.",
+      "ru": "Похоже, работа учителя тебе близка. В ней нужно видеть каждого в шумном классе и искать новые способы объяснить, и сегодня тебе это подошло. Работа непростая, но мало какая профессия так прямо меняет чью-то жизнь.",
+      "kk": "Мұғалімнің жұмысы саған жақын сияқты. Мұнда шулы сыныпта әр баланы көріп, түсіндірудің жаңа жолын іздеу керек, бүгін бұл саған сай келді. Жұмыс оңай емес, бірақ адам өмірін дәл осылай тікелей өзгертетін мамандық аз."
+    },
+    "partial": {
+      "en": "Some parts of a teacher's day suit you and some raise doubts. You can also teach adults, run a club, make online lessons or write textbooks. Think about what you liked more: the subject itself or the people.",
+      "ru": "Что-то в дне учителя тебе подходит, а что-то вызывает сомнения. Учить можно и взрослых, вести кружок, делать онлайн-уроки или писать учебники. Подумай, что тебе ближе: сам предмет или люди.",
+      "kk": "Мұғалім күнінің бір бөлігі саған сай, бір бөлігі күмән тудырады. Ересектерді оқытуға, үйірме жүргізуге, онлайн сабақ жасауға не оқулық жазуға да болады. Саған не жақынырақ екенін ойлан: пәннің өзі ме, әлде адамдар ма."
+    },
+    "weak": {
+      "en": "A school day from the other side of the desk probably is not for you. It is an honest result, and now you may look at your own teachers differently. Your strengths below will be useful elsewhere.",
+      "ru": "Школьный день по ту сторону учительского стола - скорее всего, не твоё. Это честный результат, и, возможно, теперь собственные учителя видятся тебе немного иначе. Сильные стороны ниже пригодятся в другом деле.",
+      "kk": "Мектеп күнін мұғалім үстелінің арғы жағынан көру саған сай емес сияқты. Бұл - шынайы нәтиже, мүмкін енді өз мұғалімдеріңе басқаша қарайтын шығарсың. Төмендегі мықты жақтарың басқа істе керек болады."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen mathematics and physics: this is the UNT pair for future mathematics teachers.",
+      "ru": "Подтяни математику и физику: это пара предметов ЕНТ для будущих учителей математики.",
+      "kk": "Математика мен физиканы күшейт: бұл - болашақ математика мұғалімдеріне арналған ҰБТ пәндерінің жұбы."
+    },
+    {
+      "en": "Read \"How to Solve It\" by George Pólya: how to help someone find the answer on their own.",
+      "ru": "Почитай «Как решать задачу» Дьёрдя Пойа: как помочь человеку самому прийти к ответу.",
+      "kk": "Дьёрдь Пойаның «How to Solve It» (орысша «Как решать задачу») кітабын оқы: адамға жауапты өзі табуға қалай көмектесуге болады."
+    },
+    {
+      "en": "Help a younger student with one topic for a month. Watch what brings you joy and what makes you tired.",
+      "ru": "Помоги кому-то младше с одной темой в течение месяца. Понаблюдай, что приносит радость, а что утомляет.",
+      "kk": "Өзіңнен кіші оқушыға бір ай бойы бір тақырыптан көмектес. Не қуантып, не шаршататынын байқа."
+    }
+  ],
+  "stories": [
+    {
+      "id": "silence",
+      "title": {
+        "en": "The boy who stopped answering",
+        "ru": "Мальчик, который перестал отвечать",
+        "kk": "Жауап беруді қойған бала"
+      },
+      "summary": {
+        "en": "The best student in the class hands in an empty sheet.",
+        "ru": "Лучший ученик класса сдаёт пустой лист.",
+        "kk": "Сыныптағы үздік оқушы бос парақ тапсырды."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "An empty sheet",
+            "ru": "Пустой лист",
+            "kk": "Бос парақ"
+          },
+          "place": "classroom",
+          "situation": {
+            "en": "You teach mathematics at a school in Karaganda. After a short test Daniyar, 13, hands in an empty sheet. A month ago he solved everything first. The class is noisy, the lesson has only just begun.",
+            "ru": "Ты преподаёшь математику в школе Караганды. После короткой проверочной тринадцатилетний Данияр сдаёт пустой лист. Месяц назад он решал всё первым. В классе шумно, урок только начался.",
+            "kk": "Сен Қарағандыдағы мектепте математикадан сабақ бересің. Қысқа тексеру жұмысынан кейін 13 жастағы Данияр бос парақ тапсырды. Бір ай бұрын бәрін бірінші шығаратын. Сыныпта шу, сабақ енді ғана басталды."
+          },
+          "visitor": {
+            "id": "student",
+            "name": {
+              "en": "Daniyar, student",
+              "ru": "Данияр, ученик",
+              "kk": "Данияр, оқушы"
+            },
+            "line": {
+              "en": "I just don't want to. Give me a two and that's it.",
+              "ru": "Просто не хочу. Поставьте двойку, и всё.",
+              "kk": "Жай ғана қаламаймын. «Екі» қойыңыз да, болды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put the sheet away without a mark and ask him to stay after class",
+                "ru": "Убрать лист без оценки и попросить его остаться после урока",
+                "kk": "Парақты бағасыз алып қойып, сабақтан кейін қалуын сұрау"
+              },
+              "feedback": {
+                "en": "Daniyar looks surprised and nods. The others notice it, and someone asks loudly why he may do nothing. You have to answer that too.",
+                "ru": "Данияр удивлённо кивает. Остальные это замечают, и кто-то громко спрашивает, почему ему можно ничего не делать. Ответить нужно и на это.",
+                "kk": "Данияр таңданып басын изеді. Басқалар мұны байқап, біреуі неге оған ештеңе істемеуге болады деп дауыстап сұрады. Оған да жауап беру керек."
+              },
+              "fact": {
+                "en": "Twenty-five people look at every decision a teacher makes. Being kind to one and fair to all at the same time is an art.",
+                "ru": "На каждое решение учителя смотрят двадцать пять человек. Быть добрым к одному и справедливым ко всем сразу - целое искусство.",
+                "kk": "Мұғалімнің әр шешіміне жиырма бес адам қарап отырады. Біреуге мейірімді, бәріне бірдей әділ болу - нағыз өнер."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Turn the test into a game where the class solves it in teams",
+                "ru": "Превратить проверочную в игру, где класс решает командами",
+                "kk": "Тексеру жұмысын сынып топпен шығаратын ойынға айналдыру"
+              },
+              "feedback": {
+                "en": "The class comes alive, and Daniyar whispers one correct answer to his team. Half of the planned topic has to be moved to tomorrow.",
+                "ru": "Класс оживает, и Данияр шёпотом подсказывает команде один верный ответ. Половину новой темы приходится перенести на завтра.",
+                "kk": "Сынып жанданып кетті, Данияр тобына бір дұрыс жауапты сыбырлап айтты. Жаңа тақырыптың жартысын ертеңге қалдыруға тура келді."
+              },
+              "fact": {
+                "en": "A lesson almost never goes according to the plan. Experienced teachers keep two or three spare ideas in their heads.",
+                "ru": "Урок почти никогда не идёт по плану. Опытные учителя держат в голове две-три запасные идеи.",
+                "kk": "Сабақ ешқашан дерлік жоспар бойынша өтпейді. Тәжірибелі мұғалімдердің басында екі-үш қосалқы идея жүреді."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give the mark honestly and go on with the lesson",
+                "ru": "Честно поставить оценку и продолжить урок",
+                "kk": "Бағаны әділ қойып, сабақты жалғастыру"
+              },
+              "feedback": {
+                "en": "The lesson goes smoothly, and the rules are the same for everyone. Daniyar turns to the window and does not open his notebook again.",
+                "ru": "Урок идёт ровно, правила одинаковы для всех. Данияр отворачивается к окну и больше не открывает тетрадь.",
+                "kk": "Сабақ бірқалыпты өтті, ереже бәріне бірдей. Данияр терезеге бұрылып, дәптерін қайта ашпады."
+              },
+              "fact": {
+                "en": "A mark shows the result but not the reason. Teachers often think about one student's face all evening.",
+                "ru": "Оценка показывает результат, но не причину. Учителя нередко весь вечер думают о лице одного ученика.",
+                "kk": "Баға нәтижені көрсетеді, себебін емес. Мұғалімдер кейде кешке дейін бір оқушының жүзін ойлап жүреді."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Between two bells",
+            "ru": "Между двумя звонками",
+            "kk": "Екі қоңырау арасында"
+          },
+          "place": "corridor",
+          "situation": {
+            "en": "It is break time. Daniyar is standing alone by the lockers. You have ten minutes, a pile of notebooks in your hands and another class after the bell.",
+            "ru": "Перемена. Данияр стоит один у шкафчиков. У тебя десять минут, стопка тетрадей в руках и другой класс после звонка.",
+            "kk": "Үзіліс. Данияр шкафтардың жанында жалғыз тұр. Сенде он минут, қолыңда бір бума дәптер, қоңыраудан кейін басқа сынып бар."
+          },
+          "visitor": {
+            "id": "student",
+            "name": {
+              "en": "Daniyar, student",
+              "ru": "Данияр, ученик",
+              "kk": "Данияр, оқушы"
+            },
+            "line": {
+              "en": "You'll call my mother now, won't you?",
+              "ru": "Вы теперь маме позвоните, да?",
+              "kk": "Енді анама қоңырау шаласыз, иә?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say that you are worried, not angry, and listen",
+                "ru": "Сказать, что ты не злишься, а волнуешься, и послушать",
+                "kk": "Ашуланбай, алаңдап тұрғаныңды айтып, тыңдау"
+              },
+              "feedback": {
+                "en": "After a long silence he says that classmates laugh at him and call him a calculator. Now he prefers to know nothing. The bell rings in the middle of the sentence.",
+                "ru": "После долгой паузы он говорит, что одноклассники смеются над ним и зовут калькулятором. Теперь проще ничего не знать. Звонок обрывает его на полуслове.",
+                "kk": "Ұзақ үнсіздіктен кейін ол сыныптастары өзін «калькулятор» деп күлетінін айтты. Енді ештеңе білмеген оңай екен. Қоңырау сөзін бөліп жіберді."
+              },
+              "fact": {
+                "en": "Students open up at the most inconvenient moments. A teacher gets two minutes in a corridor, not an hour in a quiet office.",
+                "ru": "Ученики открываются в самые неудобные моменты. У учителя есть две минуты в коридоре, а не час в тихом кабинете.",
+                "kk": "Оқушылар ең ыңғайсыз сәтте сырын айтады. Мұғалімде тыныш кабинеттегі бір сағат емес, дәліздегі екі минут қана болады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give him a tricky puzzle and say: no marks, just for fun",
+                "ru": "Дать ему хитрую задачу и сказать: без оценок, просто так",
+                "kk": "Оған қулығы бар есеп беріп: бағасыз, жай қызық үшін деу"
+              },
+              "feedback": {
+                "en": "He turns the paper over twice, and his eyes light up. He says nothing about the reason. But after the next lesson the solution is on your desk.",
+                "ru": "Он дважды переворачивает листок, и глаза загораются. О причине он ничего не говорит. Но после следующего урока решение лежит у тебя на столе.",
+                "kk": "Ол парақты екі рет аударып, көзі жанып кетті. Себебі туралы ештеңе айтпады. Бірақ келесі сабақтан кейін шешуі үстеліңде жатты."
+              },
+              "fact": {
+                "en": "Interest is stronger than control, but it does not work on everyone and not every day. Teachers try again and again.",
+                "ru": "Интерес сильнее контроля, но действует не на всех и не каждый день. Учителя пробуют снова и снова.",
+                "kk": "Қызығушылық бақылаудан күшті, бірақ ол бәріне бірдей және күн сайын әсер ете бермейді. Мұғалімдер қайта-қайта байқап көреді."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Promise to talk after lessons, because the next class is waiting",
+                "ru": "Пообещать поговорить после уроков, потому что ждёт другой класс",
+                "kk": "Басқа сынып күтіп тұрғандықтан, сабақтан кейін сөйлесуге уәде беру"
+              },
+              "feedback": {
+                "en": "The next class starts on time. In the afternoon you find him at the gate, already half on his way home, and he answers in one word.",
+                "ru": "Следующий класс начинает вовремя. После уроков ты догоняешь Данияра уже у ворот, и отвечает он односложно.",
+                "kk": "Келесі сынып уақытында басталды. Сабақтан кейін Даниярды қақпа алдында қуып жеттің, ол бір сөзбен ғана жауап берді."
+              },
+              "fact": {
+                "en": "Teachers are short of time, not of kindness. This is one of the saddest things in the profession.",
+                "ru": "Учителям часто не хватает времени, а не доброты. Это одна из самых грустных сторон профессии.",
+                "kk": "Мұғалімдерге көбіне мейірім емес, уақыт жетпейді. Бұл - мамандықтың ең мұңды жақтарының бірі."
+              },
+              "traits": [
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Thirty notebooks",
+            "ru": "Тридцать тетрадей",
+            "kk": "Отыз дәптер"
+          },
+          "place": "staffroom",
+          "situation": {
+            "en": "A free hour in the teachers' room. There are thirty notebooks on the desk, tomorrow's lesson is not ready, and a colleague has left a cake for everyone. In Daniyar's notebook there is a drawing: a small figure among laughing faces.",
+            "ru": "Свободный час в учительской. На столе тридцать тетрадей, завтрашний урок не готов, а коллега оставила для всех торт. В тетради Данияра рисунок: маленькая фигурка среди смеющихся лиц.",
+            "kk": "Мұғалімдер бөлмесінде бос сағат. Үстелде отыз дәптер, ертеңгі сабақ дайын емес, әріптесің бәріне торт қалдырып кетіпті. Данияр дәптерінде сурет бар: күлген жүздердің ортасындағы кішкентай адам."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Prepare a lesson where different people are strong in different ways",
+                "ru": "Подготовить урок, где каждый силён в чём-то своём",
+                "kk": "Әркім өзінше мықты болатын сабақ дайындау"
+              },
+              "feedback": {
+                "en": "One task needs a drawing, another one needs a guess, a third one needs calculation. The notebooks will have to go home with you.",
+                "ru": "Одна задача требует рисунка, другая - догадки, третья - расчёта. Тетради придётся взять домой.",
+                "kk": "Бір тапсырмаға сурет, екіншісіне тапқырлық, үшіншісіне есеп керек. Дәптерлерді үйге алып кетуге тура келеді."
+              },
+              "fact": {
+                "en": "A good lesson of forty minutes can take two hours to prepare. Nobody sees these hours.",
+                "ru": "Хороший урок на сорок минут можно готовить два часа. Этих часов никто не видит.",
+                "kk": "Қырық минуттық жақсы сабақты екі сағат дайындауға болады. Бұл сағаттарды ешкім көрмейді."
+              },
+              "traits": [
+                "creativity",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Show the drawing to the school psychologist and ask for advice",
+                "ru": "Показать рисунок школьному психологу и попросить совета",
+                "kk": "Суретті мектеп психологына көрсетіп, кеңес сұрау"
+              },
+              "feedback": {
+                "en": "The psychologist has noticed the same thing in this class and suggests working together. It is easier when you are not alone, but the hour is gone.",
+                "ru": "Психолог замечает в этом классе то же самое и предлагает действовать вместе. Вдвоём легче, но свободный час закончился.",
+                "kk": "Психолог бұл сыныптан дәл соны байқап жүр екен, бірге әрекет етуді ұсынды. Екеулеп жеңілірек, бірақ бос сағат бітіп қалды."
+              },
+              "fact": {
+                "en": "A teacher is not alone in a school: there are psychologists, class teachers and the administration. Asking them early is better than asking late.",
+                "ru": "Учитель в школе не один: есть психолог, классный руководитель, администрация. Лучше спросить их рано, чем поздно.",
+                "kk": "Мектепте мұғалім жалғыз емес: психолог, сынып жетекшісі, әкімшілік бар. Олардан кеш емес, ерте сұраған жақсы."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Check ten notebooks, eat a piece of cake and breathe out",
+                "ru": "Проверить десять тетрадей, съесть кусок торта и выдохнуть",
+                "kk": "Он дәптер тексеріп, бір тілім торт жеп, дем алу"
+              },
+              "feedback": {
+                "en": "Twenty minutes of silence give you strength. Twenty notebooks are still waiting, but the next lesson begins with a smile.",
+                "ru": "Двадцать минут тишины возвращают силы. Двадцать тетрадей всё ещё ждут, но следующий урок начинается с улыбки.",
+                "kk": "Жиырма минут тыныштық күш берді. Жиырма дәптер әлі күтіп тұр, бірақ келесі сабақ күлкімен басталды."
+              },
+              "fact": {
+                "en": "A tired teacher explains worse and gets angry faster. Rest here is also part of caring about students.",
+                "ru": "Уставший учитель хуже объясняет и быстрее сердится. Отдых здесь - тоже забота об учениках.",
+                "kk": "Шаршаған мұғалім нашар түсіндіреді, тез ашуланады. Мұнда демалыс та - оқушыларға қамқорлық."
+              },
+              "traits": [
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "A worried mother",
+            "ru": "Встревоженная мама",
+            "kk": "Алаңдаған ана"
+          },
+          "place": "staffroom",
+          "situation": {
+            "en": "Daniyar's mother has come herself, right from work. She has seen the marks in the electronic diary. You already guess that he is being teased, but he does not want to talk about it at home.",
+            "ru": "Мама Данияра приходит сама, прямо с работы. Она видела оценки в электронном дневнике. Ты уже догадываешься о насмешках, но сам Данияр дома о них молчит.",
+            "kk": "Даниярдың анасы жұмыстан тура өзі келді. Ол электрондық күнделіктегі бағаларды көрген. Оны мазақ ететінін сен сезіп отырсың, бірақ Данияр үйде бұл туралы айтпайды."
+          },
+          "visitor": {
+            "id": "mother",
+            "name": {
+              "en": "Aigul, Daniyar's mother",
+              "ru": "Айгуль, мама Данияра",
+              "kk": "Айгүл, Даниярдың анасы"
+            },
+            "line": {
+              "en": "Is he lazy? Shall I take away his phone?",
+              "ru": "Он ленится? Может, забрать у него телефон?",
+              "kk": "Ол жалқауланып жүр ме? Телефонын алып қойсам ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say that it is not laziness and suggest talking with Daniyar together",
+                "ru": "Сказать, что это не лень, и предложить поговорить вместе с Данияром",
+                "kk": "Бұл жалқаулық емес екенін айтып, Даниярмен бірге сөйлесуді ұсыну"
+              },
+              "feedback": {
+                "en": "Aigul breathes out. You agree to talk tomorrow, all three of you. Daniyar may be offended that you spoke at all, and you will have to be honest about it.",
+                "ru": "Айгуль выдыхает. Вы договариваетесь завтра поговорить втроём. Данияр может обидеться, что разговор вообще был, и об этом придётся сказать ему честно.",
+                "kk": "Айгүл жеңілдеп қалды. Ертең үшеулеп сөйлесуге келістіңдер. Данияр мұндай әңгіме болғанына ренжуі мүмкін, оған бұл туралы ашық айту керек."
+              },
+              "fact": {
+                "en": "A teacher often stands between a child and a parent. Keeping the trust of both is one of the hardest parts of the job.",
+                "ru": "Учитель часто стоит между ребёнком и родителем. Сохранить доверие обоих - одна из самых трудных частей работы.",
+                "kk": "Мұғалім көбіне бала мен ата-ананың ортасында тұрады. Екеуінің де сенімін сақтау - жұмыстың ең қиын бөліктерінің бірі."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Show his work over two months and tell only the facts",
+                "ru": "Показать его работы за два месяца и говорить только о фактах",
+                "kk": "Оның екі айлық жұмысын көрсетіп, тек деректі айту"
+              },
+              "feedback": {
+                "en": "She sees for herself that the fall began on one exact day. She asks what happened then, and you answer that it is better to ask Daniyar.",
+                "ru": "Она сама видит, что спад начался в один конкретный день. Она спрашивает, что тогда случилось, и ты советуешь узнать у самого Данияра.",
+                "kk": "Төмендеу нақты бір күннен басталғанын ол өзі көрді. Сол күні не болғанын сұрады, ал сен мұны Даниярдың өзінен сұраған дұрыс дедің."
+              },
+              "fact": {
+                "en": "Parents hear emotions better than numbers, but facts help everyone to calm down. Keeping examples of students' work is very useful.",
+                "ru": "Эмоции родители слышат лучше, чем цифры, но успокоиться помогают именно факты. Поэтому учителя хранят работы учеников.",
+                "kk": "Ата-аналар сандардан гөрі сезімді жақсы естиді, бірақ сабырға келуге дерек көмектеседі. Сондықтан мұғалімдер оқушылардың жұмысын сақтайды."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tell her everything about the teasing right away",
+                "ru": "Сразу рассказать ей всё про насмешки",
+                "kk": "Мазақ туралы бәрін бірден айтып беру"
+              },
+              "feedback": {
+                "en": "Aigul thanks you and wants to call the other parents this evening. The problem will not be hidden, but Daniyar learns about it from the class chat.",
+                "ru": "Айгуль благодарит и хочет сегодня же звонить другим родителям. Проблему уже не скрыть, но Данияр узнаёт об этом из чата класса.",
+                "kk": "Айгүл рахмет айтып, басқа ата-аналарға бүгін-ақ қоңырау шалмақ болды. Мәселе енді жасырылмайды, бірақ Данияр мұны сынып чатынан білді."
+              },
+              "fact": {
+                "en": "If a child is in danger, a teacher must not keep it secret. The hard thing is to understand where the danger begins.",
+                "ru": "Если ребёнку грозит опасность, учитель не должен хранить секрет. Сложно понять, где эта опасность начинается.",
+                "kk": "Балаға қауіп төнсе, мұғалім оны құпия сақтамауы керек. Қиыны - қауіптің қай жерден басталатынын түсіну."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The quiet classroom",
+            "ru": "Тихий класс",
+            "kk": "Тыныш сынып"
+          },
+          "place": "classroom",
+          "situation": {
+            "en": "The lessons are over. On the board there are still traces of chalk. Tomorrow you have a lesson with Daniyar's class, and everything that was said today will be in the room.",
+            "ru": "Уроки закончились. На доске остались следы мела. Завтра урок в классе Данияра, и всё сказанное сегодня тоже будет в этой комнате.",
+            "kk": "Сабақтар бітті. Тақтада бордың іздері қалған. Ертең Данияр сыныбында сабақ бар, бүгін айтылғанның бәрі сол бөлмеде болады."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Plan to start with a story about famous people who were laughed at",
+                "ru": "Начать завтра с истории об известных людях, над которыми смеялись",
+                "kk": "Ертең сабақты кезінде мазақ болған атақты адамдар туралы әңгімеден бастау"
+              },
+              "feedback": {
+                "en": "You find three good stories and a problem to go with each. Whether they will listen, nobody knows until tomorrow.",
+                "ru": "Находятся три хорошие истории и задача к каждой. Услышат ли они, до завтра не знает никто.",
+                "kk": "Үш жақсы әңгіме және әрқайсысына бір есеп табылды. Олар тыңдай ма, ертеңге дейін ешкім білмейді."
+              },
+              "fact": {
+                "en": "A lesson in mathematics is never only about mathematics. Students remember how they felt in your class for years.",
+                "ru": "Урок математики никогда не бывает только о математике. Ученики годами помнят, как они себя чувствовали на твоих уроках.",
+                "kk": "Математика сабағы ешқашан тек математика туралы болмайды. Оқушылар сенің сабағыңда не сезгенін жылдар бойы ұмытпайды."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write a short plan: who to talk to and what to watch",
+                "ru": "Записать короткий план: с кем поговорить и за чем наблюдать",
+                "kk": "Қысқа жоспар жазу: кіммен сөйлесу, нені бақылау керек"
+              },
+              "feedback": {
+                "en": "Five lines calm your thoughts. One of them says: do not praise Daniyar too loudly. It is a small thing, but it matters now.",
+                "ru": "Пять строк приводят мысли в порядок. Одна из них: не хвалить Данияра слишком громко. Мелочь, но сейчас она важна.",
+                "kk": "Бес жол ойыңды реттеді. Солардың бірі: Даниярды тым дауыстап мақтамау. Ұсақ нәрсе, бірақ қазір маңызды."
+              },
+              "fact": {
+                "en": "Teachers notice changes over weeks, not in one day. Without notes it is easy to miss that things are getting better.",
+                "ru": "Учителя замечают перемены за недели, а не за день. Без записей легко пропустить, что становится лучше.",
+                "kk": "Мұғалімдер өзгерісті бір күнде емес, апталап байқайды. Жазбасыз жақсарып келе жатқанын байқамай қалу оңай."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Leave the day at school and go for a walk with friends",
+                "ru": "Оставить этот день в школе и пойти гулять с друзьями",
+                "kk": "Бұл күнді мектепте қалдырып, достармен серуендеу"
+              },
+              "feedback": {
+                "en": "For two hours you do not think about school. Then a message comes from Daniyar: he has solved the puzzle in another way.",
+                "ru": "Два часа мысли о школе не приходят. Потом приходит сообщение от Данияра: задачу можно решить ещё одним способом.",
+                "kk": "Екі сағат бойы мектеп ойыңа келмеді. Сосын Даниярдан хабарлама келді: есепті тағы бір жолмен шығаруға болады екен."
+              },
+              "fact": {
+                "en": "Teachers who have their own life outside school stay in the profession longer. This is learned only with time.",
+                "ru": "Учителя, у которых есть своя жизнь вне школы, дольше остаются в профессии. Этому учатся только со временем.",
+                "kk": "Мектептен тыс өз өмірі бар мұғалімдер мамандықта ұзағырақ қалады. Мұны тек уақыт үйретеді."
+              },
+              "traits": [
+                "resilience",
+                "empathy"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

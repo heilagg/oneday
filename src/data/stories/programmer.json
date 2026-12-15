@@ -1,0 +1,483 @@
+{
+  "keyTraits": [
+    "analysis",
+    "attention",
+    "creativity",
+    "communication"
+  ],
+  "match": {
+    "strong": {
+      "en": "A programmer's work seems close to you. It means hunting for causes, checking small details and agreeing with people, and today that suited you. You can start at home this week, and that is rare among careers.",
+      "ru": "Похоже, работа программиста тебе близка. В ней нужно искать причины, проверять мелочи и договариваться с людьми, и сегодня тебе это подошло. Начать можно дома уже на этой неделе, для профессий это редкость.",
+      "kk": "Бағдарламашының жұмысы саған жақын сияқты. Мұнда себебін іздеу, ұсақ нәрсені тексеру және адамдармен келісу керек, бүгін бұл саған сай келді. Оны үйде осы аптада-ақ бастауға болады, мамандықтар арасында мұндай сирек."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some do not. IT is wide: there are testers, designers, analysts and project managers who work next to programmers but spend less time with code. Think about which hour of the day went fastest.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то нет. IT - широкая сфера: рядом с программистами работают тестировщики, дизайнеры, аналитики и менеджеры, которые меньше сидят над кодом. Вспомни, какой час дня пролетел быстрее всего.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі сай емес. IT саласы кең: бағдарламашылардың жанында тестілеушілер, дизайнерлер, талдаушылар мен менеджерлер жұмыс істейді, олар кодпен азырақ отырады. Күннің қай сағаты тез өтіп кеткенін есіңе түсір."
+    },
+    "weak": {
+      "en": "Long hours of hunting for one mistake probably are not for you, and that is fine. Digital skills help in any career, so nothing is lost. Look at your strengths below and try a day with more people or movement.",
+      "ru": "Часами искать одну ошибку - скорее всего, не твоё, и это нормально. Цифровые навыки пригодятся в любой профессии, так что ничего не потеряно. Посмотри на свои сильные стороны ниже и попробуй день, где больше людей или движения.",
+      "kk": "Бір қатені сағаттап іздеу саған сай емес сияқты, бұл қалыпты жағдай. Цифрлық дағды кез келген мамандықта керек, сондықтан ештеңе жоғалған жоқ. Төмендегі мықты жақтарыңа қара да, адамы не қозғалысы көбірек күнді байқап көр."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen mathematics and informatics: this is the UNT pair for IT programmes.",
+      "ru": "Подтяни математику и информатику: это пара предметов ЕНТ для IT-специальностей.",
+      "kk": "Математика мен информатиканы күшейт: бұл - IT мамандықтарына арналған ҰБТ пәндерінің жұбы."
+    },
+    {
+      "en": "Read \"Grokking Algorithms\" by Aditya Bhargava: algorithms in pictures, for beginners.",
+      "ru": "Почитай «Грокаем алгоритмы» Адитьи Бхаргавы: алгоритмы в картинках для начинающих.",
+      "kk": "Адитья Бхаргаваның «Grokking Algorithms» (орысша «Грокаем алгоритмы») кітабын оқы: жаңадан бастағандарға суреттермен түсіндірілген алгоритмдер."
+    },
+    {
+      "en": "Make one tiny useful program, for example one that counts your average mark, and show it to a friend.",
+      "ru": "Сделай одну маленькую полезную программу, например для подсчёта среднего балла, и покажи другу.",
+      "kk": "Бір шағын пайдалы бағдарлама жаса, мысалы орташа бағаңды есептейтін, және оны досыңа көрсет."
+    }
+  ],
+  "stories": [
+    {
+      "id": "payment",
+      "title": {
+        "en": "The payment that fails",
+        "ru": "Оплата, которая не проходит",
+        "kk": "Өтпей қойған төлем"
+      },
+      "summary": {
+        "en": "Users cannot pay, and the mistake hides in a place nobody expects.",
+        "ru": "Пользователи не могут заплатить, а ошибка прячется там, где её никто не ждёт.",
+        "kk": "Қолданушылар төлей алмай жатыр, ал қате ешкім күтпеген жерде жасырынған."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "Messages since night",
+            "ru": "Сообщения с ночи",
+            "kk": "Түннен бергі хабарламалар"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You work on a food delivery app in Almaty. Since night some users have not been able to pay. The last update came out yesterday, and part of it is your code. Your team lead is already by your desk.",
+            "ru": "Ты работаешь над приложением доставки еды в Алматы. С ночи часть пользователей не может заплатить. Последнее обновление вышло вчера, и часть кода в нём твоя. Тимлид уже стоит у твоего стола.",
+            "kk": "Сен Алматыдағы тамақ жеткізу қосымшасында жұмыс істейсің. Түннен бері қолданушылардың бір бөлігі төлей алмай жатыр. Соңғы жаңарту кеше шықты, ондағы кодтың бір бөлігі сенікі. Команда жетекшісі үстеліңнің жанында тұр."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, команда жетекшісі"
+            },
+            "line": {
+              "en": "People write to us every five minutes. What should I tell them?",
+              "ru": "Нам пишут каждые пять минут. Что мне им ответить?",
+              "kk": "Бізге бес минут сайын жазып жатыр. Оларға не деп жауап берейін?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say honestly that the cause is unknown and promise news in an hour",
+                "ru": "Честно сказать, что причина неизвестна, и обещать новости через час",
+                "kk": "Себебі әлі белгісіз екенін ашық айтып, бір сағаттан кейін хабар беруге уәде ету"
+              },
+              "feedback": {
+                "en": "Aigerim writes to the users, and the angry messages slow down. Now you have one hour, and everybody is looking at the clock.",
+                "ru": "Айгерим пишет пользователям, и поток сердитых сообщений слабеет. Теперь у тебя есть один час, и все смотрят на часы.",
+                "kk": "Айгерім қолданушыларға жазды, ашулы хабарламалар азайды. Енді сенде бір сағат бар, бәрі сағатқа қарап отыр."
+              },
+              "fact": {
+                "en": "Programmers do not only write code. Explaining a problem to people who do not know code happens almost every day.",
+                "ru": "Программисты не только пишут код. Объяснять проблему людям, которые в коде не разбираются, приходится почти каждый день.",
+                "kk": "Бағдарламашылар тек код жазбайды. Кодты түсінбейтін адамдарға мәселені түсіндіру күн сайын дерлік керек болады."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Bring back yesterday's version, then look for the cause",
+                "ru": "Вернуть вчерашнюю версию, а потом искать причину",
+                "kk": "Кешегі нұсқаны қайтарып, себебін кейін іздеу"
+              },
+              "feedback": {
+                "en": "In ten minutes most payments work again. But the new feature that the marketing team advertised this morning disappears too, and they come with questions.",
+                "ru": "Через десять минут большая часть оплат снова проходит. Но вместе с ошибкой исчезает новая функция, которую отдел маркетинга утром рекламировал, и они приходят с вопросами.",
+                "kk": "Он минуттан кейін төлемдердің көбі қайта өте бастады. Бірақ қатемен бірге маркетинг бөлімі таңертең жарнамалаған жаңа функция да жоғалып, олар сұрақпен келді."
+              },
+              "fact": {
+                "en": "Teams often stop the harm first and study the cause calmly later. A quick step back is a normal tool, not a defeat.",
+                "ru": "Команды часто сначала останавливают вред, а причину спокойно изучают потом. Быстрый шаг назад - обычный инструмент, а не поражение.",
+                "kk": "Командалар көбіне алдымен зиянды тоқтатып, себебін кейін асықпай зерттейді. Тез артқа қайту - жеңіліс емес, кәдімгі құрал."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Reread your own part of the code first",
+                "ru": "Сначала перечитать свою часть кода",
+                "kk": "Алдымен кодтың өз бөлігін қайта оқып шығу"
+              },
+              "feedback": {
+                "en": "Your part looks fine, and that calms you down. But forty minutes are gone, and Aigerim still has nothing to tell the users.",
+                "ru": "В твоей части всё в порядке, и это успокаивает. Но сорок минут прошло, а Айгерим всё ещё нечего сказать пользователям.",
+                "kk": "Сенің бөлігіңде бәрі дұрыс екен, бұл тыныштандырады. Бірақ қырық минут өтті, ал Айгерімнің қолданушыларға айтар сөзі әлі жоқ."
+              },
+              "fact": {
+                "en": "Everyone here makes mistakes in code, including people with twenty years of experience. The skill is to look for a cause, not for somebody to blame.",
+                "ru": "Ошибки в коде бывают у всех, даже у людей с двадцатилетним опытом. Важно уметь искать причину, а не виноватого.",
+                "kk": "Кодта бәрі қателеседі, тіпті жиырма жылдық тәжірибесі барлар да. Кінәліні емес, себебін іздей білу маңызды."
+              },
+              "traits": [
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Clues on the screen",
+            "ru": "Улики на экране",
+            "kk": "Экрандағы белгілер"
+          },
+          "place": "server",
+          "situation": {
+            "en": "In the server room a screen shows thousands of lines: this is the log, a diary of everything the app does. Errors repeat, but not for everyone. Somewhere here is the answer.",
+            "ru": "В серверной на экране тысячи строк: это журнал, дневник всего, что делает приложение. Ошибки повторяются, но не у всех. Где-то здесь ответ.",
+            "kk": "Сервер бөлмесіндегі экранда мыңдаған жол тұр: бұл - журнал, қосымша істеген нәрсенің бәрі жазылған күнделік. Қателер қайталанады, бірақ бәрінде емес. Жауап осы жерде."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Compare users who can pay with those who cannot",
+                "ru": "Сравнить тех, кто может заплатить, с теми, кто не может",
+                "kk": "Төлей алатындар мен төлей алмайтындарды салыстыру"
+              },
+              "feedback": {
+                "en": "After half an hour a pattern appears: payments fail only on old phones with a discount. It is boring work, but the search is now a hundred times smaller.",
+                "ru": "Через полчаса видна закономерность: оплата не проходит только на старых телефонах и только со скидкой. Работа скучная, зато искать теперь нужно в сто раз меньше.",
+                "kk": "Жарты сағаттан кейін заңдылық көрінді: төлем тек ескі телефондарда және жеңілдік болғанда ғана өтпейді. Жұмыс қызықсыз, бірақ енді іздейтін жер жүз есе азайды."
+              },
+              "fact": {
+                "en": "A lot of programming looks like detective work. The computer does exactly what it was told, and you find out what that really was.",
+                "ru": "Программирование во многом похоже на работу детектива. Компьютер делает ровно то, что ему сказали, а ты выясняешь, что же ему сказали на самом деле.",
+                "kk": "Бағдарламалау көбіне детективтің жұмысына ұқсайды. Компьютер өзіне не айтылса, дәл соны істейді, ал сен оған шынымен не айтылғанын анықтайсың."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Take an old phone from the drawer and repeat the mistake",
+                "ru": "Достать из ящика старый телефон и повторить ошибку",
+                "kk": "Жәшіктен ескі телефонды алып, қатені қайталап көру"
+              },
+              "feedback": {
+                "en": "On the third try the payment fails right in your hands. Now the mistake can be caught. The battery dies twice, and half the morning goes on charging.",
+                "ru": "С третьей попытки оплата ломается прямо у тебя в руках. Теперь ошибку можно поймать. Телефон дважды разряжается, и пол-утра уходит на зарядку.",
+                "kk": "Үшінші рет көргенде төлем дәл қолыңда бұзылды. Енді қатені ұстауға болады. Телефонның қуаты екі рет бітіп, таңның жартысы зарядтауға кетті."
+              },
+              "fact": {
+                "en": "A mistake that can be repeated is half solved. The worst ones appear once a week and only for one person.",
+                "ru": "Ошибка, которую можно повторить, уже наполовину решена. Хуже всего те, что появляются раз в неделю и только у одного человека.",
+                "kk": "Қайталауға болатын қатенің жартысы шешілді деуге болады. Ең қиыны - аптасына бір рет, бір ғана адамда шығатыны."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the team chat whether anyone has seen this before",
+                "ru": "Спросить в чате команды, встречал ли кто-то такое",
+                "kk": "Команда чатында мұндайды біреу көрген-көрмегенін сұрау"
+              },
+              "feedback": {
+                "en": "Arman remembers a similar case two years ago and sends a link. It saves an hour, but three more people now offer their own theories.",
+                "ru": "Арман вспоминает похожий случай двухлетней давности и присылает ссылку. Час сэкономлен, но ещё три человека теперь предлагают свои версии.",
+                "kk": "Арман екі жыл бұрынғы ұқсас жағдайды есіне алып, сілтеме жіберді. Бір сағат үнемделді, бірақ енді тағы үш адам өз болжамын айтып жатыр."
+              },
+              "fact": {
+                "en": "Asking for help is part of the job. Programmers search the internet and ask colleagues all the time, and nobody is ashamed of it.",
+                "ru": "Просить помощи - часть работы. Программисты постоянно ищут ответы в интернете и спрашивают коллег, и никто этого не стесняется.",
+                "kk": "Көмек сұрау - жұмыстың бір бөлігі. Бағдарламашылар үнемі интернеттен іздейді, әріптестерінен сұрайды, бұдан ешкім ұялмайды."
+              },
+              "traits": [
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "One short line",
+            "ru": "Одна короткая строка",
+            "kk": "Бір қысқа жол"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The cause is found: on old phones the discount is rounded differently, and the bank sees two different sums. The fix looks like one line of code. Nobody will disturb you for two hours.",
+            "ru": "Причина найдена: на старых телефонах скидка округляется иначе, и банк видит две разные суммы. Исправление похоже на одну строку кода. Два часа тебя никто не будет отвлекать.",
+            "kk": "Себебі табылды: ескі телефондарда жеңілдік басқаша дөңгелектеледі, сондықтан банк екі түрлі сома көреді. Түзету бір жол код сияқты көрінеді. Екі сағат бойы сені ешкім алаңдатпайды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Fix the line and write tests for strange prices",
+                "ru": "Исправить строку и написать проверки для странных цен",
+                "kk": "Жолды түзетіп, ерекше бағаларға тексеру жазу"
+              },
+              "feedback": {
+                "en": "The fix takes a minute and the tests take two hours. One of them finds the same mistake in delivery prices before any user sees it.",
+                "ru": "Исправление занимает минуту, а проверки - два часа. Одна из них находит такую же ошибку в цене доставки, пока её никто не увидел.",
+                "kk": "Түзетуге бір минут, тексерулерге екі сағат кетті. Солардың бірі жеткізу бағасынан дәл сондай қатені қолданушылар көрмей тұрып тапты."
+              },
+              "fact": {
+                "en": "Checking often takes more time than writing. Users never see this work, they only notice when it was not done.",
+                "ru": "Проверка часто занимает больше времени, чем сам код. Пользователи этой работы не видят, они замечают только её отсутствие.",
+                "kk": "Тексеру көбіне код жазудан ұзағырақ. Қолданушылар бұл жұмысты көрмейді, тек ол істелмегенде ғана байқайды."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Move all price maths into one shared place",
+                "ru": "Собрать все расчёты цен в одном общем месте",
+                "kk": "Бағаға қатысты есептің бәрін бір ортақ жерге жинау"
+              },
+              "feedback": {
+                "en": "The code becomes shorter and clearer, and such mistakes will be rarer. But you have changed eleven files, and somebody now has to check them all.",
+                "ru": "Код становится короче и понятнее, и таких ошибок будет меньше. Но изменения затронули одиннадцать файлов, и кому-то теперь нужно все их проверить.",
+                "kk": "Код қысқарып, түсініктірек болды, мұндай қате сирек шығады. Бірақ он бір файл өзгерді, енді біреу соның бәрін тексеруі керек."
+              },
+              "fact": {
+                "en": "Programmers often have to choose between a small patch and a beautiful solution. Both can be right, it depends on the time.",
+                "ru": "Программисту часто приходится выбирать между маленькой заплаткой и красивым решением. Правильным может быть и то и другое, зависит от времени.",
+                "kk": "Бағдарламашы көбіне кішкентай жамау мен әдемі шешімнің бірін таңдайды. Екеуі де дұрыс болуы мүмкін, ол уақытқа байланысты."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Fix the line, check it on one phone and go on",
+                "ru": "Исправить строку, проверить на одном телефоне и двигаться дальше",
+                "kk": "Жолды түзетіп, бір телефонда тексеріп, әрі қарай жүру"
+              },
+              "feedback": {
+                "en": "It works on your phone, and an hour is saved. Later a tester finds that the sum still differs for an order with two discounts.",
+                "ru": "На твоём телефоне всё работает, и час сэкономлен. Позже тестировщик обнаруживает, что при двух скидках сумма всё ещё отличается.",
+                "kk": "Сенің телефоныңда бәрі істейді, бір сағат үнемделді. Кейін тестілеуші екі жеңілдік болғанда сома әлі де өзгеше екенін байқады."
+              },
+              "fact": {
+                "en": "\"It works on my computer\" is an old joke among programmers. Everybody has said it seriously at least once.",
+                "ru": "«У меня всё работает» - старая шутка программистов. Каждый хотя бы раз говорил это всерьёз.",
+                "kk": "«Менде бәрі істейді» - бағдарламашылардың ескі әзілі. Оны әрқайсысы кемінде бір рет шын айтқан."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Release it now",
+            "ru": "Выпускайте сейчас",
+            "kk": "Қазір шығарыңыздар"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Marat, who owns a chain of cafes, has come to the meeting room in person. His cafes live on these orders. The fix is ready, but it has not been fully tested, and that needs two more hours.",
+            "ru": "В переговорную лично приезжает Марат, владелец сети кафе. Его кафе живут за счёт этих заказов. Исправление готово, но проверено не до конца, на это нужно ещё два часа.",
+            "kk": "Жиналыс бөлмесіне дәмханалар желісінің иесі Марат өзі келді. Оның дәмханалары осы тапсырыстармен күн көреді. Түзету дайын, бірақ толық тексерілмеген, оған тағы екі сағат керек."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Marat, cafe owner",
+              "ru": "Марат, владелец кафе",
+              "kk": "Марат, дәмхана иесі"
+            },
+            "line": {
+              "en": "Every hour without payments means lost orders. Why are we waiting?",
+              "ru": "Каждый час без оплаты - это потерянные заказы. Чего мы ждём?",
+              "kk": "Төлемсіз өткен әр сағат - жоғалған тапсырыс. Нені күтіп отырмыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Offer to turn the fix on first only for his cafes",
+                "ru": "Предложить включить исправление сначала только для его кафе",
+                "kk": "Түзетуді алдымен тек оның дәмханаларына қосуды ұсыну"
+              },
+              "feedback": {
+                "en": "Marat agrees, and both of you watch the first orders live. One small error appears, but it touches five people and not fifty thousand.",
+                "ru": "Марат соглашается, и вы вдвоём следите за первыми заказами. Появляется одна мелкая ошибка, но она задевает пять человек, а не пятьдесят тысяч.",
+                "kk": "Марат келісті, екеуің алғашқы тапсырыстарды бірге бақылап отырсыңдар. Бір ұсақ қате шықты, бірақ ол елу мың емес, бес адамға ғана тиді."
+              },
+              "fact": {
+                "en": "Big services often turn new things on gradually, first for a small group. You have probably been in such a group without knowing it.",
+                "ru": "Большие сервисы часто включают новое постепенно, сначала для небольшой группы. Возможно, и тебе случалось быть в такой группе, не зная об этом.",
+                "kk": "Үлкен сервистер жаңа нәрсені көбіне біртіндеп, алдымен шағын топқа қосады. Бәлкім, сен де білмей сондай топта болған шығарсың."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Explain the risk and ask for two more hours",
+                "ru": "Объяснить риск и попросить ещё два часа",
+                "kk": "Қауіпті түсіндіріп, тағы екі сағат сұрау"
+              },
+              "feedback": {
+                "en": "Marat frowns, then says he prefers one long day to a second broken one. The team finishes testing in silence, and the lost orders stay on your mind.",
+                "ru": "Марат хмурится, но говорит, что лучше один долгий день, чем второй такой же сломанный. Команда заканчивает проверку в тишине, а мысль о потерянных заказах не отпускает.",
+                "kk": "Марат қабағын түйді де, екінші рет бұзылғанша, бір ұзақ күн артық деді. Команда тексеруді үнсіз аяқтады, ал жоғалған тапсырыстар ойыңнан шықпады."
+              },
+              "fact": {
+                "en": "Saying \"not yet\" to a person who is losing money is uncomfortable. Nobody teaches this in programming lessons, but you need it at work.",
+                "ru": "Говорить «ещё рано» человеку, который теряет деньги, неприятно. На уроках программирования этому не учат, а на работе это нужно.",
+                "kk": "Ақша жоғалтып отырған адамға «әлі ерте» деу ыңғайсыз. Бағдарламалау сабағында мұны үйретпейді, ал жұмыста керек болады."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Release it now and watch closely",
+                "ru": "Выпустить сейчас и внимательно следить",
+                "kk": "Қазір шығарып, мұқият бақылау"
+              },
+              "feedback": {
+                "en": "The payments come back, and Marat shakes your hand. At the same time the app slows down for everyone, and the next hour is very nervous.",
+                "ru": "Оплата снова работает, Марат жмёт тебе руку. Одновременно приложение начинает тормозить у всех, и следующий час выходит очень нервным.",
+                "kk": "Төлем қайта іске қосылды, Марат қолыңды қысты. Сонымен бірге қосымша бәрінде баяулап, келесі бір сағат өте мазасыз өтті."
+              },
+              "fact": {
+                "en": "Risk is sometimes justified. The important thing is to be able to return everything in one minute, and good teams prepare this in advance.",
+                "ru": "Иногда риск оправдан. Главное - иметь возможность вернуть всё за минуту, и хорошие команды готовят её заранее.",
+                "kk": "Кейде тәуекелдің жөні бар. Ең бастысы - бәрін бір минутта қайтара алу, жақсы командалар мұны алдын ала дайындайды."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "After the storm",
+            "ru": "После бури",
+            "kk": "Дауылдан кейін"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Payments work for everyone. The office is getting quiet. Aigerim brings two cups of tea. Half an hour of the working day is left, and there is nothing urgent for the first time today.",
+            "ru": "Оплата работает у всех. Офис пустеет. Айгерим приносит два стакана чая. До конца рабочего дня полчаса, и впервые за день нет ничего срочного.",
+            "kk": "Төлем бәрінде істеп тұр. Кеңсе босап қалды. Айгерім екі кесе шай әкелді. Жұмыс күнінің бітуіне жарты сағат бар, бүгін алғаш рет шұғыл ештеңе жоқ."
+          },
+          "visitor": {
+            "id": "teamlead",
+            "name": {
+              "en": "Aigerim, team lead",
+              "ru": "Айгерим, тимлид",
+              "kk": "Айгерім, команда жетекшісі"
+            },
+            "line": {
+              "en": "A hard day. What shall we do so that it never happens again?",
+              "ru": "Тяжёлый был день. Что сделаем, чтобы это не повторилось?",
+              "kk": "Ауыр күн болды. Бұл қайталанбас үшін не істейміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write a short story of the failure for the whole team",
+                "ru": "Написать для команды короткую историю этой поломки",
+                "kk": "Командаға осы ақаудың қысқа тарихын жазу"
+              },
+              "feedback": {
+                "en": "You describe what broke and why, without names. Two colleagues find the same weak place in their own code. You leave half an hour later than planned.",
+                "ru": "В тексте есть, что сломалось и почему, но нет имён. Двое коллег находят такое же слабое место в своём коде. Домой получается уйти на полчаса позже.",
+                "kk": "Мәтінде не бұзылғаны және неге бұзылғаны бар, ал есімдер жоқ. Екі әріптесің өз кодынан дәл сондай осал жер тапты. Үйге жарты сағат кеш қайттың."
+              },
+              "fact": {
+                "en": "Good teams write such stories without looking for someone to blame. Otherwise people start hiding mistakes, and that is much worse.",
+                "ru": "Хорошие команды пишут такие разборы без поиска виноватых. Иначе люди начинают скрывать ошибки, а это гораздо хуже.",
+                "kk": "Жақсы командалар мұндай талдауды кінәлі іздемей жазады. Әйтпесе адамдар қатесін жасыра бастайды, ал бұл әлдеқайда жаман."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make an alarm that notices failed payments by itself",
+                "ru": "Сделать сигнал, который сам заметит сбой оплаты",
+                "kk": "Төлем ақауын өзі байқайтын дабыл жасау"
+              },
+              "feedback": {
+                "en": "A small program now sends a message when payments drop. The first test alarm wakes up the whole team chat, and everyone laughs.",
+                "ru": "Маленькая программа теперь присылает сообщение, если оплат становится меньше. Первый пробный сигнал будит весь чат команды, и все смеются.",
+                "kk": "Енді төлем азайса, шағын бағдарлама хабарлама жібереді. Алғашқы сынақ дабылы бүкіл команда чатын оятып, бәрі күлді."
+              },
+              "fact": {
+                "en": "Programmers like it when a machine does the boring work. Sometimes making the helper takes longer than the work itself, and they still make it.",
+                "ru": "Программисты любят, когда скучную работу делает машина. Иногда сделать помощника дольше, чем саму работу, и они всё равно его делают.",
+                "kk": "Бағдарламашылар қызықсыз жұмысты машина істегенін жақсы көреді. Кейде көмекшіні жасау жұмыстың өзінен ұзаққа созылады, бірақ бәрібір жасайды."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Suggest talking tomorrow with a fresh head and go home",
+                "ru": "Предложить обсудить это завтра на свежую голову и пойти домой",
+                "kk": "Мұны ертең сергек баспен талқылауды ұсынып, үйге қайту"
+              },
+              "feedback": {
+                "en": "On the way home the best idea of the day comes by itself. But the details of the failure are already a little blurred by morning.",
+                "ru": "По дороге домой лучшая идея дня приходит сама. Но к утру подробности поломки уже немного стираются из памяти.",
+                "kk": "Үйге қайтар жолда күннің ең жақсы идеясы өзі келді. Бірақ таңға қарай ақаудың егжей-тегжейі сәл ұмытыла бастады."
+              },
+              "fact": {
+                "en": "Many programmers find solutions in the shower or on a walk. A brain needs rest to connect the pieces.",
+                "ru": "Многие программисты находят решения в душе или на прогулке. Мозгу нужен отдых, чтобы соединить кусочки.",
+                "kk": "Көп бағдарламашы шешімді душта не серуенде табады. Бөлшектерді біріктіру үшін миға демалыс керек."
+              },
+              "traits": [
+                "resilience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

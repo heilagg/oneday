@@ -1,0 +1,496 @@
+{
+  "keyTraits": [
+    "attention",
+    "responsibility",
+    "analysis",
+    "communication"
+  ],
+  "match": {
+    "strong": {
+      "en": "A civil engineer's work seems close to you. It means calculating, checking on site and answering for things people will trust with their lives, and today that suited you. The result of this work stands for decades and can be touched.",
+      "ru": "Похоже, работа инженера-строителя тебе близка. В ней нужно считать, проверять на месте и отвечать за то, чему люди доверят жизнь, и сегодня тебе это подошло. Результат такой работы стоит десятилетиями, и его можно потрогать.",
+      "kk": "Құрылыс инженерінің жұмысы саған жақын сияқты. Мұнда есептеп, орнында тексеріп, адамдар өмірін сеніп тапсыратын нәрсеге жауап беру керек, бүгін бұл саған сай келді. Мұндай жұмыстың нәтижесі ондаған жыл тұрады, оны қолмен ұстап көруге болады."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some raise doubts. Engineers are different: some spend years on site, others only calculate or test materials in a lab. Think about where you felt better, outdoors or at the laptop.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то вызывает сомнения. Инженеры бывают разные: одни годами на стройке, другие только считают или испытывают материалы в лаборатории. Подумай, где тебе было лучше, на площадке или за ноутбуком.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі күмән тудырады. Инженерлер әртүрлі: біреулері жылдап құрылыста жүреді, біреулері тек есептейді не зертханада материал сынайды. Саған қай жерде жақсырақ болғанын ойлан: алаңда ма, ноутбук алдында ма."
+    },
+    "weak": {
+      "en": "Concrete, norms and arguments about deadlines probably are not for you, and it is good to know. If you still like buildings, look at the architect's day. If not, your strengths below will show another way.",
+      "ru": "Бетон, нормы и споры о сроках - скорее всего, не твоё, и знать это полезно. Если здания тебе всё же нравятся, посмотри на день архитектора. Если нет, сильные стороны ниже подскажут другой путь.",
+      "kk": "Бетон, нормалар мен мерзім туралы дау саған сай емес сияқты, мұны білген пайдалы. Ғимараттар бәрібір ұнаса, сәулетшінің күнін көр. Ұнамаса, төмендегі мықты жақтарың басқа жол көрсетеді."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen mathematics and physics: this is the UNT pair for engineering programmes.",
+      "ru": "Подтяни математику и физику: это пара предметов ЕНТ для инженерных специальностей.",
+      "kk": "Математика мен физиканы күшейт: бұл - инженерлік мамандықтарға арналған ҰБТ пәндерінің жұбы."
+    },
+    {
+      "en": "Read \"Structures: Or Why Things Don't Fall Down\" by J. E. Gordon: a book about strength with humour.",
+      "ru": "Почитай «Конструкции, или Почему не ломаются вещи» Джеймса Гордона: книга о прочности с юмором.",
+      "kk": "Джеймс Гордонның «Structures» (орысша «Конструкции, или Почему не ломаются вещи») кітабын оқы: беріктік туралы әзілмен жазылған кітап."
+    },
+    {
+      "en": "Build a bridge out of dry spaghetti and glue and see how many books it can hold.",
+      "ru": "Построй мост из сухих спагетти и клея и проверь, сколько книг он выдержит.",
+      "kk": "Құрғақ спагетти мен желімнен көпір құрастырып, оның неше кітап көтеретінін тексер."
+    }
+  ],
+  "stories": [
+    {
+      "id": "crack",
+      "title": {
+        "en": "A crack in the bridge",
+        "ru": "Трещина в мосту",
+        "kk": "Көпірдегі жарықшақ"
+      },
+      "summary": {
+        "en": "A thin line on new concrete, and the opening is in three weeks.",
+        "ru": "Тонкая линия на новом бетоне, а до открытия три недели.",
+        "kk": "Жаңа бетондағы жіңішке сызық, ал ашылуына үш апта қалды."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "A thin line",
+            "ru": "Тонкая линия",
+            "kk": "Жіңішке сызық"
+          },
+          "place": "site",
+          "situation": {
+            "en": "A new bridge is being built outside Shymkent. In the morning worker Yerlan shows you a crack on one of the supports. It is as thin as a hair, but it was not there yesterday.",
+            "ru": "Под Шымкентом строят новый мост. Утром рабочий Ерлан показывает тебе трещину на одной из опор. Она тонкая, как волос, но вчера её не было.",
+            "kk": "Шымкент маңында жаңа көпір салынып жатыр. Таңертең жұмысшы Ерлан саған тіректердің біріндегі жарықшақты көрсетті. Ол шаштай жіңішке, бірақ кеше болмаған."
+          },
+          "visitor": {
+            "id": "worker",
+            "name": {
+              "en": "Yerlan, worker",
+              "ru": "Ерлан, рабочий",
+              "kk": "Ерлан, жұмысшы"
+            },
+            "line": {
+              "en": "Maybe we just cover it and go on? Concrete arrives in an hour.",
+              "ru": "Может, просто замажем, и дальше? Через час привезут бетон.",
+              "kk": "Бәлкім, жай ғана сылап, әрі қарай жүре берейік? Бір сағаттан кейін бетон келеді."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Measure the crack and stop work on this support",
+                "ru": "Измерить трещину и остановить работы на этой опоре",
+                "kk": "Жарықшақты өлшеп, осы тіректегі жұмысты тоқтату"
+              },
+              "feedback": {
+                "en": "You mark both ends of the crack with a pencil and write the time. Ten people stand without work, and the concrete truck has to be sent back at the company's expense.",
+                "ru": "Концы трещины отмечены карандашом, рядом записано время. Десять человек стоят без дела, а машину с бетоном приходится отправить обратно за счёт компании.",
+                "kk": "Жарықшақтың екі ұшын қарындашпен белгілеп, қасына уақытын жаздың. Он адам жұмыссыз тұр, бетон тиеген көлікті компания есебінен қайтаруға тура келді."
+              },
+              "fact": {
+                "en": "A pencil mark is a real engineering tool: tomorrow it will show whether the crack is growing.",
+                "ru": "Карандашная метка - настоящий инженерный приём: завтра она покажет, растёт ли трещина.",
+                "kk": "Қарындашпен белгі қою - нағыз инженерлік тәсіл: ол ертең жарықшақтың өсіп жатқанын көрсетеді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Yerlan and the others what happened here yesterday",
+                "ru": "Расспросить Ерлана и остальных, что здесь было вчера",
+                "kk": "Ерлан мен басқалардан кеше мұнда не болғанын сұрау"
+              },
+              "feedback": {
+                "en": "It turns out the evening was hot and windy, and the concrete dried too fast. Nobody wrote it down. Yerlan is glad that he was asked.",
+                "ru": "Оказывается, вечер был жарким и ветреным, и бетон высох слишком быстро. Никто этого не записал. Ерлан рад, что его спросили.",
+                "kk": "Кеш ыстық әрі желді болып, бетон тым тез кеуіп кеткен екен. Мұны ешкім жазып қоймапты. Өзінен сұрағанына Ерлан риза."
+              },
+              "fact": {
+                "en": "Workers often notice problems before engineers do. An engineer who does not listen to them learns everything last.",
+                "ru": "Рабочие часто замечают проблемы раньше инженеров. Инженер, который их не слушает, узнаёт обо всём последним.",
+                "kk": "Жұмысшылар мәселені көбіне инженерлерден бұрын байқайды. Оларды тыңдамайтын инженер бәрін ең соңынан біледі."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Let them work on the other supports and look at this one later",
+                "ru": "Разрешить работу на других опорах, а эту посмотреть позже",
+                "kk": "Басқа тіректерде жұмыс істеуге рұқсат беріп, мұны кейін қарау"
+              },
+              "feedback": {
+                "en": "The concrete is not wasted, and the schedule is saved. By noon the crack is under a layer of dust, and it is harder to find its ends.",
+                "ru": "Бетон не пропадает, график спасён. К полудню трещину покрывает слой пыли, и найти её концы уже труднее.",
+                "kk": "Бетон босқа кетпеді, кесте сақталды. Түске қарай жарықшақты шаң басып, ұштарын табу қиындады."
+              },
+              "fact": {
+                "en": "Every day on a site costs a lot of money, and this pressure is always felt. An engineer learns to see when hurry is dangerous.",
+                "ru": "Каждый день на стройке стоит больших денег, и это давление чувствуется всегда. Инженер учится видеть, когда спешка опасна.",
+                "kk": "Құрылыстағы әр күн көп ақша тұрады, бұл қысым үнемі сезіледі. Инженер асығудың қашан қауіпті екенін көруді үйренеді."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "What the numbers say",
+            "ru": "Что говорят цифры",
+            "kk": "Сандар не дейді"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You are at the laptop in the office. In the computer model the support holds the load with a reserve. But the model does not know about the hot evening or the crack.",
+            "ru": "Ты за ноутбуком в проектном отделе. В компьютерной модели опора держит нагрузку с запасом. Но модель ничего не знает ни о жарком вечере, ни о трещине.",
+            "kk": "Сен жобалау бөлімінде ноутбук алдындасың. Компьютерлік модельде тірек жүкті артығымен көтереді. Бірақ модель ыстық кеш туралы да, жарықшақ туралы да білмейді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Change the model: make the concrete weaker and calculate again",
+                "ru": "Изменить модель: сделать бетон слабее и посчитать заново",
+                "kk": "Модельді өзгерту: бетонды әлсіздеу алып, қайта есептеу"
+              },
+              "feedback": {
+                "en": "With weaker concrete the reserve almost disappears. The support stands, but there is no comfort in this number. The calculation takes the whole time before lunch.",
+                "ru": "С более слабым бетоном запас почти исчезает. Опора стоит, но спокойствия эта цифра не добавляет. Расчёт занимает всё время до обеда.",
+                "kk": "Бетон әлсіздеу болса, қор жоқтың қасы. Тірек тұрады, бірақ бұл сан көңілді тыныштандырмайды. Есеп түске дейінгі бүкіл уақытты алды."
+              },
+              "fact": {
+                "en": "Engineers build in a safety margin because reality always differs from the drawing. A good engineer asks what happens if the numbers are wrong.",
+                "ru": "Инженеры закладывают запас прочности, потому что реальность всегда отличается от чертежа. Хороший инженер спрашивает: а что, если цифры неверны?",
+                "kk": "Инженерлер беріктік қорын қалдырады, өйткені шындық әрқашан сызбадан өзгеше. Жақсы инженер «сандар қате болса ше?» деп сұрайды."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Find old reports about similar cracks",
+                "ru": "Найти отчёты о похожих трещинах",
+                "kk": "Ұқсас жарықшақтар туралы ескі есептерді табу"
+              },
+              "feedback": {
+                "en": "In two of three old cases the crack was only on the surface. In the third one the support was rebuilt. Now you know both endings, but not yours.",
+                "ru": "В двух случаях из трёх трещина была только на поверхности. В третьем опору переделывали. Теперь известны оба финала, но не твой.",
+                "kk": "Үш жағдайдың екеуінде жарықшақ тек бетінде болған. Үшіншісінде тіректі қайта жасаған. Енді екі түрлі соңын білесің, бірақ өзіңдікін емес."
+              },
+              "fact": {
+                "en": "Engineering rules are written from other people's mistakes. Reading reports is not exciting, but it is cheaper than repeating them.",
+                "ru": "Строительные нормы во многом написаны на чужих ошибках. Читать отчёты не очень увлекательно, зато дешевле, чем повторять их.",
+                "kk": "Құрылыс нормалары көбіне өзгелердің қателігінен туған. Есеп оқу онша қызық емес, бірақ қатені қайталағаннан арзан."
+              },
+              "traits": [
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call the concrete factory and ask about yesterday's batch",
+                "ru": "Позвонить на завод и узнать про вчерашнюю партию бетона",
+                "kk": "Зауытқа қоңырау шалып, кешегі бетон туралы білу"
+              },
+              "feedback": {
+                "en": "The factory says that everything is normal and sends papers. The papers are fine, but one time in them does not match the site journal.",
+                "ru": "На заводе говорят, что всё в норме, и присылают документы. Бумаги в порядке, но одно время в них не совпадает с журналом стройки.",
+                "kk": "Зауыттағылар бәрі дұрыс деп, құжаттарын жіберді. Қағаздары жөнді, бірақ ондағы бір уақыт құрылыс журналымен сәйкес келмейді."
+              },
+              "fact": {
+                "en": "A bridge is made by dozens of companies, and part of the job is to connect what each of them knows.",
+                "ru": "Мост строят десятки компаний, и часть работы - соединять то, что знает каждая из них.",
+                "kk": "Көпірді ондаған компания салады, әрқайсысы білетін нәрсені біріктіру - жұмыстың бір бөлігі."
+              },
+              "traits": [
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The press",
+            "ru": "Под прессом",
+            "kk": "Қысым астында"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "In the lab a machine slowly presses a concrete cube from yesterday's batch until it breaks. Chief engineer Sholpan Kanatovna is next to you. The number on the screen is a little lower than needed.",
+            "ru": "В лаборатории машина медленно сжимает кубик бетона из вчерашней партии, пока он не треснет. Рядом главный инженер Шолпан Канатовна. Цифра на экране немного ниже нужной.",
+            "kk": "Зертханада машина кешегі бетоннан алынған текшені жарылғанша баяу қысып тұр. Қасыңда бас инженер Шолпан Қанатқызы. Экрандағы сан қажеттіден сәл төмен."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "Almost normal. But \"almost\" is a bad word in our work. Your opinion?",
+              "ru": "Почти норма. Но «почти» - плохое слово в нашей работе. Ваше мнение?",
+              "kk": "Нормаға жақын. Бірақ «жақын» деген біздің жұмыста жаман сөз. Сіздің пікіріңіз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Test two more cubes before drawing conclusions",
+                "ru": "Испытать ещё два кубика, прежде чем делать выводы",
+                "kk": "Қорытынды жасамас бұрын тағы екі текшені сынау"
+              },
+              "feedback": {
+                "en": "One cube is stronger, the other is weaker. The picture is now more honest, but less simple. The day is slipping away.",
+                "ru": "Один кубик крепче, другой слабее. Картина теперь честнее, но уже не такая простая. День уходит.",
+                "kk": "Бір текше беріктеу, екіншісі әлсіздеу. Енді көрініс шынайырақ, бірақ қарапайым емес. Күн өтіп барады."
+              },
+              "fact": {
+                "en": "One test proves almost nothing. That is why the lab has shelves full of identical grey cubes.",
+                "ru": "Одно испытание почти ничего не доказывает. Поэтому в лаборатории целые полки одинаковых серых кубиков.",
+                "kk": "Бір сынақ ештеңені дәлелдемейді дерлік. Сондықтан зертханада бірдей сұр текшелер сөре-сөре болып тұрады."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say that the support cannot be loaded until everything is clear",
+                "ru": "Сказать, что опору нельзя нагружать, пока всё не выяснится",
+                "kk": "Бәрі анықталғанша тірекке жүк түсіруге болмайтынын айту"
+              },
+              "feedback": {
+                "en": "Sholpan Kanatovna nods and signs the paper next to your name. Now the company will lose days because of your words, and your hands are a little cold.",
+                "ru": "Шолпан Канатовна кивает и подписывает бумагу рядом с твоей фамилией. Теперь компания потеряет дни из-за твоих слов, и ладони немного холодеют.",
+                "kk": "Шолпан Қанатқызы басын изеп, қағазға сенің тегіңнің қасына қол қойды. Енді сенің сөзіңнен компания бірнеше күн жоғалтады, алақаның сәл суып кетті."
+              },
+              "fact": {
+                "en": "An engineer's signature is a real responsibility before the law. This is a big difference from many other jobs.",
+                "ru": "Подпись инженера - это настоящая ответственность перед законом. Этим профессия отличается от многих других.",
+                "kk": "Инженердің қолы - заң алдындағы нағыз жауапкершілік. Бұл мамандықтың көп жұмыстан айырмашылығы осында."
+              },
+              "traits": [
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Suggest strengthening the support with a steel belt",
+                "ru": "Предложить усилить опору стальным поясом",
+                "kk": "Тіректі болат белдеумен күшейтуді ұсыну"
+              },
+              "feedback": {
+                "en": "The chief engineer likes the idea and asks for a calculation. It may save the support, but now you have to prove it with numbers.",
+                "ru": "Главному инженеру идея нравится, и она просит расчёт. Возможно, опору удастся спасти, но теперь это нужно доказать цифрами.",
+                "kk": "Бас инженерге идея ұнап, есебін сұрады. Бәлкім, тіректі сақтап қалуға болады, бірақ енді мұны сандармен дәлелдеу керек."
+              },
+              "fact": {
+                "en": "Strengthening old and damaged structures is a whole field of engineering. Sometimes saving is harder than building from zero.",
+                "ru": "Усиление старых и повреждённых конструкций - целое направление в инженерии. Иногда спасти сложнее, чем построить с нуля.",
+                "kk": "Ескі және зақымдалған құрылымдарды күшейту - инженериядағы тұтас бағыт. Кейде сақтап қалу нөлден салудан қиынырақ."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "People are waiting",
+            "ru": "Люди ждут",
+            "kk": "Адамдар күтіп тұр"
+          },
+          "place": "site",
+          "situation": {
+            "en": "You are back at the site. The bridge will open three days later than planned. The workers are unhappy: they were promised a bonus for speed. Everyone looks at you.",
+            "ru": "Ты снова на площадке. Мост откроют на три дня позже плана. Рабочие недовольны: им обещали премию за скорость. Все смотрят на тебя.",
+            "kk": "Сен қайтадан алаңдасың. Көпір жоспардан үш күн кеш ашылады. Жұмысшылар наразы: оларға жылдамдық үшін сыйақы уәде етілген. Бәрі саған қарап тұр."
+          },
+          "visitor": {
+            "id": "worker",
+            "name": {
+              "en": "Yerlan, worker",
+              "ru": "Ерлан, рабочий",
+              "kk": "Ерлан, жұмысшы"
+            },
+            "line": {
+              "en": "So because of one hair we all lose money?",
+              "ru": "Это что же, из-за одного волоска мы все теряем деньги?",
+              "kk": "Сонда бір шаштай сызық үшін бәріміз ақшадан қағыламыз ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show everyone the broken cube and explain what it means",
+                "ru": "Показать всем сломанный кубик и объяснить, что это значит",
+                "kk": "Бәріне жарылған текшені көрсетіп, оның мәнін түсіндіру"
+              },
+              "feedback": {
+                "en": "The cube goes from hand to hand, and the jokes stop. Not everyone is happy, but nobody argues any more. Yerlan keeps a piece.",
+                "ru": "Кубик идёт по рукам, шутки стихают. Довольны не все, но больше никто не спорит. Ерлан оставляет себе осколок.",
+                "kk": "Текше қолдан қолға өтіп, әзіл тоқтады. Бәрі риза емес, бірақ енді ешкім дауласпайды. Ерлан бір сынығын өзіне алып қалды."
+              },
+              "fact": {
+                "en": "Engineers spend a surprising amount of time talking. A clear example convinces better than a formula.",
+                "ru": "Инженеры на удивление много разговаривают. Наглядный пример убеждает лучше формулы.",
+                "kk": "Инженерлер таңғаларлықтай көп сөйлеседі. Көзге көрінетін мысал формуладан жақсы сендіреді."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Promise to talk to the management about the bonus",
+                "ru": "Пообещать поговорить с руководством о премии",
+                "kk": "Сыйақы туралы басшылықпен сөйлесуге уәде беру"
+              },
+              "feedback": {
+                "en": "The mood gets better. The conversation with the management is hard, and only half of the bonus is saved, but the workers remember who asked for it.",
+                "ru": "Настроение становится лучше. Разговор с руководством выходит тяжёлым, премию удаётся сохранить только наполовину, но рабочие запоминают, кто за неё просил.",
+                "kk": "Көңіл күй жақсарды. Басшылықпен әңгіме ауыр өтті, сыйақының жартысы ғана сақталды, бірақ жұмысшылар кім сұрағанын есте сақтады."
+              },
+              "fact": {
+                "en": "Safety depends on people, not only on calculations. If workers are afraid to lose money, they may hide the next crack.",
+                "ru": "Безопасность зависит не только от расчётов, но и от людей. Если рабочие боятся потерять деньги, следующую трещину могут скрыть.",
+                "kk": "Қауіпсіздік тек есепке емес, адамдарға да байланысты. Жұмысшылар ақшасынан айырылудан қорықса, келесі жарықшақты жасыруы мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say briefly that safety is not discussed, and return to work",
+                "ru": "Коротко сказать, что безопасность не обсуждают, и вернуться к работе",
+                "kk": "Қауіпсіздік талқыланбайды деп қысқа айтып, жұмысқа оралу"
+              },
+              "feedback": {
+                "en": "The work goes on, and the order is clear. Some people stay offended, and at lunch nobody sits next to you.",
+                "ru": "Работа идёт, и порядок понятен. Но часть людей обижена, и за обедом рядом с тобой никто не садится.",
+                "kk": "Жұмыс жүріп жатыр, тәртіп түсінікті. Бірақ кейбіреулер ренжіп қалды, түскі аста қасыңа ешкім отырмады."
+              },
+              "fact": {
+                "en": "Sometimes you have to take a decision that makes you unpopular. In this profession it happens regularly.",
+                "ru": "Иногда приходится принимать решения, за которые тебя не полюбят. В этой профессии такое бывает регулярно.",
+                "kk": "Кейде адамдарға ұнамайтын шешім қабылдауға тура келеді. Бұл мамандықта мұндай жиі болады."
+              },
+              "traits": [
+                "decisiveness",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The report",
+            "ru": "Отчёт",
+            "kk": "Есеп"
+          },
+          "place": "office",
+          "situation": {
+            "en": "It is evening. The plan is ready: the support will be strengthened, and it will be checked every week. A report has to be written. Sholpan Kanatovna looks in to say goodbye.",
+            "ru": "Вечер. План готов: опору усилят и будут проверять каждую неделю. Осталось написать отчёт. Шолпан Канатовна заходит попрощаться.",
+            "kk": "Кеш болды. Жоспар дайын: тіректі күшейтіп, апта сайын тексеріп тұрады. Есеп жазу қалды. Шолпан Қанатқызы қоштасуға кірді."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "In thirty years someone will open this report. Think about that person.",
+              "ru": "Через тридцать лет кто-то откроет этот отчёт. Подумайте об этом человеке.",
+              "kk": "Отыз жылдан кейін бұл есепті біреу ашады. Сол адамды ойлаңыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write down everything, including your own doubts",
+                "ru": "Записать всё, включая собственные сомнения",
+                "kk": "Өз күмәніңді қоса, бәрін жазып қою"
+              },
+              "feedback": {
+                "en": "The report has nine pages, and it is dark when you finish. In it there is everything that a stranger will need in thirty years.",
+                "ru": "В отчёте девять страниц, домой получается уйти поздно. Зато в нём есть всё, что понадобится незнакомому человеку через тридцать лет.",
+                "kk": "Есеп тоғыз бет болды, үйге кеш қайттың. Есесіне онда бейтаныс адамға отыз жылдан кейін керек болатынның бәрі бар."
+              },
+              "fact": {
+                "en": "Bridges live longer than careers. Engineers constantly read letters from the past and write letters to the future.",
+                "ru": "Мосты живут дольше, чем длится карьера. Инженеры постоянно читают письма из прошлого и пишут письма в будущее.",
+                "kk": "Көпірлердің өмірі адамның еңбек жолынан ұзақ. Инженерлер үнемі өткеннен келген хатты оқып, болашаққа хат жазады."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a short report with photos and a clear scheme",
+                "ru": "Сделать короткий отчёт с фотографиями и понятной схемой",
+                "kk": "Фотолары мен түсінікті сызбасы бар қысқа есеп жасау"
+              },
+              "feedback": {
+                "en": "The report is clear even to those who are not engineers. The next morning you still have to add two pages of calculations.",
+                "ru": "Отчёт понятен даже тем, кто не инженер. Утром всё же приходится добавить две страницы расчётов.",
+                "kk": "Есеп инженер емес адамға да түсінікті. Бірақ таңертең тағы екі бет есептеу қосуға тура келді."
+              },
+              "fact": {
+                "en": "One good drawing often replaces a page of text. Engineers draw all their lives, even if not very beautifully.",
+                "ru": "Одна хорошая схема часто заменяет страницу текста. Инженеры рисуют всю жизнь, пусть и не всегда красиво.",
+                "kk": "Бір жақсы сызба көбіне бір бет мәтінді алмастырады. Инженерлер өмір бойы сызады, әдемі болмаса да."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write the main thing and go to look at the bridge in the evening light",
+                "ru": "Записать главное и пойти посмотреть на мост в вечернем свете",
+                "kk": "Ең бастысын жазып, кешкі жарықта көпірді көруге бару"
+              },
+              "feedback": {
+                "en": "The bridge is quiet and almost beautiful. You understand why you are here. The details of the report will have to be finished tomorrow.",
+                "ru": "Мост тихий и почти красивый. Становится понятно, ради чего всё это. Подробности отчёта придётся дописать завтра.",
+                "kk": "Көпір тыныш, әдемі дерлік. Мұның бәрі не үшін екені түсінікті болды. Есептің егжей-тегжейін ертең аяқтау керек."
+              },
+              "fact": {
+                "en": "Many engineers say the same: the best moment is to drive across your own bridge with your family.",
+                "ru": "Многие инженеры говорят одно и то же: лучший момент - проехать по своему мосту вместе с семьёй.",
+                "kk": "Көп инженер бір нәрсені айтады: ең жақсы сәт - өзің салған көпірден отбасыңмен бірге өту."
+              },
+              "traits": [
+                "resilience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

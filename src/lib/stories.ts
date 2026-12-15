@@ -1,11 +1,19 @@
 import type { Lang } from "@/i18n";
+import civilEngineer from "@/data/stories/civil-engineer.json";
 import doctor from "@/data/stories/doctor.json";
+import programmer from "@/data/stories/programmer.json";
+import teacher from "@/data/stories/teacher.json";
 import traitsJson from "@/data/traits.json";
 import { DAY_TIMES, type CareerStories, type TraitTexts } from "./simulator";
 import { getStage } from "./stages";
 
 /** All stories are written in advance. To add a career, add its file here. */
-const files: Record<string, unknown> = { doctor };
+const files: Record<string, unknown> = {
+  doctor,
+  programmer,
+  "civil-engineer": civilEngineer,
+  teacher,
+};
 
 /** Replaces every { en, ru, kk } object with the text in one language. */
 function localize(value: unknown, lang: Lang): unknown {
