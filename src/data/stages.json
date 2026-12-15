@@ -38,5 +38,45 @@
       { "id": "square", "outdoors": true, "name": { "en": "City square", "ru": "Городская площадь", "kk": "Қала алаңы" } }
     ],
     "visitors": ["editor", "elder"]
+  },
+  "civil-engineer": {
+    "places": [
+      { "id": "office", "desk": true, "name": { "en": "Engineering office", "ru": "Проектный отдел", "kk": "Жобалау бөлімі" } },
+      { "id": "site", "outdoors": true, "name": { "en": "Bridge site", "ru": "Стройка моста", "kk": "Көпір құрылысы" } },
+      { "id": "lab", "name": { "en": "Testing lab", "ru": "Лаборатория", "kk": "Зертхана" } }
+    ],
+    "visitors": ["worker", "chief"]
+  },
+  "lawyer": {
+    "places": [
+      { "id": "office", "desk": true, "name": { "en": "Law office", "ru": "Юридический офис", "kk": "Заң кеңсесі" } },
+      { "id": "court", "name": { "en": "Courtroom", "ru": "Зал суда", "kk": "Сот залы" } },
+      { "id": "archive", "name": { "en": "Archive", "ru": "Архив", "kk": "Мұрағат" } }
+    ],
+    "visitors": ["client", "partner"]
+  },
+  "economist": {
+    "places": [
+      { "id": "office", "desk": true, "name": { "en": "Analyst's office", "ru": "Кабинет аналитика", "kk": "Талдаушы кабинеті" } },
+      { "id": "meeting", "desk": true, "name": { "en": "Boardroom", "ru": "Зал совещаний", "kk": "Мәжіліс залы" } },
+      { "id": "market", "outdoors": true, "name": { "en": "Farmers' market", "ru": "Рынок", "kk": "Базар" } }
+    ],
+    "visitors": ["director", "farmer"]
+  },
+  "nurse": {
+    "places": [
+      { "id": "post", "desk": true, "name": { "en": "Nurses' station", "ru": "Сестринский пост", "kk": "Мейіргер бекеті" } },
+      { "id": "ward", "name": { "en": "Children's ward", "ru": "Детская палата", "kk": "Балалар палатасы" } },
+      { "id": "treatment", "name": { "en": "Treatment room", "ru": "Процедурный кабинет", "kk": "Ем-шара бөлмесі" } }
+    ],
+    "visitors": ["boy", "doctor"]
+  },
+  "psychologist": {
+    "places": [
+      { "id": "office", "desk": true, "name": { "en": "Psychologist's office", "ru": "Кабинет психолога", "kk": "Психолог кабинеті" } },
+      { "id": "group", "name": { "en": "Group room", "ru": "Комната для занятий", "kk": "Топтық сабақ бөлмесі" } },
+      { "id": "park", "outdoors": true, "name": { "en": "Park", "ru": "Парк", "kk": "Саябақ" } }
+    ],
+    "visitors": ["teen", "father"]
   }
 }
