@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import type { Lang } from "@/i18n";
 
 const LABELS: Record<Lang, { short: string; full: string }> = {
@@ -12,6 +12,7 @@ const LABELS: Record<Lang, { short: string; full: string }> = {
 
 export function LanguageSwitcher({ lang, label }: { lang: Lang; label: string }) {
   // Keep the user on the same page: only the first URL segment changes.
+  const router = useRouter();
   const rest = usePathname().split("/").slice(2).join("/");
 
   return (
@@ -20,6 +21,12 @@ export function LanguageSwitcher({ lang, label }: { lang: Lang; label: string })
         <Link
           key={code}
           href={`/${code}${rest ? `/${rest}` : ""}`}
+          onNavigate={(event) => {
+            // Answers on the roadmap page are stored in the query string: do not lose them.
+            if (!window.location.search) return;
+            event.preventDefault();
+            router.push(`/${code}/${rest}${window.location.search}`);
+          }}
           hrefLang={code}
           lang={code}
           aria-label={LABELS[code].full}

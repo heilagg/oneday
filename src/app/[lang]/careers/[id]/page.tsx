@@ -52,6 +52,18 @@ export default async function CareerPage({ params }: Props) {
           {t.careers.try}
         </Link>
       </div>
+      <Link
+        href={`/${lang}/careers/${career.id}/roadmap`}
+        className="mt-3 flex items-center justify-between gap-4 rounded-2xl border border-line p-5 transition-colors hover:border-brand hover:bg-mist"
+      >
+        <span>
+          <span className="block text-lg font-bold">{t.roadmap.link}</span>
+          <span className="block text-muted">{t.roadmap.linkText}</span>
+        </span>
+        <span aria-hidden className="text-2xl text-brand">
+          →
+        </span>
+      </Link>
 
       <div className="mt-10 grid gap-10 md:grid-cols-[3fr_2fr]">
         <div className="space-y-10">

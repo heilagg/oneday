@@ -9,6 +9,13 @@
   --color-brand-dark: #1d43b5;
   --color-sun: #ffcf4a;
   --color-sun-soft: #fff3cd;
+  /* Roadmap task types */
+  --color-study: #1d43b5;
+  --color-study-soft: #e5ecff;
+  --color-exam: #b3341c;
+  --color-exam-soft: #ffe8e1;
+  --color-documents: #0b6b4a;
+  --color-documents-soft: #dcf5ea;
   --font-sans: var(--font-onest);
   --font-display: var(--font-unbounded);
 }

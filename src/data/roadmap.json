@@ -1,0 +1,1066 @@
+{
+  "tasks": [
+    {
+      "id": "try-career",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "title": { "en": "Check that the career is really for you", "ru": "Проверь, твоё ли это", "kk": "Бұл мамандық саған сай ма, тексер" },
+      "text": { "en": "Live a day in this career in our simulator, then talk to someone who does this job. Changing your mind now is easy, after the exams it is hard.", "ru": "Проживи день в этой профессии в нашем симуляторе, а потом поговори с человеком, который так работает. Передумать сейчас легко, а после экзаменов сложно.", "kk": "Біздің симуляторда осы мамандықта бір күн өткіз, кейін осы жұмысты істейтін адаммен сөйлес. Қазір ойыңды өзгерту оңай, емтиханнан кейін қиын." }
+    },
+    {
+      "id": "subjects-base",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 12, "to": 5 },
+        { "grade": 10, "from": 10, "to": 5 }
+      ],
+      "ifMissed": "skip",
+      "for": { "creative": false },
+      "title": { "en": "Close the gaps in your profile subjects", "ru": "Закрой пробелы по профильным предметам", "kk": "Бейіндік пәндердегі олқылықтарды жой" },
+      "text": { "en": "Two or three short sessions a week work better than one long one. What to focus on:", "ru": "Два-три коротких занятия в неделю полезнее одного длинного. На что обратить внимание:", "kk": "Аптасына екі-үш қысқа сабақ бір ұзақ сабақтан пайдалырақ. Неге назар аудару керек:" },
+      "show": "subjects"
+    },
+    {
+      "id": "olympiad-school",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 11 },
+        { "grade": 10, "from": 10, "to": 11 },
+        { "grade": 11, "from": 10, "to": 11 }
+      ],
+      "ifMissed": "skip",
+      "for": { "creative": false },
+      "title": { "en": "Take part in the school and district olympiads", "ru": "Участвуй в школьном и районном этапах олимпиад", "kk": "Олимпиаданың мектеп және аудан кезеңдеріне қатыс" },
+      "text": { "en": "Ask your subject teacher to sign you up. Winners of the republican olympiad get an advantage for a grant when scores are equal, and prize-winners of listed international olympiads can get a grant without the competition. The olympiad subject must match the specialty. For a university abroad it makes your application stronger.", "ru": "Попроси учителя-предметника записать тебя. Победители республиканской олимпиады получают преимущество на грант при равных баллах, а призёры международных олимпиад из официального списка могут получить грант без конкурса. Предмет олимпиады должен подходить к специальности. Для вуза за границей это усилит заявку.", "kk": "Пән мұғалімінен сені тіркеуін сұра. Республикалық олимпиада жеңімпаздары балл тең болғанда грантқа басымдық алады, ал ресми тізімдегі халықаралық олимпиада жүлдегерлері грантты конкурссыз ала алады. Олимпиада пәні мамандыққа сай болуы керек. Шетелдік университет үшін бұл өтінішіңді күшейтеді." },
+      "approx": true,
+      "link": "https://daryn.kz",
+      "show": "contests"
+    },
+    {
+      "id": "olympiad-final",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 1, "to": 3 },
+        { "grade": 10, "from": 1, "to": 3 },
+        { "grade": 11, "from": 1, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "creative": false },
+      "title": { "en": "Regional and final olympiad stages", "ru": "Областной и заключительный этапы олимпиад", "kk": "Олимпиаданың облыстық және қорытынды кезеңдері" },
+      "text": { "en": "If you passed the district stage, agree with your teacher on extra training. If not, take part in a project contest: it trains the same skills.", "ru": "Если районный этап пройден, договорись с учителем о дополнительной подготовке. Если нет, попробуй конкурс научных проектов: он развивает те же навыки.", "kk": "Аудандық кезеңнен өтсең, мұғаліммен қосымша дайындық туралы келіс. Өтпесең, ғылыми жобалар байқауына қатыс: ол да сол дағдыларды дамытады." },
+      "approx": true,
+      "link": "https://daryn.kz"
+    },
+    {
+      "id": "creative-contests",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 2, "to": 3 },
+        { "grade": 10, "from": 2, "to": 3 },
+        { "grade": 11, "from": 2, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "creative": true },
+      "title": { "en": "Join a creative contest", "ru": "Участвуй в творческом конкурсе", "kk": "Шығармашылық байқауға қатыс" },
+      "text": { "en": "A diploma is good, but a finished work for your portfolio is even better. Where to look:", "ru": "Диплом - это хорошо, но готовая работа для портфолио ещё лучше. Где искать:", "kk": "Диплом - жақсы, ал портфолиоға дайын жұмыс одан да жақсы. Қайдан іздеуге болады:" },
+      "approx": true,
+      "link": "https://daryn.kz",
+      "show": "contests"
+    },
+    {
+      "id": "school-exams",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 5, "to": 6 }
+      ],
+      "ifMissed": "skip",
+      "title": { "en": "Pass the final school exams and get your certificate", "ru": "Сдай выпускные экзамены и получи аттестат", "kk": "Мектептің қорытынды емтихандарын тапсырып, аттестат ал" },
+      "text": { "en": "Good grades matter: if two people have the same score, the average mark in the certificate can decide who gets the grant. Universities abroad look at grades too.", "ru": "Оценки важны: при равных баллах грант может достаться тому, у кого выше средний балл аттестата. Зарубежные вузы тоже смотрят на оценки.", "kk": "Баға маңызды: балл тең болса, грант аттестатының орташа балы жоғары адамға берілуі мүмкін. Шетелдік университеттер де бағаларға қарайды." },
+      "approx": true
+    },
+    {
+      "id": "creative-prep-architect",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 5 },
+        { "grade": 11, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "now",
+      "for": { "careers": ["architect"] },
+      "title": { "en": "Draw every week and collect a portfolio", "ru": "Рисуй каждую неделю и собирай портфолио", "kk": "Апта сайын сурет салып, портфолио жина" },
+      "text": { "en": "Practise drawing from life, perspective and composition at an art school, in a course or with a tutor. Keep your best 10-15 works. Download the creative exam programme from the university website.", "ru": "Тренируй рисунок с натуры, перспективу и композицию: в художественной школе, на курсах или с репетитором. Храни 10-15 лучших работ. Скачай программу творческого экзамена с сайта вуза.", "kk": "Натурадан сурет салуды, перспектива мен композицияны жаттық: көркемсурет мектебінде, курста немесе репетитормен. Ең жақсы 10-15 жұмысыңды сақта. Университет сайтынан шығармашылық емтихан бағдарламасын жүктеп ал." }
+    },
+    {
+      "id": "creative-prep-journalist",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 5 },
+        { "grade": 11, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "now",
+      "for": { "careers": ["journalist"] },
+      "title": { "en": "Write, film and publish something every month", "ru": "Пиши, снимай и публикуй что-то каждый месяц", "kk": "Ай сайын бірдеңе жаз, түсір және жарияла" },
+      "text": { "en": "Start with a school newspaper, a blog or a podcast. Read news in two languages and practise short essays and interviews. Keep links to your 5-10 best works. Download the creative exam programme from the university website.", "ru": "Начни со школьной газеты, блога или подкаста. Читай новости на двух языках, тренируй короткие эссе и интервью. Сохраняй ссылки на 5-10 лучших работ. Скачай программу творческого экзамена с сайта вуза.", "kk": "Мектеп газетінен, блогтан немесе подкасттан баста. Жаңалықты екі тілде оқы, қысқа эссе мен сұхбатқа жаттық. Ең жақсы 5-10 жұмысыңның сілтемесін сақта. Университет сайтынан шығармашылық емтихан бағдарламасын жүктеп ал." }
+    },
+    {
+      "id": "creative-apply",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 6, "to": 7 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"], "creative": true },
+      "title": { "en": "Register for the creative exam", "ru": "Подай заявление на творческий экзамен", "kk": "Шығармашылық емтиханға өтініш бер" },
+      "text": { "en": "You apply at the university itself. The grant competition has an earlier deadline than paid study. For a grant, you take part with the results of the university where you took the exam.", "ru": "Заявление подают в сам вуз. Для конкурса на грант срок раньше, чем для платного. На грант ты идёшь с результатом того вуза, где сдаёшь экзамен.", "kk": "Өтініш университеттің өзіне беріледі. Грант конкурсы үшін мерзім ақылы оқуға қарағанда ертерек. Грантқа емтихан тапсырған университетіңнің нәтижесімен қатысасың." },
+      "approx": true,
+      "demo": { "en": "Grant: 20 June - 7 July. Paid: until 10 August", "ru": "Грант: 20 июня - 7 июля. Платное: до 10 августа", "kk": "Грант: 20 маусым - 7 шілде. Ақылы: 10 тамызға дейін" }
+    },
+    {
+      "id": "creative-exam",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 7, "to": 8 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"], "creative": true },
+      "title": { "en": "Take two creative exams", "ru": "Сдай два творческих экзамена", "kk": "Екі шығармашылық емтихан тапсыр" },
+      "text": { "en": "Bring your ID and the materials from the university's list. If you want a grant, take the exams in July, before the competition closes.", "ru": "Возьми удостоверение и материалы из списка вуза. Если хочешь на грант, сдавай в июле, до конца приёма на конкурс.", "kk": "Жеке куәлігіңді және университет тізіміндегі құралдарды ал. Грант алғың келсе, конкурсқа қабылдау біткенше, шілдеде тапсыр." },
+      "approx": true,
+      "demo": { "en": "Grant: 7-20 July. Paid: until 15 August", "ru": "Грант: 7-20 июля. Платное: до 15 августа", "kk": "Грант: 7-20 шілде. Ақылы: 15 тамызға дейін" }
+    },
+    {
+      "id": "ent-first-mock",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 9, "to": 9 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Take your first mock UNT", "ru": "Пройди первый пробный ЕНТ", "kk": "Алғашқы сынақ ҰБТ тапсыр" },
+      "text": { "en": "Do not prepare for it. You need an honest starting point: write down the score for each subject and the topics where you lost points.", "ru": "Не готовься специально. Нужна честная точка отсчёта: запиши балл по каждому предмету и темы, где были ошибки.", "kk": "Оған арнайы дайындалма. Саған шынайы бастапқы нүкте керек: әр пәннен алған балыңды және қате кеткен тақырыптарды жазып ал." },
+      "link": "https://testcenter.kz"
+    },
+    {
+      "id": "ent-way",
+      "type": "study",
+      "when": [
+        { "grade": 10, "from": 10, "to": 10 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Choose how you will prepare", "ru": "Реши, как будешь готовиться", "kk": "Қалай дайындалатыныңды шеш" },
+      "text": { "en": "On your own: free, if you can keep to a plan. A course: good when you need a schedule and company. A tutor: best for one weak subject. You can mix them, for example a tutor for one subject and the rest on your own.", "ru": "Самостоятельно: бесплатно, если умеешь держать план. Курсы: подходят, если нужны расписание и компания. Репетитор: лучше для одного слабого предмета. Можно совмещать: один предмет с репетитором, остальное самостоятельно.", "kk": "Өз бетіңмен: тегін, егер жоспарды ұстана алсаң. Курс: кесте мен топ керек болса қолайлы. Репетитор: әлсіз бір пәнге ең дұрысы. Біріктіруге де болады: бір пән репетитормен, қалғаны өз бетіңмен." }
+    },
+    {
+      "id": "ent-compulsory",
+      "type": "study",
+      "when": [
+        { "grade": 10, "from": 1, "to": 5 },
+        { "grade": 11, "from": 9, "to": 12 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant", "paid"], "creative": false },
+      "title": { "en": "Do not forget the compulsory subjects", "ru": "Не забывай про обязательные предметы", "kk": "Міндетті пәндерді ұмытпа" },
+      "text": { "en": "History of Kazakhstan, Mathematical literacy and Reading literacy give points to everyone. For history make a timeline of events, for the other two solve one test a week.", "ru": "История Казахстана, математическая грамотность и грамотность чтения приносят баллы всем. По истории составь ленту событий, по остальным двум решай один тест в неделю.", "kk": "Қазақстан тарихы, математикалық сауаттылық және оқу сауаттылығы бәріне балл әкеледі. Тарихтан оқиғалар тізбегін жаса, қалған екеуінен аптасына бір тест шығар." }
+    },
+    {
+      "id": "ent-compulsory-creative",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 12, "to": 5 },
+        { "grade": 10, "from": 10, "to": 5 },
+        { "grade": 11, "from": 9, "to": 4 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["grant", "paid"], "creative": true },
+      "title": { "en": "Prepare for your two UNT subjects", "ru": "Готовься к двум предметам ЕНТ", "kk": "ҰБТ-ның екі пәніне дайындал" },
+      "text": { "en": "You take only History of Kazakhstan and Reading literacy, so every point counts. Make a timeline of events for history and solve one reading test a week.", "ru": "Сдавать нужно только историю Казахстана и грамотность чтения, поэтому важен каждый балл. По истории составь ленту событий, по чтению решай один тест в неделю.", "kk": "Тек Қазақстан тарихы мен оқу сауаттылығын тапсырасың, сондықтан әр балл маңызды. Тарихтан оқиғалар тізбегін жаса, оқу сауаттылығынан аптасына бір тест шығар." }
+    },
+    {
+      "id": "ent-summer",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 6, "to": 8 },
+        { "grade": 10, "from": 6, "to": 8 }
+      ],
+      "ifMissed": "skip",
+      "title": { "en": "Use the summer without burning out", "ru": "Используй лето, но не выгорай", "kk": "Жазды пайдалан, бірақ шаршап қалма" },
+      "text": { "en": "Half an hour a day is enough to keep what you know. Pick two weak topics for the summer, not the whole textbook.", "ru": "Чтобы не забыть материал, хватит получаса в день. Выбери на лето две слабые темы, а не весь учебник.", "kk": "Білгеніңді ұмытпау үшін күніне жарты сағат жеткілікті. Жазға бүкіл оқулықты емес, екі әлсіз тақырыпты таңда." }
+    },
+    {
+      "id": "ent-mocks",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 10, "to": 4 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant", "paid"], "creative": false },
+      "title": { "en": "Take a full mock UNT every month", "ru": "Каждый месяц пиши полный пробный ЕНТ", "kk": "Ай сайын толық сынақ ҰБТ тапсыр" },
+      "text": { "en": "Set a timer and no phone, like on the real test. Spend the next week on the topics where you lost points. What to focus on:", "ru": "Ставь таймер и убирай телефон, как на настоящем тесте. Следующую неделю посвяти темам, где были ошибки. На что обратить внимание:", "kk": "Нағыз тесттегідей таймер қойып, телефонды алып таста. Келесі аптаны қате кеткен тақырыптарға арна. Неге назар аудару керек:" },
+      "link": "https://testcenter.kz",
+      "show": "subjects"
+    },
+    {
+      "id": "ent-january",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 12, "to": 12 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Register for the January UNT as a rehearsal", "ru": "Запишись на январское ЕНТ как на репетицию", "kk": "Қаңтардағы ҰБТ-ға жаттығу ретінде тіркел" },
+      "text": { "en": "It is the same test in real conditions. The result works for paid study, but not for the state grant: the grant needs the main UNT in May-July.", "ru": "Это тот же тест в настоящих условиях. Результат подходит для платного, но не для гранта: для гранта нужно основное ЕНТ в мае-июле.", "kk": "Бұл - нағыз жағдайдағы сол тест. Нәтижесі ақылы оқуға жарайды, бірақ грантқа жарамайды: грант үшін мамыр-шілдедегі негізгі ҰБТ керек." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "demo": { "en": "Registration 20-30 December, test from 10 January", "ru": "Регистрация 20-30 декабря, тест с 10 января", "kk": "Тіркеу 20-30 желтоқсан, тест 10 қаңтардан" }
+    },
+    {
+      "id": "ent-march",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 2, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["paid"] },
+      "title": { "en": "Try the March UNT", "ru": "Попробуй мартовское ЕНТ", "kk": "Наурыздағы ҰБТ-ны тапсырып көр" },
+      "text": { "en": "If the score is enough for your university, half the work for paid study is done. If not, you still have the main UNT.", "ru": "Если балла хватит для твоего вуза, половина дела для платного сделана. Если нет, впереди ещё основное ЕНТ.", "kk": "Балың таңдаған университетіңе жетсе, ақылы оқуға қажет істің жартысы бітті. Жетпесе, алда әлі негізгі ҰБТ бар." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "demo": { "en": "Registration 15-25 February, test in March", "ru": "Регистрация 15-25 февраля, тест в марте", "kk": "Тіркеу 15-25 ақпан, тест наурызда" }
+    },
+    {
+      "id": "ent-register",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 4, "to": 4 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"], "creative": false },
+      "title": { "en": "Register for the main UNT", "ru": "Зарегистрируйся на основное ЕНТ", "kk": "Негізгі ҰБТ-ға тіркел" },
+      "text": { "en": "Register in your account on testcenter.kz. Check the subject pair twice: it has to match your specialty. Do not leave it to the last day.", "ru": "Регистрация в личном кабинете на testcenter.kz. Дважды проверь пару предметов: она должна подходить к специальности. Не оставляй на последний день.", "kk": "Тіркеу testcenter.kz сайтындағы жеке кабинетте. Пәндер жұбын екі рет тексер: ол мамандығыңа сай болуы керек. Соңғы күнге қалдырма." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
+    },
+    {
+      "id": "ent-register-creative",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 4, "to": 4 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"], "creative": true },
+      "title": { "en": "Register for the main UNT", "ru": "Зарегистрируйся на основное ЕНТ", "kk": "Негізгі ҰБТ-ға тіркел" },
+      "text": { "en": "Register in your account on testcenter.kz and choose the creative track: History of Kazakhstan and Reading literacy. Do not leave it to the last day.", "ru": "Регистрация в личном кабинете на testcenter.kz. Выбери творческое направление: история Казахстана и грамотность чтения. Не оставляй на последний день.", "kk": "Тіркеу testcenter.kz сайтындағы жеке кабинетте. Шығармашылық бағытты таңда: Қазақстан тарихы мен оқу сауаттылығы. Соңғы күнге қалдырма." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
+    },
+    {
+      "id": "ent-main",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 5, "to": 7 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Take the main UNT", "ru": "Сдай основное ЕНТ", "kk": "Негізгі ҰБТ тапсыр" },
+      "text": { "en": "This is the result that counts for the grant. Bring your ID, and sleep well the night before. Besides the total, there is a minimum for every subject.", "ru": "Именно этот результат идёт на грант. Возьми удостоверение и выспись накануне. Кроме общего балла, есть минимум по каждому предмету.", "kk": "Грантқа дәл осы нәтиже есептеледі. Жеке куәлігіңді ал және алдын ала жақсы ұйықта. Жалпы балдан бөлек, әр пәннің өз минимумы бар." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "show": "minScore",
+      "demo": { "en": "10 May - 10 July", "ru": "10 мая - 10 июля", "kk": "10 мамыр - 10 шілде" }
+    },
+    {
+      "id": "ent-august",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 8, "to": 8 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["paid"] },
+      "title": { "en": "August UNT: a spare chance for paid study", "ru": "Августовское ЕНТ: запасной шанс на платное", "kk": "Тамыздағы ҰБТ: ақылы оқуға қосымша мүмкіндік" },
+      "text": { "en": "Use it if your main result was not enough. It does not work for the state grant.", "ru": "Пригодится, если основного результата не хватило. Для государственного гранта не подходит.", "kk": "Негізгі нәтижең жетпесе, осыны пайдалан. Мемлекеттік грантқа жарамайды." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "demo": { "en": "10-20 August", "ru": "10-20 августа", "kk": "10-20 тамыз" }
+    },
+    {
+      "id": "special-prep",
+      "type": "study",
+      "when": [
+        { "grade": 11, "from": 3, "to": 5 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant", "paid"], "careers": ["teacher", "doctor", "nurse"] },
+      "title": { "en": "Find out about the special exam", "ru": "Узнай о специальном экзамене", "kk": "Арнайы емтихан туралы біл" },
+      "text": { "en": "Future teachers and medical workers take a special exam at the university. It checks if the profession suits you, and the result is pass or fail. Read the university's programme and practise answering why you chose this job.", "ru": "Будущие учителя и медики сдают в вузе специальный экзамен. Он проверяет, подходит ли тебе профессия, результат - «допуск» или «недопуск». Прочитай программу вуза и потренируйся отвечать, почему выбираешь эту работу.", "kk": "Болашақ мұғалімдер мен медиктер университетте арнайы емтихан тапсырады. Ол мамандықтың саған сай екенін тексереді, нәтижесі - «рұқсат» немесе «рұқсат жоқ». Университет бағдарламасын оқып, неге осы жұмысты таңдағаныңды айтуға жаттық." }
+    },
+    {
+      "id": "special-exam",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 6, "to": 7 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"], "careers": ["teacher", "doctor", "nurse"] },
+      "title": { "en": "Pass the special exam", "ru": "Пройди специальный экзамен", "kk": "Арнайы емтиханнан өт" },
+      "text": { "en": "Register at the university. To take part in the grant competition, you need to pass before it closes in July.", "ru": "Запишись в вузе. Чтобы участвовать в конкурсе на грант, экзамен нужно пройти до конца приёма заявлений в июле.", "kk": "Университетте тіркел. Грант конкурсына қатысу үшін емтиханнан шілдеде өтініш қабылдау біткенше өту керек." },
+      "approx": true,
+      "demo": { "en": "From 20 June. Grant: until 20 July", "ru": "С 20 июня. Грант: до 20 июля", "kk": "20 маусымнан. Грант: 20 шілдеге дейін" }
+    },
+    {
+      "id": "nu-track",
+      "type": "documents",
+      "when": [
+        { "grade": 10, "from": 9, "to": 12 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["grant"], "universities": ["nu"] },
+      "title": { "en": "Thinking about Nazarbayev University? It is a separate path", "ru": "Думаешь о Назарбаев Университете? Это отдельный путь", "kk": "Назарбаев Университетін ойлап жүрсің бе? Бұл бөлек жол" },
+      "text": { "en": "NU has its own admission rules and its own grants: you need an English certificate and an exam such as SAT or NUET, and the deadlines are earlier. Decide in advance if you are applying there too.", "ru": "В НУ свои правила приёма и свои гранты: нужен сертификат по английскому и экзамен, например SAT или NUET, а сроки раньше. Заранее реши, будешь ли подавать и туда.", "kk": "НУ-дың өз қабылдау ережесі және өз гранттары бар: ағылшын тілі сертификаты және SAT немесе NUET сияқты емтихан керек, мерзімі де ертерек. Ол жаққа да өтініш беретініңді алдын ала шеш." },
+      "link": "https://nu.edu.kz"
+    },
+    {
+      "id": "documents-kz",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 2, "to": 3 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Check your documents", "ru": "Проверь документы", "kk": "Құжаттарыңды тексер" },
+      "text": { "en": "Make sure your ID card is valid and you can sign in to eGov: most applications are online. Find out when your clinic issues the medical certificate. The full list is at the bottom of the page.", "ru": "Проверь, что удостоверение действует и ты можешь войти в eGov: почти все заявления подают онлайн. Узнай, когда поликлиника выдаёт медсправку. Полный список внизу страницы.", "kk": "Жеке куәлігіңнің жарамды екенін және eGov-қа кіре алатыныңды тексер: өтініштердің көбі онлайн беріледі. Емхана медициналық анықтаманы қашан беретінін біл. Толық тізім беттің төменгі жағында." },
+      "link": "https://egov.kz"
+    },
+    {
+      "id": "grant-strategy",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 5, "to": 6 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant"] },
+      "title": { "en": "Make a list of programmes for the grant", "ru": "Составь список программ для гранта", "kk": "Грантқа арналған бағдарламалар тізімін жаса" },
+      "text": { "en": "Look at last year's passing scores and the number of grants. Include one dream option, one realistic and one safe. Check if you have a quota or an advantage: olympiads, Altyn Belgi, social categories.", "ru": "Посмотри проходные баллы прошлого года и число грантов. Включи один вариант-мечту, один реальный и один надёжный. Проверь, есть ли у тебя квота или преимущество: олимпиады, «Алтын белгі», социальные категории.", "kk": "Былтырғы өту балдары мен грант санын қара. Бір арман нұсқа, бір шынайы және бір сенімді нұсқа қос. Квотаң немесе басымдығың бар ма, тексер: олимпиада, «Алтын белгі», әлеуметтік санаттар." },
+      "link": "https://adilet.zan.kz/rus/docs/V2300033345"
+    },
+    {
+      "id": "grant-apply",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 7, "to": 7 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant"] },
+      "title": { "en": "Apply for the state grant", "ru": "Подай заявление на грант", "kk": "Мемлекеттік грантқа өтініш бер" },
+      "text": { "en": "Apply on eGov or at the university admissions office. There is only about a week, so prepare everything before July. Keep the confirmation.", "ru": "Подай на eGov или в приёмной комиссии вуза. На это всего около недели, поэтому подготовь всё до июля. Сохрани подтверждение.", "kk": "eGov арқылы немесе университеттің қабылдау комиссиясында өтініш бер. Бұған бір аптадай ғана уақыт бар, сондықтан бәрін шілдеге дейін дайында. Растаманы сақта." },
+      "approx": true,
+      "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon",
+      "demo": { "en": "13-20 July", "ru": "13-20 июля", "kk": "13-20 шілде" }
+    },
+    {
+      "id": "grant-result",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 8, "to": 8 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant"] },
+      "title": { "en": "Check the grant results", "ru": "Узнай результаты конкурса", "kk": "Конкурс нәтижесін біл" },
+      "text": { "en": "If you got the grant, download the certificate. If not, do not panic: ask about university grants, local government (akimat) grants, discounts and paid study.", "ru": "Если грант твой, скачай свидетельство. Если нет, без паники: узнай о грантах самого вуза и акимата, скидках и платном обучении.", "kk": "Грант бұйырса, куәлігін жүктеп ал. Бұйырмаса, үрейленбе: университеттің және әкімдіктің гранттары, жеңілдіктер мен ақылы оқу туралы біл." },
+      "approx": true,
+      "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon",
+      "demo": { "en": "Until 10 August", "ru": "До 10 августа", "kk": "10 тамызға дейін" }
+    },
+    {
+      "id": "paid-budget",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 1, "to": 2 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["paid"] },
+      "title": { "en": "Plan the budget with your family", "ru": "Посчитайте бюджет всей семьёй", "kk": "Бюджетті отбасыңмен бірге есепте" },
+      "text": { "en": "Compare tuition, dormitory and living costs in 3-4 universities. Ask about discounts for UNT scores and olympiads, paying in parts and student loans.", "ru": "Сравни стоимость учёбы, общежития и жизни в 3-4 вузах. Спроси о скидках за баллы ЕНТ и олимпиады, об оплате частями и образовательном кредите.", "kk": "3-4 университеттегі оқу ақысын, жатақхана мен күнделікті шығынды салыстыр. ҰБТ балы мен олимпиадаға берілетін жеңілдіктер, бөліп төлеу және білім несиесі туралы сұра." }
+    },
+    {
+      "id": "paid-apply",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 6, "to": 8 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["paid"] },
+      "title": { "en": "Submit documents to the university", "ru": "Подай документы в вуз", "kk": "Құжаттарыңды университетке тапсыр" },
+      "text": { "en": "You can apply to several universities at once. Read the contract before signing: the price, whether it can grow and how refunds work.", "ru": "Можно подать сразу в несколько вузов. Прочитай договор до подписания: цена, может ли она расти и как возвращают деньги.", "kk": "Бірден бірнеше университетке тапсыруға болады. Шартты қол қойғанға дейін оқы: бағасы, оның өсуі мүмкін бе және ақша қалай қайтарылады." },
+      "approx": true,
+      "demo": { "en": "20 June - 25 August", "ru": "20 июня - 25 августа", "kk": "20 маусым - 25 тамыз" }
+    },
+    {
+      "id": "enroll",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 8, "to": 8 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Enrolment: become a student", "ru": "Зачисление: теперь ты студент", "kk": "Қабылдау: енді сен студентсің" },
+      "text": { "en": "Bring the originals to the university, sign the contract and ask about the dormitory. Without this step you are not enrolled, even with a grant.", "ru": "Отнеси оригиналы в вуз, подпиши договор и спроси об общежитии. Без этого шага тебя не зачислят, даже с грантом.", "kk": "Түпнұсқаларды университетке апарып, шартқа қол қой және жатақхана туралы сұра. Бұл қадамсыз грантың болса да, оқуға қабылданбайсың." },
+      "approx": true,
+      "demo": { "en": "Until 25 August", "ru": "До 25 августа", "kk": "25 тамызға дейін" }
+    },
+    {
+      "id": "abroad-list",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 11, "to": 2 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Choose 3-5 programmes and write down their requirements", "ru": "Выбери 3-5 программ и выпиши их требования", "kk": "3-5 бағдарлама таңдап, талаптарын жазып ал" },
+      "text": { "en": "Make a table: language, exam, price, scholarship, deadline. Start from the university cards on our site and always check the official page.", "ru": "Сделай таблицу: язык, экзамен, цена, стипендия, дедлайн. Начни с карточек вузов на нашем сайте и всегда сверяйся с официальной страницей.", "kk": "Кесте жаса: тіл, емтихан, бағасы, шәкіртақы, мерзімі. Біздің сайттағы университет беттерінен баста және әрдайым ресми беттен тексер." }
+    },
+    {
+      "id": "abroad-activities",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 3, "to": 5 },
+        { "grade": 10, "from": 9, "to": 12 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Do one project you can be proud of", "ru": "Сделай один проект, которым можно гордиться", "kk": "Мақтан тұтатын бір жоба жаса" },
+      "text": { "en": "Volunteering, research, a school club or your own small project. One long story says more about you than ten certificates. Save photos and results for your application.", "ru": "Волонтёрство, исследование, школьный клуб или свой небольшой проект. Одна долгая история скажет о тебе больше, чем десять сертификатов. Сохраняй фото и результаты для заявки.", "kk": "Еріктілік, зерттеу, мектеп клубы немесе өзіңнің шағын жобаң. Бір ұзақ жоба сен туралы он сертификаттан көп айтады. Өтініш үшін суреттер мен нәтижелерді сақта." }
+    },
+    {
+      "id": "abroad-letter",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 9, "to": 10 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Write a motivation letter and ask for recommendations", "ru": "Напиши мотивационное письмо и попроси рекомендации", "kk": "Мотивациялық хат жазып, ұсыныс хаттарын сұра" },
+      "text": { "en": "In the letter answer three questions: why this career, why this university, what you have already done. Ask two teachers for recommendations at least a month ahead. Show the draft to someone who will be honest.", "ru": "Ответь в письме на три вопроса: почему эта профессия, почему этот вуз, что уже сделано. Попроси рекомендации у двух учителей минимум за месяц. Покажи черновик тому, кто скажет честно.", "kk": "Хатта үш сұраққа жауап бер: неге осы мамандық, неге осы университет, осы уақытқа дейін не істедің. Екі мұғалімнен ұсыныс хатты кемінде бір ай бұрын сұра. Жобасын шынын айтатын адамға көрсет." }
+    },
+    {
+      "id": "abroad-docs",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Prepare your passport and translations", "ru": "Подготовь загранпаспорт и переводы", "kk": "Шетелдік паспорт пен аудармаларды дайында" },
+      "text": { "en": "Check that the passport is valid for at least another year. Get your grades for grades 9-11 and have them translated. Ask each university if it needs a notarised translation or an apostille.", "ru": "Проверь, что паспорт действует ещё минимум год. Возьми в школе оценки за 9-11 классы и сделай перевод. Уточни у каждого вуза, нужны ли нотариальный перевод и апостиль.", "kk": "Паспорттың кемінде тағы бір жыл жарамды екенін тексер. Мектептен 9-11-сынып бағаларын алып, аударт. Әр университеттен нотариалды аударма мен апостиль керек пе, сұра." }
+    },
+    {
+      "id": "abroad-plan-b",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 4, "to": 4 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Plan B: register for the main UNT", "ru": "План Б: зарегистрируйся на основное ЕНТ", "kk": "Б жоспары: негізгі ҰБТ-ға тіркел" },
+      "text": { "en": "Even if your heart is abroad, the UNT keeps the door to a Kazakh university and a grant open. It is a spare option, not a failure.", "ru": "Даже если сердце за границей, ЕНТ оставит открытой дверь в казахстанский вуз и к гранту. Это запасной вариант, а не провал.", "kk": "Жүрегің шетелде болса да, ҰБТ Қазақстандағы университет пен грантқа есікті ашық қалдырады. Бұл - сәтсіздік емес, қосалқы нұсқа." },
+      "approx": true,
+      "link": "https://testcenter.kz",
+      "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
+    },
+    {
+      "id": "abroad-visa",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 7, "to": 8 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Apply for a student visa", "ru": "Подай на студенческую визу", "kk": "Студенттік визаға өтініш бер" },
+      "text": { "en": "Do it as soon as the admission letter arrives. You usually need proof of money, housing and insurance. The steps for each university are on its card.", "ru": "Делай это сразу, как придёт письмо о зачислении. Обычно нужны подтверждение денег, жильё и страховка. Шаги для каждого вуза есть в его карточке.", "kk": "Қабылдау хаты келген бойда жаса. Әдетте қаражат туралы растама, тұрғын үй және сақтандыру керек. Әр университеттің қадамдары оның бетінде бар." },
+      "approx": true
+    },
+    {
+      "id": "abroad-start",
+      "type": "documents",
+      "when": [
+        { "grade": 12, "from": 9, "to": 9 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["abroad"] },
+      "title": { "en": "Arrival and enrolment: become a student", "ru": "Приезд и зачисление: теперь ты студент", "kk": "Келу және қабылдану: енді сен студентсің" },
+      "text": { "en": "Take the originals of all documents in your hand luggage. In the first weeks register with the university and apply for a residence permit. Find the Kazakh students' community: they will help.", "ru": "Оригиналы всех документов вези в ручной клади. В первые недели зарегистрируйся в вузе и оформи вид на жительство. Найди сообщество казахстанских студентов: они помогут.", "kk": "Барлық құжаттың түпнұсқасын қол жүгіңде алып жүр. Алғашқы апталарда университетте тіркеліп, тұруға рұқсат рәсімде. Қазақстандық студенттер қауымын тап: олар көмектеседі." },
+      "approx": true
+    },
+    {
+      "id": "language-start-tr",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "countries": ["TR"], "goals": ["abroad"] },
+      "title": { "en": "Bring your English to level B2", "ru": "Подними английский до B2", "kk": "Ағылшын тілін B2 деңгейіне жеткіз" },
+      "text": { "en": "Study three times a week and add something you enjoy: series, games, books in English. METU teaches in English. If you choose another Turkish university, you may need Turkish and the TÖMER exam.", "ru": "Занимайся три раза в неделю и добавь то, что нравится: сериалы, игры, книги на английском. METU учит на английском. Если выберешь другой турецкий вуз, может понадобиться турецкий и экзамен TÖMER.", "kk": "Аптасына үш рет айналысып, өзіңе ұнайтын нәрсені қос: ағылшынша сериал, ойын, кітап. METU ағылшын тілінде оқытады. Түркияның басқа университетін таңдасаң, түрік тілі мен TÖMER емтиханы керек болуы мүмкін." }
+    },
+    {
+      "id": "language-exam-tr",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 4, "to": 6 },
+        { "grade": 11, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "for": { "countries": ["TR"], "goals": ["abroad"] },
+      "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
+      "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
+      "approx": true,
+      "link": "https://ielts.org",
+      "demo": { "en": "IELTS 6.0", "ru": "IELTS 6.0", "kk": "IELTS 6.0" }
+    },
+    {
+      "id": "language-start-hu",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "countries": ["HU"], "goals": ["abroad"] },
+      "title": { "en": "Bring your English to level B2", "ru": "Подними английский до B2", "kk": "Ағылшын тілін B2 деңгейіне жеткіз" },
+      "text": { "en": "Study three times a week and add something you enjoy: series, games, books in English. Programmes for foreign students in Debrecen are in English, so Hungarian is not needed to start.", "ru": "Занимайся три раза в неделю и добавь то, что нравится: сериалы, игры, книги на английском. Программы для иностранцев в Дебрецене на английском, поэтому венгерский для старта не нужен.", "kk": "Аптасына үш рет айналысып, өзіңе ұнайтын нәрсені қос: ағылшынша сериал, ойын, кітап. Дебрецендегі шетелдіктерге арналған бағдарламалар ағылшын тілінде, сондықтан бастау үшін венгр тілі қажет емес." }
+    },
+    {
+      "id": "language-exam-hu",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 4, "to": 6 },
+        { "grade": 11, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "for": { "countries": ["HU"], "goals": ["abroad"] },
+      "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
+      "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
+      "approx": true,
+      "link": "https://ielts.org",
+      "demo": { "en": "IELTS 5.5", "ru": "IELTS 5.5", "kk": "IELTS 5.5" }
+    },
+    {
+      "id": "language-start-kr",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "countries": ["KR"], "goals": ["abroad"] },
+      "title": { "en": "Start learning Korean", "ru": "Начни учить корейский", "kk": "Корей тілін үйрене баста" },
+      "text": { "en": "The alphabet takes a weekend, level 3-4 takes about two years. Go to a course or a King Sejong Institute, if there is one in your city. For programmes in English you need IELTS or TOEFL instead.", "ru": "Алфавит можно выучить за выходные, а уровень 3-4 займёт около двух лет. Иди на курсы или в Институт короля Седжона, если он есть в твоём городе. Для программ на английском вместо этого нужен IELTS или TOEFL.", "kk": "Әліпбиді бір демалыста үйренуге болады, ал 3-4 деңгейге екі жылдай уақыт кетеді. Курсқа немесе қалаңда болса, Седжон король институтына бар. Ағылшын тіліндегі бағдарламаларға оның орнына IELTS немесе TOEFL керек." }
+    },
+    {
+      "id": "language-exam-kr",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 4, "to": 6 },
+        { "grade": 11, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "for": { "countries": ["KR"], "goals": ["abroad"] },
+      "title": { "en": "Take TOPIK", "ru": "Сдай TOPIK", "kk": "TOPIK тапсыр" },
+      "text": { "en": "The exam is held only a few times a year, and registration closes early. For programmes in English take IELTS or TOEFL.", "ru": "Экзамен проводят всего несколько раз в год, а регистрация закрывается рано. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Емтихан жылына бірнеше рет қана өтеді, ал тіркеу ерте жабылады. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
+      "approx": true,
+      "link": "https://www.topik.go.kr",
+      "demo": { "en": "TOPIK level 4", "ru": "TOPIK 4 уровня", "kk": "TOPIK 4-деңгей" }
+    },
+    {
+      "id": "language-start-cz",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "countries": ["CZ"], "goals": ["abroad"] },
+      "title": { "en": "Start learning Czech", "ru": "Начни учить чешский", "kk": "Чех тілін үйрене баста" },
+      "text": { "en": "Study in Czech is free at state universities, so the language saves you a lot of money. Find an online course or a tutor. After school you can also take a one-year preparatory course in Czechia.", "ru": "Учёба на чешском в государственных вузах бесплатная, поэтому язык экономит много денег. Найди онлайн-курс или репетитора. После школы можно ещё пройти годовой подготовительный курс в Чехии.", "kk": "Мемлекеттік университеттерде чех тілінде оқу тегін, сондықтан тіл көп ақша үнемдейді. Онлайн курс немесе репетитор тап. Мектептен кейін Чехияда бір жылдық дайындық курсынан өтуге де болады." }
+    },
+    {
+      "id": "language-exam-cz",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 4, "to": 6 },
+        { "grade": 11, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "for": { "countries": ["CZ"], "goals": ["abroad"] },
+      "title": { "en": "Take a Czech language exam", "ru": "Сдай экзамен по чешскому", "kk": "Чех тілінен емтихан тапсыр" },
+      "text": { "en": "Each faculty decides which certificate it accepts, so check first. If your level is below B2, plan a preparatory year. For programmes in English take IELTS or TOEFL.", "ru": "Каждый факультет сам решает, какой сертификат принимает, поэтому сначала проверь. Если уровень ниже B2, запланируй подготовительный год. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Қай сертификатты қабылдайтынын әр факультет өзі шешеді, сондықтан алдымен тексер. Деңгейің B2-ден төмен болса, дайындық жылын жоспарла. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
+      "approx": true,
+      "link": "https://ujop.cuni.cz/UJOPEN-1.html",
+      "demo": { "en": "Czech B2", "ru": "Чешский B2", "kk": "Чех тілі B2" }
+    },
+    {
+      "id": "language-start-cn",
+      "type": "study",
+      "when": [
+        { "grade": 9, "from": 10, "to": 5 },
+        { "grade": 10, "from": 9, "to": 3 }
+      ],
+      "ifMissed": "skip",
+      "for": { "countries": ["CN"], "goals": ["abroad"] },
+      "title": { "en": "Study Chinese seriously", "ru": "Займись китайским всерьёз", "kk": "Қытай тілімен шындап айналыс" },
+      "text": { "en": "You need characters, listening and speaking, so study 4-5 times a week. A course or a Confucius Institute gives a good start. Keep your English up too: Tsinghua asks for both.", "ru": "Нужны иероглифы, аудирование и речь, поэтому занимайся 4-5 раз в неделю. Хороший старт дадут курсы или Институт Конфуция. Не бросай и английский: Цинхуа просит оба языка.", "kk": "Иероглиф, тыңдалым және сөйлеу керек, сондықтан аптасына 4-5 рет айналыс. Курс немесе Конфуций институты жақсы бастама береді. Ағылшын тілін де тастама: Цинхуа екеуін де сұрайды." }
+    },
+    {
+      "id": "language-exam-cn",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 4, "to": 6 },
+        { "grade": 11, "from": 9, "to": 11 }
+      ],
+      "ifMissed": "now",
+      "for": { "countries": ["CN"], "goals": ["abroad"] },
+      "title": { "en": "Take HSK and an English exam", "ru": "Сдай HSK и экзамен по английскому", "kk": "HSK және ағылшын тілі емтиханын тапсыр" },
+      "text": { "en": "Register in advance and pass HSK 4 first, then HSK 5. Add IELTS or TOEFL: the university asks for an English certificate even for programmes in Chinese.", "ru": "Записывайся заранее: сначала HSK 4, потом HSK 5. Добавь IELTS или TOEFL: вуз просит сертификат по английскому даже для программ на китайском.", "kk": "Алдын ала тіркел: алдымен HSK 4, кейін HSK 5. IELTS немесе TOEFL қос: қытай тіліндегі бағдарламаларға да университет ағылшын тілі сертификатын сұрайды." },
+      "approx": true,
+      "link": "https://www.chinesetest.cn",
+      "demo": { "en": "HSK 5", "ru": "HSK 5", "kk": "HSK 5" }
+    },
+    {
+      "id": "sat",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 3, "to": 6 },
+        { "grade": 11, "from": 9, "to": 12 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"], "countries": ["TR"] },
+      "title": { "en": "Take the SAT", "ru": "Сдай SAT", "kk": "SAT тапсыр" },
+      "text": { "en": "It tests reading and maths in English. Practise for free in the official Bluebook app. Register early: there are few places in Kazakhstan.", "ru": "Он проверяет чтение и математику на английском. Тренируйся бесплатно в официальном приложении Bluebook. Записывайся рано: мест в Казахстане мало.", "kk": "Ол ағылшын тіліндегі оқу мен математиканы тексереді. Ресми Bluebook қосымшасында тегін жаттық. Ерте тіркел: Қазақстанда орын аз." },
+      "approx": true,
+      "link": "https://satsuite.collegeboard.org/sat",
+      "demo": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" }
+    },
+    {
+      "id": "sat-china",
+      "type": "exam",
+      "when": [
+        { "grade": 10, "from": 3, "to": 6 },
+        { "grade": 11, "from": 9, "to": 12 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"], "countries": ["CN"] },
+      "title": { "en": "Get a strong exam result, for example SAT", "ru": "Получи сильный результат экзамена, например SAT", "kk": "Мықты емтихан нәтижесін ал, мысалы SAT" },
+      "text": { "en": "The university compares applicants by exams such as SAT, A-Level or CSCA and by olympiad diplomas. Check which results it accepts this year.", "ru": "Вуз сравнивает поступающих по экзаменам, например SAT, A-Level или CSCA, и по дипломам олимпиад. Проверь, какие результаты принимают в этом году.", "kk": "Университет талапкерлерді SAT, A-Level немесе CSCA сияқты емтихандар және олимпиада дипломдары бойынша салыстырады. Биыл қай нәтижелер қабылданатынын тексер." },
+      "approx": true,
+      "link": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm"
+    },
+    {
+      "id": "age-check",
+      "type": "documents",
+      "when": [
+        { "grade": 10, "from": 9, "to": 9 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"], "countries": ["CN", "HU"] },
+      "title": { "en": "Check the age rule: you may need to be 18", "ru": "Проверь возраст: может понадобиться 18 лет", "kk": "Жасыңды тексер: 18 жас керек болуы мүмкін" },
+      "text": { "en": "Tsinghua University and the Hungarian state scholarship ask applicants to be 18 by the end of August or 1 September. If you will be 17, ask about exceptions or plan to apply a year later.", "ru": "Университет Цинхуа и стипендия правительства Венгрии просят, чтобы к концу августа или 1 сентября тебе было 18 лет. Если будет 17, спроси об исключениях или запланируй подачу на год позже.", "kk": "Цинхуа университеті мен Венгрия үкіметінің шәкіртақысы тамыз соңына немесе 1 қыркүйекке дейін 18 жасқа толуды сұрайды. 17-де болсаң, ерекше жағдайлар туралы сұра немесе өтінішті бір жылдан кейінге жоспарла." }
+    },
+    {
+      "id": "fund-tr",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 1, "to": 2 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["TR"] },
+      "title": { "en": "Apply for Türkiye Bursları", "ru": "Подай на стипендию Türkiye Bursları", "kk": "Türkiye Bursları шәкіртақысына өтініш бер" },
+      "text": { "en": "The Turkish government scholarship can cover tuition, a dormitory and a monthly stipend. You choose programmes and write essays in the online form. There may be an interview.", "ru": "Стипендия правительства Турции может покрыть учёбу, общежитие и ежемесячную выплату. В онлайн-анкете выбирают программы и пишут эссе. Может быть интервью.", "kk": "Түркия үкіметінің шәкіртақысы оқу ақысын, жатақхананы және ай сайынғы төлемді жабуы мүмкін. Онлайн анкетада бағдарлама таңдап, эссе жазасың. Сұхбат болуы мүмкін." },
+      "approx": true,
+      "link": "https://www.turkiyeburslari.gov.tr",
+      "demo": { "en": "10 January - 20 February", "ru": "10 января - 20 февраля", "kk": "10 қаңтар - 20 ақпан" }
+    },
+    {
+      "id": "apply-tr",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 5, "to": 6 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["TR"] },
+      "title": { "en": "Apply to universities in Turkey", "ru": "Подай заявки в вузы Турции", "kk": "Түркия университеттеріне өтініш бер" },
+      "text": { "en": "Fill in the form for international students on each university's website and upload your exam results. Apply to 3-5 universities, not one.", "ru": "Заполни анкету для иностранных студентов на сайте каждого вуза и загрузи результаты экзаменов. Подавай в 3-5 вузов, а не в один.", "kk": "Әр университет сайтында шетелдік студенттерге арналған анкетаны толтырып, емтихан нәтижелерін жүкте. Бір емес, 3-5 университетке өтініш бер." },
+      "approx": true,
+      "link": "https://iso.metu.edu.tr",
+      "demo": { "en": "15 May - 15 June", "ru": "15 мая - 15 июня", "kk": "15 мамыр - 15 маусым" }
+    },
+    {
+      "id": "fund-kr",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 9, "to": 10 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["KR"] },
+      "title": { "en": "Apply for the Global Korea Scholarship (GKS)", "ru": "Подай на стипендию Global Korea Scholarship (GKS)", "kk": "Global Korea Scholarship (GKS) шәкіртақысына өтініш бер" },
+      "text": { "en": "The Korean government grant usually covers flights, tuition, a language year and a stipend. You apply through the embassy or directly through a university, but not both.", "ru": "Грант правительства Кореи обычно покрывает перелёт, учёбу, языковой год и стипендию. Подают через посольство или напрямую через вуз, но не обоими способами.", "kk": "Корея үкіметінің гранты әдетте жол ақысын, оқуды, тіл жылын және шәкіртақыны жабады. Елшілік арқылы немесе тікелей университет арқылы беріледі, бірақ екеуі қатар емес." },
+      "approx": true,
+      "link": "https://www.studyinkorea.go.kr",
+      "demo": { "en": "September - October", "ru": "Сентябрь - октябрь", "kk": "Қыркүйек - қазан" }
+    },
+    {
+      "id": "apply-kr",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 4, "to": 5 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["KR"] },
+      "title": { "en": "Apply to universities in Korea", "ru": "Подай заявки в вузы Кореи", "kk": "Корея университеттеріне өтініш бер" },
+      "text": { "en": "Apply on the universities' admission pages for foreigners and pay the fee. If you did not get GKS, ask about university discounts for TOPIK and good grades.", "ru": "Подай на страницах приёма для иностранцев и оплати сбор. Если GKS не досталась, спроси о скидках вуза за TOPIK и хорошие оценки.", "kk": "Университеттердің шетелдіктерге арналған қабылдау бетінде өтініш беріп, алымын төле. GKS бұйырмаса, TOPIK пен жақсы бағаға берілетін жеңілдіктер туралы сұра." },
+      "approx": true,
+      "link": "https://www.yonsei.ac.kr",
+      "demo": { "en": "1 April - 15 May", "ru": "1 апреля - 15 мая", "kk": "1 сәуір - 15 мамыр" }
+    },
+    {
+      "id": "apply-cz",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 11, "to": 2 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "title": { "en": "Apply to faculties in Czechia", "ru": "Подай заявки на факультеты в Чехии", "kk": "Чехия факультеттеріне өтініш бер" },
+      "text": { "en": "In Czechia you apply to a faculty, not to the whole university. Each one has its own form, fee and requirements. You can apply to several.", "ru": "В Чехии подают на факультет, а не в вуз целиком. У каждого своя анкета, сбор и требования. Можно подать на несколько.", "kk": "Чехияда бүкіл университетке емес, факультетке өтініш береді. Әрқайсысының өз анкетасы, алымы және талаптары бар. Бірнешеуіне беруге болады." },
+      "approx": true,
+      "link": "https://cuni.cz/UKEN-1.html",
+      "demo": { "en": "Until 28 February", "ru": "До 28 февраля", "kk": "28 ақпанға дейін" }
+    },
+    {
+      "id": "fund-cz",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 3, "to": 4 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "title": { "en": "Plan your living costs in Czechia", "ru": "Рассчитай расходы на жизнь в Чехии", "kk": "Чехиядағы күнделікті шығынды есепте" },
+      "text": { "en": "Free study in Czech does not include housing and food. Count the monthly budget, apply for a dormitory and prepare proof of money for the visa.", "ru": "Бесплатная учёба на чешском не включает жильё и еду. Посчитай месячный бюджет, подай на общежитие и подготовь подтверждение денег для визы.", "kk": "Чех тіліндегі тегін оқу тұрғын үй мен тамақты қамтымайды. Айлық бюджетті есептеп, жатақханаға өтініш бер және визаға қаражат туралы растама дайында." },
+      "approx": true,
+      "link": "https://cuni.cz/UKEN-1.html",
+      "demo": { "en": "About 600-800 EUR a month", "ru": "Около 600-800 € в месяц", "kk": "Айына шамамен 600-800 €" }
+    },
+    {
+      "id": "exam-cz",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 5, "to": 6 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "title": { "en": "Pass the faculty entrance exams", "ru": "Сдай вступительные экзамены факультета", "kk": "Факультеттің түсу емтихандарын тапсыр" },
+      "text": { "en": "The exam depends on the faculty: a test in subjects, an interview or both. Last years' samples are often on the faculty website.", "ru": "Экзамен зависит от факультета: тест по предметам, собеседование или и то и другое. Примеры прошлых лет часто есть на сайте факультета.", "kk": "Емтихан факультетке байланысты: пәндер бойынша тест, сұхбат немесе екеуі де. Өткен жылдардың үлгілері көбіне факультет сайтында болады." },
+      "approx": true,
+      "link": "https://cuni.cz/UKEN-1.html",
+      "demo": { "en": "June", "ru": "Июнь", "kk": "Маусым" }
+    },
+    {
+      "id": "nostrification",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 6, "to": 7 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "title": { "en": "Get your school certificate recognised (nostrification)", "ru": "Пройди признание аттестата (нострификацию)", "kk": "Аттестатты таныту рәсімінен өт (нострификация)" },
+      "text": { "en": "Submit the certificate with a translation as soon as you get it. You may have to take extra exams in Czech, so ask the faculty which way of recognition it accepts.", "ru": "Подай аттестат с переводом сразу, как получишь. Могут назначить дополнительные экзамены на чешском, поэтому узнай у факультета, какой способ признания он принимает.", "kk": "Аттестатты алған бойда аудармасымен бірге тапсыр. Чех тілінде қосымша емтихан тағайындалуы мүмкін, сондықтан факультеттен қандай тану тәсілін қабылдайтынын біл." },
+      "approx": true,
+      "link": "https://cuni.cz/UKEN-1.html",
+      "demo": { "en": "June - July", "ru": "Июнь - июль", "kk": "Маусым - шілде" }
+    },
+    {
+      "id": "apply-cn",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 10, "to": 2 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CN"] },
+      "title": { "en": "Apply to universities in China", "ru": "Подай заявки в вузы Китая", "kk": "Қытай университеттеріне өтініш бер" },
+      "text": { "en": "Tsinghua has two rounds, in autumn and in winter. Add one or two universities with lower competition. After the form there is an assessment, for example an interview.", "ru": "У Цинхуа два раунда, осенью и зимой. Добавь один-два вуза с конкурсом поменьше. После анкеты бывает отбор, например собеседование.", "kk": "Цинхуада екі кезең бар: күзде және қыста. Бәсекесі төмендеу бір-екі университет қос. Анкетадан кейін іріктеу болады, мысалы сұхбат." },
+      "approx": true,
+      "link": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+      "demo": { "en": "30 September - 28 February", "ru": "30 сентября - 28 февраля", "kk": "30 қыркүйек - 28 ақпан" }
+    },
+    {
+      "id": "fund-cn",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 11, "to": 4 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CN"] },
+      "title": { "en": "Apply for the Chinese Government Scholarship", "ru": "Подай на стипендию правительства Китая", "kk": "Қытай үкіметінің шәкіртақысына өтініш бер" },
+      "text": { "en": "Apply through the Embassy of China in Kazakhstan. It can cover tuition, a dormitory and a monthly stipend. The embassy sets its own dates, so check them in autumn.", "ru": "Подай через посольство КНР в Казахстане. Стипендия может покрыть учёбу, общежитие и ежемесячную выплату. Сроки назначает посольство, поэтому проверь их осенью.", "kk": "Қазақстандағы ҚХР елшілігі арқылы өтініш бер. Шәкіртақы оқу ақысын, жатақхананы және ай сайынғы төлемді жабуы мүмкін. Мерзімді елшілік белгілейді, сондықтан оны күзде тексер." },
+      "approx": true,
+      "link": "https://www.campuschina.org",
+      "demo": { "en": "November - April", "ru": "Ноябрь - апрель", "kk": "Қараша - сәуір" }
+    },
+    {
+      "id": "fund-hu",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 11, "to": 1 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["HU"] },
+      "title": { "en": "Apply for Stipendium Hungaricum", "ru": "Подай на Stipendium Hungaricum", "kk": "Stipendium Hungaricum шәкіртақысына өтініш бер" },
+      "text": { "en": "The Hungarian scholarship covers tuition and adds a monthly stipend. You choose up to two programmes. You also need to be nominated by the Kazakh side, so follow its announcement too.", "ru": "Стипендия правительства Венгрии покрывает учёбу и даёт ежемесячную выплату. Можно выбрать до двух программ. Нужна и номинация от казахстанской стороны, поэтому следи и за её объявлением.", "kk": "Венгрия үкіметінің шәкіртақысы оқу ақысын жабады және ай сайын төлем береді. Екі бағдарламаға дейін таңдауға болады. Қазақстан тарапының ұсынуы да керек, сондықтан оның хабарландыруын да қадағала." },
+      "approx": true,
+      "link": "https://stipendiumhungaricum.hu",
+      "demo": { "en": "November - 15 January", "ru": "Ноябрь - 15 января", "kk": "Қараша - 15 қаңтар" }
+    },
+    {
+      "id": "exam-hu",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 3, "to": 5 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["HU"] },
+      "title": { "en": "Pass the university entrance exam", "ru": "Сдай вступительный экзамен вуза", "kk": "Университеттің түсу емтиханын тапсыр" },
+      "text": { "en": "It is usually online: a test or an interview in English on your profile subjects. Ask the university for a list of topics.", "ru": "Обычно он проходит онлайн: тест или собеседование на английском по профильным предметам. Попроси у вуза список тем.", "kk": "Әдетте онлайн өтеді: бейіндік пәндер бойынша ағылшын тіліндегі тест немесе сұхбат. Университеттен тақырыптар тізімін сұра." },
+      "approx": true,
+      "link": "https://edu.unideb.hu",
+      "demo": { "en": "March - May", "ru": "Март - май", "kk": "Наурыз - мамыр" }
+    },
+    {
+      "id": "apply-hu",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 2, "to": 6 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["HU"] },
+      "title": { "en": "Apply directly as a spare option", "ru": "Подай заявку напрямую как запасной вариант", "kk": "Қосалқы нұсқа ретінде тікелей өтініш бер" },
+      "text": { "en": "If the scholarship does not work out, you can study for a fee. Apply on the university website: the deadline is later.", "ru": "Если со стипендией не получится, можно учиться платно. Подай заявку на сайте вуза: срок там позже.", "kk": "Шәкіртақы бұйырмаса, ақылы оқуға болады. Университет сайтында өтініш бер: оның мерзімі кешірек." },
+      "approx": true,
+      "link": "https://edu.unideb.hu",
+      "demo": { "en": "Until 15 June", "ru": "До 15 июня", "kk": "15 маусымға дейін" }
+    }
+  ],
+  "checklist": [
+    {
+      "id": "id",
+      "for": { "goals": ["grant", "paid"] },
+      "text": { "en": "ID card", "ru": "Удостоверение личности", "kk": "Жеке куәлік" }
+    },
+    {
+      "id": "certificate",
+      "for": { "goals": ["grant", "paid"] },
+      "text": { "en": "School certificate with the grades supplement, original", "ru": "Аттестат с приложением, оригинал", "kk": "Қосымшасы бар аттестат, түпнұсқа" }
+    },
+    {
+      "id": "ent",
+      "for": { "goals": ["grant", "paid"] },
+      "text": { "en": "UNT certificate", "ru": "Сертификат ЕНТ", "kk": "ҰБТ сертификаты" }
+    },
+    {
+      "id": "creative",
+      "for": { "goals": ["grant", "paid"], "creative": true },
+      "text": { "en": "Creative exam results", "ru": "Результаты творческих экзаменов", "kk": "Шығармашылық емтихан нәтижелері" }
+    },
+    {
+      "id": "special",
+      "for": { "goals": ["grant", "paid"], "careers": ["teacher", "doctor", "nurse"] },
+      "text": { "en": "Special exam result (pass)", "ru": "Допуск по специальному экзамену", "kk": "Арнайы емтихан бойынша рұқсат" }
+    },
+    {
+      "id": "medical",
+      "for": { "goals": ["grant", "paid"] },
+      "text": { "en": "Medical certificate, form 075/у", "ru": "Медицинская справка 075/у", "kk": "075/у медициналық анықтамасы" }
+    },
+    {
+      "id": "photos",
+      "text": { "en": "Photos 3x4", "ru": "Фото 3x4", "kk": "3x4 фотосурет" }
+    },
+    {
+      "id": "grant-proof",
+      "for": { "goals": ["grant"] },
+      "text": { "en": "Papers for a quota or advantage, if you have any: olympiads, Altyn Belgi, social categories", "ru": "Документы о квоте или преимуществе, если есть: олимпиады, «Алтын белгі», социальные категории", "kk": "Квота немесе басымдық құжаттары, бар болса: олимпиада, «Алтын белгі», әлеуметтік санаттар" }
+    },
+    {
+      "id": "grant-cert",
+      "for": { "goals": ["grant"] },
+      "text": { "en": "Grant certificate, after the results", "ru": "Свидетельство о гранте, после результатов", "kk": "Грант куәлігі, нәтижеден кейін" }
+    },
+    {
+      "id": "contract",
+      "for": { "goals": ["paid"] },
+      "text": { "en": "Study contract and the payment receipt", "ru": "Договор с вузом и квитанция об оплате", "kk": "Университетпен шарт және төлем түбіртегі" }
+    },
+    {
+      "id": "passport",
+      "for": { "goals": ["abroad"] },
+      "text": { "en": "International passport", "ru": "Загранпаспорт", "kk": "Шетелдік паспорт" }
+    },
+    {
+      "id": "grades",
+      "for": { "goals": ["abroad"] },
+      "text": { "en": "School certificate and grades with a translation", "ru": "Аттестат и оценки с переводом", "kk": "Аттестат пен бағалар, аудармасымен" }
+    },
+    {
+      "id": "lang-tr-hu",
+      "for": { "goals": ["abroad"], "countries": ["TR", "HU"] },
+      "text": { "en": "IELTS or TOEFL certificate", "ru": "Сертификат IELTS или TOEFL", "kk": "IELTS немесе TOEFL сертификаты" }
+    },
+    {
+      "id": "lang-kr",
+      "for": { "goals": ["abroad"], "countries": ["KR"] },
+      "text": { "en": "TOPIK certificate, or IELTS / TOEFL", "ru": "Сертификат TOPIK или IELTS / TOEFL", "kk": "TOPIK немесе IELTS / TOEFL сертификаты" }
+    },
+    {
+      "id": "lang-cz",
+      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "text": { "en": "Czech certificate, or IELTS / TOEFL", "ru": "Сертификат по чешскому или IELTS / TOEFL", "kk": "Чех тілі немесе IELTS / TOEFL сертификаты" }
+    },
+    {
+      "id": "lang-cn",
+      "for": { "goals": ["abroad"], "countries": ["CN"] },
+      "text": { "en": "HSK certificate and IELTS / TOEFL", "ru": "Сертификат HSK и IELTS / TOEFL", "kk": "HSK және IELTS / TOEFL сертификаттары" }
+    },
+    {
+      "id": "sat",
+      "for": { "goals": ["abroad"], "countries": ["TR"] },
+      "text": { "en": "SAT results", "ru": "Результаты SAT", "kk": "SAT нәтижелері" }
+    },
+    {
+      "id": "exam-cn",
+      "for": { "goals": ["abroad"], "countries": ["CN"] },
+      "text": { "en": "Exam results (for example SAT) and olympiad diplomas", "ru": "Результаты экзаменов (например, SAT) и дипломы олимпиад", "kk": "Емтихан нәтижелері (мысалы, SAT) және олимпиада дипломдары" }
+    },
+    {
+      "id": "letter",
+      "for": { "goals": ["abroad"] },
+      "text": { "en": "Motivation letter", "ru": "Мотивационное письмо", "kk": "Мотивациялық хат" }
+    },
+    {
+      "id": "recommendations",
+      "for": { "goals": ["abroad"] },
+      "text": { "en": "Two recommendation letters", "ru": "Две рекомендации", "kk": "Екі ұсыныс хат" }
+    },
+    {
+      "id": "portfolio",
+      "for": { "goals": ["abroad"], "creative": true },
+      "text": { "en": "Portfolio with your best works", "ru": "Портфолио с лучшими работами", "kk": "Ең жақсы жұмыстарың бар портфолио" }
+    },
+    {
+      "id": "nostrification",
+      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "text": { "en": "Nostrification decision", "ru": "Решение о нострификации", "kk": "Нострификация туралы шешім" }
+    },
+    {
+      "id": "medical-abroad",
+      "for": { "goals": ["abroad"] },
+      "text": { "en": "Medical certificate and insurance", "ru": "Медицинская справка и страховка", "kk": "Медициналық анықтама және сақтандыру" }
+    },
+    {
+      "id": "funds",
+      "for": { "goals": ["abroad"] },
+      "text": { "en": "Proof that you can pay for your stay", "ru": "Подтверждение, что есть деньги на жизнь", "kk": "Тұруға қаражатың бар екенін растайтын құжат" }
+    }
+  ],
+  "subjects": {
+    "math": {
+      "tip": { "en": "Solve 10 problems a day, start with algebra and word problems. Write down the mistakes, not only the answers.", "ru": "Решай 10 задач в день, начни с алгебры и текстовых задач. Записывай ошибки, а не только ответы.", "kk": "Күніне 10 есеп шығар, алгебра мен мәтінді есептерден баста. Жауаптарды ғана емес, қателерді де жаз." }
+    },
+    "physics": {
+      "tip": { "en": "Make a one-page formula sheet for each section and explain every formula in your own words.", "ru": "Сделай по листу формул на каждый раздел и объясни каждую формулу своими словами.", "kk": "Әр бөлімге бір бет формула жасап, әр формуланы өз сөзіңмен түсіндір." }
+    },
+    "informatics": {
+      "tip": { "en": "Learn the basics of Python, number systems and logic. Write small programs by hand, as on the test.", "ru": "Разберись с основами Python, системами счисления и логикой. Пиши небольшие программы от руки, как на тесте.", "kk": "Python негіздерін, санау жүйелерін және логиканы үйрен. Тесттегідей шағын бағдарламаларды қолмен жаз." }
+    },
+    "biology": {
+      "tip": { "en": "Draw diagrams: the cell, human organ systems, genetics. Repeat them after a day, a week and a month.", "ru": "Рисуй схемы: клетка, системы органов человека, генетика. Повторяй через день, неделю и месяц.", "kk": "Сызба сал: жасуша, адам мүшелерінің жүйелері, генетика. Бір күннен, бір аптадан және бір айдан кейін қайтала." }
+    },
+    "chemistry": {
+      "tip": { "en": "First learn to balance equations and solve mole problems, then move on to organic chemistry.", "ru": "Сначала научись уравнивать реакции и решать задачи на моль, потом переходи к органике.", "kk": "Алдымен теңдеуді теңестіруді және мольге есеп шығаруды үйрен, кейін органикалық химияға көш." }
+    },
+    "geography": {
+      "tip": { "en": "Work with the map every day. Learn Kazakhstan's regions, resources and economy separately.", "ru": "Работай с картой каждый день. Отдельно учи регионы, ресурсы и экономику Казахстана.", "kk": "Күн сайын картамен жұмыс істе. Қазақстанның өңірлерін, ресурстары мен экономикасын бөлек үйрен." }
+    },
+    "world-history": {
+      "tip": { "en": "Link events by cause and effect, not only by dates. One timeline for each era.", "ru": "Связывай события причинами и следствиями, а не только датами. Одна лента на каждую эпоху.", "kk": "Оқиғаларды даталармен ғана емес, себеп-салдармен байланыстыр. Әр дәуірге бір уақыт тізбегі." }
+    },
+    "law-basics": {
+      "tip": { "en": "Read the Constitution and learn the terms with examples from real life.", "ru": "Прочитай Конституцию и учи термины на примерах из жизни.", "kk": "Конституцияны оқып, терминдерді өмірден алынған мысалдармен үйрен." }
+    }
+  },
+  "contests": [
+    {
+      "text": { "en": "Republican subject olympiad", "ru": "Республиканская предметная олимпиада", "kk": "Республикалық пән олимпиадасы" },
+      "for": { "creative": false }
+    },
+    {
+      "text": { "en": "International Zhautykov Olympiad (maths, physics, computer science)", "ru": "Международная Жаутыковская олимпиада (математика, физика, информатика)", "kk": "Халықаралық Жәутіков олимпиадасы (математика, физика, информатика)" },
+      "for": { "subjects": ["math", "physics", "informatics"], "careers": ["programmer", "civil-engineer", "teacher"] }
+    },
+    {
+      "text": { "en": "Eurasian Olympiad in Informatics", "ru": "Евразийская олимпиада по информатике", "kk": "Информатикадан Еуразиялық олимпиада" },
+      "for": { "subjects": ["informatics"] }
+    },
+    {
+      "text": { "en": "International Satpayev Olympiad in Chemistry", "ru": "Международная олимпиада по химии имени К. Сатпаева", "kk": "Қ. Сәтбаев атындағы халықаралық химия олимпиадасы" },
+      "for": { "subjects": ["chemistry"] }
+    },
+    {
+      "text": { "en": "Republican Olympiad in Finance and Economics", "ru": "Республиканская олимпиада по финансам и экономике", "kk": "Қаржы және экономикадан республикалық олимпиада" },
+      "for": { "careers": ["economist"] }
+    },
+    {
+      "text": { "en": "Republican Olympiad in Critical Thinking and Philosophy", "ru": "Республиканская олимпиада по критическому мышлению и философии", "kk": "Сыни ойлау мен философиядан республикалық олимпиада" },
+      "for": { "careers": ["psychologist", "lawyer", "journalist"] }
+    },
+    {
+      "text": { "en": "Abai Readings and other literary contests", "ru": "Абайские чтения и другие литературные конкурсы", "kk": "Абай оқулары және басқа әдеби байқаулар" },
+      "for": { "careers": ["journalist"] }
+    },
+    {
+      "text": { "en": "City and regional contests in drawing and design", "ru": "Городские и областные конкурсы рисунка и дизайна", "kk": "Сурет пен дизайннан қалалық және облыстық байқаулар" },
+      "for": { "careers": ["architect"] }
+    },
+    {
+      "text": { "en": "Republican contest of research projects", "ru": "Республиканский конкурс научных проектов", "kk": "Республикалық ғылыми жобалар байқауы" }
+    }
+  ],
+  "minScores": [
+    {
+      "careers": ["teacher", "lawyer"],
+      "demo": { "en": "75 of 140", "ru": "75 из 140", "kk": "140-тан 75" }
+    },
+    {
+      "careers": ["doctor", "nurse"],
+      "demo": { "en": "70 of 140", "ru": "70 из 140", "kk": "140-тан 70" }
+    },
+    {
+      "careers": ["programmer", "civil-engineer", "economist", "psychologist"],
+      "demo": { "en": "50 of 140; national universities 65", "ru": "50 из 140; национальные вузы 65", "kk": "140-тан 50; ұлттық университеттер 65" }
+    },
+    {
+      "careers": ["architect", "journalist"],
+      "demo": { "en": "50 together with the creative exams; national universities 65", "ru": "50 вместе с творческими экзаменами; национальные вузы 65", "kk": "шығармашылық емтихандармен бірге 50; ұлттық университеттер 65" }
+    }
+  ],
+  "bolashak": {
+    "link": "https://bolashak.gov.kz",
+    "title": { "en": "Next step: Bolashak for a master's degree", "ru": "Следующий шаг: «Болашак» для магистратуры", "kk": "Келесі қадам: магистратураға «Болашақ»" },
+    "text": { "en": "After your bachelor's degree you can apply for the state scholarship Bolashak and study for a master's at a top university abroad. Afterwards you work in Kazakhstan for several years. What helps already now: good grades, a strong foreign language and work experience in your field.", "ru": "После бакалавриата можно подать на государственную стипендию «Болашак» и поступить в магистратуру сильного зарубежного вуза. После учёбы нужно несколько лет отработать в Казахстане. Что поможет уже сейчас: хорошие оценки, сильный иностранный язык и опыт работы по специальности.", "kk": "Бакалавриаттан кейін мемлекеттік «Болашақ» шәкіртақысына өтініш беріп, шетелдегі мықты университеттің магистратурасында оқуға болады. Оқудан кейін Қазақстанда бірнеше жыл жұмыс істеу керек. Қазірден не көмектеседі: жақсы баға, мықты шет тілі және мамандық бойынша жұмыс тәжірибесі." }
+  }
+}

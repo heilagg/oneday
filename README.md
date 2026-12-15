@@ -14,6 +14,7 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 ## Features
 
 - **One day in a career (AI simulator).** Pick a career and live through 5 work situations from morning to evening. Make decisions, get instant feedback, say how each moment felt and find out whether the job suits you, with an explanation.
+- **Personal admission roadmap.** Pick your grade (9, 10 or 11) and goal (state grant, paid study or study abroad) and get a month-by-month timeline from today to enrolment: subjects to improve, olympiads, exams, applications, scholarships and a document checklist. Missed tasks move to "catch up now", and missed deadlines get a warning. The plan is shareable by link.
 - **Career catalog.** 10 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
 - **University cards.** 8 universities in Kazakhstan and 5 abroad (Turkey, South Korea, Czechia, China, Hungary). Foreign universities include a step-by-step admission plan for citizens of Kazakhstan: language exam, documents, scholarships, timing and visa.
 - **Three languages.** All interface and content is available in English, Russian and Kazakh. The simulator also answers in the selected language.
@@ -43,6 +44,16 @@ Open http://localhost:3000. The site also runs without a key, only AI generation
 
 To deploy on Vercel, import the repository and add `OPENAI_API_KEY` in the project's environment variables.
 
+## How the roadmap works
+
+The roadmap does not use AI: the same answers in the same month always give the same plan, instantly.
+
+1. `src/data/roadmap.json` holds about 65 tasks. Each has a type (study, exam, documents), the grades and months when it is relevant, and conditions: goal, country, career, subject or creative programme.
+2. `src/lib/roadmap.ts` picks the tasks for a career when the page is built.
+3. `src/lib/timeline.ts` applies the grade, goal and country in the browser and places tasks on the timeline from the current month.
+
+Dates that change every year are marked as approximate and link to the official source, for example the National Testing Center (testcenter.kz). Exact dates and scores are demo values.
+
 ## How the simulator works
 
 1. The server asks the LLM for a short plot of the day, then for all 5 scenes in parallel, with options and feedback included. The story stays connected, the wait is short and feedback is instant during the game.
@@ -56,10 +67,10 @@ To use another LLM, implement the `LLMProvider` interface and register it in `sr
 
 ```
 src/
-  app/[lang]/          pages: home, careers, universities, simulator
+  app/[lang]/          pages: home, careers, roadmap, universities, simulator
   app/api/simulator/   server-only LLM endpoint
   components/          UI components
-  data/                careers, subjects, universities and the example day (JSON)
+  data/                careers, subjects, universities, roadmap tasks and the example day (JSON)
   i18n/                interface texts in three languages
-  lib/                 data access, simulator logic, prompts, LLM providers
+  lib/                 data access, roadmap rules, simulator logic, prompts, LLM providers
 ```
