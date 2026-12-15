@@ -1,0 +1,496 @@
+{
+  "keyTraits": [
+    "analysis",
+    "attention",
+    "communication",
+    "responsibility"
+  ],
+  "match": {
+    "strong": {
+      "en": "An economist's work seems close to you. It means seeing people behind the numbers and giving advice that others will pay for, and today that suited you. Economists are needed everywhere, from a farm to a ministry.",
+      "ru": "Похоже, работа экономиста тебе близка. В ней нужно видеть за цифрами людей и давать советы, за которые кто-то заплатит своими деньгами, и сегодня тебе это подошло. Экономисты нужны везде, от фермы до министерства.",
+      "kk": "Экономистің жұмысы саған жақын сияқты. Мұнда сандардың артындағы адамдарды көріп, біреудің ақшасына әсер ететін кеңес беру керек, бүгін бұл саған сай келді. Экономистер шаруашылықтан министрлікке дейін, барлық жерде керек."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some raise doubts. Economics has different sides: finance, marketing, logistics, data analysis, public policy. Think about what you liked more, the market with people or the table on the screen.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то вызывает сомнения. У экономики много сторон: финансы, маркетинг, логистика, анализ данных, госполитика. Подумай, что понравилось больше, рынок с людьми или таблица на экране.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі күмән тудырады. Экономиканың жағы көп: қаржы, маркетинг, логистика, деректерді талдау, мемлекеттік саясат. Не көбірек ұнағанын ойлан: адамы көп базар ма, әлде экрандағы кесте ме."
+    },
+    "weak": {
+      "en": "Tables and forecasts probably are not for you, and that is a useful answer. Understanding money will still help in any work. Look at your strengths below and choose a day where they are more important.",
+      "ru": "Таблицы и прогнозы - скорее всего, не твоё, и это полезный ответ. Разбираться в деньгах всё равно пригодится в любой работе. Посмотри на свои сильные стороны ниже и выбери день, где они важнее.",
+      "kk": "Кестелер мен болжамдар саған сай емес сияқты, бұл - пайдалы жауап. Ақшаны түсіну кез келген жұмыста бәрібір керек. Төмендегі мықты жақтарыңа қарап, олар маңыздырақ болатын күнді таңда."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen mathematics and geography: this is the UNT pair for economics programmes.",
+      "ru": "Подтяни математику и географию: это пара предметов ЕНТ для экономических специальностей.",
+      "kk": "Математика мен географияны күшейт: бұл - экономикалық мамандықтарға арналған ҰБТ пәндерінің жұбы."
+    },
+    {
+      "en": "Read \"Freakonomics\" by Steven Levitt and Stephen Dubner: unexpected questions and numbers.",
+      "ru": "Почитай «Фрикономику» Стивена Левитта и Стивена Дабнера: неожиданные вопросы и цифры.",
+      "kk": "Стивен Левитт пен Стивен Дабнердің «Freakonomics» (орысша «Фрикономика») кітабын оқы: күтпеген сұрақтар мен сандар."
+    },
+    {
+      "en": "Open stat.gov.kz, the site of the national statistics bureau, and find the price of one product in your region over a year.",
+      "ru": "Открой stat.gov.kz, сайт бюро национальной статистики, и найди, как за год менялась цена одного продукта в твоём регионе.",
+      "kk": "Ұлттық статистика бюросының stat.gov.kz сайтын ашып, аймағыңда бір өнімнің бағасы бір жылда қалай өзгергенін тап."
+    }
+  ],
+  "stories": [
+    {
+      "id": "apples",
+      "title": {
+        "en": "The price of an apple",
+        "ru": "Цена яблока",
+        "kk": "Алманың бағасы"
+      },
+      "summary": {
+        "en": "Farmers have a great harvest and are losing money. Why?",
+        "ru": "У фермеров отличный урожай, а денег всё меньше. Почему?",
+        "kk": "Шаруалардың өнімі мол, ал ақшасы азайып барады. Неге?"
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "Red mountains",
+            "ru": "Красные горы",
+            "kk": "Қызыл таулар"
+          },
+          "place": "market",
+          "situation": {
+            "en": "You are an economist at a company that buys fruit near Almaty. In the morning you go to the market. Farmer Nurlan has mountains of apples, but today he sells them cheaper than it cost him to grow them.",
+            "ru": "Ты экономист в компании, которая закупает фрукты под Алматы. Утром ты едешь на рынок. У фермера Нурлана горы яблок, но сегодня он продаёт их дешевле, чем потратил на урожай.",
+            "kk": "Сен Алматы маңында жеміс сатып алатын компанияда экономист болып істейсің. Таңертең базарға барасың. Шаруа Нұрланның алмасы тау-тау, бірақ бүгін ол оны өсіруге кеткен шығыннан арзан сатып тұр."
+          },
+          "visitor": {
+            "id": "farmer",
+            "name": {
+              "en": "Nurlan, farmer",
+              "ru": "Нурлан, фермер",
+              "kk": "Нұрлан, шаруа"
+            },
+            "line": {
+              "en": "It was the best harvest in ten years. And the worst year for my wallet.",
+              "ru": "Лучший урожай за десять лет. И худший год для моего кошелька.",
+              "kk": "Он жылдағы ең жақсы өнім. Ал қалтама - ең жаман жыл."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask Nurlan what he spends money on, step by step",
+                "ru": "Расспросить Нурлана по шагам, на что уходят деньги",
+                "kk": "Нұрланнан ақшасы неге кететінін бірінен соң бірін сұрау"
+              },
+              "feedback": {
+                "en": "He counts on his fingers: water, workers, boxes, the road. It turns out that storage costs more than growing. While you talk, he loses two buyers.",
+                "ru": "Он загибает пальцы: вода, рабочие, ящики, дорога. Оказывается, хранение стоит дороже, чем выращивание. Пока вы говорите, двое покупателей уходят.",
+                "kk": "Ол саусағын бүгіп санады: су, жұмысшы, жәшік, жол. Сақтау өсіруден қымбатқа түседі екен. Сендер сөйлескенше екі сатып алушы кетіп қалды."
+              },
+              "fact": {
+                "en": "A table does not show everything. Good economists go to see with their own eyes how things work.",
+                "ru": "Таблица показывает не всё. Хорошие экономисты едут и смотрят своими глазами, как всё устроено.",
+                "kk": "Кесте бәрін көрсетпейді. Жақсы экономистер бәрі қалай істейтінін барып, өз көзімен көреді."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Walk around the market and write down all the prices",
+                "ru": "Обойти рынок и записать все цены",
+                "kk": "Базарды аралап, барлық бағаны жазып алу"
+              },
+              "feedback": {
+                "en": "There are seventeen sellers and almost the same price. Everyone has a big harvest at once. It becomes clear why, but Nurlan is not cheered by your notebook.",
+                "ru": "Семнадцать продавцов, и цена почти одинаковая. Большой урожай сразу у всех. Причина становится понятнее, но Нурлана твой блокнот не радует.",
+                "kk": "Он жеті сатушы, баға бірдей дерлік. Мол өнім бірден бәрінде. Себебі түсініктірек болды, бірақ блокнотың Нұрланды қуантпады."
+              },
+              "fact": {
+                "en": "When there is a lot of something, it gets cheaper. It sounds simple, but behind this rule there are families and loans.",
+                "ru": "Когда чего-то много, оно дешевеет. Звучит просто, но за этим правилом стоят семьи и кредиты.",
+                "kk": "Бір нәрсе көп болса, ол арзандайды. Естілуі оңай, бірақ бұл ереженің артында отбасылар мен несиелер тұр."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Buy a box from him and promise to think of something",
+                "ru": "Купить у него ящик и пообещать что-нибудь придумать",
+                "kk": "Одан бір жәшік алып, бірдеңе ойлап табуға уәде беру"
+              },
+              "feedback": {
+                "en": "Nurlan laughs and adds five more apples for free. You have a warm feeling, sweet apples and no new numbers for the report.",
+                "ru": "Нурлан смеётся и кладёт ещё пять яблок в подарок. У тебя тёплое чувство, сладкие яблоки и ни одной новой цифры для отчёта.",
+                "kk": "Нұрлан күліп, тағы бес алма қосып берді. Сенде жылы сезім, тәтті алма бар, ал есепке керек жаңа сан жоқ."
+              },
+              "fact": {
+                "en": "Kindness to one person and a solution for a thousand people are different tasks. Economists deal with the second one.",
+                "ru": "Доброта к одному человеку и решение для тысячи людей - разные задачи. Экономисты занимаются второй.",
+                "kk": "Бір адамға жақсылық жасау мен мың адамға шешім табу - екі бөлек міндет. Экономистер екіншісімен айналысады."
+              },
+              "traits": [
+                "empathy",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Rows and columns",
+            "ru": "Строки и столбцы",
+            "kk": "Жолдар мен бағандар"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You are at the laptop. There are prices for five years, the weather, the cost of fuel and exports. One number stands out: in March apples cost twice as much as now.",
+            "ru": "Ты за ноутбуком. Перед тобой цены за пять лет, погода, стоимость топлива и экспорт. Одна цифра выделяется: в марте яблоки стоят вдвое дороже, чем сейчас.",
+            "kk": "Сен ноутбук алдындасың. Алдыңда бес жылдық баға, ауа райы, жанармай құны мен экспорт тұр. Бір сан көзге түседі: наурызда алма қазіргіден екі есе қымбат."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Build a model: what if farmers could wait until March?",
+                "ru": "Построить модель: что, если фермеры смогут подождать до марта?",
+                "kk": "Модель құру: шаруалар наурызға дейін күте алса ше?"
+              },
+              "feedback": {
+                "en": "The model shows a profit even with the cost of cold storage. But it trembles at every change: one warm winter, and the profit is gone.",
+                "ru": "Модель показывает прибыль даже с затратами на холодный склад. Но она дрожит от любой перемены: одна тёплая зима, и прибыли нет.",
+                "kk": "Модель суық қойма шығынымен де пайда көрсетті. Бірақ ол әр өзгерістен дірілдеп тұр: бір жылы қыс болса, пайда жоқ."
+              },
+              "fact": {
+                "en": "Economists do not predict the future. They show what can happen if certain conditions come true, and they are often wrong.",
+                "ru": "Экономисты не предсказывают будущее. Они показывают, что может случиться при определённых условиях, и нередко ошибаются.",
+                "kk": "Экономистер болашақты болжап бере алмайды. Олар белгілі бір жағдайда не болуы мүмкін екенін көрсетеді, әрі жиі қателеседі."
+              },
+              "traits": [
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Check the data first: is the March price real?",
+                "ru": "Сначала проверить данные: настоящая ли цена в марте?",
+                "kk": "Алдымен деректі тексеру: наурыздағы баға шын ба?"
+              },
+              "feedback": {
+                "en": "In one year someone typed an extra zero. Without it the March price is not twice, but one and a half times higher. Two hours went on one zero.",
+                "ru": "В одном году кто-то напечатал лишний ноль. Без него цена в марте выше не вдвое, а в полтора раза. На один ноль ушло два часа.",
+                "kk": "Бір жылы біреу артық нөл басып жіберіпті. Онсыз наурыздағы баға екі есе емес, бір жарым есе жоғары. Бір нөлге екі сағат кетті."
+              },
+              "fact": {
+                "en": "Cleaning data takes a huge part of an analyst's time. It is the least glamorous and one of the most useful skills.",
+                "ru": "Чистка данных занимает огромную часть времени аналитика. Это самый незаметный и один из самых полезных навыков.",
+                "kk": "Деректі тазалау талдаушының уақытының үлкен бөлігін алады. Бұл - ең елеусіз, бірақ ең пайдалы дағдылардың бірі."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Look at what other countries do with extra apples",
+                "ru": "Посмотреть, что в других странах делают с лишними яблоками",
+                "kk": "Басқа елдерде артық алманы не істейтінін қарау"
+              },
+              "feedback": {
+                "en": "Juice, dried slices, vinegar, school lunches: there are many ideas. Some of them are beautiful and impossible here, and it is not yet clear which.",
+                "ru": "Сок, сушёные дольки, уксус, школьные обеды: идей много. Часть из них красивы и невозможны у нас, и пока непонятно, какие именно.",
+                "kk": "Шырын, кептірілген алма, сірке суы, мектептегі түскі ас: идея көп. Олардың бір бөлігі әдемі, бірақ бізде мүмкін емес, қайсысы екені әзірге белгісіз."
+              },
+              "fact": {
+                "en": "An idea from another country almost never works without changes. Roads, habits and prices are different.",
+                "ru": "Идея из другой страны почти никогда не работает без изменений. Дороги, привычки и цены у всех разные.",
+                "kk": "Басқа елдің идеясы өзгеріссіз ешқашан дерлік істемейді. Жол, әдет, баға әр жерде әртүрлі."
+              },
+              "traits": [
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Three minutes",
+            "ru": "Три минуты",
+            "kk": "Үш минут"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Director Saule Askarovna has a meeting in ten minutes. You want to suggest building a cold store together with farmers, so that apples can be sold in winter. She has time for one slide.",
+            "ru": "У директора Сауле Аскаровны через десять минут встреча. Ты хочешь предложить построить вместе с фермерами холодный склад, чтобы продавать яблоки зимой. Времени у неё на один слайд.",
+            "kk": "Директор Сәуле Асқарқызының он минуттан кейін кездесуі бар. Сен алманы қыста сату үшін шаруалармен бірге суық қойма салуды ұсынғың келеді. Оның бір слайдқа ғана уақыты бар."
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "In short: how much does it cost and what is the risk?",
+              "ru": "Коротко: сколько это стоит и в чём риск?",
+              "kk": "Қысқаша: қанша тұрады және қаупі неде?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show one simple picture: the price in autumn and in spring",
+                "ru": "Показать одну простую картинку: цена осенью и весной",
+                "kk": "Бір қарапайым сурет көрсету: күзгі және көктемгі баға"
+              },
+              "feedback": {
+                "en": "She understands everything in twenty seconds and asks a question about fuel that is not on the slide. You have to honestly say that you will check.",
+                "ru": "Она понимает всё за двадцать секунд и задаёт вопрос про топливо, которого на слайде нет. Приходится честно сказать, что нужно проверить.",
+                "kk": "Ол бәрін жиырма секундта түсініп, слайдта жоқ жанармай туралы сұрақ қойды. Тексеру керек екенін ашық айтуға тура келді."
+              },
+              "fact": {
+                "en": "A brilliant calculation that nobody understood is useless. Economists learn to speak briefly all their lives.",
+                "ru": "Блестящий расчёт, который никто не понял, бесполезен. Говорить коротко экономисты учатся всю жизнь.",
+                "kk": "Ешкім түсінбеген тамаша есептің пайдасы жоқ. Экономистер қысқа сөйлеуді өмір бойы үйренеді."
+              },
+              "traits": [
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Begin with the risks: what will happen in a warm winter",
+                "ru": "Начать с рисков: что будет, если зима выйдет тёплой",
+                "kk": "Қауіптен бастау: қыс жылы болса, не болады"
+              },
+              "feedback": {
+                "en": "Saule Askarovna frowns and then thanks you: usually people bring her only good news. She wants a smaller project to begin with.",
+                "ru": "Сауле Аскаровна хмурится, а потом благодарит: обычно ей приносят только хорошие новости. Для начала она хочет проект поменьше.",
+                "kk": "Сәуле Асқарқызы қабағын түйді де, рахмет айтты: әдетте оған тек жақсы жаңалық әкеледі. Алдымен кішірек жоба жасағысы келеді."
+              },
+              "fact": {
+                "en": "It is tempting to show only beautiful numbers. Trust is built by those who speak about the bad ones too.",
+                "ru": "Очень хочется показать только красивые цифры. Доверие заслуживает тот, кто говорит и о плохих.",
+                "kk": "Тек әдемі сандарды көрсеткің келіп тұрады. Сенімге жаман сандарды да айтатын адам ие болады."
+              },
+              "traits": [
+                "responsibility",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Tell her about Nurlan and his cheap apples",
+                "ru": "Рассказать ей про Нурлана и его дешёвые яблоки",
+                "kk": "Оған Нұрлан мен оның арзан алмасы туралы айту"
+              },
+              "feedback": {
+                "en": "She puts down the phone and listens to the end. The story works, but at the door she still asks for a table with costs.",
+                "ru": "Она откладывает телефон и слушает до конца. История действует, но в дверях она всё равно просит таблицу с расходами.",
+                "kk": "Ол телефонын қойып, соңына дейін тыңдады. Әңгіме әсер етті, бірақ есік алдында бәрібір шығын кестесін сұрады."
+              },
+              "fact": {
+                "en": "People make decisions with both numbers and feelings. A good report has a place for both.",
+                "ru": "Люди принимают решения и цифрами, и чувствами. В хорошем отчёте есть место и тому и другому.",
+                "kk": "Адамдар шешімді санмен де, сезіммен де қабылдайды. Жақсы есепте екеуіне де орын бар."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Will they believe you?",
+            "ru": "Поверят ли тебе?",
+            "kk": "Саған сене ме?"
+          },
+          "place": "market",
+          "situation": {
+            "en": "You are back at the market with a plan: ten farmers put in some money, the company gives the rest, and the store is shared. Nurlan has already been deceived once by \"clever people with laptops\".",
+            "ru": "Ты снова на рынке с планом: десять фермеров вкладывают немного денег, остальное даёт компания, а склад становится общим. Нурлана уже обманывали «умные люди с ноутбуками».",
+            "kk": "Сен жоспармен қайтадан базардасың: он шаруа аздап ақша қосады, қалғанын компания береді, қойма ортақ болады. Нұрланды «ноутбугы бар ақылды адамдар» бұрын бір рет алдап кеткен."
+          },
+          "visitor": {
+            "id": "farmer",
+            "name": {
+              "en": "Nurlan, farmer",
+              "ru": "Нурлан, фермер",
+              "kk": "Нұрлан, шаруа"
+            },
+            "line": {
+              "en": "And if your calculation is wrong, who will feed my children?",
+              "ru": "А если ваш расчёт неверный, кто накормит моих детей?",
+              "kk": "Ал есебіңіз қате болса, балаларымды кім асырайды?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Honestly show him the bad scenario too",
+                "ru": "Честно показать ему и плохой вариант",
+                "kk": "Оған жаман нұсқаны да ашық көрсету"
+              },
+              "feedback": {
+                "en": "Nurlan looks at the worst number for a long time. \"At least you are not lying,\" he says and asks for a week to think. A quick agreement does not happen.",
+                "ru": "Нурлан долго смотрит на худшую цифру. «Хотя бы не врёте», - говорит он и просит неделю подумать. Быстрого согласия не получается.",
+                "kk": "Нұрлан ең жаман санға ұзақ қарап тұрды. «Әйтеуір өтірік айтпайды екенсіз», - деп, ойлануға бір апта сұрады. Тез келісім болмады."
+              },
+              "fact": {
+                "en": "An economist's mistake is paid for by other people. That is why honest words about risk matter more here than confidence.",
+                "ru": "За ошибку экономиста платят другие люди. Поэтому честный разговор о риске здесь важнее уверенного вида.",
+                "kk": "Экономистің қатесі үшін басқа адамдар төлейді. Сондықтан мұнда сенімді көріністен гөрі қауіп туралы адал әңгіме маңызды."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer to try with one small rented store this winter",
+                "ru": "Предложить попробовать этой зимой с одним маленьким арендованным складом",
+                "kk": "Осы қыста жалға алынған бір шағын қоймамен байқап көруді ұсыну"
+              },
+              "feedback": {
+                "en": "Three farmers agree at once. The profit will be small, but by spring there will be real numbers instead of arguments.",
+                "ru": "Трое фермеров соглашаются сразу. Прибыль будет небольшой, зато к весне вместо споров появятся настоящие цифры.",
+                "kk": "Үш шаруа бірден келісті. Пайда аз болады, есесіне көктемге қарай даудың орнына нақты сандар шығады."
+              },
+              "fact": {
+                "en": "Trying on a small scale is one of the smartest ideas in economics. It is cheaper to make a mistake there.",
+                "ru": "Пробовать в малом масштабе - одна из самых умных идей в экономике. Ошибаться там дешевле.",
+                "kk": "Шағын көлемде байқап көру - экономикадағы ең ақылды идеялардың бірі. Онда қателесу арзанырақ."
+              },
+              "traits": [
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Count right there with him how much his own family will earn",
+                "ru": "Посчитать прямо при нём, сколько заработает его семья",
+                "kk": "Оның отбасы қанша табатынын қасында отырып есептеу"
+              },
+              "feedback": {
+                "en": "You write on an apple box with a marker. Nurlan corrects two of your numbers and agrees to the third. The marker does not wash off your hands until evening.",
+                "ru": "Расчёт идёт маркером прямо на ящике из-под яблок. Нурлан исправляет две цифры, а с третьей соглашается. Маркер не отмывается с рук до вечера.",
+                "kk": "Есеп маркермен алма жәшігінің үстіне жазылды. Нұрлан екі санды түзетіп, үшіншісімен келісті. Маркер кешке дейін қолдан кетпеді."
+              },
+              "fact": {
+                "en": "Big numbers about the whole market convince nobody. People want to see what will change for them.",
+                "ru": "Большие цифры про весь рынок мало кого убеждают. Людям важно увидеть, что изменится для них самих.",
+                "kk": "Бүкіл нарық туралы үлкен сандар ешкімді сендірмейді. Адамдарға өзі үшін не өзгеретінін көру маңызды."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The last table",
+            "ru": "Последняя таблица",
+            "kk": "Соңғы кесте"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Evening in the office. The project has been approved as a trial. Saule Askarovna asks for a page of text for tomorrow. Outside the window the city shines, and an apple from the market lies on the desk.",
+            "ru": "Вечер в офисе. Проект одобрен как пробный. Сауле Аскаровна просит на завтра одну страницу текста. В офисе уже тихо, а на столе лежит яблоко с рынка.",
+            "kk": "Кеңседе кеш. Жоба сынақ ретінде мақұлданды. Сәуле Асқарқызы ертеңге бір бет мәтін сұрады. Кеңсе тыныш, үстелде базардан әкелген алма жатыр."
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "How will we know in spring whether we were right?",
+              "ru": "Как мы весной поймём, были ли мы правы?",
+              "kk": "Көктемде дұрыс істегенімізді қалай білеміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write down three numbers to check in spring",
+                "ru": "Записать три цифры, которые нужно проверить весной",
+                "kk": "Көктемде тексеретін үш санды жазып қою"
+              },
+              "feedback": {
+                "en": "The price, the losses and the farmers' income. Now it will be impossible to pretend that everything went well if it did not.",
+                "ru": "Цена, потери и доход фермеров. Теперь не получится сделать вид, что всё прошло хорошо, если это не так.",
+                "kk": "Баға, шығын және шаруалардың табысы. Енді бәрі жақсы өтпесе, жақсы өткендей көрсету мүмкін болмайды."
+              },
+              "fact": {
+                "en": "It is hard to promise in advance how you will be checked. But this is how people learn from their own forecasts.",
+                "ru": "Трудно заранее пообещать, как тебя проверят. Но только так можно учиться на своих прогнозах.",
+                "kk": "Өзіңді қалай тексеретінін алдын ала айту қиын. Бірақ өз болжамыңнан тек осылай үйренуге болады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write the page so that Nurlan would understand it too",
+                "ru": "Написать страницу так, чтобы её понял и Нурлан",
+                "kk": "Бетті Нұрлан да түсінетіндей етіп жазу"
+              },
+              "feedback": {
+                "en": "You cross out \"liquidity\" and \"diversification\" and write \"money\" and \"different buyers\". It takes longer than the clever version.",
+                "ru": "«Ликвидность» и «диверсификация» вычеркнуты, вместо них «деньги» и «разные покупатели». Это дольше, чем писать умно.",
+                "kk": "«Өтімділік» пен «әртараптандыру» сызылып, орнына «ақша» мен «әртүрлі сатып алушы» жазылды. Бұл ақылды етіп жазғаннан ұзағырақ."
+              },
+              "fact": {
+                "en": "Clever words often hide unclear thoughts. If you can explain it simply, you have understood it yourself.",
+                "ru": "За умными словами часто прячется неясная мысль. Если получается объяснить просто, значит, понятно и тебе.",
+                "kk": "Ақылды сөздің артына көбіне анық емес ой жасырынады. Қарапайым түсіндіре алсаң, демек өзің де түсіндің."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Eat the apple, go home and write in the morning",
+                "ru": "Съесть яблоко, пойти домой и написать утром",
+                "kk": "Алманы жеп, үйге қайтып, таңертең жазу"
+              },
+              "feedback": {
+                "en": "The apple is very sweet. In the morning the text is written in half an hour, although you have to get up at six.",
+                "ru": "Яблоко очень сладкое. Утром текст пишется за полчаса, правда, вставать приходится в шесть.",
+                "kk": "Алма өте тәтті екен. Таңертең мәтін жарты сағатта жазылды, бірақ алтыда тұруға тура келді."
+              },
+              "fact": {
+                "en": "The work of an economist is mostly sitting and screens. Those who walk and sleep make fewer mistakes in tables.",
+                "ru": "Работа экономиста - это в основном стул и экран. Выспавшийся человек реже ошибается в таблицах.",
+                "kk": "Экономистің жұмысы көбіне орындық пен экран. Ұйқысы қанған адам кестеде сирек қателеседі."
+              },
+              "traits": [
+                "resilience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

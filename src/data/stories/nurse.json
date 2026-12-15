@@ -1,0 +1,509 @@
+{
+  "keyTraits": [
+    "empathy",
+    "attention",
+    "resilience",
+    "responsibility"
+  ],
+  "match": {
+    "strong": {
+      "en": "A nurse's work seems close to you. It means being near a person when they are scared, noticing small changes and staying calm, and today that suited you. Doctors come and go, but a nurse is there all day.",
+      "ru": "Похоже, работа медсестры или медбрата тебе близка. В ней нужно быть рядом, когда человеку страшно, замечать мелкие перемены и сохранять спокойствие, и сегодня тебе это подошло. Врач приходит и уходит, а медсестра или медбрат рядом весь день.",
+      "kk": "Мейіргердің жұмысы саған жақын сияқты. Мұнда адам қорыққанда жанында болып, ұсақ өзгерістерді байқап, сабыр сақтау керек, бүгін бұл саған сай келді. Дәрігер келіп-кетеді, ал мейіргер күні бойы қасында болады."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some raise doubts. Nurses also work in schools, in laboratories, in ambulances and with research. Think about what was harder for you: the tiredness, the responsibility or other people's pain.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то вызывает сомнения. Медсёстры и медбратья работают и в школах, и в лабораториях, и на скорой, и в исследованиях. Подумай, что было труднее: усталость, ответственность или чужая боль.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі күмән тудырады. Мейіргерлер мектепте де, зертханада да, жедел жәрдемде де, зерттеуде де істейді. Не қиынырақ болғанын ойлан: шаршау ма, жауапкершілік пе, әлде біреудің ауырғаны ма."
+    },
+    "weak": {
+      "en": "Caring for patients all day probably is not for you, and it is honest to admit it. Other work in medicine or far from it can suit you better. Look at your strengths below.",
+      "ru": "Весь день ухаживать за пациентами - скорее всего, не твоё, и признать это честно. Возможно, тебе подойдёт другая работа, в медицине или далеко от неё. Посмотри на свои сильные стороны ниже.",
+      "kk": "Күні бойы науқас күту саған сай емес сияқты, мұны мойындау - адалдық. Медицинадағы не одан алыс басқа жұмыс саған көбірек келуі мүмкін. Төмендегі мықты жақтарыңа қара."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen biology and chemistry: you can enter nursing after a medical college or through the UNT.",
+      "ru": "Подтяни биологию и химию: в сестринское дело приходят и через медицинский колледж, и через ЕНТ.",
+      "kk": "Биология мен химияны күшейт: мейіргер ісіне медициналық колледж арқылы да, ҰБТ арқылы да келуге болады."
+    },
+    {
+      "en": "Read about Florence Nightingale: she changed hospitals with clean hands and statistics.",
+      "ru": "Почитай о Флоренс Найтингейл: она изменила больницы чистотой и статистикой.",
+      "kk": "Флоренс Найтингейл туралы оқы: ол ауруханаларды тазалық пен статистика арқылы өзгертті."
+    },
+    {
+      "en": "Take a first aid course and learn to measure pulse and temperature correctly.",
+      "ru": "Пройди курс первой помощи и научись правильно измерять пульс и температуру.",
+      "kk": "Алғашқы көмек курсынан өтіп, тамыр соғуы мен қызуды дұрыс өлшеуді үйрен."
+    }
+  ],
+  "stories": [
+    {
+      "id": "brave",
+      "title": {
+        "en": "The bravest patient",
+        "ru": "Самый смелый пациент",
+        "kk": "Ең батыл науқас"
+      },
+      "summary": {
+        "en": "A boy with a broken arm, a fear of needles and a secret under the pillow.",
+        "ru": "Мальчик со сломанной рукой, страхом уколов и секретом под подушкой.",
+        "kk": "Қолы сынған, инеден қорқатын және жастығының астында сыры бар бала."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "The morning board",
+            "ru": "Утренняя доска",
+            "kk": "Таңғы тақта"
+          },
+          "place": "post",
+          "situation": {
+            "en": "The children's department of a hospital in Aktobe. There are eight patients, and the other nurse on your shift is ill today. Doctor Madina Erlanovna gives you the tasks for the day. Everything has to be done by eleven.",
+            "ru": "Детское отделение больницы в Актобе. Восемь пациентов, а коллега по смене сегодня болеет. Врач Мадина Ерлановна даёт задания на день. Всё нужно успеть до одиннадцати.",
+            "kk": "Ақтөбедегі аурухананың балалар бөлімі. Сегіз науқас бар, ал әріптесің бүгін ауырып қалды. Дәрігер Мәдина Ерланқызы күннің тапсырмаларын беріп жатыр. Бәріне он бірге дейін үлгеру керек."
+          },
+          "visitor": {
+            "id": "doctor",
+            "name": {
+              "en": "Madina Erlanovna, doctor",
+              "ru": "Мадина Ерлановна, врач",
+              "kk": "Мәдина Ерланқызы, дәрігер"
+            },
+            "line": {
+              "en": "Today you are alone for two. Will you manage?",
+              "ru": "Сегодня вы один человек за двоих. Справитесь?",
+              "kk": "Бүгін екі адамның жұмысы бір өзіңізде. Үлгересіз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Repeat the tasks aloud and write down the times",
+                "ru": "Повторить задания вслух и записать время",
+                "kk": "Тапсырмаларды дауыстап қайталап, уақытын жазып алу"
+              },
+              "feedback": {
+                "en": "One name turns out to be confused with another: there are two Timurs in the department. The doctor thanks you. You start ten minutes later than planned.",
+                "ru": "Оказывается, одно имя перепутано: в отделении два Тимура. Врач благодарит. Начать получается на десять минут позже.",
+                "kk": "Бір есім шатасып кеткен екен: бөлімде екі Тимур бар. Дәрігер рахмет айтты. Жұмыс он минут кеш басталды."
+              },
+              "fact": {
+                "en": "Repeating aloud seems funny only until it prevents a mistake. In hospitals they check the name before every procedure.",
+                "ru": "Повторять вслух кажется смешным, пока это не предотвратит ошибку. В больницах имя проверяют перед каждой процедурой.",
+                "kk": "Дауыстап қайталау күлкілі көрінеді, бірақ ол қатенің алдын алғанша ғана. Ауруханада әр емшара алдында есімді тексереді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sort the tasks: what is urgent, what can wait",
+                "ru": "Разложить задания: что срочно, а что подождёт",
+                "kk": "Тапсырмаларды сұрыптау: не шұғыл, не күте тұрады"
+              },
+              "feedback": {
+                "en": "Three things are urgent, five can wait. The morning gets a clear shape. The mother of one \"can wait\" patient is offended.",
+                "ru": "Три дела срочные, пять могут подождать. Утро становится понятным. Мама одного из тех, кто «может подождать», обижается.",
+                "kk": "Үш іс шұғыл, бесеуі күте тұрады. Таң түсінікті болды. «Күте тұратын» бір баланың анасы ренжіп қалды."
+              },
+              "fact": {
+                "en": "Deciding who comes first is a part of every shift. It is not about who is more important, but about who cannot wait.",
+                "ru": "Решать, кто первый, приходится каждую смену. Дело не в том, кто важнее, а в том, кто не может ждать.",
+                "kk": "Кім бірінші екенін әр ауысымда шешуге тура келеді. Мәселе кімнің маңыздырақ екенінде емес, кімнің күте алмайтынында."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Honestly say that help will be needed after ten",
+                "ru": "Честно сказать, что после десяти понадобится помощь",
+                "kk": "Оннан кейін көмек керек болатынын ашық айту"
+              },
+              "feedback": {
+                "en": "The doctor calls the neighbouring department, and a student trainee comes for two hours. Now there are four hands, but you also have to explain and watch.",
+                "ru": "Врач звонит в соседнее отделение, и на два часа приходит студентка-практикантка. Рук теперь четыре, но ей нужно всё объяснять и показывать.",
+                "kk": "Дәрігер көрші бөлімге қоңырау шалып, екі сағатқа тәжірибеден өтуші студент келді. Енді төрт қол бар, бірақ оған бәрін түсіндіріп, көрсету керек."
+              },
+              "fact": {
+                "en": "Many are ashamed to ask for help, and in medicine this is dangerous. A tired person alone makes more mistakes.",
+                "ru": "Многие стесняются просить о помощи, а в медицине это опасно. Уставший человек в одиночку ошибается чаще.",
+                "kk": "Көп адам көмек сұрауға ұялады, ал медицинада бұл қауіпті. Шаршаған адам жалғыз өзі көбірек қателеседі."
+              },
+              "traits": [
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "\"I won't do it!\"",
+            "ru": "«Не буду!»",
+            "kk": "«Салдырмаймын!»"
+          },
+          "place": "treatment",
+          "situation": {
+            "en": "Timur is eight. He has a broken arm and needs an injection. He has hidden both hands behind his back and looks at the door. Three more children are waiting in the corridor and hear everything.",
+            "ru": "Тимуру восемь. У него сломана рука, и нужен укол. Он стоит вплотную к стене и смотрит на дверь. В коридоре ждут ещё трое детей, и они всё слышат.",
+            "kk": "Тимур сегізде. Қолы сынған, укол салу керек. Ол қабырғаға жабысып, есікке қарап тұр. Дәлізде тағы үш бала күтіп отыр, олар бәрін естіп отыр."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Timur, patient",
+              "ru": "Тимур, пациент",
+              "kk": "Тимур, науқас"
+            },
+            "line": {
+              "en": "It doesn't hurt, right? Tell me the truth!",
+              "ru": "Это же не больно, да? Только честно!",
+              "kk": "Бұл ауырмайды ғой, иә? Тек шыныңызды айтыңызшы!"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Tell the truth: it hurts for three seconds, let's count together",
+                "ru": "Сказать правду: больно три секунды, давай считать вместе",
+                "kk": "Шынын айту: үш секунд ауырады, бірге санайық"
+              },
+              "feedback": {
+                "en": "Timur thinks, sits down and counts very loudly. At \"three\" there are tears, but also pride. From the corridor someone counts along with him.",
+                "ru": "Тимур думает, садится и очень громко считает. На «три» появляются слёзы, но и гордость тоже. Из коридора кто-то считает вместе с ним.",
+                "kk": "Тимур ойланып, отырды да, қатты дауыстап санады. «Үш» дегенде көзіне жас келді, бірақ мақтаныш та пайда болды. Дәлізден біреу бірге санап тұрды."
+              },
+              "fact": {
+                "en": "Children forgive pain but not lies. If you say \"it won't hurt\", the next injection will be three times harder.",
+                "ru": "Дети прощают боль, но не обман. Если сказать «не больно», следующий укол будет втрое труднее.",
+                "kk": "Балалар ауырғанды кешіреді, алдағанды кешірмейді. «Ауырмайды» десең, келесі укол үш есе қиын болады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Let him first give an \"injection\" to a toy bear",
+                "ru": "Дать ему сначала сделать «укол» плюшевому мишке",
+                "kk": "Алдымен ойыншық аюға «укол» салдырту"
+              },
+              "feedback": {
+                "en": "The bear bravely endures it, and then Timur does too. Seven minutes are gone, and now the other three also want a bear.",
+                "ru": "Мишка держится храбро, а за ним и Тимур. Прошло семь минут, и остальные трое теперь тоже хотят мишку.",
+                "kk": "Аю батыл шыдады, содан кейін Тимур да. Жеті минут өтті, енді қалған үшеуі де аю сұрап отыр."
+              },
+              "fact": {
+                "en": "Play is a real tool in children's departments. Sometimes a toy works better than the most correct explanation.",
+                "ru": "Игра - настоящий инструмент в детских отделениях. Иногда игрушка действует лучше самого правильного объяснения.",
+                "kk": "Балалар бөлімінде ойын - нағыз құрал. Кейде ойыншық ең дұрыс түсіндіруден де жақсы әсер етеді."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Do it quickly and calmly while his mother hugs him",
+                "ru": "Сделать всё быстро и спокойно, пока мама его обнимает",
+                "kk": "Анасы құшақтап тұрғанда тез әрі сабырлы салып жіберу"
+              },
+              "feedback": {
+                "en": "It is over in ten seconds, and he did not even have time to get scared. But for the rest of the day he watches your hands carefully.",
+                "ru": "Всё заканчивается за десять секунд, испугаться он почти не успевает. Но до конца дня он внимательно следит за твоими руками.",
+                "kk": "Он секундта бәрі бітті, ол қорқып та үлгермеді. Бірақ күннің соңына дейін сенің қолыңды аңдып жүрді."
+              },
+              "fact": {
+                "en": "A sure hand comes with practice: students train on special models before they come to people.",
+                "ru": "Уверенная рука приходит с практикой: студенты долго тренируются на манекенах, прежде чем подойти к людям.",
+                "kk": "Сенімді қол тәжірибемен келеді: студенттер адамға жақындамас бұрын манекенде ұзақ жаттығады."
+              },
+              "traits": [
+                "decisiveness",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Under the pillow",
+            "ru": "Под подушкой",
+            "kk": "Жастықтың астында"
+          },
+          "place": "ward",
+          "situation": {
+            "en": "Lunch. Timur has not touched his food, although he says that everything is fine. You notice that he holds his healthy hand over the pillow. And his cheeks are redder than in the morning.",
+            "ru": "Обед. Тимур не притронулся к еде, хотя говорит, что всё хорошо. Ты замечаешь, что здоровой рукой он прикрывает подушку. И щёки у него краснее, чем утром.",
+            "kk": "Түскі ас. Тимур бәрі жақсы десе де, тамаққа тиіскен жоқ. Сау қолымен жастығын жауып отырғанын байқадың. Беті де таңертеңгіден қызарыңқы."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Timur, patient",
+              "ru": "Тимур, пациент",
+              "kk": "Тимур, науқас"
+            },
+            "line": {
+              "en": "I'm fine. Really. You can go to the others.",
+              "ru": "У меня всё нормально. Правда. Можете идти к другим.",
+              "kk": "Менде бәрі жақсы. Рас. Басқаларға бара беріңіз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Measure his temperature right now",
+                "ru": "Сразу измерить температуру",
+                "kk": "Қызуын бірден өлшеу"
+              },
+              "feedback": {
+                "en": "38.1. You call the doctor, and she changes the treatment in time. What is under the pillow remains a secret for now.",
+                "ru": "38,1. Ты зовёшь врача, и она вовремя меняет лечение. Что лежит под подушкой, пока остаётся секретом.",
+                "kk": "38,1. Сен дәрігерді шақырдың, ол емді дер кезінде өзгертті. Жастық астында не жатқаны әзірге құпия."
+              },
+              "fact": {
+                "en": "Nurses are often the first to notice that something is wrong. They see the patient ten times a day, and the doctor may see them once.",
+                "ru": "Медсёстры и медбратья часто первыми замечают неладное. Они видят пациента десять раз в день, а врач, бывает, один.",
+                "kk": "Бірдеңенің дұрыс еместігін көбіне мейіргер бірінші байқайды. Ол науқасты күніне он рет көреді, ал дәрігер кейде бір-ақ рет."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sit down next to him and ask what he is guarding",
+                "ru": "Присесть рядом и спросить, что он охраняет",
+                "kk": "Қасына отырып, нені күзетіп отырғанын сұрау"
+              },
+              "feedback": {
+                "en": "Under the pillow there is a letter to his father, who works far away in shifts. While he reads it to you, you feel that his forehead is hot, and call the doctor.",
+                "ru": "Под подушкой письмо папе, который работает вахтой далеко от дома. Пока он читает его вслух, становится заметно, что лоб горячий, и ты зовёшь врача.",
+                "kk": "Жастық астында алыста вахтамен істейтін әкесіне жазған хат жатыр екен. Ол оқып бергенше маңдайы ыстық екенін байқап, дәрігерді шақырдың."
+              },
+              "fact": {
+                "en": "A child rarely says \"I feel bad\". Their silence, their appetite and their eyes say it.",
+                "ru": "Ребёнок редко говорит «мне плохо». Об этом говорят его молчание, аппетит и глаза.",
+                "kk": "Бала «маған жаман» деп сирек айтады. Оны үнсіздігі, тәбеті және көзі айтады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Compare his records from the morning and yesterday",
+                "ru": "Сравнить записи о нём за утро и за вчера",
+                "kk": "Таңғы және кешегі жазбаларын салыстыру"
+              },
+              "feedback": {
+                "en": "The temperature has been rising slowly since yesterday evening, by a little each time. You show the doctor the whole picture, but it takes twenty minutes.",
+                "ru": "Температура медленно растёт со вчерашнего вечера, каждый раз понемногу. Врач видит всю картину целиком, но на это уходит двадцать минут.",
+                "kk": "Қызуы кеше кештен бері әр жолы аздап көтеріліп келеді екен. Дәрігерге толық көріністі көрсеттің, бірақ оған жиырма минут кетті."
+              },
+              "fact": {
+                "en": "One number says little, and a row of numbers tells a story. That is why nurses write so much.",
+                "ru": "Одна цифра говорит мало, а ряд цифр рассказывает историю. Поэтому в этой работе так много записей.",
+                "kk": "Бір сан аз нәрсе айтады, ал қатар тұрған сандар әңгіме айтады. Сондықтан бұл жұмыста жазба көп."
+              },
+              "traits": [
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The hardest hour",
+            "ru": "Самый трудный час",
+            "kk": "Ең қиын сағат"
+          },
+          "place": "post",
+          "situation": {
+            "en": "Half past three. You have been on your feet since morning. Three calls from different wards at once, and the doctor has just raised her voice at you because of a lost paper. It was not your fault.",
+            "ru": "Половина четвёртого. Ты на ногах с самого утра. Сразу три вызова из разных палат, а врач только что повысила голос из-за потерянного листка. Твоей вины в этом нет.",
+            "kk": "Сағат үш жарым. Таңнан бері аяғыңнан тік тұрсың. Бірден үш палатадан шақыру түсті, ал дәрігер жоғалған бір парақ үшін дауыс көтерді. Бұл сенің кінәң емес."
+          },
+          "visitor": {
+            "id": "doctor",
+            "name": {
+              "en": "Madina Erlanovna, doctor",
+              "ru": "Мадина Ерлановна, врач",
+              "kk": "Мәдина Ерланқызы, дәрігер"
+            },
+            "line": {
+              "en": "Where is the analysis sheet? I asked for it an hour ago!",
+              "ru": "Где листок с анализами? Я просила его час назад!",
+              "kk": "Талдау парағы қайда? Бір сағат бұрын сұрадым ғой!"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Calmly say: \"I'll find it in five minutes, first the ward\"",
+                "ru": "Спокойно сказать: «Найду через пять минут, сначала палата»",
+                "kk": "Сабырмен: «Бес минутта табамын, алдымен палата» деу"
+              },
+              "feedback": {
+                "en": "The doctor stops and nods. The sheet is found in another folder. Later she apologises, but the bitter feeling does not go away at once.",
+                "ru": "Врач замолкает и кивает. Листок находится в чужой папке. Позже она извиняется, но неприятный осадок уходит не сразу.",
+                "kk": "Дәрігер тоқтап, басын изеді. Парақ басқа папкадан табылды. Кейін ол кешірім сұрады, бірақ көңілдегі кірбің бірден кетпеді."
+              },
+              "fact": {
+                "en": "In a hospital people sometimes shout out of fear, not out of anger. It is still unpleasant, and it is right to talk about it.",
+                "ru": "В больнице иногда кричат от страха, а не от злости. Это всё равно неприятно, и говорить об этом правильно.",
+                "kk": "Ауруханада кейде ашудан емес, қорқыныштан айқайлайды. Бәрібір жағымсыз, сондықтан бұл туралы айтқан дұрыс."
+              },
+              "traits": [
+                "resilience",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Find out which of the three calls is the most urgent",
+                "ru": "Выяснить, какой из трёх вызовов самый срочный",
+                "kk": "Үш шақырудың қайсысы ең шұғыл екенін анықтау"
+              },
+              "feedback": {
+                "en": "In one ward a child is choking with coughing; in the others they need water and a blanket. You arrive in time. The doctor waits for her sheet, dissatisfied.",
+                "ru": "В одной палате ребёнок сильно закашлялся, в других просят воды и одеяло. Помощь приходит вовремя. Врач недовольно ждёт свой листок.",
+                "kk": "Бір палатада бала қатты жөтеліп жатыр, қалғандарында су мен көрпе сұрап тұр. Көмек дер кезінде жетті. Дәрігер парағын наразы күтіп қалды."
+              },
+              "fact": {
+                "en": "You cannot help everyone at the same time. Learning not to blame yourself for this takes years.",
+                "ru": "Помочь всем одновременно невозможно. Не винить себя за это учатся годами.",
+                "kk": "Бәріне бір уақытта көмектесу мүмкін емес. Бұл үшін өзіңді кінәламауды жылдап үйренеді."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the doctor whether something has happened",
+                "ru": "Спросить врача, не случилось ли чего",
+                "kk": "Дәрігерден бірдеңе болды ма деп сұрау"
+              },
+              "feedback": {
+                "en": "She sighs: a difficult operation is waiting for her. For a minute you are just two tired people. The calls have been ringing all this time.",
+                "ru": "Она вздыхает: впереди тяжёлая операция. На минуту вы просто два уставших человека. Всё это время вызовы продолжают звонить.",
+                "kk": "Ол күрсінді: алда ауыр ота бар екен. Бір минутқа екеуің жай ғана шаршаған екі адам болдыңдар. Осы уақыт бойы шақырулар шырылдап тұрды."
+              },
+              "fact": {
+                "en": "A team in medicine holds on relationships. But there are moments when a kind conversation has to be put off.",
+                "ru": "Команда в медицине держится на отношениях. Но бывают минуты, когда добрый разговор приходится отложить.",
+                "kk": "Медицинадағы команда қарым-қатынасқа сүйенеді. Бірақ жылы әңгімені кейінге қалдыруға тура келетін сәттер болады."
+              },
+              "traits": [
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The quiet hour",
+            "ru": "Тихий час",
+            "kk": "Тыныш сағат"
+          },
+          "place": "ward",
+          "situation": {
+            "en": "The shift is ending. Timur's temperature has gone down, and he is drawing with his left hand. Your legs hurt. There are still records to finish, and the bus leaves in twenty minutes.",
+            "ru": "Смена заканчивается. Температура у Тимура снизилась, и он рисует левой рукой. Ноги гудят. Нужно ещё закончить записи, а автобус через двадцать минут.",
+            "kk": "Ауысым аяқталып қалды. Тимурдың қызуы түсті, ол сол қолымен сурет салып отыр. Аяғың талып тұр. Жазбаларды да аяқтау керек, ал автобус жиырма минуттан кейін."
+          },
+          "visitor": {
+            "id": "boy",
+            "name": {
+              "en": "Timur, patient",
+              "ru": "Тимур, пациент",
+              "kk": "Тимур, науқас"
+            },
+            "line": {
+              "en": "This is you. And this is the bear. Will you come tomorrow?",
+              "ru": "Это вы. А это мишка. Вы завтра придёте?",
+              "kk": "Бұл - сіз. Ал мынау - аю. Ертең келесіз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sit for five minutes and look at the drawing together",
+                "ru": "Посидеть пять минут и вместе рассмотреть рисунок",
+                "kk": "Бес минут отырып, суретті бірге қарау"
+              },
+              "feedback": {
+                "en": "In the drawing you have wings and very big hands. The bus leaves without you, and the drawing now hangs on the board at the nurses' station.",
+                "ru": "На рисунке у тебя крылья и очень большие руки. Автобус уходит без тебя, а рисунок теперь висит на доске у поста.",
+                "kk": "Суретте сенің қанатың мен өте үлкен қолың бар. Автобус сенсіз кетіп қалды, ал сурет енді бекеттегі тақтада ілулі тұр."
+              },
+              "fact": {
+                "en": "The salary in this job is modest and the tiredness is great. Many stay because of moments like this one, and say so directly.",
+                "ru": "Работа тяжёлая, и зарплата не всегда этому соответствует. Многие остаются ради таких минут и прямо об этом говорят.",
+                "kk": "Жұмыс ауыр, жалақы оған әрдайым сай келе бермейді. Көбі осындай сәттер үшін қалады және мұны ашық айтады."
+              },
+              "traits": [
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Finish the records first: the night shift will need them",
+                "ru": "Сначала закончить записи: они нужны ночной смене",
+                "kk": "Алдымен жазбаларды аяқтау: олар түнгі ауысымға керек"
+              },
+              "feedback": {
+                "en": "In the records there is everything about the fever, hour by hour. At night this helps your colleague to decide quickly. Timur falls asleep without waiting for an answer.",
+                "ru": "В записях всё о температуре по часам. Ночью это поможет коллеге быстро принять решение. Тимур засыпает, не дождавшись ответа.",
+                "kk": "Жазбада қызуы туралы бәрі сағат-сағатымен тұр. Түнде бұл әріптесіңе тез шешім қабылдауға көмектеседі. Тимур жауабын күтпей ұйықтап кетті."
+              },
+              "fact": {
+                "en": "Work in shifts means that you always trust someone and someone trusts you.",
+                "ru": "Сменная работа значит, что ты всегда кому-то доверяешь, а кто-то доверяет тебе.",
+                "kk": "Ауысыммен істеу - әрдайым біреуге сенім арту, біреудің саған сенуі."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Promise to come tomorrow and run for the bus",
+                "ru": "Пообещать прийти завтра и побежать на автобус",
+                "kk": "Ертең келуге уәде беріп, автобусқа жүгіру"
+              },
+              "feedback": {
+                "en": "You get home on time, take a hot shower and sleep nine hours. In the morning you have the strength to smile again. The records were finished by a colleague.",
+                "ru": "Домой получается вернуться вовремя: горячий душ и девять часов сна. Утром снова есть силы улыбаться. Записи пришлось доделать коллеге.",
+                "kk": "Үйге уақытында жеттің: ыстық душ пен тоғыз сағат ұйқы. Таңертең қайта күлімсіреуге күш бар. Жазбаларды әріптесің аяқтауға мәжбүр болды."
+              },
+              "fact": {
+                "en": "To take care of others for years, you first have to learn to take care of yourself. It is said at the first lectures, and everyone forgets it.",
+                "ru": "Чтобы годами заботиться о других, нужно научиться заботиться о себе. Об этом говорят ещё на учёбе, и почти все это забывают.",
+                "kk": "Жылдар бойы өзгеге қамқор болу үшін, алдымен өзіңе қамқор болуды үйрену керек. Бұл туралы оқуда-ақ айтады, бірақ бәрі дерлік ұмытып кетеді."
+              },
+              "traits": [
+                "resilience"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

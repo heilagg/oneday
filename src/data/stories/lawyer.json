@@ -1,0 +1,498 @@
+{
+  "keyTraits": [
+    "analysis",
+    "attention",
+    "communication",
+    "responsibility"
+  ],
+  "match": {
+    "strong": {
+      "en": "A lawyer's work seems close to you. It means reading carefully, building an argument and standing by a person in a difficult moment, and today that suited you. There is much less shouting in court than in films and much more reading.",
+      "ru": "Похоже, работа юриста тебе близка. В ней нужно внимательно читать, выстраивать доводы и быть рядом с человеком в трудный момент, и сегодня тебе это подошло. Речей в суде здесь меньше, чем в кино, а чтения гораздо больше.",
+      "kk": "Заңгердің жұмысы саған жақын сияқты. Мұнда мұқият оқып, дәлел құрастырып, қиын сәтте адамның жанында болу керек, бүгін бұл саған сай келді. Мұнда сотта сөйлеу кинодағыдан аз, ал оқу әлдеқайда көп."
+    },
+    "partial": {
+      "en": "Some parts of this day suit you and some raise doubts. Not all lawyers go to court: some write contracts, others work in companies, in notary offices or in human rights. Think about what interested you more, the papers or the person.",
+      "ru": "Что-то в этом дне тебе подходит, а что-то вызывает сомнения. Не все юристы ходят в суд: одни пишут договоры, другие работают в компаниях, у нотариуса или защищают права человека. Подумай, что было интереснее, бумаги или человек.",
+      "kk": "Бұл күннің бір бөлігі саған сай, бір бөлігі күмән тудырады. Заңгерлердің бәрі сотқа бармайды: біреулері шарт жазады, біреулері компанияда, нотариуста істейді не адам құқығын қорғайды. Не қызығырақ болғанын ойлан: қағаз ба, әлде адам ба."
+    },
+    "weak": {
+      "en": "Contracts and disputes probably are not for you, and it is better to know this before four years of study. Being able to read a contract will still help you in life. Look at your strengths below.",
+      "ru": "Договоры и споры - скорее всего, не твоё, и лучше узнать это до четырёх лет учёбы. Умение читать договор всё равно пригодится в жизни. Посмотри на свои сильные стороны ниже.",
+      "kk": "Шарттар мен даулар саған сай емес сияқты, мұны төрт жыл оқымай тұрып білген жақсы. Шартты оқи білу өмірде бәрібір керек болады. Төмендегі мықты жақтарыңа қара."
+    }
+  },
+  "explore": [
+    {
+      "en": "Strengthen world history and the basics of law: this is the UNT pair for law programmes.",
+      "ru": "Подтяни всемирную историю и основы права: это пара предметов ЕНТ для юридических специальностей.",
+      "kk": "Дүниежүзі тарихы мен құқық негіздерін күшейт: бұл - заң мамандықтарына арналған ҰБТ пәндерінің жұбы."
+    },
+    {
+      "en": "Open adilet.zan.kz, the official database of the laws of Kazakhstan, and find one article about the rights of minors.",
+      "ru": "Открой adilet.zan.kz, официальную базу законов Казахстана, и найди одну статью о правах несовершеннолетних.",
+      "kk": "Қазақстан заңдарының ресми базасы adilet.zan.kz сайтын ашып, кәмелетке толмағандардың құқығы туралы бір бапты тап."
+    },
+    {
+      "en": "Watch the film \"12 Angry Men\" or join a debate club to feel what an argument is.",
+      "ru": "Посмотри фильм «12 разгневанных мужчин» или запишись в дебатный клуб, чтобы почувствовать, что такое довод.",
+      "kk": "Дәлел деген не екенін сезіну үшін «12 разгневанных мужчин» фильмін көр немесе дебат клубына жазыл."
+    }
+  ],
+  "stories": [
+    {
+      "id": "cafe",
+      "title": {
+        "en": "A cafe on the corner",
+        "ru": "Кафе на углу",
+        "kk": "Бұрыштағы дәмхана"
+      },
+      "summary": {
+        "en": "The owner of a small cafe has ten days to leave, and everything depends on one line in a contract.",
+        "ru": "Хозяйке маленького кафе дали десять дней, чтобы съехать, и всё зависит от одной строки в договоре.",
+        "kk": "Шағын дәмхана иесіне көшуге он күн берілген, бәрі шарттағы бір жолға байланысты."
+      },
+      "scenes": [
+        {
+          "title": {
+            "en": "Ten days",
+            "ru": "Десять дней",
+            "kk": "Он күн"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You work in a small law office in Astana. Gulnara comes in without taking off her apron. The owner of the building wants her cafe out in ten days and has already gone to court. The first hearing is today. She has put five years and all her savings into this place.",
+            "ru": "Ты работаешь в небольшом юридическом офисе в Астане. Заходит Гульнара, даже не сняв фартук. Владелец здания требует, чтобы её кафе съехало за десять дней, и уже подал в суд. Первое заседание сегодня. В это место вложены пять лет и все её сбережения.",
+            "kk": "Сен Астанадағы шағын заң кеңсесінде жұмыс істейсің. Гүлнара алжапқышын да шешпей кіріп келді. Ғимарат иесі дәмхананы он күнде босатуды талап етіп, сотқа да беріп үлгеріпті. Алғашқы отырыс бүгін. Бұл жерге оның бес жылы мен бүкіл жинаған ақшасы кеткен."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Gulnara, cafe owner",
+              "ru": "Гульнара, хозяйка кафе",
+              "kk": "Гүлнара, дәмхана иесі"
+            },
+            "line": {
+              "en": "I signed something in spring. I didn't read it, I trusted him.",
+              "ru": "Весной я что-то подписала. Не читала, я ему доверяла.",
+              "kk": "Көктемде бірдеңеге қол қойдым. Оқымадым, оған сендім ғой."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask for all the papers and read them line by line",
+                "ru": "Попросить все бумаги и прочитать их строка за строкой",
+                "kk": "Барлық қағазын сұрап, жол-жолымен оқып шығу"
+              },
+              "feedback": {
+                "en": "There are forty pages. On page 31 there is a line about a three-month notice. Gulnara waits for an hour and a half and drinks three cups of tea from nerves.",
+                "ru": "Страниц сорок. На тридцать первой находится строка об уведомлении за три месяца. Гульнара ждёт полтора часа и от волнения выпивает три чашки чая.",
+                "kk": "Қырық бет екен. Отыз бірінші бетте үш ай бұрын ескерту туралы жол табылды. Гүлнара бір жарым сағат күтіп, қобалжығаннан үш кесе шай ішті."
+              },
+              "fact": {
+                "en": "Most of a lawyer's work is reading. One word such as \"may\" instead of \"must\" can change the whole case.",
+                "ru": "Большая часть работы юриста - чтение. Одно слово, например «может» вместо «обязан», способно изменить всё дело.",
+                "kk": "Заңгер жұмысының көбі - оқу. «Міндетті» орнына «мүмкін» деген бір сөз бүкіл істі өзгерте алады."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give her water and let her tell everything from the beginning",
+                "ru": "Налить воды и дать ей рассказать всё с самого начала",
+                "kk": "Су беріп, бәрін басынан бастап айтқызу"
+              },
+              "feedback": {
+                "en": "She cries a little and remembers an important thing: the owner's nephew is opening a restaurant nearby. The papers are still lying unread.",
+                "ru": "Она немного плачет и вспоминает важное: племянник владельца открывает рядом ресторан. Бумаги пока так и лежат непрочитанными.",
+                "kk": "Ол сәл жылап, маңызды нәрсені есіне алды: ғимарат иесінің жиені жақын жерде мейрамхана ашқалы жатыр екен. Қағаздар әлі оқылмай жатыр."
+              },
+              "fact": {
+                "en": "People come to a lawyer on the worst days of their lives. Often they first need to be heard, and only then advised.",
+                "ru": "К юристу приходят в худшие дни своей жизни. Часто человека сначала нужно услышать и только потом советовать.",
+                "kk": "Адамдар заңгерге өмірінің ең ауыр күндерінде келеді. Көбіне алдымен тыңдау, содан кейін ғана кеңес беру керек."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say at once: \"We will fight, they have no right\"",
+                "ru": "Сразу сказать: «Будем бороться, они не имеют права»",
+                "kk": "Бірден: «Күресеміз, олардың құқығы жоқ» деу"
+              },
+              "feedback": {
+                "en": "Gulnara smiles for the first time. But you have not read the contract yet, and this promise weighs on you for the rest of the day.",
+                "ru": "Гульнара впервые улыбается. Но договор ещё не прочитан, и это обещание давит на тебя до вечера.",
+                "kk": "Гүлнара алғаш рет жымиды. Бірақ шарт әлі оқылған жоқ, осы уәде кешке дейін иығыңнан басып тұрды."
+              },
+              "fact": {
+                "en": "An honest lawyer does not promise victory. Even a strong case can be lost, and the client has to know this.",
+                "ru": "Честный юрист не обещает победу. Даже сильное дело можно проиграть, и клиент должен об этом знать.",
+                "kk": "Адал заңгер жеңіске уәде бермейді. Мықты істің өзінде ұтылуға болады, клиент мұны білуі керек."
+              },
+              "traits": [
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Dust and folders",
+            "ru": "Пыль и папки",
+            "kk": "Шаң мен папкалар"
+          },
+          "place": "archive",
+          "situation": {
+            "en": "In the archive you are looking for old papers of this building. If the notice in spring was sent correctly, Gulnara's chances are small. There are five hours until the hearing.",
+            "ru": "В архиве ты ищешь старые документы по этому зданию. Если весной уведомление отправили по правилам, шансов у Гульнары мало. До заседания пять часов.",
+            "kk": "Мұрағатта осы ғимараттың ескі құжаттарын іздеп жүрсің. Егер көктемде ескерту ережеге сай жіберілсе, Гүлнараның мүмкіндігі аз. Отырысқа бес сағат бар."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check the dates and signatures on every copy",
+                "ru": "Проверить даты и подписи на каждой копии",
+                "kk": "Әр көшірмедегі күн мен қолды тексеру"
+              },
+              "feedback": {
+                "en": "The date on the notice is a Sunday, and the stamp is from Wednesday. It is a small thing, but a strong one. Your eyes ache from small print.",
+                "ru": "На уведомлении стоит воскресенье, а на штампе среда. Мелочь, но сильная. От мелкого шрифта болят глаза.",
+                "kk": "Ескертудегі күн жексенбі, ал мөртабанда сәрсенбі тұр. Ұсақ нәрсе, бірақ салмақты. Майда жазудан көзің ауырып кетті."
+              },
+              "fact": {
+                "en": "Cases are often won not by a brilliant speech but by a date that someone took the time to check.",
+                "ru": "Дела часто выигрывает не блестящая речь, а дата, которую кто-то не поленился проверить.",
+                "kk": "Істі көбіне тамаша сөз емес, біреу ерінбей тексерген күн ұтады."
+              },
+              "traits": [
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Look for court decisions in similar cases",
+                "ru": "Искать решения судов по похожим делам",
+                "kk": "Ұқсас істер бойынша сот шешімдерін іздеу"
+              },
+              "feedback": {
+                "en": "Two decisions out of five support small tenants. Now you know which arguments work. But you know less about this exact building.",
+                "ru": "В двух решениях из пяти суд поддержал небольших арендаторов. Теперь понятно, какие доводы работают. Но про само это здание известно меньше.",
+                "kk": "Бес шешімнің екеуінде сот шағын жалға алушыларды қолдаған. Енді қандай дәлел өтетіні белгілі. Бірақ дәл осы ғимарат туралы білгенің аздау."
+              },
+              "fact": {
+                "en": "A lawyer never stops studying. Laws change every year, and yesterday's knowledge can be a mistake today.",
+                "ru": "Юрист учится всю жизнь. Законы меняются каждый год, и вчерашние знания сегодня могут оказаться ошибкой.",
+                "kk": "Заңгер өмір бойы оқиды. Заң жыл сайын өзгереді, кешегі білім бүгін қате болып шығуы мүмкін."
+              },
+              "traits": [
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the archive worker, who has been here for twenty years",
+                "ru": "Спросить сотрудницу архива, которая работает здесь двадцать лет",
+                "kk": "Мұнда жиырма жыл істейтін мұрағат қызметкерінен сұрау"
+              },
+              "feedback": {
+                "en": "She remembers that another tenant was asked to leave the same way. That gives you a new person to talk to. The search through the folders itself has to be shorter.",
+                "ru": "Она вспоминает, что другого арендатора просили съехать точно так же. Появляется новый человек, с которым стоит поговорить. На сами папки времени остаётся меньше.",
+                "kk": "Ол басқа бір жалға алушыдан да дәл осылай кетуді сұрағанын есіне алды. Сөйлесуге тұрарлық жаңа адам табылды. Папкаларға уақыт аз қалды."
+              },
+              "fact": {
+                "en": "The best source is often a person, not a document. Politeness opens more doors than a business card.",
+                "ru": "Лучший источник - часто человек, а не документ. Вежливость открывает больше дверей, чем визитка.",
+                "kk": "Ең жақсы дереккөз көбіне құжат емес, адам. Сыпайылық визиткадан көп есік ашады."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Advice from a senior",
+            "ru": "Совет старшего",
+            "kk": "Тәжірибелі әріптестің кеңесі"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Senior lawyer Bolat Serikovich reads your notes over lunch. He has thirty years of practice. He suggests making an agreement instead of fighting in court: Gulnara gets money and leaves.",
+            "ru": "Старший юрист Болат Серикович за обедом читает твои заметки. У него тридцать лет практики. Он предлагает не спорить в суде, а договориться: Гульнара получит деньги и съедет.",
+            "kk": "Аға заңгер Болат Серікұлы түскі ас кезінде жазбаларыңды оқып отыр. Оның отыз жылдық тәжірибесі бар. Ол сотта дауласпай, келісуді ұсынады: Гүлнара ақша алып, көшеді."
+          },
+          "visitor": {
+            "id": "partner",
+            "name": {
+              "en": "Bolat Serikovich, senior lawyer",
+              "ru": "Болат Серикович, старший юрист",
+              "kk": "Болат Серікұлы, аға заңгер"
+            },
+            "line": {
+              "en": "Court takes months and nerves. A bad peace is better than a good quarrel.",
+              "ru": "Суд - это месяцы и нервы. Худой мир лучше доброй ссоры.",
+              "kk": "Сот - айлап уақыт пен жүйке. Жақсы ұрыстан жаман бітім артық."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Call Gulnara and lay out both ways honestly",
+                "ru": "Позвонить Гульнаре и честно описать оба пути",
+                "kk": "Гүлнараға қоңырау шалып, екі жолды да ашық айту"
+              },
+              "feedback": {
+                "en": "She is silent for a long time. Then she says that she wants to stay, but is ready to hear an offer. Now it is her decision and not yours.",
+                "ru": "Она долго молчит. Потом говорит, что хочет остаться, но готова выслушать предложение. Теперь это её решение, а не твоё.",
+                "kk": "Ол ұзақ үнсіз қалды. Сосын қалғысы келетінін, бірақ ұсынысты тыңдауға дайын екенін айтты. Енді бұл сенің емес, оның шешімі."
+              },
+              "fact": {
+                "en": "A lawyer advises, but the client decides. Sometimes you have to go along a way that you would not choose yourself.",
+                "ru": "Юрист советует, а решает клиент. Иногда приходится идти путём, который тебе самому не близок.",
+                "kk": "Заңгер кеңес береді, шешімді клиент қабылдайды. Кейде өзің таңдамас жолмен жүруге тура келеді."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Count what the cafe would really lose if it moved",
+                "ru": "Посчитать, что кафе на самом деле потеряет при переезде",
+                "kk": "Көшсе, дәмхана шын мәнінде не жоғалтатынын есептеу"
+              },
+              "feedback": {
+                "en": "With regular guests, repairs and equipment the sum is three times higher than the offer. Bolat Serikovich raises his eyebrows: this can be used. Lunch is cold.",
+                "ru": "С постоянными гостями, ремонтом и оборудованием сумма выходит втрое больше предложенной. Болат Серикович поднимает брови: с этим можно работать. Обед остыл.",
+                "kk": "Тұрақты қонақтарды, жөндеу мен құрал-жабдықты қосқанда сома ұсынылғаннан үш есе көп шықты. Болат Серікұлы қасын көтерді: мұны пайдалануға болады. Түскі ас суып қалды."
+              },
+              "fact": {
+                "en": "Numbers are a strong argument in any dispute. Lawyers who are not afraid of tables are valued highly.",
+                "ru": "Цифры - сильный довод в любом споре. Юристов, которые не боятся таблиц, очень ценят.",
+                "kk": "Сандар - кез келген дауда мықты дәлел. Кестеден қорықпайтын заңгерлерді жоғары бағалайды."
+              },
+              "traits": [
+                "analysis",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Insist on court: the notice was sent with a mistake",
+                "ru": "Настоять на суде: уведомление отправили с ошибкой",
+                "kk": "Сотты талап ету: ескерту қатемен жіберілген"
+              },
+              "feedback": {
+                "en": "Bolat Serikovich shrugs, but you can see that he respects it. Now you have to prepare for two ways at once, and the evening will be long.",
+                "ru": "Болат Серикович пожимает плечами, но видно, что он это уважает. Теперь готовиться нужно сразу к двум вариантам, и вечер будет длинным.",
+                "kk": "Болат Серікұлы иығын қиқаң еткізді, бірақ мұны құрметтейтіні көрініп тұр. Енді бірден екі жолға дайындалу керек, кеш ұзақ болады."
+              },
+              "fact": {
+                "en": "Arguing with an experienced colleague is scary. In this job you argue politely almost every day.",
+                "ru": "Спорить с опытным коллегой страшно. В этой профессии вежливо спорить приходится почти каждый день.",
+                "kk": "Тәжірибелі әріптеспен дауласу қорқынышты. Бұл мамандықта күн сайын дерлік сыпайы дауласуға тура келеді."
+              },
+              "traits": [
+                "decisiveness",
+                "resilience"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Before the judge",
+            "ru": "Перед судьёй",
+            "kk": "Судья алдында"
+          },
+          "place": "court",
+          "situation": {
+            "en": "The first hearing is short. The other side offers a little money and one month. Gulnara holds your sleeve. The judge asks whether you are ready to discuss it.",
+            "ru": "Первое заседание короткое. Другая сторона предлагает немного денег и один месяц. Гульнара держит тебя за рукав. Судья спрашивает, готовы ли вы это обсуждать.",
+            "kk": "Алғашқы отырыс қысқа. Екінші тарап аздаған ақша мен бір ай ұсынды. Гүлнара жеңіңнен ұстап тұр. Судья мұны талқылауға дайынсыңдар ма деп сұрады."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Gulnara, cafe owner",
+              "ru": "Гульнара, хозяйка кафе",
+              "kk": "Гүлнара, дәмхана иесі"
+            },
+            "line": {
+              "en": "I don't understand half of the words here. Is this good or bad?",
+              "ru": "Я половины слов не понимаю. Это хорошо или плохо?",
+              "kk": "Мен сөздердің жартысын түсінбеймін. Бұл жақсы ма, жаман ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask for a break and explain everything to her in simple words",
+                "ru": "Попросить перерыв и объяснить ей всё простыми словами",
+                "kk": "Үзіліс сұрап, оған бәрін қарапайым тілмен түсіндіру"
+              },
+              "feedback": {
+                "en": "In the corridor you draw two columns on a piece of paper: what she gets and what she loses. Gulnara calms down. The judge reminds everyone of the time.",
+                "ru": "В коридоре на листке появляются два столбика: что она получит и что потеряет. Гульнара успокаивается. Судья напоминает всем о времени.",
+                "kk": "Дәлізде парақ бетіне екі баған сыздың: не алады, не жоғалтады. Гүлнара тынышталды. Судья уақытты еске салды."
+              },
+              "fact": {
+                "en": "Legal language frightens people. Translating it into human language is a separate skill, and clients are very grateful for it.",
+                "ru": "Юридический язык пугает людей. Переводить его на человеческий - отдельный навык, и клиенты за него очень благодарны.",
+                "kk": "Заң тілі адамдарды қорқытады. Оны қарапайым тілге аудару - бөлек дағды, клиенттер оған өте риза болады."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Calmly show the judge the wrong date on the notice",
+                "ru": "Спокойно показать судье неверную дату на уведомлении",
+                "kk": "Судьяға ескертудегі қате күнді сабырмен көрсету"
+              },
+              "feedback": {
+                "en": "The other lawyer turns the pages quickly. The judge orders the date to be checked, and the case is put off for two weeks. It is not a victory, but the cafe works for now.",
+                "ru": "Другой юрист быстро листает бумаги. Судья просит проверить дату и переносит дело на две недели. Это не победа, но кафе пока работает.",
+                "kk": "Екінші заңгер қағаздарын жылдам парақтап кетті. Судья күнді тексеруді тапсырып, істі екі аптаға кейінге қалдырды. Бұл жеңіс емес, бірақ дәмхана әзірге жұмыс істейді."
+              },
+              "fact": {
+                "en": "Courts are slow and not very dramatic. A good result is often called \"postponed\".",
+                "ru": "Суды идут медленно и без особой драмы. Хороший результат часто называется «отложено».",
+                "kk": "Сот баяу әрі онша драмасыз өтеді. Жақсы нәтиже көбіне «кейінге қалдырылды» деп аталады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer another way: the cafe stays, but pays a little more",
+                "ru": "Предложить другой выход: кафе остаётся, но платит немного больше",
+                "kk": "Басқа жол ұсыну: дәмхана қалады, бірақ сәл көбірек төлейді"
+              },
+              "feedback": {
+                "en": "The owner of the building thinks for the first time today. Both sides take a week to think. Gulnara worries whether she can afford it.",
+                "ru": "Владелец здания впервые за день задумывается. Обе стороны берут неделю на размышления. Гульнара переживает, потянет ли она такую плату.",
+                "kk": "Ғимарат иесі бүгін алғаш рет ойланып қалды. Екі жақ та бір апта уақыт алды. Гүлнара ондай төлемге шамасы келе ме деп уайымдайды."
+              },
+              "fact": {
+                "en": "The best lawyers look not for how to win but for what both sides really need. This is called mediation, and it can be studied.",
+                "ru": "Сильный юрист ищет не только победу, но и то, что на самом деле нужно обеим сторонам. Это называется медиация, и ей можно учиться.",
+                "kk": "Мықты заңгер тек жеңісті емес, екі жаққа шынымен не керегін іздейді. Бұл медиация деп аталады, оны үйренуге болады."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The light in the window",
+            "ru": "Свет в окне",
+            "kk": "Терезедегі жарық"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Evening. The cafe stays open at least for now. On the desk there are two new cases. Bolat Serikovich puts on his coat and stops at the door.",
+            "ru": "Вечер. Кафе пока остаётся открытым. На столе уже два новых дела. Болат Серикович надевает пальто и останавливается в дверях.",
+            "kk": "Кеш. Дәмхана әзірге ашық. Үстелде тағы екі жаңа іс жатыр. Болат Серікұлы пальтосын киіп, есік алдында тоқтады."
+          },
+          "visitor": {
+            "id": "partner",
+            "name": {
+              "en": "Bolat Serikovich, senior lawyer",
+              "ru": "Болат Серикович, старший юрист",
+              "kk": "Болат Серікұлы, аға заңгер"
+            },
+            "line": {
+              "en": "Not bad for today. Now tell me what could have gone wrong.",
+              "ru": "Для сегодняшнего дня неплохо. А теперь скажите, что могло пойти не так.",
+              "kk": "Бүгінге жаман емес. Ал енді айтыңызшы, не дұрыс болмай қалуы мүмкін еді?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go through the weak points of the case together",
+                "ru": "Вместе разобрать слабые места дела",
+                "kk": "Істің осал жерлерін бірге талдау"
+              },
+              "feedback": {
+                "en": "There are four weak points. One of them you did not see at all. It is unpleasant to hear, but now there are two weeks to fix it.",
+                "ru": "Слабых мест четыре. Одно из них раньше вообще не попадалось на глаза. Слышать это неприятно, зато есть две недели, чтобы всё исправить.",
+                "kk": "Осал жер төртеу екен. Оның бірі бұрын мүлде көзге түспеген. Мұны есту ұнамсыз, есесіне түзетуге екі апта бар."
+              },
+              "fact": {
+                "en": "Good lawyers argue against themselves first. Then nothing in court comes as a surprise.",
+                "ru": "Хорошие юристы сначала спорят сами с собой. Тогда в суде мало что застаёт врасплох.",
+                "kk": "Жақсы заңгерлер алдымен өзімен өзі дауласады. Сонда сотта күтпеген нәрсе аз болады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write to Gulnara what to do in the next two weeks",
+                "ru": "Написать Гульнаре, что делать в ближайшие две недели",
+                "kk": "Гүлнараға алдағы екі аптада не істеу керегін жазу"
+              },
+              "feedback": {
+                "en": "The letter has five clear points. She answers with a photo of fresh pies and says she will now read everything she signs.",
+                "ru": "В письме пять понятных пунктов. В ответ она присылает фото свежих пирожков и пишет, что теперь будет читать всё, что подписывает.",
+                "kk": "Хатта түсінікті бес тармақ бар. Ол жауабына жаңа піскен бәліштің суретін жіберіп, енді қол қоятын нәрсенің бәрін оқитынын жазды."
+              },
+              "fact": {
+                "en": "Half of disputes would not exist if people read contracts. You can start with yourself: read what you agree to on websites.",
+                "ru": "Многих споров не было бы, если бы люди читали договоры. Начать можно с себя: читать, на что соглашаешься на сайтах.",
+                "kk": "Адамдар шартты оқыса, көп дау болмас еді. Өзіңнен бастауға болады: сайттарда неге келісіп жатқаныңды оқы."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Close the laptop and have supper at Gulnara's cafe",
+                "ru": "Закрыть ноутбук и поужинать в кафе у Гульнары",
+                "kk": "Ноутбукті жауып, Гүлнараның дәмханасында кешкі ас ішу"
+              },
+              "feedback": {
+                "en": "The cafe is full and noisy. Suddenly you see what the whole dispute was about. The two new cases will wait until the morning.",
+                "ru": "В кафе людно и шумно. Вдруг становится видно, ради чего был весь этот спор. Два новых дела подождут до утра.",
+                "kk": "Дәмхана толы, шулы. Осы даудың не үшін болғаны кенет көзге көрінді. Екі жаңа іс таңға дейін күтеді."
+              },
+              "fact": {
+                "en": "It is easy to forget that there are living people behind the folders. Lawyers who remember this do not burn out so quickly.",
+                "ru": "За папками легко забыть о живых людях. Юристам, которые о них помнят, легче не выгореть.",
+                "kk": "Папкалардың артында тірі адамдар тұрғанын ұмытып кету оңай. Оларды есте сақтайтын заңгерге шаршап-шалдықпау жеңілірек."
+              },
+              "traits": [
+                "resilience",
+                "empathy"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

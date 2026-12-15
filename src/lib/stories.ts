@@ -1,6 +1,9 @@
 import type { Lang } from "@/i18n";
 import civilEngineer from "@/data/stories/civil-engineer.json";
 import doctor from "@/data/stories/doctor.json";
+import economist from "@/data/stories/economist.json";
+import lawyer from "@/data/stories/lawyer.json";
+import nurse from "@/data/stories/nurse.json";
 import programmer from "@/data/stories/programmer.json";
 import teacher from "@/data/stories/teacher.json";
 import traitsJson from "@/data/traits.json";
@@ -13,6 +16,9 @@ const files: Record<string, unknown> = {
   programmer,
   "civil-engineer": civilEngineer,
   teacher,
+  lawyer,
+  economist,
+  nurse,
 };
 
 /** Replaces every { en, ru, kk } object with the text in one language. */
