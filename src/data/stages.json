@@ -249,8 +249,8 @@
         },
         "details": [
           {
-            "x": 770,
-            "y": 420,
+            "x": 780,
+            "y": 370,
             "text": {
               "en": "The menu board. Every price here must be exactly the same in the app.",
               "ru": "Доска с меню. Каждая цена здесь должна точно совпадать с ценой в приложении.",
@@ -258,8 +258,8 @@
             }
           },
           {
-            "x": 1250,
-            "y": 560,
+            "x": 1262,
+            "y": 665,
             "text": {
               "en": "Boxes for delivery. By evening a courier will have taken them all over the city.",
               "ru": "Коробки для доставки. К вечеру курьеры развезут их по всему городу.",

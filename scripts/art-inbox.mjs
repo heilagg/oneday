@@ -181,12 +181,35 @@ async function importSheet(file) {
   return { warnings, picture: sharp(out, { raw: { ...size, channels: 4 } }).webp({ quality: 88, alphaQuality: 100 }) };
 }
 
+/**
+ * Places often come out too smooth, so they are rebuilt from big square pixels like the rest of the game.
+ * A pixel is either a part of a dark line or a part of a surface, never a mix: this keeps the lines sharp.
+ */
+async function pixelate(image) {
+  const size = 4;
+  const { width, height } = PLACE;
+  const { data } = await image.removeAlpha().raw().toBuffer({ resolveWithObject: true });
+  const out = Buffer.alloc((width / size) * (height / size) * 3);
+  for (let i = 0; i < out.length; i += 3) {
+    const [left, top] = [((i / 3) % (width / size)) * size, Math.floor(i / 3 / (width / size)) * size];
+    const block = Array.from({ length: size * size }, (_, j) => {
+      const at = ((top + Math.floor(j / size)) * width + left + (j % size)) * 3;
+      return data.subarray(at, at + 3);
+    });
+    const isDark = (pixel) => pixel[0] + pixel[1] + pixel[2] < 270;
+    const dark = block.filter(isDark);
+    const main = dark.length >= block.length * 0.45 ? dark : block.filter((pixel) => !isDark(pixel));
+    for (let c = 0; c < 3; c++) out[i + c] = main.reduce((sum, pixel) => sum + pixel[c], 0) / main.length;
+  }
+  return sharp(out, { raw: { width: width / size, height: height / size, channels: 3 } }).resize(width, height, { kernel: "nearest" });
+}
+
 async function importPlace(file) {
   const { width, height } = await sharp(file).metadata();
   const warnings = [];
   if (Math.abs(width / height - PLACE.width / PLACE.height) > 0.1) warnings.push("not 3:2, the edges were cut");
   if (width < 1200) warnings.push("small picture, it may look blurred");
-  return { warnings, picture: sharp(file).flatten().resize(PLACE.width, PLACE.height).webp({ quality: 85 }) };
+  return { warnings, picture: (await pixelate(sharp(file).flatten().resize(PLACE.width, PLACE.height))).webp({ quality: 85 }) };
 }
 
 async function importAll() {
