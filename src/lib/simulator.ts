@@ -18,7 +18,13 @@ const sceneSchema = z.object({
   options: z.array(optionSchema).min(2).max(3),
 });
 
-export const daySchema = z.object({ scenes: z.array(sceneSchema).length(DAY_TIMES.length) });
+export const sceneDetailsSchema = sceneSchema.omit({ title: true });
+
+/** The short plot of the day. It keeps scenes connected while they are written in parallel. */
+export const outlineSchema = z.object({
+  setting: z.string(),
+  scenes: z.array(z.object({ title: z.string(), event: z.string() })).length(DAY_TIMES.length),
+});
 
 export const verdictSchema = z.object({
   explanation: z.string(),
@@ -47,7 +53,9 @@ export const requestSchema = z.discriminatedUnion("action", [
   }),
 ]);
 
-export type Day = z.infer<typeof daySchema>;
+export type Scene = z.infer<typeof sceneSchema>;
+export type Day = { scenes: Scene[] };
+export type Outline = z.infer<typeof outlineSchema>;
 export type Verdict = z.infer<typeof verdictSchema>;
 export type Feeling = (typeof FEELINGS)[number];
 export type Level = (typeof LEVELS)[number];

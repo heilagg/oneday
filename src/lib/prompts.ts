@@ -1,10 +1,10 @@
 import type { Lang } from "@/i18n";
 import type { Career } from "./data";
-import { DAY_TIMES, type Choice, type Level } from "./simulator";
+import { DAY_TIMES, type Choice, type Level, type Outline } from "./simulator";
 
 const LANGUAGE_RULES: Record<Lang, string> = {
   en: "Write in simple English (B1 level).",
-  ru: "Write in natural Russian. Address the reader as «ты». Do not assume their gender: avoid past-tense and adjective forms that reveal it.",
+  ru: "Write in natural Russian. Address the reader as «ты». Their gender is unknown: never use past-tense verbs or short adjectives about them («ты выбрал», «ты готов»). Use the present tense or impersonal phrases instead: «тебе понравилось», «у тебя получилось», «твой выбор показывает».",
   kk: "Write in natural modern Kazakh in Cyrillic script, the way a Kazakh-speaking teenager in Kazakhstan would say it, not a word-for-word translation from Russian. Address the reader as «сен».",
 };
 
@@ -19,18 +19,27 @@ export function systemPrompt(lang: Lang): string {
   ].join("\n");
 }
 
-export function dayPrompt(career: Career): string {
-  return `Create one realistic working day of this professional in Kazakhstan: ${career.title.en}.
+export function outlinePrompt(career: Career): string {
+  return `Plan one realistic working day of this professional in Kazakhstan: ${career.title.en}.
 Typical tasks: ${career.tasks.map((task) => task.en).join("; ")}.
 
-Write exactly ${DAY_TIMES.length} scenes, at ${DAY_TIMES.join(", ")}. The reader is already working in this job.
-- Cover different sides of the job: the main skill, a routine task, people, a hard decision, and the end of the day.
-- "title": 2-5 words, without the time.
-- "situation": 2-3 short sentences in the second person, ending where a decision is needed.
-- "options": exactly 3 plausible actions, each up to 15 words. No option may be obviously silly or obviously correct.
-- "feedback": 2 short sentences on what happens because of this action and what it shows about the job. Never shame the reader.
-- "fit": 2 if an experienced professional would probably do this, 1 if it is acceptable, 0 if it usually causes problems.
-Pick a fresh, specific setting and characters with names common in Kazakhstan.`;
+- "setting": one sentence with a fresh, specific workplace and 2-3 other characters, with names common in Kazakhstan and their roles. The main character is the reader: call them "you" and never give them a name.
+- "scenes": exactly ${DAY_TIMES.length} scenes, at ${DAY_TIMES.join(", ")}. Together they tell one connected story with a small problem that grows during the day.
+  Cover different sides of the job: the main skill, a routine task, people, a hard decision, and the end of the day.
+  - "title": 2-5 words, without the time.
+  - "event": one sentence on what happens and why a decision is needed. Do not say what the professional decides.`;
+}
+
+export function scenePrompt(career: Career, outline: Outline, index: number): string {
+  return `The reader works as: ${career.title.en}. This is the plan of their day:
+${JSON.stringify(outline)}
+
+Write only scene ${index + 1} of ${outline.scenes.length}: "${outline.scenes[index].title}".
+Other scenes are written separately, so do not assume which decisions the reader made earlier, and do not resolve later scenes.
+- "situation": 2-3 short sentences in the second person with one vivid, concrete detail and something at stake. Say who a character is when you mention them. Do not mention the clock time and do not end with a question: the interface already shows both.
+- "options": exactly 3 actions, up to 12 words each, similar in length and tone. Each one must tempt a smart person and have a real advantage (speed, kindness, caution, saving money). Never reveal the weak option with words like "only", "without checking", "ignore" or "just".
+- "feedback": 2 short sentences. First, what concretely happens next, including a cost even for good choices. Second, a surprising or honest detail about real life in this job. No moralising such as "it is important to" or "this is part of the job".
+- "fit": 2 if an experienced professional would probably do this, 1 if it is acceptable, 0 if it usually causes problems. Include at least one 2 and at least one lower value.`;
 }
 
 const LEVEL_MEANING: Record<Level, string> = {

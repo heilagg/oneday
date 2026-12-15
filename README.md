@@ -45,8 +45,8 @@ To deploy on Vercel, import the repository and add `OPENAI_API_KEY` in the proje
 
 ## How the simulator works
 
-1. The server asks the LLM for a whole day at once: 5 scenes with options and feedback. This makes feedback instant during the game.
-2. The response must match a JSON schema and is validated with Zod before it reaches the browser.
+1. The server asks the LLM for a short plot of the day, then for all 5 scenes in parallel, with options and feedback included. The story stays connected, the wait is short and feedback is instant during the game.
+2. Every response must match a JSON schema and is validated with Zod before it reaches the browser.
 3. The match level is calculated in code from the student's choices and feelings. Enjoying the work counts twice as much as choosing like a professional, because skills can be learned.
 4. The LLM explains the result using the student's own choices.
 

@@ -3,7 +3,8 @@ import { z } from "zod";
 import type { JsonRequest, LLMProvider } from "./types";
 
 const DEFAULT_MODEL = "gpt-6.1-terra";
-const TIMEOUT_MS = 50_000;
+// A day needs two calls in a row, which must fit into the route's maxDuration.
+const TIMEOUT_MS = 28_000;
 
 type ResponsesApiResult = {
   status?: string;
@@ -24,7 +25,9 @@ export const openai: LLMProvider = {
         model: process.env.OPENAI_MODEL || DEFAULT_MODEL,
         instructions: system,
         input: prompt,
-        reasoning: { effort: "low" },
+        // Short creative texts do not need reasoning, and students should not wait for it.
+        // Other models may not support this value, so they keep their own default.
+        ...(process.env.OPENAI_MODEL ? {} : { reasoning: { effort: "none" } }),
         store: false,
         text: {
           format: { type: "json_schema", name: schemaName, strict: true, schema: z.toJSONSchema(schema) },
