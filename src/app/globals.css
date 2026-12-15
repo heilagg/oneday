@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #17203d;
+  --color-muted: #56607f;
+  --color-line: #dde4f3;
+  --color-mist: #f3f6fd;
+  --color-brand: #2857e0;
+  --color-brand-dark: #1d43b5;
+  --color-sun: #ffcf4a;
+  --color-sun-soft: #fff3cd;
+  --font-sans: var(--font-onest);
+  --font-display: var(--font-unbounded);
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-onest), system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* The sky changes as the simulated day moves on, from sunrise to dusk. */
+.sky-0 { background: linear-gradient(160deg, #ffe3c2, #ffd0d0); }
+.sky-1 { background: linear-gradient(160deg, #fff0b8, #cfe8ff); }
+.sky-2 { background: linear-gradient(160deg, #cde9ff, #a9d3ff); }
+.sky-3 { background: linear-gradient(160deg, #ffdca3, #ffb79a); }
+.sky-4 { background: linear-gradient(160deg, #c9c3ff, #f3b5d6); }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+.rise { animation: rise 0.3s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise { animation: none; }
+}
