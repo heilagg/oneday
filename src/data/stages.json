@@ -3,9 +3,11 @@
     "places": [
       { "id": "office", "desk": true, "name": { "en": "Doctor's office", "ru": "Кабинет врача", "kk": "Дәрігер кабинеті" } },
       { "id": "xray", "name": { "en": "X-ray room", "ru": "Рентген-кабинет", "kk": "Рентген кабинеті" } },
-      { "id": "ward", "name": { "en": "Hospital ward", "ru": "Палата", "kk": "Палата" } }
+      { "id": "ward", "name": { "en": "Hospital ward", "ru": "Палата", "kk": "Палата" } },
+      { "id": "emergency", "name": { "en": "Emergency room", "ru": "Приёмное отделение", "kk": "Қабылдау бөлімі" } },
+      { "id": "staffroom", "name": { "en": "Staff room", "ru": "Ординаторская", "kk": "Дәрігерлер бөлмесі" } }
     ],
-    "visitors": ["grandmother", "nurse"]
+    "visitors": ["grandmother", "nurse", "athlete", "driver", "head", "intern"]
   },
   "programmer": {
     "places": [

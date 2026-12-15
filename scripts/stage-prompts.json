@@ -5,12 +5,18 @@
     },
     "visitors": {
       "grandmother": "a kind Kazakh grandmother with a white headscarf, a coral knitted cardigan, a long navy skirt and brown shoes",
-      "nurse": "a young Kazakh man, a hospital nurse with short black hair, light blue medical scrubs, white shoes and a yellow folder under his arm"
+      "nurse": "a young Kazakh man, a hospital nurse with short black hair, light blue medical scrubs, white shoes and a yellow folder under his arm",
+      "athlete": "a 17-year-old Kazakh boy, a school football player with short messy black hair, a yellow and navy football shirt, navy shorts, white socks and coral sneakers, a small sports bag over his shoulder",
+      "driver": "a stout Kazakh man of 56, a taxi driver with a grey moustache and short grey hair, a brown leather jacket over a checked shirt, dark blue jeans and brown shoes",
+      "head": "a strict but kind Kazakh woman of 55, the head of a hospital department, short dark hair with a grey streak, round glasses, a long white medical coat over a burgundy dress, navy shoes",
+      "intern": "a 21-year-old Kazakh woman, a medical student with two short black braids, a slightly too big white coat over a mint green top, beige trousers, white sneakers and a small yellow notebook in a pocket"
     },
     "places": {
       "office": "a doctor's office in a clinic in Almaty. In the middle of the wall a wide window with a blue morning sky and snowy mountains. A bookshelf with folders near the left door, an eye test poster with simple shapes and a potted plant near the right door",
       "xray": "an X-ray and examination room in a clinic. In the middle of the wall one big light box with a glowing blue chest X-ray. A medical examination couch on the right side, a cabinet with test tubes and a small sink on the left side. Soft blue walls",
-      "ward": "a bright hospital ward. Two neat hospital beds with white pillows and sky blue blankets stand along the wall on the left and on the right, a drip stand next to one of them, a window with light curtains in the middle, a small bedside table with coral flowers"
+      "ward": "a bright hospital ward. Two neat hospital beds with white pillows and sky blue blankets stand along the wall on the left and on the right, a drip stand next to one of them, a window with light curtains in the middle, a small bedside table with coral flowers",
+      "emergency": "the emergency reception room of a hospital. In the middle of the wall a big heart monitor with a simple green line and shelves with neat medical boxes. A stretcher bed on wheels with a light blue sheet stands along the wall on the right, an oxygen tank and a red first aid box on the left. Light mint walls",
+      "staffroom": "a cosy staff room for doctors in a hospital. In the middle of the wall a window with snowy mountains, white coats on hooks on the left, a small coral sofa along the wall on the right, a shelf with a kettle, colourful cups and a plate of cookies, a cork board with blank colourful paper notes"
     }
   },
   "programmer": {
