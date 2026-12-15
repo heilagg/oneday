@@ -1,6 +1,6 @@
 import type traitsJson from "@/data/traits.json";
 
-/** One scene per moment of the day. */
+/** The parts of a day. A short story has one scene in each, a long one has many. */
 export const DAY_TIMES = ["08:00", "10:30", "13:00", "15:30", "18:00"] as const;
 
 export const FEELINGS = ["liked", "neutral", "disliked"] as const;
@@ -10,26 +10,46 @@ export type Trait = keyof typeof traitsJson;
 export type Feeling = (typeof FEELINGS)[number];
 export type Level = (typeof LEVELS)[number];
 
+/** Lets earlier choices change the story: true when the player has (or has not) set a flag. */
+export type Condition = { if?: string; unless?: string };
+
 export type Option = {
   text: string;
   /** What happened next. */
   feedback: string;
-  /** An honest detail about the profession. */
-  fact: string;
+  /** An honest detail about the profession. Only wrong answers in tasks have none. */
+  fact?: string;
   /** What this choice says about the player. */
   traits: Trait[];
+  /** A flag that later scenes can check. */
+  sets?: string;
+  /** Marks the answer of a small task. In ordinary scenes there are no right answers. */
+  right?: boolean;
 };
 
-export type Scene = {
+/** A scene with a condition is skipped when the condition does not hold. */
+export type Scene = Condition & {
+  time: string;
   title: string;
+  /** What an earlier choice has led to. */
+  echoes?: (Condition & { text: string })[];
   situation: string;
+  /** A document to look at: a medical record, a list of patients. */
+  card?: string[];
   options: Option[];
   /** Picture ids from stages.json. */
   place: string;
   visitor?: { id: string; name: string; line: string };
 };
 
-export type Story = { id: string; title: string; summary: string; scenes: Scene[] };
+export type Story = {
+  id: string;
+  title: string;
+  summary: string;
+  /** About how long the story takes. */
+  minutes: number;
+  scenes: Scene[];
+};
 
 /** Everything the simulator needs for one career, in one language. */
 export type CareerStories = {
@@ -44,6 +64,19 @@ export type TraitTexts = Record<Trait, { icon: string; name: string; strength: s
 
 export type Result = { level: Level; strengths: Trait[]; grow?: Trait };
 
+/** The part of the day as an index in DAY_TIMES. */
+export const getDayPart = (time: string) => DAY_TIMES.findLastIndex((start) => start <= time);
+
+export const isTask = (scene: Scene) => scene.options.some(({ right }) => right);
+
+export function holds({ if: flag, unless }: Condition, choices: Option[]): boolean {
+  const has = (name: string) => choices.some(({ sets }) => sets === name);
+  return (!flag || has(flag)) && (!unless || !has(unless));
+}
+
+/** The scenes this player sees. A flag is always set before it is used, so past scenes never change. */
+export const getPath = (story: Story, choices: Option[]) => story.scenes.filter((scene) => holds(scene, choices));
+
 const ENJOYMENT: Record<Feeling, number> = { liked: 1, neutral: 0.5, disliked: 0 };
 
 /**
@@ -56,7 +89,7 @@ export function getResult(keyTraits: Trait[], story: Story, choices: Option[], f
   const sum = (values: number[]) => values.reduce((total, value) => total + value, 0);
 
   const shown = sum(choices.map(({ traits }) => countKey(traits)));
-  const best = sum(story.scenes.map(({ options }) => Math.max(...options.map(({ traits }) => countKey(traits)))));
+  const best = sum(getPath(story, choices).map(({ options }) => Math.max(...options.map(({ traits }) => countKey(traits)))));
   const score = (shown / best + ENJOYMENT[feeling]) / 2;
 
   const counts = new Map<Trait, number>();

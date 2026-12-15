@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Lang } from "@/i18n";
-import { DAY_TIMES, type Scene } from "@/lib/simulator";
+import type { Scene } from "@/lib/simulator";
 import { StageEngine } from "@/lib/stage-engine";
 import type { Stage as StageInfo } from "@/lib/stages";
 import { useReducedMotion } from "@/lib/use-reduced-motion";
@@ -13,7 +13,7 @@ type Props = {
   stage: StageInfo;
   /** Without a scene the hero just greets the player. */
   scene?: Scene;
-  sceneIndex: number;
+  time: string;
   talking: "hero" | "visitor" | null;
   cheering: boolean;
 };
@@ -23,7 +23,7 @@ const toClock = (minutes: number) =>
   `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
 
 /** The animated picture above the text. It is decoration: the text tells the same story. */
-export function Stage({ lang, careerId, stage, scene, sceneIndex, talking, cheering }: Props) {
+export function Stage({ lang, careerId, stage, scene, time, talking, cheering }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const clockRef = useRef<HTMLParagraphElement>(null);
   const [engine, setEngine] = useState<StageEngine | null>(null);
@@ -48,10 +48,10 @@ export function Stage({ lang, careerId, stage, scene, sceneIndex, talking, cheer
 
   useEffect(() => {
     if (!engine) return;
-    const time = toMinutes(DAY_TIMES[sceneIndex]);
-    if (isPlaying) void engine.play({ career: careerId, place, visitor: visitorId, time });
-    else void engine.greet({ career: careerId, place, visitor: null, time });
-  }, [engine, isPlaying, careerId, place, visitorId, sceneIndex]);
+    const minutes = toMinutes(time);
+    if (isPlaying) void engine.play({ career: careerId, place, visitor: visitorId, time: minutes });
+    else void engine.greet({ career: careerId, place, visitor: null, time: minutes });
+  }, [engine, isPlaying, careerId, place, visitorId, time]);
 
   useEffect(() => engine?.talk(talking), [engine, talking]);
   useEffect(() => {
@@ -68,7 +68,7 @@ export function Stage({ lang, careerId, stage, scene, sceneIndex, talking, cheer
     >
       <canvas ref={canvasRef} className="pixelated block aspect-[5/4] w-full sm:aspect-[21/10]" />
       <p ref={clockRef} className={`${badge} left-3 bg-sun font-mono text-xl tabular-nums sm:left-4 sm:text-2xl`}>
-        {DAY_TIMES[0]}
+        {time}
       </p>
       <p className={`${badge} right-3 bg-white text-sm leading-7 sm:right-4 sm:text-base`}>{place.name[lang]}</p>
     </div>

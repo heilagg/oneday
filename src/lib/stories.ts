@@ -10,7 +10,7 @@ import programmer from "@/data/stories/programmer.json";
 import psychologist from "@/data/stories/psychologist.json";
 import teacher from "@/data/stories/teacher.json";
 import traitsJson from "@/data/traits.json";
-import { DAY_TIMES, type CareerStories, type TraitTexts } from "./simulator";
+import { DAY_TIMES, isTask, type CareerStories, type Condition, type Scene, type TraitTexts } from "./simulator";
 import { getStage } from "./stages";
 
 /** All stories are written in advance. To add a career, add its file here. */
@@ -39,6 +39,35 @@ function localize(value: unknown, lang: Lang): unknown {
   return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, localize(item, lang)]));
 }
 
+/** Short stories have one scene in every part of the day, so their scenes need no time of their own. */
+function addTimes({ stories, ...rest }: CareerStories): CareerStories {
+  return {
+    ...rest,
+    stories: stories.map((story) => ({
+      ...story,
+      scenes: story.scenes.map((scene, i) => ({ ...scene, time: scene.time ?? DAY_TIMES[i] })),
+    })),
+  };
+}
+
+/**
+ * A flag must be set before it is checked. Scenes with a condition come in pairs
+ * ("if" and "unless" of the same flag), so the day has the same length for every player.
+ */
+function checkConditions(id: string, scenes: Scene[], assert: (condition: unknown, message: string) => void) {
+  const flags = new Set<string>();
+  const checkFlag = ({ if: flag, unless }: Condition) => {
+    for (const name of [flag, unless]) assert(!name || flags.has(name), `"${id}" checks the flag "${name}" too early`);
+  };
+  scenes.forEach((scene, i) => {
+    [scene, ...(scene.echoes ?? [])].forEach(checkFlag);
+    if (scene.if) assert(scenes[i + 1]?.unless === scene.if, `"${scene.title}" has no pair`);
+    if (scene.unless) assert(scenes[i - 1]?.if === scene.unless, `"${scene.title}" has no pair`);
+    assert(i === 0 || scenes[i - 1].time <= scene.time, `"${scene.title}" goes back in time`);
+    for (const { sets } of scene.options) if (sets) flags.add(sets);
+  });
+}
+
 /** A typo in a picture or trait id must stop the build, not break the game. */
 function check(careerId: string, { keyTraits, stories }: CareerStories) {
   const stage = getStage(careerId);
@@ -46,18 +75,24 @@ function check(careerId: string, { keyTraits, stories }: CareerStories) {
     if (!condition) throw new Error(`Stories of "${careerId}": ${message}`);
   };
   const checkTraits = (traits: string[]) => {
-    assert(traits.length > 0, "an empty list of traits");
     for (const trait of traits) assert(trait in traitsJson, `unknown trait "${trait}"`);
   };
 
   checkTraits(keyTraits);
   for (const { id, scenes } of stories) {
-    assert(scenes.length === DAY_TIMES.length, `"${id}" must have ${DAY_TIMES.length} scenes`);
-    for (const { place, visitor, options } of scenes) {
+    assert(scenes.every(({ time }) => time), `"${id}" has a scene without a time`);
+    checkConditions(id, scenes, assert);
+    for (const scene of scenes) {
+      const { place, visitor, options } = scene;
       assert(stage?.places.some((item) => item.id === place), `unknown place "${place}"`);
       assert(!visitor || stage?.visitors.includes(visitor.id), `unknown visitor "${visitor?.id}"`);
       assert(options.length >= 2 && options.length <= 3, `"${id}" has a scene without 2-3 options`);
-      options.forEach(({ traits }) => checkTraits(traits));
+      assert(options.filter(({ right }) => right).length <= 1, `"${scene.title}" has several right answers`);
+      for (const { text, traits, fact, right } of options) {
+        checkTraits(traits);
+        const isWrong = isTask(scene) && !right;
+        assert(isWrong || (traits.length > 0 && fact), `"${text}" needs traits and a fact`);
+      }
     }
   }
 }
@@ -66,7 +101,7 @@ export const hasStories = (careerId: string) => careerId in files;
 
 export function getStories(careerId: string, lang: Lang): CareerStories | null {
   if (!hasStories(careerId)) return null;
-  const stories = localize(files[careerId], lang) as CareerStories;
+  const stories = addTimes(localize(files[careerId], lang) as CareerStories);
   check(careerId, stories);
   return stories;
 }

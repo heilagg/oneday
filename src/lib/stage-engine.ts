@@ -62,6 +62,8 @@ export class StageEngine {
 
   private background: HTMLImageElement | null = null;
   private scene: StageScene | null = null;
+  /** The scene where everybody has already come in, so the next one can continue from there. */
+  private settled: StageScene | null = null;
   private hero = newActor();
   private visitor = newActor();
   private talking: Who | null = null;
@@ -100,23 +102,32 @@ export class StageEngine {
 
   async play(scene: StageScene) {
     const firstScene = this.scene?.time === scene.time;
-    if (!(await this.open(scene))) return;
+    const { settled } = this;
+    const stays = settled?.career === scene.career && settled.place.id === scene.place.id;
+    const visitorStays = stays && scene.visitor !== null && settled.visitor === scene.visitor;
+    if (!(await this.open(scene, stays, visitorStays))) return;
     const { desk, outdoors } = scene.place;
     const edge = outdoors ? { left: -220, right: WORLD.width + 220 } : DOOR;
 
-    this.hero.x = edge.left;
-    this.hero.pose = HERO.wave;
-    this.camera = this.focus = this.hero.x;
-    this.visitor.x = edge.right;
-    this.visitor.alpha = 0;
-
-    await this.tween(firstScene ? 250 : 400, (p) => (this.curtain = 1 - p));
-    await this.tween(250, (p) => (this.hero.alpha = p));
-    await this.walk(this.hero, scene.visitor || desk ? SPOT.hero : WORLD.width / 2);
+    if (!visitorStays) this.visitor.x = edge.right;
+    if (!stays) {
+      this.hero.x = edge.left;
+      this.hero.pose = HERO.wave;
+      this.camera = this.focus = this.hero.x;
+      await this.tween(firstScene ? 250 : 400, (p) => (this.curtain = 1 - p));
+      await this.tween(250, (p) => (this.hero.alpha = p));
+    }
+    const spot = scene.visitor || desk ? SPOT.hero : WORLD.width / 2;
+    if (this.hero.x !== spot) await this.walk(this.hero, spot);
     this.hero.pose = desk ? HERO.type : HERO.wave;
-    this.working = Boolean(desk);
+    this.working = Boolean(desk) && !visitorStays;
+    if (visitorStays) {
+      this.settled = scene;
+      return;
+    }
     if (!scene.visitor) {
       this.focus = this.hero.x + (desk ? 120 : 0);
+      this.settled = scene;
       return;
     }
 
@@ -127,6 +138,7 @@ export class StageEngine {
     await this.walk(this.visitor, SPOT.visitor);
     this.visitor.pose = desk ? VISITOR.sit : VISITOR.standTalk;
     this.working = false;
+    this.settled = scene;
   }
 
   /** Shows who is speaking right now. */
@@ -145,14 +157,21 @@ export class StageEngine {
     this.talking = null;
     this.working = false;
     this.hero.walking = this.visitor.walking = false;
-    this.visitor.alpha = 0;
   }
 
-  private async open(scene: StageScene): Promise<boolean> {
+  /** Loads the pictures and closes the curtain, unless somebody stays in the same place. */
+  private async open(scene: StageScene, stays = false, visitorStays = false): Promise<boolean> {
     const previousTime = this.scene?.time ?? scene.time;
     const previousCurtain = this.curtain;
     this.tweens.clear();
     this.scene = scene;
+    this.settled = null;
+    const visitorAlpha = this.visitor.alpha;
+    let leaving: Promise<void> | null = null;
+    if (stays && !visitorStays) leaving = this.tween(250, (p) => (this.visitor.alpha = visitorAlpha * (1 - p)));
+    else if (!stays && previousCurtain < 1) {
+      leaving = this.tween(450, (p) => (this.curtain = Math.max(previousCurtain, p)));
+    }
     this.tween(900, (p) => {
       this.time = previousTime + (scene.time - previousTime) * p;
       this.view.onTime(Math.round(this.time));
@@ -162,7 +181,7 @@ export class StageEngine {
         loadImage(scene.career, scene.place.id),
         loadImage(scene.career, "hero"),
         scene.visitor ? loadImage(scene.career, scene.visitor) : null,
-        previousCurtain < 1 ? this.tween(450, (p) => (this.curtain = Math.max(previousCurtain, p))) : null,
+        leaving,
       ]);
       if (this.scene !== scene) return false; // a newer scene has started meanwhile
       const clock = [...this.tweens];
@@ -170,8 +189,10 @@ export class StageEngine {
       clock.forEach((tween) => this.tweens.add(tween));
       this.background = background;
       this.hero.sheet = hero;
-      this.hero.alpha = 0;
       this.visitor.sheet = visitor;
+      if (!stays) this.hero.alpha = 0;
+      if (!visitorStays) this.visitor.alpha = 0;
+      else if (this.visitor.pose === VISITOR.sitHappy) this.visitor.pose = VISITOR.sit;
       return true;
     } catch {
       this.view.onFail();

@@ -6,13 +6,18 @@ import type { Dictionary, Lang } from "@/i18n";
 import {
   DAY_TIMES,
   FEELINGS,
+  getDayPart,
+  getPath,
   getResult,
+  holds,
+  isTask,
   type CareerStories,
   type Feeling,
   type Option,
   type Story,
   type TraitTexts,
 } from "@/lib/simulator";
+import { saveDay, useSavedDay } from "@/lib/saved-day";
 import { getStage } from "@/lib/stages";
 import { useReducedMotion } from "@/lib/use-reduced-motion";
 import { Stage } from "./Stage";
@@ -54,13 +59,17 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
   const [choices, setChoices] = useState<Option[]>([]);
   const [feeling, setFeeling] = useState<Feeling | null>(null);
   const [picked, setPicked] = useState<number | null>(null);
+  // In a task only the first answer counts for the result.
+  const [firstTry, setFirstTry] = useState<Option | null>(null);
   const [step, setStep] = useState<Step>("situation");
   const [skipped, setSkipped] = useState(false);
   const [feedbackDone, setFeedbackDone] = useState(false);
 
   const stage = getStage(career.id);
+  const saved = useSavedDay(career.id, stories?.stories ?? []);
   const sceneIndex = choices.length;
-  const scene = story?.scenes[sceneIndex];
+  const path = story ? getPath(story, choices) : [];
+  const scene = path.at(sceneIndex);
   const instantText = useReducedMotion() || skipped;
 
   const hasLine = Boolean(scene?.visitor);
@@ -79,8 +88,17 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
     setChoices(newChoices);
     setFeeling(null);
     setPicked(null);
+    setFirstTry(null);
     setStep("situation");
     setSkipped(false);
+    setFeedbackDone(false);
+    const isOver = newStory && newChoices.length === getPath(newStory, newChoices).length;
+    if (newStory && newChoices.length > 0) saveDay(career.id, isOver ? null : newStory, newChoices);
+  }
+
+  function tryAgain(option: Option) {
+    setFirstTry(firstTry ?? option);
+    setPicked(null);
     setFeedbackDone(false);
   }
 
@@ -102,7 +120,7 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
             careerId={career.id}
             stage={stage}
             scene={scene}
-            sceneIndex={Math.min(sceneIndex, DAY_TIMES.length - 1)}
+            time={(scene ?? path.at(-1))?.time ?? DAY_TIMES[0]}
             talking={talking}
             // Visitors are happy when they feel heard.
             cheering={feedbackDone && Boolean(option?.traits.includes("empathy"))}
@@ -115,31 +133,46 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
 
   if (story && scene) {
     const option = picked === null ? null : scene.options[picked];
+    const task = isTask(scene);
+    const isWrong = task && option !== null && !option.right;
+    const dayPart = getDayPart(scene.time);
+    const echoes = scene.echoes?.filter((echo) => holds(echo, choices)) ?? [];
 
     return withStage(
       <>
-        <article className={`sky-${sceneIndex} p-5 sm:p-8 ${corners}`}>
+        <article className={`sky-${dayPart} p-5 sm:p-8 ${corners}`}>
           <ol className="flex justify-between gap-1.5" aria-hidden>
-            {DAY_TIMES.map((time, i) => (
-              <li
-                key={time}
-                className={`flex-1 border-t-4 pt-1 text-sm font-semibold ${
-                  i <= sceneIndex ? "border-brand" : "border-white/70 text-muted"
-                }`}
-              >
-                {time}
-              </li>
-            ))}
+            {DAY_TIMES.map((time, i) => {
+              const scenes = path.flatMap((item, index) => (getDayPart(item.time) === i ? [index] : []));
+              const done = scenes.filter((index) => index <= sceneIndex).length;
+              return (
+                <li key={time} className={`flex-1 text-sm font-semibold ${i <= dayPart ? "" : "text-muted"}`}>
+                  <span className="mb-1 block h-1 bg-white/70">
+                    <span
+                      className="block h-full bg-brand transition-[width]"
+                      style={{ width: `${(done / scenes.length) * 100}%` }}
+                    />
+                  </span>
+                  {time}
+                </li>
+              );
+            })}
           </ol>
 
           <div key={sceneIndex}>
             <p className="mt-4 font-medium">
-              {career.icon} {career.title}, {t.situation.toLowerCase()} {sceneIndex + 1} {t.of} {story.scenes.length}
-              <span className="sr-only">, {DAY_TIMES[sceneIndex]}</span>
+              {career.icon} {career.title}, {t.situation.toLowerCase()} {sceneIndex + 1} {t.of} {path.length}
+              <span className="sr-only">, {scene.time}</span>
             </p>
             <h2 ref={focusOnMount} tabIndex={-1} className="mt-2 text-2xl font-extrabold outline-none sm:text-3xl">
               {scene.title}
             </h2>
+            {echoes.map(({ text }) => (
+              <p key={text} className="mt-3 max-w-3xl border-l-4 border-brand pl-4 leading-relaxed">
+                <span className="block font-bold">{t.echo}</span>
+                {text}
+              </p>
+            ))}
             <p className="mt-3 max-w-3xl text-lg leading-relaxed">
               <TypedText text={scene.situation} instant={instantText} onDone={finishSituation} />
             </p>
@@ -161,7 +194,16 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
 
             {step === "choose" && option === null && (
               <div className="rise mt-6">
-                <h3 className="font-bold">{t.choose}</h3>
+                {scene.card && (
+                  <ul className="mb-6 max-w-xl rounded-2xl border-2 border-ink bg-white px-5 py-2 text-lg">
+                    {scene.card.map((line) => (
+                      <li key={line} className="border-b border-line py-2 last:border-0">
+                        {line}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <h3 className="font-bold">{task ? t.task : t.choose}</h3>
                 <div className="mt-3 grid gap-3">
                   {scene.options.map((item, i) => (
                     <button
@@ -183,21 +225,25 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
                 className="rise mt-6 scroll-mt-72 scroll-mb-4 sm:scroll-mt-4 rounded-2xl bg-white p-5 outline-none"
               >
                 <h3>
-                  <span className="text-sm font-medium text-muted">{t.yourChoice}</span>
+                  <span className={`text-sm font-medium ${option.right ? "text-brand-dark" : "text-muted"}`}>
+                    {task ? (isWrong ? t.wrong : t.right) : t.yourChoice}
+                  </span>
                   <span className="block text-lg font-bold">{option.text}</span>
                 </h3>
                 <p className="mt-3 text-lg leading-relaxed">
                   <TypedText text={option.feedback} instant={instantText} onDone={finishFeedback} />
                 </p>
-                <p className="mt-4 rounded-xl bg-sun-soft px-4 py-3 leading-relaxed">
-                  <span className="block font-bold">{t.fact}</span>
-                  {option.fact}
-                </p>
+                {option.fact && (
+                  <p className="mt-4 rounded-xl bg-sun-soft px-4 py-3 leading-relaxed">
+                    <span className="block font-bold">{t.fact}</span>
+                    {option.fact}
+                  </p>
+                )}
                 <button
-                  onClick={() => openScene(story, [...choices, option])}
+                  onClick={() => (isWrong ? tryAgain(option) : openScene(story, [...choices, firstTry ?? option]))}
                   className={`mt-5 w-full cursor-pointer sm:w-auto ${primaryButton}`}
                 >
-                  {sceneIndex + 1 < story.scenes.length ? t.next : t.finish}
+                  {isWrong ? t.tryAgain : sceneIndex + 1 < path.length ? t.next : t.finish}
                 </button>
               </section>
             )}
@@ -307,6 +353,14 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
 
         {stories ? (
           <>
+            {saved && (
+              <button
+                onClick={() => openScene(saved.story, saved.choices)}
+                className={`mt-8 block w-full cursor-pointer sm:w-auto ${primaryButton}`}
+              >
+                {t.resume}: {saved.story.title}, {getPath(saved.story, saved.choices)[saved.choices.length]?.time}
+              </button>
+            )}
             <h2 className="mt-8 text-xl font-bold">{t.pickStory}</h2>
             <ul className="mt-3 grid gap-3 sm:grid-cols-2">
               {stories.stories.map((item) => (
@@ -317,6 +371,10 @@ export function Simulator({ lang, t, career, stories, traits }: Props) {
                   >
                     <span className="block text-xl font-bold group-hover:text-brand">{item.title} →</span>
                     <span className="mt-1 block leading-relaxed">{item.summary}</span>
+                    <span className="mt-3 block text-sm font-semibold text-muted">
+                      ⏱ {t.aboutTime} {item.minutes} {t.minutes}
+                      {item.scenes.length > DAY_TIMES.length && `. ${t.saves}`}
+                    </span>
                   </button>
                 </li>
               ))}
