@@ -664,6 +664,3608 @@
           ]
         }
       ]
+    },
+    {
+      "id": "civil-engineer",
+      "title": {
+        "en": "Concrete cannot wait",
+        "ru": "Бетон не ждёт",
+        "kk": "Бетон күтпейді"
+      },
+      "summary": {
+        "en": "Trucks are on their way to a new bridge support when one number on a wet sheet of paper stops the job.",
+        "ru": "Машины уже едут к новой опоре моста, когда одна цифра на мокром листе останавливает работу.",
+        "kk": "Көліктер көпірдің жаңа тірегіне бет алды, ал су тиген қағаздағы бір сан жұмысты тоқтатты."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "08:00",
+          "title": {
+            "en": "A bridge in a drawer",
+            "ru": "Мост в ящике",
+            "kk": "Тартпадағы көпір"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Sholpan Kanatovna pulls a little bridge model from a drawer. A paper sleeve marks support 6 by the river. Today the crew will pour its concrete base. The first trucks have left the plant.",
+            "ru": "Шолпан Канатовна достаёт из ящика маленький макет моста. Бумажное колечко отмечает опору номер 6 у реки. Сегодня заливают бетон в её основание. Первые машины уже вышли с завода.",
+            "kk": "Шолпан Қанатқызы тартпадан көпір макетін алды. Қағаз сақина өзен жанындағы 6-тіректі белгілеп тұр. Бүгін оның табанына бетон құяды. Алғашқы көліктер зауыттан шықты."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "You have the delivery records today. What do you want beside them?",
+              "ru": "Сегодня на вас учёт поставок. Что положите рядом с журналом?",
+              "kk": "Бүгін жеткізуді сіз тіркейсіз. Журнал жанына не қоясыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Print the confirmed order with its revision number",
+                "ru": "Распечатать подтверждённый заказ с номером версии",
+                "kk": "Расталған тапсырысты нұсқа нөмірімен басып шығару"
+              },
+              "reply": {
+                "en": "Take the wide sheet. The last column likes to hide. Check the date in the corner too.",
+                "ru": "Берите широкий лист. Последний столбик любит прятаться. И дату в углу сверьте.",
+                "kk": "Кең парақ алыңыз. Соңғы баған жасырынып қалғыш. Бұрыштағы күнін де тексеріңіз."
+              },
+              "feedback": {
+                "en": "Everything fits except the drawing. You roll it separately and walk out with both hands full.",
+                "ru": "Влезает всё, кроме чертежа. Его приходится свернуть отдельно, и обе руки заняты ещё до выхода.",
+                "kk": "Сызбадан басқасы сыйды. Оны бөлек орап, шықпай жатып екі қолың босамай қалды."
+              },
+              "fact": {
+                "en": "Engineers check which revision a team is working from. An older sheet can look almost identical at first glance.",
+                "ru": "Инженеры сверяют, по какой версии документа работает команда. Старый лист на первый взгляд может выглядеть точно так же.",
+                "kk": "Инженерлер топтың құжаттың қай нұсқасымен жұмыс істеп жатқанын тексереді. Бұрынғы парақ бір қарағанда дәл сондай көрінуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "sets": "copy"
+            },
+            {
+              "text": {
+                "en": "Make a board with one movable strip per truck",
+                "ru": "Собрать доску с передвижной полоской на каждую машину",
+                "kk": "Әр көлікке жылжымалы жолақ жасап, тақтаға ілу"
+              },
+              "reply": {
+                "en": "Leave room for the ones that turn back.",
+                "ru": "Оставьте место и тем, кто поедет обратно.",
+                "kk": "Кері қайтатындарға да орын қалдырыңыз."
+              },
+              "feedback": {
+                "en": "The queue makes sense at a glance. The signed order stays in the shared folder, two slow clicks away.",
+                "ru": "Очередь видно целиком. Подписанный заказ остаётся в общей папке, до него два очень медленных щелчка.",
+                "kk": "Кезек бірден көрінеді. Қол қойылған тапсырыс ортақ бумада қалды, оны ашуға екі рет басып, біраз күту керек."
+              },
+              "fact": {
+                "en": "A visual board helps a crew share an order of work. It's especially useful when jobs change places during a shift.",
+                "ru": "Наглядная доска помогает всей смене видеть порядок работ. Особенно это помогает, когда за смену порядок меняется несколько раз.",
+                "kk": "Көрнекі тақта бүкіл ауысымға жұмыс ретін көрсетеді. Ауысымда рет бірнеше рет өзгерсе, мұның көмегі зор."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:21",
+          "title": {
+            "en": "Three dimensions",
+            "ru": "Три размера",
+            "kk": "Үш өлшем"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Your first check is a simple box shape in the training sketch next to the real order. It is 4 m long, 3 m wide and 2 m high. Find the mistake in the volume note.",
+            "ru": "Для разминки рядом с заказом простой учебный эскиз прямоугольного блока. Длина 4 м, ширина 3 м, высота 2 м. Найди ошибку в записке про объём.",
+            "kk": "Тапсырыс жанында жаттығуға арналған тікбұрышты блоктың нобайы бар. Ұзындығы 4 м, ені 3 м, биіктігі 2 м. Көлем есебіндегі қатені тап."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Change the area",
+                "ru": "Исправить площадь",
+                "kk": "Ауданды түзету"
+              },
+              "feedback": {
+                "en": "Draw three rows of four squares. How many are there?",
+                "ru": "Нарисуй три ряда по четыре клетки. Сколько их?",
+                "kk": "Төрт шаршыдан үш қатар сыз. Барлығы қанша?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Change the height",
+                "ru": "Исправить высоту",
+                "kk": "Биіктікті түзету"
+              },
+              "feedback": {
+                "en": "The drawing agrees with that line. What do you do with the height next?",
+                "ru": "С чертежом эта строка совпадает. Что с высотой делают дальше?",
+                "kk": "Бұл жол сызбамен бірдей. Енді биіктікті қалай қолданасың?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Correct the volume",
+                "ru": "Исправить объём",
+                "kk": "Көлемді түзету"
+              },
+              "feedback": {
+                "en": "Two layers of twelve cubes make 24 cubic metres. By coincidence today's order also says 24.",
+                "ru": "Два слоя по двенадцать кубиков дают 24 кубометра. По совпадению в сегодняшнем заказе тоже 24.",
+                "kk": "Он екі текшеден екі қабат 24 текше метр болады. Бүгінгі тапсырыс та кездейсоқ 24 екен."
+              },
+              "fact": {
+                "en": "A simple shape can help check the scale of a calculation. Real orders also take the details of the actual design into account.",
+                "ru": "Простая форма помогает прикинуть порядок величины в расчёте. В настоящем заказе учитывают ещё и особенности конкретного проекта.",
+                "kk": "Қарапайым пішін есептің шамасын бағалауға көмектеседі. Нақты тапсырыста жобаның ерекшелігі де ескеріледі."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "A practice block",
+              "ru": "Учебный блок",
+              "kk": "Жаттығу блогы"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Base area: 4 times 3 = 12 square metres",
+                  "ru": "Площадь основания: 4 на 3 = 12 квадратных метров",
+                  "kk": "Табан ауданы: 4 пен 3-тің көбейтіндісі 12 шаршы метр"
+                }
+              },
+              {
+                "text": {
+                  "en": "Height: 2 metres",
+                  "ru": "Высота: 2 метра",
+                  "kk": "Биіктігі: 2 метр"
+                }
+              },
+              {
+                "text": {
+                  "en": "Volume: 12 plus 2 = 14 cubic metres",
+                  "ru": "Объём: 12 плюс 2 = 14 кубометров",
+                  "kk": "Көлемі: 12 мен 2-ні қосса, 14 текше метр"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "08:42",
+          "title": {
+            "en": "A glove on a stick",
+            "ru": "Перчатка на палке",
+            "kk": "Таяқтағы қолғап"
+          },
+          "place": "site",
+          "situation": {
+            "en": "From the marked meeting point you see a glove waving in the wind. Yerlan has put it on the end of his spare pencil. The pencil points to the tiny 6 on the plan.",
+            "ru": "С места сбора видно, как на ветру машет перчатка. Ерлан надел её на запасной карандаш. Карандаш указывает на крошечную шестёрку на плане.",
+            "kk": "Жиналу орнынан желмен бұлғаған қолғап көрінеді. Ерлан оны қосалқы қарындашына кигізіпті. Қарындаш жоспардағы кішкентай алтыны көрсетіп тұр."
+          },
+          "visitor": {
+            "id": "worker",
+            "name": {
+              "en": "Yerlan, worker",
+              "ru": "Ерлан, рабочий",
+              "kk": "Ерлан, жұмысшы"
+            },
+            "line": {
+              "en": "Turn the plan round and we're building number nine.",
+              "ru": "Переверни лист, и строим девятую.",
+              "kk": "Парақты аударсаң, тоғызыншыны салып жатырмыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make a large label with the number and the river side",
+                "ru": "Сделать крупную подпись с номером и берегом реки",
+                "kk": "Нөмір мен өзен жағасын ірі етіп жазу"
+              },
+              "reply": {
+                "en": "Give the six a floor to stand on.",
+                "ru": "Нарисуй шестёрке пол, чтоб стояла.",
+                "kk": "Алтының астына сызық тартшы, тік тұрсын."
+              },
+              "feedback": {
+                "en": "The underlined six and bank name fill a whole sheet. The drawing needs a second stand. Yerlan finds one behind the rolled drawings.",
+                "ru": "Подчёркнутая шестёрка и название берега занимают лист. Под чертёж теперь нужна вторая подставка. Ерлан находит её за свёрнутыми чертежами.",
+                "kk": "Асты сызылған алты мен жағалау атауы бір парақты алды. Сызбаға енді екінші тіреу керек. Ерлан оны оралған сызбалардың артынан тапты."
+              },
+              "fact": {
+                "en": "A readable site label helps connect a drawing to a real place. That can be tricky where several supports look alike.",
+                "ru": "Чёткая подпись на месте помогает связать чертёж с реальным объектом. Когда рядом несколько одинаковых опор, в них легко запутаться.",
+                "kk": "Анық жазу сызбаны нақты нысанмен байланыстыруға көмектеседі. Қатар тұрған ұқсас тіректерді шатастыру оңай."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ],
+              "sets": "sign"
+            },
+            {
+              "text": {
+                "en": "Ask him to point out the number and nearby marks on the plan",
+                "ru": "Попросить показать номер и соседние ориентиры на плане",
+                "kk": "Жоспардан нөмір мен жақын белгілерді көрсетуін сұрау"
+              },
+              "reply": {
+                "en": "Here's the bend. Here's the bank. Here's my cold tea.",
+                "ru": "Вот изгиб. Вот берег. Вот мой холодный чай.",
+                "kk": "Мынау бұрылыс. Мынау жаға. Мынау суыған шайым."
+              },
+              "feedback": {
+                "en": "You both find the same place from different directions. The next shift will need the same talk.",
+                "ru": "С разных сторон вы находите одну точку. Следующей смене придётся всё объяснить ещё раз.",
+                "kk": "Екі жақтан қарап бір нүктені таптыңдар. Келесі ауысымға қайта түсіндіру керек."
+              },
+              "fact": {
+                "en": "Checking understanding aloud can catch different readings of a drawing.",
+                "ru": "Разговор над чертежом помогает заметить, где его читают по-разному.",
+                "kk": "Сызбаны бірге талқылағанда әркім әртүрлі түсінген тұс байқалады."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "copy",
+              "text": {
+                "en": "Yerlan tries to hold the wide print flat with his free hand. The wind folds the corner over the number again. You move under cover.",
+                "ru": "Ерлан пытается расправить широкий лист свободной рукой. Ветер опять загибает угол как раз на цифре. Вы перебираетесь под навес.",
+                "kk": "Ерлан бос қолымен кең парақты жазып көрді. Жел тура сан тұрған бұрышты қайырып тастады. Қалқа астына ауыстыңдар."
+              }
+            },
+            {
+              "unless": "copy",
+              "text": {
+                "en": "You use a spare strip from the board to mark the right spot. Yerlan asks if he can borrow two more. One of them becomes a bookmark.",
+                "ru": "Ты отмечаешь нужную точку запасной полоской с доски. Ерлан просит ещё две. Одна тут же становится закладкой.",
+                "kk": "Тақтадан қалған жолақпен керек жерді белгіледің. Ерлан тағы екеуін сұрады. Біреуі сол сәтте бетбелгіге айналды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:03",
+          "title": {
+            "en": "A walk on paper",
+            "ru": "Прогулка по бумаге",
+            "kk": "Қағаздағы серуен"
+          },
+          "place": "site",
+          "situation": {
+            "en": "Daniyar clips the site map to his board. A dotted walking route ends at a new stack of supplies. Beyond it you can see the trailer window and the kettle steaming inside.",
+            "ru": "Данияр закрепляет схему на планшете. Пунктир пешего пути упирается в новую стопку материалов. За ней видно окно вагончика, внутри закипает чайник.",
+            "kk": "Данияр сызбаны тақтасына қыстырды. Жаяу жолдың үзік сызығы жаңа материал үйіндісіне тіреледі. Ар жағында вагон терезесі, ішінде шәйнек қайнап тұр."
+          },
+          "visitor": {
+            "id": "inspector",
+            "name": {
+              "en": "Daniyar, safety inspector",
+              "ru": "Данияр, инспектор по безопасности",
+              "kk": "Данияр, қауіпсіздік инспекторы"
+            },
+            "line": {
+              "en": "This path stays closed. Where should people hear about it first?",
+              "ru": "Этот проход закрыт. Где в первую очередь сообщим людям?",
+              "kk": "Бұл жол жабық. Жұртқа алдымен қай жерде хабарлаймыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Have the entrance team warn arrivals before they set off",
+                "ru": "Попросить на входе предупреждать всех до выхода на площадку",
+                "kk": "Кіреберісте алаңға шықпай тұрып ескертуді сұрау"
+              },
+              "reply": {
+                "en": "I'll cover the other end while they do.",
+                "ru": "А я пока займусь вторым концом.",
+                "kk": "Оған дейін екінші басына өзім барамын."
+              },
+              "feedback": {
+                "en": "New arrivals hear at once. You make a second round of calls for people already in the trailer.",
+                "ru": "Прибывающие узнают сразу. Для тех, кто уже в вагончике, нужен второй круг звонков.",
+                "kk": "Келгендер бірден біледі. Вагондағыларға бөлек қоңырау шаласың."
+              },
+              "fact": {
+                "en": "Site arrangements can change between shifts. A path shown on an old drawing may already be closed.",
+                "ru": "Обстановка на стройке может измениться за одну смену. Путь на вчерашней схеме сегодня уже может быть закрыт.",
+                "kk": "Құрылыс алаңындағы жағдай бір ауысымда өзгеруі мүмкін. Кешегі сызбадағы жол бүгін жабық болуы мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask for a radio announcement to all teams at once",
+                "ru": "Попросить объявление по рации сразу всем бригадам",
+                "kk": "Барлық топқа рациямен бірден хабарлауды сұрау"
+              },
+              "reply": {
+                "en": "I'll get a reply from each team.",
+                "ru": "Я соберу подтверждения от каждой.",
+                "kk": "Әр топтан жауап аламын."
+              },
+              "feedback": {
+                "en": "Everyone on the channel knows. The entrance still needs a notice for later arrivals.",
+                "ru": "На канале все в курсе. На вход всё равно нужна табличка для тех, кто приедет позже.",
+                "kk": "Арнадағылардың бәрі естіді. Кейін келетіндерге кіреберісте жазу керек."
+              },
+              "fact": {
+                "en": "Sending a warning and checking it reached people are separate tasks. This can mean a long round of calls on a large site.",
+                "ru": "Передать предупреждение и проверить, что его услышали, приходится отдельно. На большом объекте это иногда длинная череда звонков.",
+                "kk": "Ескерту жіберу мен оның жеткенін тексеру екі бөлек жұмыс. Үлкен нысанда оған көп қоңырау шалу қажет болуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "Daniyar can see the big number from the meeting point. He asks for letters just as large on the notice about the path.",
+                "ru": "Данияру видно крупный номер с места сбора. Для объявления о проходе он просит буквы такого же размера.",
+                "kk": "Данияр жиналу орнынан үлкен нөмірді көріп тұр. Жол туралы хабарды да сондай ірі әріппен жазуды сұрады."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "You use the bend Yerlan showed you to find your way round the map. It puts the stack on the trailer side of the route.",
+                "ru": "На схеме ты ориентируешься по изгибу, который показал Ерлан. Стопка оказывается со стороны вагончика.",
+                "kk": "Сызбада Ерлан көрсеткен бұрылысқа қарап бағдар алдың. Үйінді вагон жақта екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:24",
+          "title": {
+            "en": "Which map?",
+            "ru": "Какая схема?",
+            "kk": "Қай сызба?"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Daniyar has closed the old path and approved route B on revision 4 for today. Three copies lie under a mug. Which one belongs on the board?",
+            "ru": "Данияр закрыл старый проход и согласовал на сегодня путь Б в версии 4. Под кружкой три копии. Какую повесить на стенд?",
+            "kk": "Данияр ескі жолды жауып, бүгінге 4-нұсқадағы Ә жолын бекітті. Кесе астында үш көшірме бар. Қайсысын ілесің?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put up green",
+                "ru": "Повесить зелёную",
+                "kk": "Жасылды ілу"
+              },
+              "feedback": {
+                "en": "The letter matches. Does the revision match too?",
+                "ru": "Буква совпала. А номер версии?",
+                "kk": "Әріп дұрыс. Нұсқа нөмірі ше?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Put up blue",
+                "ru": "Повесить синюю",
+                "kk": "Көкті ілу"
+              },
+              "feedback": {
+                "en": "Both the letter and approved number match. The other sheets go into a folder away from the board. The wet ring from the mug now belongs to the green sheet.",
+                "ru": "Совпали буква и номер согласованной версии. Остальные листы уходят в папку подальше от стенда. Мокрое кольцо от кружки достаётся зелёной копии.",
+                "kk": "Әріп те, бекітілген нөмір де сәйкес. Қалған парақтарды тақтадан алыс бумаға салдың. Кеседегі дымқыл із жасыл көшірмеде қалды."
+              },
+              "fact": {
+                "en": "The newest draft may still be waiting for approval. The status of a drawing matters as much as its date.",
+                "ru": "Самый свежий черновик ещё может ждать согласования. Статус чертежа бывает так же важен, как дата на нём.",
+                "kk": "Ең жаңа жоба әлі бекітілмеген болуы мүмкін. Сызбаның мәртебесі күні сияқты маңызды болуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Put up white",
+                "ru": "Повесить белую",
+                "kk": "Ақты ілу"
+              },
+              "feedback": {
+                "en": "A larger number is tempting. What does the word beside it mean?",
+                "ru": "Больший номер заманчив. Что значит слово рядом с ним?",
+                "kk": "Үлкен сан қызықтырады. Қасындағы сөз нені білдіреді?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "You copy the style of your big six for the map title. From the back of the trailer the letter is easy to read even through the steam from the kettle.",
+                "ru": "Для заголовка схемы ты берёшь пример с большой шестёрки. Из глубины вагончика буква читается даже сквозь пар от чайника.",
+                "kk": "Сызба атауын үлкен алты сияқты жаздың. Вагонның түкпірінен шәйнек буы арасынан да әріп анық көрінеді."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "You recognise the river bend on all three sheets. This time knowing the landmarks isn't enough. The dates and marks need a closer look.",
+                "ru": "Изгиб реки узнаётся на всех трёх листах. На этот раз знакомых ориентиров мало. Ты придвигаешь поближе даты и пометки.",
+                "kk": "Өзен иінін үш парақтан да таныдың. Бұл жолы таныс белгілер аздық етеді. Күні мен жазуын жақыннан қарайсың."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Green: revision 3, route B",
+                  "ru": "Зелёная: версия 3, путь Б",
+                  "kk": "Жасыл: 3-нұсқа, Ә жолы"
+                },
+                "icon": "🟢"
+              },
+              {
+                "text": {
+                  "en": "Blue: revision 4, route B, approved",
+                  "ru": "Синяя: версия 4, путь Б, согласовано",
+                  "kk": "Көк: 4-нұсқа, Ә жолы, бекітілді"
+                },
+                "icon": "🔵"
+              },
+              {
+                "text": {
+                  "en": "White: revision 5, draft only",
+                  "ru": "Белая: версия 5, черновик",
+                  "kk": "Ақ: 5-нұсқа, жоба ғана"
+                },
+                "icon": "⚪"
+              }
+            ]
+          }
+        },
+        {
+          "time": "09:45",
+          "title": {
+            "en": "The wet corner",
+            "ru": "Мокрый угол",
+            "kk": "Су тиген бұрыш"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Askar arrives from the waiting area with the first delivery slip. A drop from his water bottle has spread the ink at the bottom. At the top the batch number reads 418. Your list says 481.",
+            "ru": "Аскар приходит со стоянки ожидания с первой накладной. Капля из его бутылки размыла чернила внизу. Вверху номер замеса 418. В твоём списке 481.",
+            "kk": "Асқар күту алаңынан алғашқы жүкқұжатты әкелді. Бөтелкеден тамған су төменгі жазуды жайып жіберіпті. Жоғарыда қоспа нөмірі 418. Сенің тізіміңде 481."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Askar, mixer driver",
+              "ru": "Аскар, водитель бетоновоза",
+              "kk": "Асқар, бетон тасушы жүргізуші"
+            },
+            "line": {
+              "en": "My truck can wait where it is. The mix has its own clock.",
+              "ru": "Машина у меня постоит. А у смеси часы свои.",
+              "kk": "Көлігім тұра тұрады. Қоспаның өз сағаты бар."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep the load on hold and ask the plant for its original record",
+                "ru": "Оставить выгрузку на паузе и запросить у завода исходную запись",
+                "kk": "Түсіруді тоқтата тұрып, зауыттан бастапқы жазбаны сұрату"
+              },
+              "reply": {
+                "en": "I'll give them the truck number too.",
+                "ru": "Я им ещё номер машины дам.",
+                "kk": "Көлік нөмірін де берейін."
+              },
+              "feedback": {
+                "en": "The plant starts a search. You can get the original, but the other drivers are still waiting for news. Askar turns the bottle cap twice to make sure.",
+                "ru": "На заводе начинают поиск. Будет с чем сверить, но остальные водители пока ждут новостей. Аскар на всякий случай дважды подтягивает крышку бутылки.",
+                "kk": "Зауыт іздей бастады. Салыстыратын дерек болады, бірақ басқа жүргізушілер әлі хабар күтіп отыр. Асқар бөтелке қақпағын екі рет қатайтып бұрады."
+              },
+              "fact": {
+                "en": "A batch number links a delivery to its production record. It's a way of tracing where the material came from.",
+                "ru": "Номер замеса связывает поставку с записью о приготовлении смеси. Так можно отследить происхождение материала.",
+                "kk": "Қоспа нөмірі жеткізілімді дайындау жазбасымен байланыстырады. Осылай материалдың қайдан келгенін анықтайсың."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ],
+              "sets": "plant"
+            },
+            {
+              "text": {
+                "en": "Hold unloading and have the chief coordinate all trucks",
+                "ru": "Приостановить выгрузку и попросить главного инженера связаться со всеми машинами",
+                "kk": "Түсіруді кідіртіп, бас инженерден барлық көлікпен хабарласуды сұрау"
+              },
+              "reply": {
+                "en": "Good. Nobody needs a queue at the gate.",
+                "ru": "Вот и хорошо. Очередь у ворот нам ни к чему.",
+                "kk": "Жақсы. Қақпа алдына кезек қажет емес."
+              },
+              "feedback": {
+                "en": "The queue stays in the agreed waiting areas. The plant request goes through the chief a little later.",
+                "ru": "Машины остаются в согласованных местах ожидания. Запрос на завод через главного инженера уходит чуть позже.",
+                "kk": "Көліктер келісілген орындарда қалды. Зауытқа сұрау бас инженер арқылы сәл кеш кетті."
+              },
+              "fact": {
+                "en": "One uncertain delivery can affect the whole sequence. Even a short pause can change several people's plans.",
+                "ru": "Неясность с одной поставкой может изменить всю очерёдность. Даже короткая пауза способна изменить планы нескольких человек.",
+                "kk": "Бір жеткізілімнің күмәнді болуы бүкіл ретті өзгертуі мүмкін. Қысқа үзілістің өзі бірнеше адамның жоспарын өзгерте алады."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "copy",
+              "text": {
+                "en": "The last column of your print gives the order code as well. You place your finger under it so the driver can read along.",
+                "ru": "В последней колонке распечатки есть ещё и код заказа. Ты ведёшь пальцем под строкой, чтобы водитель мог следить вместе с тобой.",
+                "kk": "Басылған парақтың соңғы бағанында тапсырыс коды да бар. Жүргізуші бірге оқуы үшін жолдың астымен саусақ жүргіздің."
+              }
+            },
+            {
+              "unless": "copy",
+              "text": {
+                "en": "It takes two tries to open the signed order from the shared folder. The screen finally shows the same number as your board.",
+                "ru": "Подписанный заказ из общей папки открывается со второй попытки. На экране наконец видно то же число, что и на доске.",
+                "kk": "Ортақ бумадағы қол қойылған тапсырыс екінші ретте ашылды. Экранда тақтадағы сан көрінді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:06",
+          "title": {
+            "en": "Three tags",
+            "ru": "Три бирки",
+            "kk": "Үш заттаңба"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "The lab has set aside blank forms. The plant asks which number is on the slip in Askar's hand, not which you expected. Find the exact copy of 418 for truck 27.",
+            "ru": "В лаборатории отложили чистые бланки. Завод спрашивает, что именно в бумаге Аскара, независимо от плана. Найди точную копию записи «машина 27, замес 418».",
+            "kk": "Зертханада бос бланкілер дайын. Зауыт жоспарды емес, Асқардың қолындағы қағазды сұрады. «27-көлік, 418-қоспа» жазбасының дәл көшірмесін тап."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Read the first line",
+                "ru": "Зачитать первую строку",
+                "kk": "Бірінші жолды оқу"
+              },
+              "feedback": {
+                "en": "Is that the number you saw or the one you hoped to see?",
+                "ru": "Это номер с бумаги или тот, который хотелось увидеть?",
+                "kk": "Қағазда осы сан ба, әлде көргің келгені ме?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Read the second line",
+                "ru": "Зачитать вторую строку",
+                "kk": "Екінші жолды оқу"
+              },
+              "feedback": {
+                "en": "Check the two digits before the comma as well.",
+                "ru": "Проверь и две цифры перед запятой.",
+                "kk": "Үтірдің алдындағы екі санды да тексер."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Read the third line",
+                "ru": "Зачитать третью строку",
+                "kk": "Үшінші жолды оқу"
+              },
+              "feedback": {
+                "en": "You read back each digit. The plant repeats the same numbers. The hold stays in place while they check.",
+                "ru": "Ты читаешь по цифре. С завода повторяют те же числа. Пока идёт проверка, пауза остаётся в силе.",
+                "kk": "Әр цифрды жеке оқисың. Зауыт дәл сол сандарды қайталады. Тексеру біткенше үзіліс жалғасады."
+              },
+              "fact": {
+                "en": "Reading numbers back helps catch slips of the tongue. It can feel awkward until the first time you catch one.",
+                "ru": "Повтор чисел вслух помогает заметить оговорку. Поначалу это кажется неловким, пока так не поймаешь первую ошибку.",
+                "kk": "Санды дауыстап қайталау жаңылысқанды байқауға көмектеседі. Алғашқы қатені осылай тапқанша, қайталау ыңғайсыз көрінуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "The plant has already found two records with similar numbers. One extra digit read too quickly now could start the search all over again.",
+                "ru": "На заводе уже нашли две записи с похожими номерами. Одну цифру проговорить слишком быстро, и весь поиск придётся начинать заново.",
+                "kk": "Зауыт ұқсас нөмірлі екі жазба тапты. Бір цифрды тым тез оқысаң, іздеуді басынан бастауға тура келеді."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "All drivers have checked in. The chief puts the call through to the lab. For a second you hear three different people saying hello.",
+                "ru": "Все водители вышли на связь. Главный инженер переводит звонок в лабораторию. На секунду в трубке сразу три разных «алло».",
+                "kk": "Жүргізушілер түгел хабарласты. Бас инженер қоңырауды зертханаға қосты. Бір сәтте үш түрлі «алло» естілді."
+              }
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Call notes",
+              "ru": "Для звонка",
+              "kk": "Қоңырауға"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Truck 27, batch 481",
+                  "ru": "Машина 27, замес 481",
+                  "kk": "27-көлік, 481-қоспа"
+                }
+              },
+              {
+                "text": {
+                  "en": "Truck 72, batch 418",
+                  "ru": "Машина 72, замес 418",
+                  "kk": "72-көлік, 418-қоспа"
+                }
+              },
+              {
+                "text": {
+                  "en": "Truck 27, batch 418",
+                  "ru": "Машина 27, замес 418",
+                  "kk": "27-көлік, 418-қоспа"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "10:27",
+          "title": {
+            "en": "A clock with no hands",
+            "ru": "Часы без стрелок",
+            "kk": "Тілсіз сағат"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The wall clock has stopped. Sholpan Kanatovna writes the time from the shared site clock on a sheet and lays her phone on top. Wind starts to drum on the little roof.",
+            "ru": "Настенные часы встали. Шолпан Канатовна записывает время с общих часов площадки и кладёт сверху телефон. По крыше вагончика начинает барабанить ветер.",
+            "kk": "Қабырға сағаты тоқтап қалыпты. Шолпан Қанатқызы алаңның ортақ сағатына қарап уақытты жазып, үстіне телефонын қойды. Вагон төбесін жел ұрғылай бастады."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "Nobody pours until the checks are done. What can we still do together?",
+              "ru": "До конца проверок не льём. Что пока можем сделать вместе?",
+              "kk": "Тексеру біткенше құймаймыз. Әзірге бірге не істей аламыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Build a timeline from the original records",
+                "ru": "Собрать по исходным записям ленту времени",
+                "kk": "Бастапқы жазбалардан уақыт ретін құру"
+              },
+              "reply": {
+                "en": "I'll read. You stop me when there's a gap. Start with the oldest page.",
+                "ru": "Я читаю. Вы останавливайте, если будет пропуск. Начнём с самого старого листа.",
+                "kk": "Мен оқимын. Бос жер болса, тоқтатыңыз. Ең ескі парақтан бастайық."
+              },
+              "feedback": {
+                "en": "You find a missing dispatch time on the wet corner. Another call goes on the list. Askar has a second copy on his phone.",
+                "ru": "В мокром углу не хватает времени отправки. В списке появляется ещё один звонок. У Аскара в телефоне вторая копия.",
+                "kk": "Су тиген бұрышта шыққан уақыт жоқ. Тізімге тағы бір қоңырау қосылды. Асқардың телефонында екінші көшірме бар."
+              },
+              "fact": {
+                "en": "Times on delivery papers help engineers follow a load's history.",
+                "ru": "Время в документах помогает восстановить путь партии.",
+                "kk": "Құжаттағы уақыт қоспаның жолын анықтауға көмектеседі."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Divide the board into confirmed facts and open questions",
+                "ru": "Разделить доску на известное и вопросы",
+                "kk": "Тақтаны анық дерек пен сұрақтарға бөлу"
+              },
+              "reply": {
+                "en": "Make the question side wider.",
+                "ru": "Под вопросы оставьте побольше места.",
+                "kk": "Сұрақтарға көбірек орын беріңіз."
+              },
+              "feedback": {
+                "en": "Questions take two thirds of the board. It's clear who is waiting for what, but you still need the times in order.",
+                "ru": "Вопросы занимают две трети доски. Понятно, кто чего ждёт, но время ещё надо выстроить по порядку.",
+                "kk": "Сұрақтар тақтаның үштен екісін алды. Кім не күтетіні анық, енді уақытты реттеу керек."
+              },
+              "fact": {
+                "en": "Teams can track open questions alongside completed checks. A board in a shared room keeps the questions in sight.",
+                "ru": "В команде ведут учёт и проверок, и открытых вопросов. На доске в общей комнате они остаются у всех на виду.",
+                "kk": "Топ біткен тексеруді де, ашық сұрақтарды да тіркейді. Ортақ бөлмедегі тақтада сұрақтар бәріне көрініп тұрады."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give each open check an owner and agree when to meet again",
+                "ru": "Раздать открытые вопросы по одному и назначить время новой встречи",
+                "kk": "Әр ашық сұраққа жауапты адам белгілеп, қайта жиналатын уақытты келісу"
+              },
+              "reply": {
+                "en": "Put me down for the plant reply.",
+                "ru": "Ответ завода запишите на меня.",
+                "kk": "Зауыт жауабына мені жазыңыз."
+              },
+              "feedback": {
+                "en": "Three calls can go ahead at once. You'll have to put three different sets of notes into one record afterwards.",
+                "ru": "Три звонка теперь могут идти одновременно. Потом тебе сводить в один журнал три совершенно разных конспекта.",
+                "kk": "Үш қоңырауды қатар шалуға болады. Кейін үш түрлі жазбаны бір журналға біріктіресің."
+              },
+              "fact": {
+                "en": "Dividing a job saves time if people know where to bring their results.",
+                "ru": "Разделение работы экономит время, когда понятно, куда передавать результаты.",
+                "kk": "Нәтижені кімге беретінін білсе, жұмысты бөлісу уақыт үнемдейді."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "copy",
+              "text": {
+                "en": "Your wide print shows 481 and the date of the latest order.",
+                "ru": "На широком листе видны 481 и дата последнего заказа.",
+                "kk": "Кең парақта 481 мен соңғы тапсырыс күні көрінеді."
+              }
+            },
+            {
+              "unless": "copy",
+              "text": {
+                "en": "You move truck 27 into the waiting column. Nobody has to ask twice.",
+                "ru": "Ты сдвигаешь машину 27 в графу ожидания. Переспрашивать не приходится.",
+                "kk": "27-көлікті күту бағанына жылжыттың. Ешкім қайта сұрамайды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:48",
+          "title": {
+            "en": "The dry patch",
+            "ru": "Сухой пятачок",
+            "kk": "Құрғақ жер"
+          },
+          "place": "site",
+          "situation": {
+            "en": "The river is still bright, but a dark strip hangs over the hills. Yerlan waits at the covered meeting point. He turns his pencil between two gloved fingers.",
+            "ru": "Река ещё блестит, но над холмами повисла тёмная полоса. Ерлан ждёт под навесом в месте сбора. В двух пальцах перчатки крутится карандаш.",
+            "kk": "Өзен әлі жарқырап жатыр, төбелер үстінде қара жолақ тұр. Ерлан жиналу орнындағы қалқа астында күтіп тұр. Қолғап киген екі саусағымен қарындаш айналдырады."
+          },
+          "visitor": {
+            "id": "worker",
+            "name": {
+              "en": "Yerlan, worker",
+              "ru": "Ерлан, рабочий",
+              "kk": "Ерлан, жұмысшы"
+            },
+            "line": {
+              "en": "They keep asking me how long. Can I say anything useful?",
+              "ru": "У меня каждые две минуты спрашивают, сколько ещё. Что отвечать?",
+              "kk": "Екі минут сайын қанша күтеміз деп сұрайды. Не деймін?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Agree on a time for the next update even if nothing changes",
+                "ru": "Назначить время следующей сводки, даже если новостей не будет",
+                "kk": "Өзгеріс болмаса да, келесі хабардың уақытын келісу"
+              },
+              "reply": {
+                "en": "So I can put the pencil down till then?",
+                "ru": "Я пока карандаш могу отпустить?",
+                "kk": "Оған дейін қарындашты қоя тұрайын ба?"
+              },
+              "feedback": {
+                "en": "He finally does. You set a reminder that will ring in the middle of your next call.",
+                "ru": "Он наконец выпускает карандаш. Ты ставишь напоминание, которое зазвонит ровно посреди следующего разговора.",
+                "kk": "Ол ақыры қарындашты қойды. Еске салғышың келесі қоңыраудың дәл ортасында шырылдайды."
+              },
+              "fact": {
+                "en": "Regular updates help a waiting crew arrange its time. A promised update is useful even if the answer is still pending.",
+                "ru": "Регулярные сводки помогают бригаде распорядиться временем ожидания. Обещанная сводка полезна и тогда, когда ответа пока нет.",
+                "kk": "Тұрақты хабар күтіп отырған топқа уақытын жоспарлауға көмектеседі. Жауап дайын болмаса да, уәделі хабар пайдалы."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give him the exact reason for the hold and the name of the decision maker",
+                "ru": "Назвать причину паузы и того, кто сообщит о решении",
+                "kk": "Үзіліс себебі мен шешімді кім жеткізетінін айту"
+              },
+              "reply": {
+                "en": "Two numbers, one order. Got it.",
+                "ru": "Два номера, один заказ. Понял.",
+                "kk": "Екі нөмір, бір тапсырыс. Түсіндім."
+              },
+              "feedback": {
+                "en": "He can explain the delay clearly. People still want a time and you have none to give. The pencil starts turning again, a little more slowly.",
+                "ru": "Причину он объясняет без запинки. Людям по-прежнему нужен срок, которого у тебя нет. Карандаш снова крутится, уже чуть медленнее.",
+                "kk": "Себебін кідірмей түсіндірді. Жұртқа әлі де уақыт керек, сенде ол жоқ. Қарындаш қайта айналды, бұл жолы сәл баяу."
+              },
+              "fact": {
+                "en": "The person tracking a problem may have no power to approve a restart.",
+                "ru": "Тот, кто ведёт учёт проблемы, не всегда разрешает возобновление работ.",
+                "kk": "Мәселені тіркейтін адамға жұмысты қайта бастауға рұқсат беру құқығы берілмеуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "The big six is easy to see even from here.",
+                "ru": "Большую шестёрку видно даже отсюда.",
+                "kk": "Үлкен алты осы жерден де көрінеді."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "He points out the river bend to the next team just as you practised.",
+                "ru": "Он показывает смене изгиб реки, как вы разбирали вместе.",
+                "kk": "Ол келесі топқа бірге қараған өзен бұрылысын көрсетіп тұр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:09",
+          "if": "plant",
+          "title": {
+            "en": "A clear copy",
+            "ru": "Чёткая копия",
+            "kk": "Анық көшірме"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The plant sends the original for truck 27. Batch 418 was made for another order. The slip was right, but an internal delivery list linked the wrong truck to your support. The driver has gone quiet on the other side of the table.",
+            "ru": "Завод присылает оригинал на машину 27. Замес 418 приготовлен для другого заказа. Накладная верна, а во внутреннем списке к вашей опоре привязали чужую машину. По ту сторону стола водитель притих.",
+            "kk": "Зауыт 27-көліктің түпнұсқа жазбасын жіберді. 418-қоспа басқа тапсырысқа дайындалған. Жүкқұжат дұрыс, бірақ ішкі тізімде тірекке басқа көлік тіркеліпті. Үстелдің арғы жағында жүргізуші үнсіз қалды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep both versions together for the chief",
+                "ru": "Сохранить обе версии рядом для главного инженера",
+                "kk": "Бас инженерге екі нұсқаны қатар сақтау"
+              },
+              "feedback": {
+                "en": "The chief confirms the load is out of today's pour. Sorting the record takes another ten minutes.",
+                "ru": "Главный инженер исключает груз из сегодняшней заливки. На разбор записей уходит ещё десять минут.",
+                "kk": "Бас инженер жүкті бүгінгі құюдан алып тастады. Жазбаны реттеуге тағы он минут кетті."
+              },
+              "fact": {
+                "en": "Original records help explain a rejected delivery. A later reader may have only these papers to go on.",
+                "ru": "Исходные записи помогают объяснить отказ в приёмке. Позже у читателя могут остаться только эти бумаги.",
+                "kk": "Бастапқы жазбалар жүкті неге қабылдамағанын түсіндіреді. Кейін оқитын адамға осы қағаздар ғана қалуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the chief and plant to confirm the rejection together by phone",
+                "ru": "Попросить главного инженера и завод вместе подтвердить отказ по телефону",
+                "kk": "Бас инженер мен зауыттан бас тартуды телефонмен бірге растауды сұрау"
+              },
+              "feedback": {
+                "en": "The load is ruled out right away. You spend the next few minutes getting the decision in writing.",
+                "ru": "Груз исключают сразу. Следующие минуты ты добиваешься письменной записи решения.",
+                "kk": "Жүк бірден шығарылды. Келесі минуттар шешімді жазбаша алуға кетті."
+              },
+              "fact": {
+                "en": "A quick call can still need a written record. Different shifts need to know what was agreed.",
+                "ru": "После быстрого звонка часто нужна запись решения. Следующей смене тоже нужно знать, о чём договорились.",
+                "kk": "Жедел қоңыраудан кейін де шешімді жазу қажет болады. Келесі ауысымға да келісімді білу керек."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:09",
+          "unless": "plant",
+          "title": {
+            "en": "A truck with two jobs",
+            "ru": "Машина на два адреса",
+            "kk": "Екі мекенжай"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The chief's call brings back two copies of the truck list. Truck 27 appears on both. The plant confirms its batch 418 belongs to the other order. Your copy is wrong.",
+            "ru": "После звонка главного инженера приходят два списка машин. В обоих номер 27. Завод подтверждает, что замес 418 для другого заказа. Ошибка в вашем списке.",
+            "kk": "Бас инженердің қоңырауынан кейін екі тізім келді. Екеуінде де 27-көлік бар. Зауыт 418-қоспаның өзге тапсырысқа тиесілі екенін растады. Қате сендердің тізімде."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check the remaining truck numbers for doubles with the chief",
+                "ru": "Вместе с главным инженером поискать другие совпадения номеров",
+                "kk": "Бас инженермен бірге қалған көлік нөмірлерін салыстыру"
+              },
+              "feedback": {
+                "en": "The chief rejects 27 for your pour. No other doubles turn up, but the whole check takes time.",
+                "ru": "Главный инженер отклоняет 27 для заливки. Больше совпадений нет, но на полную сверку уходит время.",
+                "kk": "Бас инженер 27-көлікті құюға қабылдамады. Басқа қайталану жоқ, толық тексеруге уақыт кетті."
+              },
+              "fact": {
+                "en": "One mismatch can be a reason to check a whole list. A repeated error can come from one shared source.",
+                "ru": "Одно несовпадение бывает поводом сверить весь список. У нескольких одинаковых ошибок бывает один общий источник.",
+                "kk": "Бір сәйкессіздік бүкіл тізімді тексеруге себеп болуы мүмкін. Бірдей бірнеше қатенің ортақ себебі болуы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Get the corrected list to everyone after the chief rejects the load",
+                "ru": "После отказа главного инженера передать всем исправленный список",
+                "kk": "Бас инженер жүкті қабылдамаған соң түзетілген тізімді бәріне жеткізу"
+              },
+              "feedback": {
+                "en": "The same list reaches all teams. Two old paper copies still have to be collected.",
+                "ru": "Единый список дошёл до всех. Осталось разыскать две старые бумажные копии.",
+                "kk": "Бірдей тізім бәріне жетті. Енді ескі екі қағаз көшірмені табу керек."
+              },
+              "fact": {
+                "en": "Paper copies can outlive an update to the shared file. Collecting old sheets takes real time on a busy site.",
+                "ru": "Бумажная копия может пережить обновление общего файла. Собрать старые листы на большой стройке бывает отдельной задачей.",
+                "kk": "Ортақ файл жаңарса да, ескі қағаз көшірме қалып қоюы мүмкін. Үлкен құрылыста ескі парақтарды жинаудың өзі бір жұмыс."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "title": {
+            "en": "The wrong address",
+            "ru": "Не тот адрес",
+            "kk": "Басқа мекенжай"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Askar reads the decision and puts his bottle firmly on the floor. The plant will direct his next move. Outside, the first drops of rain turn the dust into dark coins.",
+            "ru": "Аскар читает решение и решительно ставит бутылку на пол. Куда дальше, ему скажет завод. Снаружи первые капли дождя превращают пыль в тёмные монетки.",
+            "kk": "Асқар шешімді оқып, бөтелкесін еденге нық қойды. Әрі қарай қайда барарын зауыт айтады. Сыртта алғашқы тамшылар шаңға қара теңгедей із қалдырды."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Askar, mixer driver",
+              "ru": "Аскар, водитель бетоновоза",
+              "kk": "Асқар, бетон тасушы жүргізуші"
+            },
+            "line": {
+              "en": "Will the report say I brought the wrong mix on purpose?",
+              "ru": "У вас там напишут, будто я нарочно не то привёз?",
+              "kk": "Есепке әдейі басқа қоспа әкелді деп жазбайсыздар ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Read him the line about the list error",
+                "ru": "Зачитать ему строку об ошибке в списке",
+                "kk": "Тізімдегі қате туралы жолды оқып беру"
+              },
+              "reply": {
+                "en": "Read that bit about the slip once more, please.",
+                "ru": "Вот про накладную ещё раз, пожалуйста.",
+                "kk": "Жүкқұжат туралы жерін тағы бір оқыңызшы."
+              },
+              "feedback": {
+                "en": "His shoulders drop. You repeat the line twice while a new message blinks on your phone.",
+                "ru": "Плечи опускаются. Ты дважды повторяешь фразу, пока на телефоне мигает новое сообщение.",
+                "kk": "Иығы босаңсыды. Телефоныңа жаңа хабар келіп тұрғанда сөйлемді екі рет қайталайсың."
+              },
+              "fact": {
+                "en": "A factual record can protect people from unfair blame.",
+                "ru": "Точная запись событий помогает избежать несправедливых обвинений.",
+                "kk": "Оқиғаны дәл жазу орынсыз айыптаудан сақтайды."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Offer to attach his own account of the delivery",
+                "ru": "Предложить приложить его описание поездки",
+                "kk": "Жеткізу туралы өз түсінігін тіркеуді ұсыну"
+              },
+              "reply": {
+                "en": "I'll start with the number on the gate. I remember the time because a song came on.",
+                "ru": "Начну с номера на воротах. Время помню, как раз песня началась.",
+                "kk": "Қақпадағы нөмірден бастайын. Уақыты есімде, ән басталған еді."
+              },
+              "feedback": {
+                "en": "He writes slowly in round letters. The file gains a first-hand account and another page to check.",
+                "ru": "Он медленно выводит круглые буквы. В деле появляется рассказ очевидца и ещё страница для проверки.",
+                "kk": "Ол дөңгелетіп баяу жазады. Іске куәгер сөзі мен тексеретін тағы бір бет қосылды."
+              },
+              "fact": {
+                "en": "Different accounts can help reconstruct a delivery. The order of events is often clearer when two people tell it.",
+                "ru": "Несколько описаний помогают восстановить ход поставки. Порядок событий бывает понятнее, когда рассказывают двое.",
+                "kk": "Бірнеше адамның жазбасы жеткізу барысын қалпына келтіруге көмектеседі. Екі адам айтқанда оқиға реті анығырақ көрінеді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "The plant sends a second copy, this time with the order code in a box. Askar compares it with the dry top half of his slip.",
+                "ru": "Завод присылает вторую копию, на этот раз с кодом заказа в рамке. Аскар сравнивает его с сухой верхней половиной своей накладной.",
+                "kk": "Зауыт екінші көшірмеде тапсырыс кодын қоршап жіберді. Асқар оны жүкқұжаттың су тимеген үстіңгі бөлігімен салыстырды."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "The chief hands him the corrected truck list. His first question is whether anyone else drove here with the wrong address.",
+                "ru": "Главный инженер передаёт ему исправленный список машин. Первым делом он спрашивает, не едет ли сюда ещё кто-то по неверному адресу.",
+                "kk": "Бас инженер оған түзетілген көлік тізімін берді. Асқар алдымен басқа біреу қате мекенжаймен келе жатқан жоқ па деп сұрады."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:51",
+          "title": {
+            "en": "Empty boxes",
+            "ru": "Пустые клетки",
+            "kk": "Бос ұяшықтар"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "The actual order is 24 cubic metres. Four loads of six were planned. One is out and the other three still need checks. If all three pass, how much is missing?",
+            "ru": "Настоящий заказ на 24 кубометра. Ждали четыре машины по шесть. Одна выбыла, трём ещё предстоит проверка. Если все три пройдут, сколько будет недоставать?",
+            "kk": "Нақты тапсырыс 24 текше метр. Алтыдан төрт көлік күткен едіңдер. Біреуі шықты, үшеуін әлі тексеру керек. Үшеуі де өтсе, қанша жетпейді?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Request 18 cubic metres more",
+                "ru": "Запросить ещё 18 кубометров",
+                "kk": "Тағы 18 текше метр сұрату"
+              },
+              "feedback": {
+                "en": "Is that what might arrive or what is missing?",
+                "ru": "Это сколько может приехать или сколько не хватает?",
+                "kk": "Бұл келуі мүмкін көлем бе, әлде жетпейтіні ме?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Report a possible shortfall of six cubic metres",
+                "ru": "Сообщить о возможной нехватке шести кубометров",
+                "kk": "Алты текше метр жетпеуі мүмкін екенін хабарлау"
+              },
+              "feedback": {
+                "en": "Three times six is eighteen. You mark six as a planning figure. The accepted volume is still zero.",
+                "ru": "Трижды шесть - восемнадцать. Шесть ты отмечаешь для планирования. Принятый объём пока ноль.",
+                "kk": "Алтыны үшке көбейтсең, он сегіз шығады. Алтауды жоспарға белгілейсің. Әзірге қабылданған көлем нөл."
+              },
+              "fact": {
+                "en": "Expected volume and accepted volume belong in different columns. A delivery can be on the road for a while before a decision is made.",
+                "ru": "Ожидаемый и принятый объём записывают отдельно. Машина может быть в пути, когда решение о приёмке ещё впереди.",
+                "kk": "Күтілетін және қабылданған көлем бөлек жазылады. Қабылдау шешімі әлі шықпағанда көлік жолда болуы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Report no shortage",
+                "ru": "Сообщить, что нехватки нет",
+                "kk": "Ештеңе жетіспейді деп хабарлау"
+              },
+              "feedback": {
+                "en": "How many of the four loads are still possible for this order?",
+                "ru": "Сколько из четырёх машин ещё могут подойти для заказа?",
+                "kk": "Осы тапсырысқа төрт көліктің нешеуі әлі жарауы мүмкін?"
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "copy",
+              "text": {
+                "en": "On the wide sheet a thin grey line separates the order from the delivery column. You trace it to the end with your nail before writing anything.",
+                "ru": "На широком листе заказ и поставку разделяет тонкая серая линия. Прежде чем писать, ты ведёшь по ней ногтем до самого края.",
+                "kk": "Кең парақта тапсырыс пен жеткізілімді жіңішке сұр сызық бөледі. Жазбас бұрын тырнағыңмен сызықтың соңына дейін жүргіздің."
+              }
+            },
+            {
+              "unless": "copy",
+              "text": {
+                "en": "The row of movable strips on the board is one shorter. Askar's strip sits on the side, beside the phone number of the plant.",
+                "ru": "Ряд полосок на доске стал на одну короче. Полоска Аскара отдельно, рядом с номером телефона завода.",
+                "kk": "Тақтадағы жолақтар қатары біреуге қысқарды. Асқардың жолағы шетте, зауыт телефонының жанында тұр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:12",
+          "title": {
+            "en": "Rain on the roof",
+            "ru": "Дождь по крыше",
+            "kk": "Төбедегі жаңбыр"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The kettle clicks off. Nobody hears it. The roof sounds like a whole drawer of spoons falling down the stairs. Daniyar has suspended outdoor work under today's weather plan.",
+            "ru": "Чайник выключается. Этого никто не слышит. По звуку на крыше будто ящик ложек ссыпают с лестницы. Данияр остановил наружные работы по плану на случай непогоды.",
+            "kk": "Шәйнек өшті. Ешкім естімеді. Төбеден бір жәшік қасықты баспалдақпен құлатқандай дыбыс шығады. Данияр қолайсыз ауа райы жоспарына сай дала жұмысын тоқтатты."
+          },
+          "visitor": {
+            "id": "inspector",
+            "name": {
+              "en": "Daniyar, safety inspector",
+              "ru": "Данияр, инспектор по безопасности",
+              "kk": "Данияр, қауіпсіздік инспекторы"
+            },
+            "line": {
+              "en": "Everyone is in shelter. I need the next shift to know before it travels.",
+              "ru": "Все в укрытии. Следующая смена должна узнать до выезда.",
+              "kk": "Бәрі паналады. Келесі ауысым жолға шықпай тұрып білсін."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Call the shift lead and ask for a reply from each group",
+                "ru": "Позвонить старшему смены и попросить ответ от каждой группы",
+                "kk": "Ауысым жетекшісіне қоңырау шалып, әр топтан жауап сұрау"
+              },
+              "reply": {
+                "en": "Use my phone. Yours is at three percent.",
+                "ru": "Берите мой телефон. У вас три процента.",
+                "kk": "Менің телефонымды алыңыз. Сізде үш пайыз қалыпты."
+              },
+              "feedback": {
+                "en": "You hear the replies yourself. The line is busy when the plant first tries to call back. This time it goes to the office phone instead.",
+                "ru": "Ты слышишь ответы лично. Когда завод пытается дозвониться в первый раз, линия занята. На этот раз звонок принимает бюро.",
+                "kk": "Жауаптарды өзің естисің. Зауыт алғаш хабарласқанда желі бос болмады. Бұл жолы кеңсе телефонына хабарласты."
+              },
+              "fact": {
+                "en": "A call lets you check how a message was understood. A short reply may show that one group heard a different time.",
+                "ru": "В разговоре можно проверить, как поняли сообщение. По короткому ответу бывает слышно, что одна группа поняла время иначе.",
+                "kk": "Сөйлескенде хабарды қалай түсінгенін анықтауға болады. Қысқа жауаптан бір топ уақытты басқаша түсінгені білінуі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ],
+              "sets": "call"
+            },
+            {
+              "text": {
+                "en": "Send the stop notice through dispatch and collect written replies",
+                "ru": "Передать через диспетчера уведомление об остановке и собрать письменные ответы",
+                "kk": "Диспетчер арқылы тоқтау хабарын жіберіп, жазбаша жауап жинау"
+              },
+              "reply": {
+                "en": "I'll put the reply list here by the door.",
+                "ru": "Список ответов я повешу у двери.",
+                "kk": "Жауап тізімін есікке ілемін."
+              },
+              "feedback": {
+                "en": "Every group confirms before departure. The last tick takes eight very long minutes.",
+                "ru": "Все подтверждают до выезда. Последней галочки приходится ждать восемь очень долгих минут.",
+                "kk": "Бәрі жолға шықпай тұрып растады. Соңғы белгіні сегіз ұзақ минут күттің."
+              },
+              "fact": {
+                "en": "Written confirmations leave a record for the next shift. Times and names make it easier to follow up a missing reply.",
+                "ru": "Письменные подтверждения остаются для следующей смены. По времени и имени проще понять, от кого ещё ждать ответа.",
+                "kk": "Жазбаша растау келесі ауысымға қалады. Уақыты мен атына қарап кімнің жауабын күтетінің анық."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "The large six is still legible through the wet glass. The small writing underneath it is already one long grey line.",
+                "ru": "Через мокрое стекло большую шестёрку всё ещё можно прочесть. Мелкая подпись под ней превратилась в длинную серую полоску.",
+                "kk": "Дымқыл әйнектен үлкен алты әлі оқылады. Астындағы ұсақ жазу ұзын сұр жолаққа айналыпты."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "The bend you used as a landmark fades behind the rain. Yerlan draws it again on the steamy inside of the window.",
+                "ru": "Изгиб реки, по которому вы сверялись, пропадает за дождём. Ерлан снова рисует его пальцем на запотевшем стекле изнутри.",
+                "kk": "Бағдар болған өзен иіні жаңбырдан көрінбей қалды. Ерлан буланған терезеге оны ішінен саусағымен қайта салды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:33",
+          "title": {
+            "en": "Two stops at once",
+            "ru": "Две паузы сразу",
+            "kk": "Екі үзіліс қатар"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The load issue and the weather stop are separate. The chief wants one short update with both reasons and no guess about restart time. What will you send?",
+            "ru": "Вопрос с поставкой и остановка из-за погоды идут отдельно. Главному инженеру нужна короткая сводка с обеими причинами без догадок о времени старта. Что отправишь?",
+            "kk": "Жеткізу мәселесі мен ауа райына байланысты үзіліс бөлек. Бас инженерге екі себеп те көрсетілген, басталу уақытын болжамайтын қысқа хабар керек. Не жібересің?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Promise a start as soon as the rain stops",
+                "ru": "Пообещать старт сразу после дождя",
+                "kk": "Жаңбыр тоқтай сала бастауға уәде беру"
+              },
+              "feedback": {
+                "en": "What else was pending before the weather changed?",
+                "ru": "Что ещё оставалось решить до перемены погоды?",
+                "kk": "Ауа райы өзгермей тұрып қандай мәселе бар еді?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Report the rejected load and weather hold, with time still open",
+                "ru": "Сообщить об отказе по грузу и паузе из-за погоды, время пока неизвестно",
+                "kk": "Жүк қабылданбағанын, ауа райынан жұмыс тоқтағанын және уақыт белгісіз екенін айту"
+              },
+              "feedback": {
+                "en": "The chief reads the message aloud. Nobody reaches for a coat. You can hear the kettle again. A spoon rings against the rim of a cup.",
+                "ru": "Главный инженер читает сообщение вслух. За куртками никто не тянется. Снова слышно чайник. Ложка тихо звякает о край чашки.",
+                "kk": "Бас инженер хабарды дауыстап оқыды. Ешкім күртесіне ұмтылмады. Шәйнектің үні қайта естілді. Қасық кесеге тиіп сыңғыр етті."
+              },
+              "fact": {
+                "en": "One resolved issue may leave other reasons for a pause.",
+                "ru": "После решения одного вопроса могут остаться другие причины для паузы.",
+                "kk": "Бір мәселе шешілсе де, үзілістің өзге себептері қалуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Report only the replacement request",
+                "ru": "Сообщить только о запросе замены",
+                "kk": "Тек ауыстыру сұрауын хабарлау"
+              },
+              "feedback": {
+                "en": "Imagine reading that from a dry office. What would you miss?",
+                "ru": "Представь, что читаешь это из сухого офиса. О чём не узнаешь?",
+                "kk": "Мұны құрғақ кеңседе оқысаң, нені білмей қаласың?"
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "call",
+              "text": {
+                "en": "The shift lead repeats your message to the crew over the phone. You hear someone at the far end ask about the other trucks.",
+                "ru": "Старший смены повторяет команде твои слова по телефону. Где-то на том конце сразу спрашивают про остальные машины.",
+                "kk": "Ауысым жетекшісі сөзіңді телефонмен топқа қайталады. Ар жақтан біреу қалған көліктер туралы сұрады."
+              }
+            },
+            {
+              "unless": "call",
+              "text": {
+                "en": "One of the written replies ends with a question about the other trucks. The question fills the whole last line of the form.",
+                "ru": "В конце одного письменного ответа вопрос про остальные машины. Он занимает всю последнюю строчку бланка.",
+                "kk": "Бір жазбаша жауаптың соңында қалған көліктер туралы сұрақ бар. Бланктің соңғы жолына әрең сыйды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:54",
+          "title": {
+            "en": "The clock on the mix",
+            "ru": "Часы смеси",
+            "kk": "Қоспаның уақыты"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The plant and lab review the three other loads against today's project limits. The weather delay leaves too little time for the planned work. The chief rules all three out. No concrete has gone into the base.",
+            "ru": "Завод и лаборатория сверяют три оставшихся груза с условиями проекта. Из-за непогоды на работу осталось мало времени. Главный инженер исключает все три. В основание ещё ничего не залили.",
+            "kk": "Зауыт пен зертхана қалған үш жүкті жоба талабымен салыстырды. Ауа райынан жұмысқа уақыт аз қалды. Бас инженер үшеуін де алып тастады. Табанға әлі бетон құйылған жоқ."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "Four fresh loads later, or another day. I want both plans on the table.",
+              "ru": "Четыре свежие машины позже или другой день. Мне нужны оба плана.",
+              "kk": "Кейін төрт жаңа көлік немесе басқа күн. Екі жоспарды да көргім келеді."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check the remaining shift with the whole team",
+                "ru": "Сверить остаток смены со всей командой",
+                "kk": "Ауысымның қалған уақытын бүкіл топпен тексеру"
+              },
+              "reply": {
+                "en": "Include time to finish the paperwork, please.",
+                "ru": "Бумаги в конце тоже посчитайте, пожалуйста.",
+                "kk": "Соңғы құжаттарға кететін уақытты да қосыңызшы."
+              },
+              "feedback": {
+                "en": "The afternoon might work with a relief shift. Nobody can promise it until the weather review.",
+                "ru": "После обеда можно успеть с подменной сменой. До проверки погоды обещать ничего нельзя.",
+                "kk": "Түстен кейін қосымша ауысыммен үлгеруге болады. Ауа райын бағаламай тұрып уәде бере алмайсың."
+              },
+              "fact": {
+                "en": "A schedule needs time for checks and handover too. The exact time depends on the work and the people available.",
+                "ru": "В график приходится включать проверки и передачу смены. Сколько именно, зависит от задачи и состава команды.",
+                "kk": "Кестеге тексеру мен ауысым тапсыру уақытын да қосады. Нақты уақыты жұмыс пен топ құрамына байланысты."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the plant to price both options without dispatching",
+                "ru": "Запросить у завода стоимость обоих вариантов без отправки машин",
+                "kk": "Көлік жібермей, зауыттан екі нұсқаның бағасын сұрату"
+              },
+              "reply": {
+                "en": "Put those last three words first.",
+                "ru": "Последние три слова поставьте в начало.",
+                "kk": "Көлік жібермеуді басына жазыңыз."
+              },
+              "feedback": {
+                "en": "You get two quotes. Holding a possible slot today costs more and the slot is not yet yours.",
+                "ru": "Приходят две цены. Окно на сегодня дороже, а за вами его ещё не закрепили.",
+                "kk": "Екі баға келді. Бүгінгі бос уақыт қымбат, әрі сендерге әлі бекітілмеді."
+              },
+              "fact": {
+                "en": "A request for a price and a confirmed order are different steps. Confusing the two can lead to an unwanted delivery.",
+                "ru": "Запрос цены и подтверждение заказа оформляют отдельно. Если перепутать их, машина может выехать раньше времени.",
+                "kk": "Баға сұрау мен тапсырысты растау бөлек рәсімделеді. Екеуін шатастырса, көлік ерте шығып кетуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "Through the rain the number six now looks like a round little drop. The chief asks if you can make another for the afternoon handover.",
+                "ru": "Через дождь шестёрка сама похожа на круглую каплю. Главный инженер просит сделать ещё одну для передачи смены.",
+                "kk": "Жаңбыр арасынан алтының өзі дөңгелек тамшыдай көрінеді. Бас инженер ауысымға тағы біреуін жасауды сұрады."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "The chief finds the right bend on the plan by following Yerlan's pencil arrows. You decide to keep those marks for the handover.",
+                "ru": "По карандашным стрелкам Ерлана главный инженер находит на плане нужный изгиб. Ты решаешь оставить пометки для передачи дел.",
+                "kk": "Бас инженер Ерланның қарындаш жебелері арқылы иінді тапты. Белгілерді келесі топқа қалдыруды шештің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "title": {
+            "en": "Lunch for a bridge",
+            "ru": "Обед для моста",
+            "kk": "Көпірдің түскі асы"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Yerlan cuts a flat loaf into four parts and arranges them like the trucks on your list. Then he puts all four back in the bag. The rain has softened to a whisper.",
+            "ru": "Ерлан делит лепёшку на четыре части и раскладывает как машины в списке. Потом убирает все четыре обратно в пакет. Дождь перешёл на шёпот.",
+            "kk": "Ерлан нанды төртке бөліп, тізімдегі көліктердей тізді. Сосын төртеуін де қайта қалтаға салды. Жаңбыр сыбырға көшті."
+          },
+          "visitor": {
+            "id": "worker",
+            "name": {
+              "en": "Yerlan, worker",
+              "ru": "Ерлан, рабочий",
+              "kk": "Ерлан, жұмысшы"
+            },
+            "line": {
+              "en": "Four loads gone. Does the report say we did nothing all morning?",
+              "ru": "Четыре машины мимо. В отчёте будет, что мы всё утро ничего не делали?",
+              "kk": "Төрт көлік те кетті. Есепке таң бойы ештеңе істемедік деп жаза ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show him the checks his team completed",
+                "ru": "Показать ему выполненные бригадой проверки",
+                "kk": "Тобы аяқтаған тексерулерді көрсету"
+              },
+              "reply": {
+                "en": "The path too? I thought nobody wrote that down. Let me see that line again.",
+                "ru": "И проход? Думал, это никто не записывает. Покажи ещё раз эту строчку.",
+                "kk": "Жол да бар ма? Оны ешкім жазбайды деп ойлаппын. Сол жолды тағы көрсетші."
+              },
+              "feedback": {
+                "en": "He takes out the bread again. Lunch is shorter, but his pencil is finally still.",
+                "ru": "Он снова достаёт лепёшку. Обед короче, зато карандаш наконец лежит спокойно.",
+                "kk": "Нанын қайта алды. Түскі үзіліс қысқарды, есесіне қарындаш тыныш жатыр."
+              },
+              "fact": {
+                "en": "Work completed and volume poured are different measures of progress.",
+                "ru": "Выполненная работа и объём заливки по-разному описывают ход дня.",
+                "kk": "Атқарылған жұмыс пен құйылған көлем күн барысын әр қырынан көрсетеді."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Build a time strip of checks and waits with him",
+                "ru": "Сделать вместе с ним ленту проверок и ожидания",
+                "kk": "Тексеру мен күтудің уақыт жолағын бірге жасау"
+              },
+              "reply": {
+                "en": "I'll draw the bit with the kettle.",
+                "ru": "Я нарисую место с чайником.",
+                "kk": "Шәйнек тұсын мен салам."
+              },
+              "feedback": {
+                "en": "You find two checks that happened at the same time. The strip needs a second row and half the table.",
+                "ru": "Обнаруживаются две одновременные проверки. Для ленты нужен второй ряд и половина стола.",
+                "kk": "Екі тексеру қатар жүріпті. Жолаққа екінші қатар мен үстелдің жартысы керек."
+              },
+              "fact": {
+                "en": "Tasks done in parallel can overlap in a daily record. Adding up all their hours won't tell you how long the day was.",
+                "ru": "В журнале работы нескольких бригад могут пересекаться по времени. Сумма часов всех бригад не покажет длину рабочего дня.",
+                "kk": "Журналда бірнеше топтың жұмыс уақыты қабаттасуы мүмкін. Топтардың сағатын қоссаң, жұмыс күнінің ұзақтығы шықпайды."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Count the time his team spent checking the access routes and list the results separately",
+                "ru": "Подсчитать время на проверку проходов, а результаты вынести в отдельный список",
+                "kk": "Жолды тексерген уақытты есептеп, нәтижесін бөлек тізу"
+              },
+              "reply": {
+                "en": "Can I have a copy for the relief team? They keep asking about that stack.",
+                "ru": "Дашь копию для подмены? Они всё спрашивают про ту стопку.",
+                "kk": "Қосымша топқа көшірме бересің бе? Әлгі үйіндіні сұрай береді."
+              },
+              "feedback": {
+                "en": "You have to look up two times in the site log. Now the next team can see exactly when the path changed and where the new map is.",
+                "ru": "Два времени приходится искать в журнале площадки. Зато подмена увидит, когда именно поменялся проход и где искать новую схему.",
+                "kk": "Екі уақытты алаң журналынан іздедің. Енді келесі топ жолдың қашан өзгергенін, жаңа сызбаның қайда екенін біледі."
+              },
+              "fact": {
+                "en": "Time spent on checks belongs in a realistic work schedule. Leaving it out can make a whole shift look free.",
+                "ru": "Чтобы график был выполнимым, в него включают время проверок. Без них на бумаге может освободиться целая смена.",
+                "kk": "Кестені орындау үшін тексеру уақытын да қосады. Әйтпесе қағазда бір ауысым бос болып көрінуі мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "He has seen the plant's original record. For the first time today he gets 418 and 481 in the right order without looking at the paper.",
+                "ru": "Ерлан уже видел исходную запись завода. Первый раз за день он ставит 418 и 481 в нужном порядке без бумажки.",
+                "kk": "Ерлан зауыттың бастапқы жазбасын көрді. Бүгін алғаш рет қағазға қарамай 418 бен 481-ді дұрыс ретпен айтты."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "He has folded the corrected truck list into a long narrow strip. It comes out of his pocket beside a second, much older copy.",
+                "ru": "Исправленный список машин он сложил узкой полоской. Вместе с ним из кармана вылезает вторая, куда более старая копия.",
+                "kk": "Түзетілген көлік тізімін ұзынша бүктеп қойыпты. Онымен бірге қалтасынан әлдеқайда ескі екінші көшірме шықты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:36",
+          "title": {
+            "en": "Four lines for four loads",
+            "ru": "Четыре строки о машинах",
+            "kk": "Төрт көлікке төрт жол"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The first four loads were all ruled out. The site accepted none of them. Which line in the morning summary needs changing?",
+            "ru": "Все четыре утренних груза исключены. Площадка ни один не приняла. Какую строку в утренней сводке надо поправить?",
+            "kk": "Таңғы төрт жүктің бәрі алынып тасталды. Алаң ешбірін қабылдаған жоқ. Таңғы қорытындының қай жолын түзету керек?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Change the plan",
+                "ru": "Изменить план",
+                "kk": "Жоспарды өзгерту"
+              },
+              "feedback": {
+                "en": "The original order still matters. Which number describes a decision already made?",
+                "ru": "Исходный заказ всё ещё важен. Какая цифра описывает уже принятое решение?",
+                "kk": "Бастапқы тапсырыс әлі маңызды. Қай сан қабылданған шешімді көрсетеді?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Correct the accepted amount",
+                "ru": "Исправить принятое количество",
+                "kk": "Қабылданған көлемді түзету"
+              },
+              "feedback": {
+                "en": "Eighteen was a possibility before the rain. You record zero and keep the reason close by.",
+                "ru": "Восемнадцать было возможным до дождя. Ты записываешь ноль и рядом оставляешь причину.",
+                "kk": "Он сегіз жаңбырға дейінгі мүмкіндік еді. Нөл жазып, жанына себебін қалдырдың."
+              },
+              "fact": {
+                "en": "A zero with an explanation can be more useful than a blank field. A blank may simply mean someone forgot to fill it in.",
+                "ru": "Ноль с пояснением бывает полезнее пустой графы. По пустому полю трудно понять, не забыли ли его заполнить.",
+                "kk": "Түсінігі бар нөл бос бағаннан пайдалы болуы мүмкін. Бос орынды толтыруды ұмытып кетті ме, білу қиын."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Change the poured amount",
+                "ru": "Изменить залитый объём",
+                "kk": "Құйылған көлемді өзгерту"
+              },
+              "feedback": {
+                "en": "Was there anything in the base when work stopped?",
+                "ru": "Было ли что-нибудь залито к моменту остановки?",
+                "kk": "Жұмыс тоқтағанда табанға бірдеңе құйылып па еді?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "The original slip for 418 has a clean stamp and a clear date. It looks more official than the little note explaining why the load didn't count.",
+                "ru": "На заводском листке для 418 чёткая печать и дата. Вид куда солиднее маленькой записки о том, почему груз не вошёл в итог.",
+                "kk": "418-қоспаның зауыт парағында мөрі мен күні анық. Жүктің есепке неге кірмегені туралы шағын жазбадан әлдеқайда салмақты көрінеді."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "You find the copy with truck 27 on two lists. A pencil mark beside its number leads to the chief's written decision.",
+                "ru": "Ты находишь копию с машиной 27 в двух списках. Карандашная пометка у номера ведёт к письменному решению главного инженера.",
+                "kk": "27-көлік екі тізімге кірген көшірмені таптың. Нөмір жанындағы қарындаш белгісі бас инженердің жазбаша шешіміне апарады."
+              }
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Morning summary",
+              "ru": "Утренняя сводка",
+              "kk": "Таңғы қорытынды"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Planned: 24 cubic metres",
+                  "ru": "По плану: 24 кубометра",
+                  "kk": "Жоспар: 24 текше метр"
+                }
+              },
+              {
+                "text": {
+                  "en": "Accepted: 18 cubic metres",
+                  "ru": "Принято: 18 кубометров",
+                  "kk": "Қабылданды: 18 текше метр"
+                }
+              },
+              {
+                "text": {
+                  "en": "Poured: 0 cubic metres",
+                  "ru": "Залито: 0 кубометров",
+                  "kk": "Құйылды: 0 текше метр"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "13:57",
+          "title": {
+            "en": "The quiet roof",
+            "ru": "Крыша молчит",
+            "kk": "Төбе тынышталды"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The rain stops. Daniyar leaves a wet print on the floor mat. The site remains closed to the crew while the authorised team checks conditions. A tiny river runs down the window.",
+            "ru": "Дождь кончился. Данияр оставляет мокрый след на коврике. Площадка пока закрыта для бригады, условия проверяет ответственная группа. По окну стекает крохотная река.",
+            "kk": "Жаңбыр тоқтады. Данияр кілемшеге дымқыл із қалдырды. Жауапты топ жағдайды тексеріп жатқанда алаң жұмысшылар үшін жабық. Тереземен кішкентай өзен ағады."
+          },
+          "visitor": {
+            "id": "inspector",
+            "name": {
+              "en": "Daniyar, safety inspector",
+              "ru": "Данияр, инспектор по безопасности",
+              "kk": "Данияр, қауіпсіздік инспекторы"
+            },
+            "line": {
+              "en": "They want to know if dry skies mean we can go back.",
+              "ru": "Спрашивают, раз не капает, можно выходить?",
+              "kk": "Жаңбыр басылды, енді шығуға бола ма деп сұрап жатыр."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Repeat the hold and name the review everyone is waiting for",
+                "ru": "Повторить запрет и назвать проверку, которую все ждут",
+                "kk": "Шектеуді қайталап, қай тексеруді күтіп отырғанын айту"
+              },
+              "reply": {
+                "en": "Thanks. I'll bring the signed result myself.",
+                "ru": "Спасибо. Подписанный итог принесу сам.",
+                "kk": "Рақмет. Қол қойылған қорытындыны өзім әкелем."
+              },
+              "feedback": {
+                "en": "Everyone stays inside. The questions slow down but your afternoon plan is still blank. The window river reaches the bottom and splits in two.",
+                "ru": "Все остаются внутри. Вопросов меньше, план на вторую половину дня по-прежнему пуст. Река на стекле добирается до края и раздваивается.",
+                "kk": "Бәрі іште қалды. Сұрақ азайды, түстен кейінгі жоспар әлі бос. Әйнектегі өзен төменге жетіп, екіге бөлінді."
+              },
+              "fact": {
+                "en": "A weather change can call for a fresh site assessment.",
+                "ru": "После перемены погоды может понадобиться новый осмотр площадки.",
+                "kk": "Ауа райы өзгерсе, алаңды қайта қарап шығу қажет болуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Put a large waiting card beside the closed door",
+                "ru": "Повесить у закрытой двери крупную карточку об ожидании разрешения",
+                "kk": "Жабық есікке рұқсат күтіп отырғанымызды ірі етіп жазу"
+              },
+              "reply": {
+                "en": "Good. I'll change it when we have a decision.",
+                "ru": "Хорошо. Сменю её, когда будет решение.",
+                "kk": "Жақсы. Шешім шыққанда ауыстырам."
+              },
+              "feedback": {
+                "en": "Nobody needs to shout over the kettle. You have to make sure a second card reaches the next room.",
+                "ru": "Никому не приходится перекрикивать чайник. Нужно ещё проследить, чтобы вторая карточка дошла до соседней комнаты.",
+                "kk": "Шәйнектен асырып айқайлаудың қажеті жоқ. Екінші жазудың көрші бөлмеге жетуін қадағалау керек."
+              },
+              "fact": {
+                "en": "Simple notices can support a team briefing. People arriving later can read it too.",
+                "ru": "Простая табличка может дополнить инструктаж. Её прочтут и те, кто подойдёт позже.",
+                "kk": "Қарапайым жазу нұсқаулықты толықтыра алады. Оны кейін келгендер де оқиды."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "call",
+              "text": {
+                "en": "The shift lead calls back before you can even reach for the phone.",
+                "ru": "Старший смены перезванивает, пока рука ещё тянется к телефону.",
+                "kk": "Телефонға қол созғанша ауысым жетекшісі өзі хабарласты."
+              }
+            },
+            {
+              "unless": "call",
+              "text": {
+                "en": "The last line of the reply sheet has a little wet footprint on it.",
+                "ru": "На последней строке листа ответов маленький мокрый след.",
+                "kk": "Жауап парағының соңғы жолына кішкентай су ізі түсіпті."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:18",
+          "title": {
+            "en": "An afternoon window",
+            "ru": "Окно после обеда",
+            "kk": "Түстен кейінгі уақыт"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The signed update confirms the site is open again after the review. Today's revised plan needs three full hours including handover. The relief shift ends at 19:00. Which is the latest possible start?",
+            "ru": "В бюро приходит подписанное подтверждение, что после осмотра доступ снова открыт. По новому плану нужно три полных часа вместе с передачей смены. Подмена заканчивает в 19:00. Когда самый поздний старт?",
+            "kk": "Кеңсеге тексеруден кейін алаңға кіруге рұқсат берілгені туралы хабар келді. Жаңа жоспар бойынша ауысымды тапсырумен бірге толық үш сағат керек. Қосымша топ 19:00-де кетеді. Ең кеш қашан бастауға болады?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Start at 15:30",
+                "ru": "Начать в 15:30",
+                "kk": "15:30-да бастау"
+              },
+              "feedback": {
+                "en": "That leaves extra time. Which time is the very latest?",
+                "ru": "Остаётся запас. Какое время самое позднее из возможных?",
+                "kk": "Артық уақыт қалады. Мүмкін болатын ең кеш уақыт қайсы?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Start at 16:30",
+                "ru": "Начать в 16:30",
+                "kk": "16:30-да бастау"
+              },
+              "feedback": {
+                "en": "Add three full hours, then compare with the shift end.",
+                "ru": "Прибавь три полных часа и сравни с концом смены.",
+                "kk": "Үш толық сағат қосып, ауысым соңымен салыстыр."
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Start at 16:00",
+                "ru": "Начать в 16:00",
+                "kk": "16:00-де бастау"
+              },
+              "feedback": {
+                "en": "That would leave no spare time. The team aims for an earlier start and keeps tomorrow available.",
+                "ru": "Запаса тогда не будет. Команда целится на более раннее время и держит в уме завтрашний день.",
+                "kk": "Онда қор қалмайды. Топ ертерек бастауды көздеп, ертеңгі күнді де ескерді."
+              },
+              "fact": {
+                "en": "A last possible start can differ from a sensible target. A plan often leaves room for small delays.",
+                "ru": "Крайний срок начала и удобное время для старта могут различаться. В плане часто оставляют запас на небольшие задержки.",
+                "kk": "Бастаудың ең соңғы шегі мен қолайлы уақыты әртүрлі болуы мүмкін. Жоспарда шағын кідіріске уақыт қалдырады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            }
+          ],
+          "echoes": [
+            {
+              "if": "copy",
+              "text": {
+                "en": "You flip the big order sheet over. There is room on the back for a whole afternoon in half-hour boxes, plus a little space for tomorrow.",
+                "ru": "Ты переворачиваешь большой лист заказа. На обороте помещается вся вторая половина дня по полчаса и ещё уголок для завтрашнего утра.",
+                "kk": "Үлкен тапсырыс парағын аудардың. Артына түстен кейінгі уақыт жарты сағаттан бөлініп сыйды, ертеңгі таңға да орын қалды."
+              }
+            },
+            {
+              "unless": "copy",
+              "text": {
+                "en": "You turn the spare strips over and write times on the back. It takes only one easy slide to see which jobs would run past the end of the shift.",
+                "ru": "На обороте запасных полосок ты пишешь время. Одного движения хватает, чтобы увидеть, какие работы вылезут за границу смены.",
+                "kk": "Қосалқы жолақтардың артына уақыт жаздың. Бір жылжытсаң, қай жұмыс ауысымнан асып кететінін көресің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:39",
+          "title": {
+            "en": "The spare page",
+            "ru": "Запасная страница",
+            "kk": "Қосалқы бет"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The plant has a fresh slot. The lab, site lead and relief crew confirm the new plan is possible today, subject to all checks. Sholpan Kanatovna keeps tomorrow's page open beside it.",
+            "ru": "Завод нашёл новое окно. Лаборатория, руководство площадки и подменная смена подтверждают, что сегодня можно успеть при всех проверках. Шолпан Канатовна держит рядом открытой страницу на завтра.",
+            "kk": "Зауыт бос уақыт тапты. Зертхана, алаң басшылығы мен қосымша топ барлық тексерумен бүгін үлгеруге болатынын растады. Шолпан Қанатқызы ертеңгі бетті де ашып қойды."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "I'll make the decision. Which risk should I hear about first?",
+              "ru": "Решение за мной. О каком риске вы скажете первым?",
+              "kk": "Шешімді өзім қабылдаймын. Алдымен қай тәуекелді айтасыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show how fast the spare time disappears with another delay",
+                "ru": "Показать, как быстро тает запас при новой задержке",
+                "kk": "Тағы кідірсе, уақыт қоры қалай азаятынын көрсету"
+              },
+              "reply": {
+                "en": "Then the late start is off the table. We stop and reconsider if it slips.",
+                "ru": "Тогда поздний старт убираем. При сдвиге остановимся и решим заново.",
+                "kk": "Онда кеш бастамаймыз. Уақыт жылжыса, тоқтап қайта қараймыз."
+              },
+              "feedback": {
+                "en": "She approves the earlier slot with a review before pouring. The plant needs your confirmation immediately.",
+                "ru": "Она подтверждает раннее окно с проверкой перед заливкой. Завод ждёт от тебя ответа сию минуту.",
+                "kk": "Ертерек уақытты құю алдында тексеру шартымен бекітті. Зауыт сенен дәл қазір жауап күтеді."
+              },
+              "fact": {
+                "en": "Engineers can flag a limit even when someone else makes the decision.",
+                "ru": "Инженер может указать на предел, даже когда решение принимает другой.",
+                "kk": "Шешімді басқа адам қабылдаса да, инженер шекті көрсете алады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ],
+              "sets": "time"
+            },
+            {
+              "text": {
+                "en": "Explain how tired the morning team is",
+                "ru": "Рассказать об усталости утренней смены",
+                "kk": "Таңғы топтың шаршағанын айту"
+              },
+              "reply": {
+                "en": "The relief crew takes the pour. The first team hands over now.",
+                "ru": "Заливает подмена. Первая смена передаёт дела сейчас.",
+                "kk": "Қосымша топ құяды. Бірінші топ қазір жұмысты тапсырсын."
+              },
+              "feedback": {
+                "en": "She confirms the early slot with a fresh crew and a review before pouring. You need the handover sheet right away. You borrow the corner of the chief's desk.",
+                "ru": "Она подтверждает раннее окно со свежей сменой и проверкой перед заливкой. Лист передачи нужен уже сейчас. Тебе достаётся угол стола главного инженера.",
+                "kk": "Жаңа топпен ертерек уақытты және құю алдындағы тексеруді бекітті. Тапсыру парағы қазір керек. Бас инженер үстелінің бір бұрышы саған тиді."
+              },
+              "fact": {
+                "en": "Fatigue can affect the quality of a check. Repeated numbers can be hard to read at the end of a long day.",
+                "ru": "Усталость может отразиться на качестве проверки. К концу длинного дня трудно различать похожие ряды чисел.",
+                "kk": "Шаршау тексеру сапасына әсер етуі мүмкін. Ұзақ күн соңында ұқсас сан қатарын ажырату қиын."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:53",
+          "title": {
+            "en": "Four empty spaces",
+            "ru": "Четыре пустых места",
+            "kk": "Төрт бос орын"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "The lab has room ready for samples from the new deliveries. Yesterday's grey cubes sit in a neat row on the shelf. One has a tiny crescent on its side, like a sleeping moon.",
+            "ru": "В лаборатории приготовили место для образцов от новых поставок. На полке ряд вчерашних серых кубиков. У одного сбоку крошечный серп, будто спящая луна.",
+            "kk": "Зертханада жаңа жеткізілімдердің үлгілеріне орын дайын. Сөреде кешегі сұр текшелер тізіліп тұр. Біреуінің бүйірінде ұйқыдағы айдай кішкентай орақ бар."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make a sample register with room for the lab's own codes",
+                "ru": "Сделать журнал образцов с местом для кодов лаборатории",
+                "kk": "Зертхана кодтарына орын қалдырып, үлгі журналын жасау"
+              },
+              "feedback": {
+                "en": "The new rows are easy to follow. The sheet now needs to be printed sideways.",
+                "ru": "По новым строкам удобно идти глазами. Печатать придётся поперёк листа.",
+                "kk": "Жаңа жолдарды оқу оңай. Енді парақты көлденең басу керек."
+              },
+              "fact": {
+                "en": "A sample code helps link a later result to its source. This matters when several deliveries arrive close together.",
+                "ru": "Код образца помогает связать будущий результат с исходной партией. Это важно, когда несколько поставок идут одна за другой.",
+                "kk": "Үлгі коды кейінгі нәтижені бастапқы қоспамен байланыстырады. Бірнеше көлік қатар келгенде бұл маңызды."
+              },
+              "traits": [
+                "attention",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Compare the empty forms with one completed record",
+                "ru": "Сверить пустые формы с одной заполненной записью",
+                "kk": "Бос бланкілерді толтырылған бір жазбамен салыстыру"
+              },
+              "feedback": {
+                "en": "You catch a missing date field. Checking the old form takes longer than making the new one.",
+                "ru": "Находится пропущенное поле даты. Сверка со старым бланком занимает дольше, чем создание нового.",
+                "kk": "Күніне арналған орын жоқ екен. Ескі бланкімен салыстыру жаңасын жасаудан ұзақ болды."
+              },
+              "fact": {
+                "en": "Form design affects what can be checked later. Sometimes you need space to explain an unusual entry.",
+                "ru": "От устройства бланка зависит, что удастся проверить позднее. Иногда нужно место, чтобы пояснить необычную запись.",
+                "kk": "Бланк құрылымы кейін нені тексеруге болатынына әсер етеді. Кейде ерекше жазбаны түсіндіруге орын керек."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "time",
+              "text": {
+                "en": "To save time later you put the planned arrival slots in a separate column. A broad blank line beside each is waiting for the real time.",
+                "ru": "Чтобы потом не терять минуты, ты выносишь ожидаемое прибытие в особую колонку. Рядом с каждым временем пустая строка для фактического.",
+                "kk": "Кейін уақыт кетпесін деп жоспарлы келу уақытын бөлек бағанға жаздың. Әрқайсысының қасында нақты уақытқа бос жол бар."
+              }
+            },
+            {
+              "unless": "time",
+              "text": {
+                "en": "The relief team has asked you to mark which morning rows are closed. You draw a neat border below them before adding any new entries.",
+                "ru": "Подмена просит обозначить, какие утренние строки уже закрыты. Перед новыми записями ты проводишь под старыми аккуратную границу.",
+                "kk": "Қосымша топ таңғы қай жолдың жабылғанын белгілеуді сұрады. Жаңа жазбалардың алдында ескілерін сызықпен бөлдің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:06",
+          "title": {
+            "en": "Back with a dry envelope",
+            "ru": "С сухим конвертом",
+            "kk": "Құрғақ хатқалтамен"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Askar is back in the waiting area after the plant handled the earlier load. He carries a fresh slip in a clear sleeve. His water bottle has a sleeve of its own.",
+            "ru": "После решения завода по утреннему грузу Аскар снова на стоянке ожидания. Свежая накладная в прозрачном файле. Бутылка воды тоже в отдельном файле.",
+            "kk": "Зауыт таңғы жүк мәселесін шешкен соң Асқар күту алаңына қайта келді. Жаңа жүкқұжат мөлдір қапта. Су бөтелкесі де бөлек қапта."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Askar, mixer driver",
+              "ru": "Аскар, водитель бетоновоза",
+              "kk": "Асқар, бетон тасушы жүргізуші"
+            },
+            "line": {
+              "en": "Number 27 again. New batch. Do I get a fresh start too?",
+              "ru": "Снова двадцать седьмая. Замес новый. Мне тоже с чистого листа?",
+              "kk": "Тағы да жиырма жеті. Қоспа жаңа. Мен де жаңадан бастаймын ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Read the new order and batch numbers together",
+                "ru": "Вместе прочитать номера нового заказа и замеса",
+                "kk": "Жаңа тапсырыс пен қоспа нөмірін бірге оқу"
+              },
+              "reply": {
+                "en": "Five, one, two. I can say it in my sleep now.",
+                "ru": "Пять, один, два. Я теперь и во сне скажу.",
+                "kk": "Бес, бір, екі. Енді ұйықтап жатсам да айтам."
+              },
+              "feedback": {
+                "en": "The new slip and plant record agree on 512. Reading twice delays his tea but clears up the old confusion.",
+                "ru": "В новой накладной и записи завода 512. За двойной сверкой чай остывает, зато с утренним грузом уже не спутаешь.",
+                "kk": "Жаңа жүкқұжат пен зауыт жазбасында 512 тұр. Екі тексерісте шай суыды, есесіне таңғы жүкпен шатаспайсың."
+              },
+              "fact": {
+                "en": "One vehicle can carry several different batches in a day. A vehicle number alone may leave you guessing which one.",
+                "ru": "Одна машина за день может перевезти разные замесы. По одному номеру машины не всегда понятно, о каком речь.",
+                "kk": "Бір көлік бір күнде бірнеше түрлі қоспа тасуы мүмкін. Көлік нөмірінен қай қоспа екені үнемі анық бола бермейді."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Give the new trip its own row linked to the morning one",
+                "ru": "Завести отдельную строку рейса со ссылкой на утренний",
+                "kk": "Жаңа сапарға таңғысына сілтемесі бар бөлек жол ашу"
+              },
+              "reply": {
+                "en": "Two trips. One moustache. The moustache is the original.",
+                "ru": "Два рейса. Усы одни. Усы точно оригинал.",
+                "kk": "Екі сапар. Мұрт біреу. Мұрт түпнұсқа, анық."
+              },
+              "feedback": {
+                "en": "The lab can trace batch 512 to this trip. You need extra room to explain why truck 27 appears twice.",
+                "ru": "Лаборатория видит, откуда замес 512. Нужно место для пояснения, почему машина 27 в журнале дважды.",
+                "kk": "Зертхана 512-қоспаның қайдан келгенін көреді. 27-көлік екі рет жазылғанын түсіндіруге орын керек."
+              },
+              "fact": {
+                "en": "A delivery record can include both the vehicle and a trip identifier.",
+                "ru": "В записи о доставке могут быть и номер машины, и номер рейса.",
+                "kk": "Жеткізу жазбасында көлік нөмірі де, сапар нөмірі де болуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "The plant now sends the original record before Askar even takes his slip out of the sleeve. He raises an eyebrow at the speed.",
+                "ru": "Теперь исходная запись с завода приходит раньше, чем Аскар успевает вынуть накладную из файла. От такой скорости он приподнимает бровь.",
+                "kk": "Асқар жүкқұжатын қаптан шығарып үлгермей, зауыттың бастапқы жазбасы келді. Мұндай жылдамдыққа қасын көтерді."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "This time the chief has sent one list to everyone at once. Askar turns his phone round to show you the very same four lines.",
+                "ru": "На этот раз главный инженер разослала всем сразу один список. Аскар разворачивает телефон, на нём те же четыре строчки.",
+                "kk": "Бұл жолы бас инженер бір тізімді бәріне қатар жіберді. Асқар телефонын бұрып көрсетті, сол төрт жол тұр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:19",
+          "title": {
+            "en": "The label twins",
+            "ru": "Бирки-близнецы",
+            "kk": "Егіз белгілер"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "The lab asks you to match a draft label to the new record. It reads support 6, batch 512, afternoon. Which label matches all three fields?",
+            "ru": "Лаборатория просит подобрать черновую бирку по новой записи. Опора 6, замес 512, вторая половина дня. Где совпадают все три поля?",
+            "kk": "Зертхана жаңа жазбаға сай белгі таңдауды сұрады. 6-тірек, 512-қоспа, түстен кейін. Үшеуі де қай жерде сәйкес?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Select the first label",
+                "ru": "Выбрать первую бирку",
+                "kk": "Бірінші белгіні таңдау"
+              },
+              "feedback": {
+                "en": "The lab adds its own unique sample code. The two other drafts stay out of the working set.",
+                "ru": "Лаборатория добавляет свой уникальный код образца. Два других черновика в рабочий комплект не попадают.",
+                "kk": "Зертхана үлгінің жеке кодын қосты. Қалған екі жоба жұмыс жинағына кірмеді."
+              },
+              "fact": {
+                "en": "A label has to stay linked to the right record throughout testing. Otherwise the result may be hard to use later.",
+                "ru": "Связь бирки с записью важна на всём пути испытания. Иначе будет трудно понять, к чему относится результат.",
+                "kk": "Сынақ бойы белгі мен жазба байланысы сақталуы керек. Әйтпесе нәтиженің қай үлгіге тиесілі екенін білу қиын."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Select the second label",
+                "ru": "Выбрать вторую бирку",
+                "kk": "Екінші белгіні таңдау"
+              },
+              "feedback": {
+                "en": "Compare the last two digits one by one.",
+                "ru": "Сравни последние две цифры по одной.",
+                "kk": "Соңғы екі цифрды жеке салыстыр."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Select the third label",
+                "ru": "Выбрать третью бирку",
+                "kk": "Үшінші белгіні таңдау"
+              },
+              "feedback": {
+                "en": "Check the words after the numbers as well.",
+                "ru": "Сверь ещё и слова после цифр.",
+                "kk": "Сандардан кейінгі сөздерді де салыстыр."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "time",
+              "text": {
+                "en": "Your timeline has a few spare minutes before the review. You use the first one to read the tags in reverse order, starting at the bottom.",
+                "ru": "На твоей ленте времени до проверки есть несколько свободных минут. Первую ты тратишь на чтение бирок в обратном порядке, снизу вверх.",
+                "kk": "Уақыт жолағында тексеруге дейін бірнеше бос минут бар. Біріншісінде белгілерді төменнен жоғары қарай оқып шықтың."
+              }
+            },
+            {
+              "unless": "time",
+              "text": {
+                "en": "The relief shift has put a yellow tab between morning and afternoon records. A little drawing of a sun has appeared beside the tab.",
+                "ru": "Подмена проложила жёлтую закладку между утренними и дневными записями. Рядом кто-то нарисовал маленькое солнце.",
+                "kk": "Қосымша топ таңғы және түстен кейінгі жазбалар арасына сары белгі салыпты. Жанына біреу кішкентай күн салған."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "A: support 6, batch 512, afternoon",
+                  "ru": "А: опора 6, замес 512, после обеда",
+                  "kk": "А: 6-тірек, 512-қоспа, түстен кейін"
+                },
+                "icon": "🏷️"
+              },
+              {
+                "text": {
+                  "en": "B: support 6, batch 521, afternoon",
+                  "ru": "Б: опора 6, замес 521, после обеда",
+                  "kk": "Ә: 6-тірек, 521-қоспа, түстен кейін"
+                },
+                "icon": "📎"
+              },
+              {
+                "text": {
+                  "en": "C: support 6, batch 512, morning",
+                  "ru": "В: опора 6, замес 512, утро",
+                  "kk": "Б: 6-тірек, 512-қоспа, таңертең"
+                },
+                "icon": "📌"
+              }
+            ]
+          }
+        },
+        {
+          "time": "15:32",
+          "title": {
+            "en": "The dry mat",
+            "ru": "Коврик подсох",
+            "kk": "Кілемше кепті"
+          },
+          "place": "site",
+          "situation": {
+            "en": "The site lead and lab report their checks complete for the start. Daniyar meets you at the marked point with the new shift list. The chief has given the go-ahead. You can finally hear the river again.",
+            "ru": "Руководитель площадки и лаборатория завершили проверки для старта. Данияр встречает тебя у отметки со списком новой смены. Главный инженер разрешает начало. Снова слышно реку.",
+            "kk": "Алаң басшысы мен зертхана бастауға қажет тексеруді аяқтады. Данияр белгіленген жерде жаңа топ тізімімен күтіп тұр. Бас инженер бастауға рұқсат берді. Өзен үні қайта естіледі."
+          },
+          "visitor": {
+            "id": "inspector",
+            "name": {
+              "en": "Daniyar, safety inspector",
+              "ru": "Данияр, инспектор по безопасности",
+              "kk": "Данияр, қауіпсіздік инспекторы"
+            },
+            "line": {
+              "en": "How do we keep the old stop notice from confusing the next team?",
+              "ru": "Как не запутать следующую смену старым объявлением о паузе?",
+              "kk": "Келесі топ ескі тоқтау хабарынан шатаспау үшін не істейміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Have him replace it with a timed update and archive the old one",
+                "ru": "Попросить заменить его сводкой со временем, а старое сохранить в архиве",
+                "kk": "Уақыты жазылған хабармен ауыстырып, ескісін мұрағатқа салуын сұрау"
+              },
+              "reply": {
+                "en": "I'll sign the change myself.",
+                "ru": "Смену объявления подпишу сам.",
+                "kk": "Өзгеріске өзім қол қоямын."
+              },
+              "feedback": {
+                "en": "The board is clear again. A copy for the archive takes the last dry folder.",
+                "ru": "На доске снова всё понятно. На архивную копию уходит последняя сухая папка.",
+                "kk": "Тақта қайта түсінікті болды. Мұрағат көшірмесіне соңғы құрғақ бума кетті."
+              },
+              "fact": {
+                "en": "Past stop notices can explain gaps in a work log.",
+                "ru": "Старые уведомления об остановке помогают объяснить паузы в журнале.",
+                "kk": "Бұрынғы тоқтау хабарлары журналдағы үзілістерді түсіндіреді."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask him to mark it closed and brief the next lead in person",
+                "ru": "Попросить отметить отмену паузы и лично объяснить её старшему смены",
+                "kk": "Үзіліс аяқталғанын белгілеп, ауысым жетекшісіне өзі түсіндіруін сұрау"
+              },
+              "reply": {
+                "en": "I'll take the list with me.",
+                "ru": "Захвачу список с собой.",
+                "kk": "Тізімді ала барамын."
+              },
+              "feedback": {
+                "en": "Both times stay visible. It takes a little longer for Daniyar to make the round.",
+                "ru": "Оба времени остаются на виду. На обход у Данияра уходит чуть больше времени.",
+                "kk": "Екі уақыт та көрініп тұр. Даниярдың аралап шығуына сәл көбірек уақыт кетті."
+              },
+              "fact": {
+                "en": "A handover can include both spoken and written information. This is especially useful when a decision changed during the day.",
+                "ru": "При передаче смены сочетают устные пояснения и записи. Особенно если за день решение успело поменяться.",
+                "kk": "Ауысым тапсырғанда ауызша түсінік пен жазбаны бірге қолданады. Әсіресе күні бойы шешім өзгерген жағдайда бұл пайдалы."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "time",
+              "text": {
+                "en": "The early slot leaves room before the last possible start.",
+                "ru": "Раннее окно оставило запас до крайнего времени старта.",
+                "kk": "Ерте уақыттың арқасында соңғы шекке дейін қор қалды."
+              }
+            },
+            {
+              "unless": "time",
+              "text": {
+                "en": "The relief team has taken over. Yerlan is finishing the handover notes.",
+                "ru": "Подмена на месте. Ерлан дописывает заметки к передаче смены.",
+                "kk": "Қосымша топ жұмысты алды. Ерлан ауысым жазбасын аяқтап жатыр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:44",
+          "title": {
+            "en": "At last",
+            "ru": "Наконец",
+            "kk": "Ақыры"
+          },
+          "place": "site",
+          "situation": {
+            "en": "From the observation point you see the first concrete go into the base. The sound is lower than you expected. At 15:44 you have a dry chair, an open log and two ways to follow the next hour.",
+            "ru": "С места наблюдения видно, как первый бетон уходит в основание. Звук ниже, чем представлялось. К 15:44 у тебя сухой стул, открытый журнал и два способа следить за следующим часом.",
+            "kk": "Бақылау орнынан алғашқы бетонның табанға құйылғанын көресің. Дыбысы ойлағаныңнан жуан. 15:44-те құрғақ орындық, ашық журнал мен келесі сағатты бақылаудың екі жолы бар."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Follow the confirmed entries in time order",
+                "ru": "Идти по подтверждённым записям в порядке времени",
+                "kk": "Расталған жазбаларды уақыт ретімен қарау"
+              },
+              "feedback": {
+                "en": "Every minute has a place. By the third page your writing has started to lean downhill.",
+                "ru": "Каждой минуте нашлось место. К третьей странице почерк начинает сползать под уклон.",
+                "kk": "Әр минуттың орны бар. Үшінші бетке қарай жазуың төмен сырғи бастады."
+              },
+              "fact": {
+                "en": "Accurate work logs can be repetitive to keep. The hard part can be keeping the same care on the last page as on the first.",
+                "ru": "Точный журнал работ вести бывает довольно однообразно. Труднее всего на последнем листе быть так же внимательным, как на первом.",
+                "kk": "Жұмыс журналын дәл жүргізу бірсарынды болуы мүмкін. Ең қиыны соңғы бетте де алғашқысындай мұқият болу."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a second view grouped by delivery",
+                "ru": "Собрать второй вид журнала по поставкам",
+                "kk": "Журналдың жеткізілім бойынша екінші көрінісін жасау"
+              },
+              "feedback": {
+                "en": "You can find a truck in seconds. Matching two views takes a few more minutes at each break.",
+                "ru": "Нужная машина находится за секунды. На каждой паузе приходится ещё несколько минут сверять оба вида.",
+                "kk": "Керек көлікті секундта табасың. Әр үзілісте екі кестені салыстыруға бірнеше минут кетеді."
+              },
+              "fact": {
+                "en": "The same data can answer different questions when grouped differently.",
+                "ru": "Одни данные при разной группировке отвечают на разные вопросы.",
+                "kk": "Бір деректі әртүрлі топтап, түрлі сұраққа жауап табуға болады."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read out the entries to the relief lead at the agreed pauses and check what each of you heard",
+                "ru": "В оговорённые паузы зачитывать записи старшему подмены и сверяться на слух",
+                "kk": "Келісілген үзілісте жазбаны жаңа топ жетекшісіне оқып, естігенді салыстыру"
+              },
+              "feedback": {
+                "en": "The second pause becomes a little longer. A time that sounded like fifteen turns out to be fifty and you catch it before copying it twice.",
+                "ru": "Вторая пауза затягивается. Время, которое на слух кончалось на «пятнадцать», оказывается с «пятьюдесятью». Вы замечаете это до переноса в общий лист.",
+                "kk": "Екінші үзіліс ұзарып кетті. «Он бес» деп естілген минут «елу» екен. Ортақ параққа көшірмей тұрып байқадыңдар."
+              },
+              "fact": {
+                "en": "Numbers that sound alike can cause trouble even with a clear connection. Reading them back takes a little practice.",
+                "ru": "Похожие по звучанию числа путаются даже при хорошей связи. Чётко проговаривать их тоже приходится учиться.",
+                "kk": "Ұқсас сандар байланыс жақсы болса да шатасады. Оларды анық айтуды да үйрену керек."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "From this distance the underlined six looks like a small boat. Even upside down it could never be mistaken for a nine.",
+                "ru": "Издалека подчёркнутая шестёрка похожа на маленький кораблик. Теперь даже вверх ногами её уже не спутаешь с девяткой.",
+                "kk": "Алыстан асты сызылған алты кішкентай қайыққа ұқсайды. Енді төңкеріп қарасаң да тоғызбен шатаспайды."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "You follow the curve of the river from the drawing to the real bank. By now you could find support six with the plan turned sideways.",
+                "ru": "Глаз идёт по изгибу реки от чертежа к настоящему берегу. Теперь шестую опору легко найти даже на повёрнутом боком плане.",
+                "kk": "Сызбадағы өзен иінінен шын жағалауға көз жүгірттің. Енді жоспарды көлденең бұрсаң да алтыншы тіректі табасың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "if": "copy",
+          "title": {
+            "en": "The wide sheet returns",
+            "ru": "Широкий лист вернулся",
+            "kk": "Кең парақ қайта оралды"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Your morning print is back on the table. The corner with the order number is crisp. The other corner has been folded into a tiny fan. The chief needs a clean copy of the changes.",
+            "ru": "На столе утренняя распечатка. Угол с номером заказа как новый. Другой сложен мелкой гармошкой. Главному инженеру нужна чистая копия изменений.",
+            "kk": "Үстелге таңғы парақ қайта келді. Тапсырыс нөмірі бар бұрышы жап-жаңа. Екінші шеті қатпарланып қалыпты. Бас инженерге өзгерістердің таза көшірмесі керек."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Compare the revisions column by column",
+                "ru": "Сравнить версии по столбцам",
+                "kk": "Нұсқаларды баған бойынша салыстыру"
+              },
+              "feedback": {
+                "en": "You find the old truck entry and a changed time. The kettle boils and cools without you. Your mug is right where you left it, still empty.",
+                "ru": "Находится старая запись о машине и сдвинутое время. Чайник успевает вскипеть и остыть без тебя. Кружка так и стоит на месте, всё ещё пустая.",
+                "kk": "Ескі көлік жазбасы мен өзгерген уақыт табылды. Шәйнек сенсіз қайнап, суып та үлгерді. Кесең орнында, әлі бос."
+              },
+              "fact": {
+                "en": "Comparing revisions can reveal changes nobody mentioned aloud.",
+                "ru": "Сравнение версий помогает заметить правки, о которых никто не говорил.",
+                "kk": "Нұсқаларды салыстырғанда ешкім айтпаған түзетулер көрінеді."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a short cover note with arrows between the versions",
+                "ru": "Составить короткую записку со стрелками между версиями",
+                "kk": "Нұсқалар арасын жебемен қосып, қысқа түсінік жазу"
+              },
+              "feedback": {
+                "en": "The story fits on half a sheet. The full print still has to travel with it.",
+                "ru": "Вся история помещается на полстраницы. Полный лист всё равно придётся приложить.",
+                "kk": "Оқиға жарты бетке сыйды. Толық парақты бәрібір тіркеу керек."
+              },
+              "fact": {
+                "en": "A summary can make a large set of drawings easier to use. A reader may still need the original sheets to check a detail.",
+                "ru": "Короткая сводка помогает работать с большим комплектом документов. За деталями читатель всё равно возвращается к исходным листам.",
+                "kk": "Қысқа қорытынды көп құжатпен жұмыс істеуді жеңілдетеді. Ұсақ деректі оқу үшін бастапқы параққа қайта қарайсың."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "unless": "copy",
+          "title": {
+            "en": "A strip on the floor",
+            "ru": "Полоска на полу",
+            "kk": "Едендегі жолақ"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "One strip has fallen off your morning board. It says 27, and the truck has been here twice. A smudge of blue ink on the back is the only clue. The signed register is open beside you.",
+            "ru": "С утренней доски свалилась полоска. На ней 27, а машина была здесь дважды. На обороте подсказка в виде синей кляксы. Подписанный журнал открыт рядом.",
+            "kk": "Таңғы тақтадан бір жолақ түсіпті. Онда 27 деп жазылған, ал көлік екі рет келді. Артында көк сияның дағы ғана бар. Жаныңда қол қойылған журнал ашық."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Rebuild both trip strips from the register",
+                "ru": "Восстановить обе полоски по журналу",
+                "kk": "Екі жолақты да журналдан қайта жасау"
+              },
+              "feedback": {
+                "en": "Two trips, two times, two batch codes. The board works again after a little cutting and writing.",
+                "ru": "Два рейса, два времени, два кода замеса. Немного работы ножницами и ручкой, и доска снова в строю.",
+                "kk": "Екі сапар, екі уақыт, екі қоспа коды. Қайшы мен қаламға біраз жұмыс табылды, тақта қайта дайын."
+              },
+              "fact": {
+                "en": "A working board can be rebuilt from the original log. That takes away the worry of losing a little paper strip.",
+                "ru": "Рабочую доску можно восстановить по основному журналу. Тогда потеря маленькой полоски не испортит день всей смене.",
+                "kk": "Жұмыс тақтасын негізгі журналдан қалпына келтіруге болады. Сонда кішкентай жолақ жоғалса да, бүкіл ауысым әуре болмайды."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Replace the strips with a dated copy of the checked list",
+                "ru": "Заменить полоски датированной копией сверенного списка",
+                "kk": "Жолақтарды тексерілген тізімнің күні бар көшірмесіне ауыстыру"
+              },
+              "feedback": {
+                "en": "No more lost strips today. A late change will need a fresh print.",
+                "ru": "Сегодня больше ничего не отвалится. При новой правке придётся печатать заново.",
+                "kk": "Бүгін енді ештеңе түспейді. Өзгеріс болса, қайта басуға тура келеді."
+              },
+              "fact": {
+                "en": "A fixed copy is easy to read and slower to update.",
+                "ru": "Готовую копию удобно читать, но обновлять дольше.",
+                "kk": "Дайын көшірмені оқу оңай, жаңарту ұзағырақ."
+              },
+              "traits": [
+                "decisiveness",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:06",
+          "title": {
+            "en": "A message from home",
+            "ru": "Сообщение из дома",
+            "kk": "Үйден келген хабар"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "Yerlan is back for his lunch bag. His family has sent a photo of a bridge built out of sugar cubes. A spoon spans the river. He zooms in on the crooked little supports.",
+            "ru": "Ерлан вернулся за пакетом с обедом. Из дома прислали фото моста из кусочков сахара. Через реку перекинута ложка. Он увеличивает кривоватые опоры.",
+            "kk": "Ерлан түскі асын алуға қайтып келді. Үйден шақпақ қанттан салынған көпірдің суретін жіберіпті. Өзен үстінде қасық жатыр. Ол қисықтау тіректерді үлкейтіп көрсетті."
+          },
+          "visitor": {
+            "id": "worker",
+            "name": {
+              "en": "Yerlan, worker",
+              "ru": "Ерлан, рабочий",
+              "kk": "Ерлан, жұмысшы"
+            },
+            "line": {
+              "en": "They want a photo of ours. What can I tell them about today?",
+              "ru": "Наш тоже просят показать. Что мне про сегодня рассказать?",
+              "kk": "Біздің көпірді де көрсет дейді. Бүгінгі күнді қалай айтып берейін?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Draw the base under their sugar bridge on spare paper",
+                "ru": "Дорисовать на листке основание под сахарным мостом",
+                "kk": "Бос параққа қант көпірінің табанын салып беру"
+              },
+              "reply": {
+                "en": "The spoon gets a proper home at last.",
+                "ru": "Будет наконец у ложки свой дом.",
+                "kk": "Қасықтың да өз үйі болды."
+              },
+              "feedback": {
+                "en": "Your sketch takes a few minutes. It shows the part of the bridge that will be hardest to see later.",
+                "ru": "На рисунок уходит несколько минут. На нём та часть моста, которую потом будет труднее всего разглядеть.",
+                "kk": "Суретке бірнеше минут кетті. Кейін көру ең қиын болатын бөлік қағазда тұр."
+              },
+              "fact": {
+                "en": "Much of a bridge foundation can disappear from view as work continues.",
+                "ru": "По мере стройки большая часть фундамента моста может скрыться из виду.",
+                "kk": "Құрылыс жүре келе көпір іргетасының көбі көрінбей қалуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ],
+              "sets": "spoon"
+            },
+            {
+              "text": {
+                "en": "Suggest telling the story of the two batch numbers",
+                "ru": "Предложить рассказать историю двух номеров замеса",
+                "kk": "Екі қоспа нөмірінің оқиғасын айтып беруді ұсыну"
+              },
+              "reply": {
+                "en": "A puzzle before bed. They'll like that.",
+                "ru": "Задачка на ночь. Им понравится.",
+                "kk": "Ұйқы алдындағы жұмбақ. Ұнайтын болды."
+              },
+              "feedback": {
+                "en": "He tries the story on you first. Halfway through you have to explain what a batch is without using the word batch.",
+                "ru": "Сначала он тренируется на тебе. На середине приходится объяснять, что такое замес, без слова «замес».",
+                "kk": "Әуелі саған айтып жаттығады. Ортасында «қоспа» сөзін қолданбай, оның не екенін түсіндіруге тура келді."
+              },
+              "fact": {
+                "en": "Explaining a technical term simply can take practice. Words that feel ordinary on site can sound strange at home.",
+                "ru": "Простое объяснение технического слова иногда требует репетиции. Привычные на площадке слова дома могут звучать непривычно.",
+                "kk": "Техникалық сөзді қарапайым түсіндіру үшін кейде жаттығу керек. Алаңда үйреншікті сөз үйде тосын естілуі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "time",
+              "text": {
+                "en": "He has copied the time limit from your early plan. Under it he has written in smaller letters, Ask again if anything changes.",
+                "ru": "Он переписал срок из твоего расчёта. Снизу приписка мелкими буквами «При любых изменениях спросить ещё раз».",
+                "kk": "Есебіңдегі уақыт шегін көшірген екен. Астына ұсақ әріппен «Бірдеңе өзгерсе, тағы сұрау» деп жазыпты."
+              }
+            },
+            {
+              "unless": "time",
+              "text": {
+                "en": "After the early handover he managed to eat the last quarter of his bread in peace. The bag he came back for contains just one lonely crumb.",
+                "ru": "После ранней передачи дел он успел спокойно доесть последнюю четверть лепёшки. В пакете, за которым вернулся, одна сиротливая крошка.",
+                "kk": "Істі ерте тапсырған соң нанның соңғы ширегін асықпай жеп үлгеріпті. Алуға келген қалтасында жалғыз қиқым бар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:27",
+          "title": {
+            "en": "The fourth arrival",
+            "ru": "Четвёртая машина",
+            "kk": "Төртінші көлік"
+          },
+          "place": "site",
+          "situation": {
+            "en": "The relief team sends four confirmed volumes from the fresh deliveries. All four have passed acceptance. The total in the corner says 23. Find the incorrect running total.",
+            "ru": "Подменная смена передаёт четыре подтверждённых объёма от новых поставок. Все четыре прошли приёмку. В углу итог 23. Найди, где сбилась сумма с начала поставок.",
+            "kk": "Қосымша топ жаңа жеткізілімнің төрт расталған көлемін жіберді. Төртеуі де қабылданды. Бұрышта жиыны 23 деп тұр. Өспелі қосынды қай жерде қате?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Correct one of the first two lines",
+                "ru": "Исправить одну из первых двух строк",
+                "kk": "Алғашқы екі жолдың бірін түзету"
+              },
+              "feedback": {
+                "en": "Start at zero and add six twice. Where do you land?",
+                "ru": "Начни с нуля и дважды прибавь шесть. Что получится?",
+                "kk": "Нөлден бастап алтыны екі рет қос. Қанша шығады?"
+              },
+              "traits": [],
+              "items": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Change the third total",
+                "ru": "Изменить третий итог",
+                "kk": "Үшінші қосындыны өзгерту"
+              },
+              "feedback": {
+                "en": "Twelve and six make eighteen. Try the same step once more.",
+                "ru": "Двенадцать и шесть дают восемнадцать. Попробуй сделать ещё такой шаг.",
+                "kk": "Он екіге алтыны қоссаң он сегіз. Тағы бір рет қосып көр."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            },
+            {
+              "text": {
+                "en": "Correct the fourth total",
+                "ru": "Исправить четвёртый итог",
+                "kk": "Төртінші қосындыны түзету"
+              },
+              "feedback": {
+                "en": "Eighteen plus six is 24. You and the shift lead confirm a typing error. Nobody has to look for a missing cubic metre.",
+                "ru": "Восемнадцать плюс шесть дают 24. Вы со старшим смены подтверждаете опечатку. Искать потерянный кубометр не придётся.",
+                "kk": "Он сегізге алтыны қоссаң 24. Ауысым жетекшісімен бірге теру қатесін растадың. Жоғалған текше метрді іздеудің қажеті жоқ."
+              },
+              "fact": {
+                "en": "A running total helps locate where an error entered a record. Checking each step is slower than checking the last number alone.",
+                "ru": "Нарастающий итог помогает найти место ошибки в записи. Правда, проверка по шагам занимает больше времени, чем сверка итога.",
+                "kk": "Өспелі қосынды жазбаға қате қай тұста кіргенін көрсетеді. Әр қадамды тексеру соңғы санды тексеруден ұзағырақ."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                3
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "The lab record has the plant's own batch codes alongside the truck numbers. You run a ruler down both columns to keep the rows together.",
+                "ru": "В журнале рядом с машинами идут заводские номера замесов. Чтобы не перескочить на соседнюю строку, ты ведёшь линейкой по обеим колонкам.",
+                "kk": "Журналда көліктер жанында зауыттың қоспа нөмірлері тұр. Жолдан жаңылмау үшін екі бағанды сызғышпен қатар қарап шықтың."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "This time you start by looking for a truck number that appears twice on the afternoon list. There isn't one. You move to the totals.",
+                "ru": "Первым делом ты ищешь в дневном списке повторный номер машины. Совпадений на этот раз нет. Можно переходить к суммам.",
+                "kk": "Әуелі түстен кейінгі тізімнен қайталанған көлік нөмірін іздедің. Бұл жолы ондай жоқ. Енді қосындыға көшесің."
+              }
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Accepted, cubic metres",
+              "ru": "Принято, кубометры",
+              "kk": "Қабылданды, текше метр"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "First 6, total 6",
+                  "ru": "Первая 6, всего 6",
+                  "kk": "Бірінші 6, барлығы 6"
+                }
+              },
+              {
+                "text": {
+                  "en": "Second 6, total 12",
+                  "ru": "Вторая 6, всего 12",
+                  "kk": "Екінші 6, барлығы 12"
+                }
+              },
+              {
+                "text": {
+                  "en": "Third 6, total 18",
+                  "ru": "Третья 6, всего 18",
+                  "kk": "Үшінші 6, барлығы 18"
+                }
+              },
+              {
+                "text": {
+                  "en": "Fourth 6, total 23",
+                  "ru": "Четвёртая 6, всего 23",
+                  "kk": "Төртінші 6, барлығы 23"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "17:48",
+          "title": {
+            "en": "A bottle in two bags",
+            "ru": "Бутылка в двух пакетах",
+            "kk": "Екі қаптағы бөтелке"
+          },
+          "place": "site",
+          "situation": {
+            "en": "Askar meets you at the waiting point to collect his copy. His bottle now wears two clear bags. Inside the second one is a very dry biscuit.",
+            "ru": "Аскар встречает тебя в зоне ожидания за своей копией. На бутылке теперь два прозрачных пакета. Во втором ещё и очень сухое печенье.",
+            "kk": "Асқар көшірмесін алу үшін күту орнында қарсы алды. Бөтелкеге екі мөлдір қалта кигізіпті. Екіншісінде қытырлақ печенье де бар."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Askar, mixer driver",
+              "ru": "Аскар, водитель бетоновоза",
+              "kk": "Асқар, бетон тасушы жүргізуші"
+            },
+            "line": {
+              "en": "Two visits, one biscuit. Did the second trip count?",
+              "ru": "Два приезда, одно печенье. Второй рейс хоть засчитали?",
+              "kk": "Екі сапар, бір печенье. Екінші сапар есепке кірді ме?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show him the confirmed entry for 512",
+                "ru": "Показать подтверждённую запись о 512",
+                "kk": "512 туралы расталған жазбаны көрсету"
+              },
+              "reply": {
+                "en": "Now that's a number I like.",
+                "ru": "Вот это мне цифра нравится.",
+                "kk": "Мына сан маған ұнайды."
+              },
+              "feedback": {
+                "en": "He checks the time carefully. Your next walk to the lab starts a little later and with half a biscuit.",
+                "ru": "Он внимательно сверяет время. В лабораторию ты выходишь чуть позже и с половинкой печенья.",
+                "kk": "Уақытты мұқият тексерді. Зертханаға сәл кешірек, жарты печеньемен шығасың."
+              },
+              "fact": {
+                "en": "Different teams may rely on the same delivery time for their reports.",
+                "ru": "Одна отметка времени бывает нужна в отчётах разных команд.",
+                "kk": "Бір уақыт белгісі бірнеше топтың есебіне қажет болуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Help him separate the two trip copies before he leaves",
+                "ru": "Помочь разложить копии двух рейсов перед отъездом",
+                "kk": "Кетерінде екі сапар көшірмесін бөліп салуға көмектесу"
+              },
+              "reply": {
+                "en": "The dry one goes beside the biscuit.",
+                "ru": "Сухая поедет с печеньем.",
+                "kk": "Құрғағы печеньемен бірге барады."
+              },
+              "feedback": {
+                "en": "One copy has the rejection note, the other confirms acceptance. The file is tidy. Your hands are full of crumbs.",
+                "ru": "На одной копии отказ, на другой приёмка. В бумагах порядок, руки в крошках.",
+                "kk": "Бір көшірмеде бас тарту, екіншісінде қабылдау белгісі бар. Құжат реттелді, қолың қиқымға толды."
+              },
+              "fact": {
+                "en": "A rejected load still leaves paperwork behind. They can explain why a second trip was necessary.",
+                "ru": "Даже у непринятой поставки остаются документы. По ним можно понять, зачем понадобился второй рейс.",
+                "kk": "Қабылданбаған жүктің де құжаты қалады. Олардан екінші сапар неге керек болғанын білуге болады."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "spoon",
+              "text": {
+                "en": "Askar has seen your drawing of the spoon bridge. He suggests making a little truck out of the biscuit. Then he remembers he's hungry.",
+                "ru": "Аскар видел твой рисунок моста с ложкой. Предлагает вырезать из печенья бетоновоз. Потом вспоминает, что сам голодный.",
+                "kk": "Асқар қасық көпірінің суретін көрді. Печеньеден бетон таситын көлік жасап көрейік дейді. Сосын қарны ашқанын есіне алды."
+              }
+            },
+            {
+              "unless": "spoon",
+              "text": {
+                "en": "Yerlan has tried his number puzzle on Askar too. Askar got it right on the first try and claims the biscuit as his prize.",
+                "ru": "Ерлан успел загадать свою задачку с номерами и Аскару. Аскар угадал с первого раза и считает печенье законным призом.",
+                "kk": "Ерлан сан жұмбағын Асқарға да жасырып үлгеріпті. Асқар бірден тауып, печеньені өз жүлдем деп есептейді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:09",
+          "title": {
+            "en": "Empty result boxes",
+            "ru": "Пустые графы результатов",
+            "kk": "Нәтиже орны бос"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "Today's samples have codes and times. The strength results are still blank. On the next shelf a much older set has its own report. What can you truthfully put in tonight's summary?",
+            "ru": "У сегодняшних образцов есть коды и время. Результатов проверки прочности ещё нет. На соседней полке у старого комплекта свой отчёт. Что можно честно записать в сводку на вечер?",
+            "kk": "Бүгінгі үлгілердің коды мен уақыты бар. Беріктік нәтижесі әлі жоқ. Көрші сөреде бұрынғы үлгілердің өз есебі тұр. Кешкі қорытындыға нені анық жаза аласың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Use the old results for today",
+                "ru": "Перенести старые результаты на сегодня",
+                "kk": "Ескі нәтижелерді бүгінге көшіру"
+              },
+              "feedback": {
+                "en": "Which samples do the codes on that report belong to?",
+                "ru": "К каким образцам относятся коды в том отчёте?",
+                "kk": "Ол есептегі кодтар қай үлгілердікі?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Record sample collection and mark results as pending",
+                "ru": "Записать отбор образцов и отметить, что результатов ждут",
+                "kk": "Үлгі алынғанын жазып, нәтиже күтілетінін белгілеу"
+              },
+              "feedback": {
+                "en": "The line looks unfinished because the work is unfinished. You add a place for the future report number.",
+                "ru": "Строка выглядит незаконченной, как и сама работа. Ты оставляешь место для номера будущего протокола.",
+                "kk": "Жұмыс аяқталмаған соң жол да толық емес. Болашақ хаттама нөміріне орын қалдырасың."
+              },
+              "fact": {
+                "en": "Some material tests give results well after the day of the pour. The sample may spend a long time in the lab before a test.",
+                "ru": "Результаты некоторых испытаний материалов получают гораздо позже дня заливки. До самого испытания образец может долго находиться в лаборатории.",
+                "kk": "Кейбір материал сынағының нәтижесі бетон құйылған күннен әлдеқайда кеш шығады. Сынаққа дейін үлгі зертханада ұзақ жатуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Write zero for strength",
+                "ru": "Записать ноль в графу прочности",
+                "kk": "Беріктік бағанына нөл жазу"
+              },
+              "feedback": {
+                "en": "Zero would be a measured value. Has anyone measured it yet?",
+                "ru": "Ноль был бы результатом измерения. Его уже получили?",
+                "kk": "Нөл өлшенген мән болар еді. Оны өлшеп үлгерді ме?"
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "copy",
+              "text": {
+                "en": "You find the same order code at the top of the lab page and at the very edge of your broad print. The rest of the two pages looks nothing alike.",
+                "ru": "Вверху лабораторного листа тот же код заказа, что с краю твоей широкой распечатки. В остальном два листа совсем не похожи.",
+                "kk": "Зертхана парағының басында кең қағазыңның шетіндегі тапсырыс коды тұр. Қалған жері бір-біріне мүлде ұқсамайды."
+              }
+            },
+            {
+              "unless": "copy",
+              "text": {
+                "en": "The last strip on your board could almost move into the done column. You write down exactly which results you still have to wait for.",
+                "ru": "Последнюю полоску на доске уже очень хочется сдвинуть в графу «готово». Ты записываешь, каких именно результатов ещё ждать.",
+                "kk": "Тақтадағы соңғы жолақты «дайын» бағанына жылжытқың келеді. Әлі қандай нәтиже күтетініңді жазып қойдың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "title": {
+            "en": "A crescent moon",
+            "ru": "Месяц на боку",
+            "kk": "Бүйірдегі ай"
+          },
+          "place": "lab",
+          "situation": {
+            "en": "You find the older cube with the crescent again. The lab log has a neat little drawing beside its code. Two other samples have similar marks. Without the codes they look like triplets.",
+            "ru": "Снова попадается старый кубик с полумесяцем. В журнале рядом с кодом аккуратный рисунок. Ещё два образца с похожими отметинами. Без кодов все трое как близнецы.",
+            "kk": "Ай таңбалы ескі текше қайта кездесті. Журналда кодының жанында шағын сурет бар. Тағы екі үлгіде ұқсас іздер бар. Кодсыз үшеуі үшемдей."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sketch the shelf layout for the handover sheet",
+                "ru": "Зарисовать расположение на полке для передачи смены",
+                "kk": "Ауысым парағына сөредегі ретін салып қою"
+              },
+              "feedback": {
+                "en": "The next team can find the right row quickly. You date the sketch because the shelf will change tomorrow.",
+                "ru": "Следующая смена быстро найдёт ряд. Ты ставишь дату, завтра на полке всё уже будет иначе.",
+                "kk": "Келесі топ қатарды тез табады. Ертең сөредегі рет өзгеретіндіктен, күнін жазып қойдың."
+              },
+              "fact": {
+                "en": "A dated sketch can help people find samples in storage.",
+                "ru": "Схема с датой помогает отыскать образцы на хранении.",
+                "kk": "Күні жазылған сызба сақтаудағы үлгілерді табуға көмектеседі."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read every new code against the register once more",
+                "ru": "Ещё раз сверить каждый новый код с журналом",
+                "kk": "Әр жаңа кодты журналмен тағы салыстыру"
+              },
+              "feedback": {
+                "en": "Nothing is missing. Your eyes water by the last row and the moon starts to look like a smile.",
+                "ru": "Всё на месте. К последней строке глаза слезятся, а полумесяц начинает походить на улыбку.",
+                "kk": "Бәрі орнында. Соңғы жолға жеткенде көзің жасаурап, ай күлімсірегендей көрінді."
+              },
+              "fact": {
+                "en": "Sometimes a long check ends with nothing to correct. That can be a pleasant end to a dull hour.",
+                "ru": "Иногда после долгой проверки исправлять нечего. После скучного часа это довольно приятный итог.",
+                "kk": "Кейде ұзақ тексерістен кейін түзететін ештеңе болмайды. Бір сарынды сағаттан кейін бұл жағымды нәтиже."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the lab to confirm how the next team will receive the results",
+                "ru": "Уточнить в лаборатории, как следующая смена получит результаты",
+                "kk": "Келесі топ нәтижені қалай алатынын зертханадан сұрау"
+              },
+              "feedback": {
+                "en": "A name and a contact go on the handover sheet. You have to fit them into the narrow margin the crescent was going to occupy.",
+                "ru": "В листе передачи появляются имя и контакт. Их приходится уместить на узком поле, куда так хотелось срисовать этот полумесяц.",
+                "kk": "Тапсыру парағына аты мен байланыс дерегі қосылды. Оларды айдың суретін салғың келген тар жиекке сыйғызуға тура келді."
+              },
+              "fact": {
+                "en": "Some checks pass between several shifts before there is a final answer.",
+                "ru": "Иногда проверка переходит от смены к смене, прежде чем появится результат.",
+                "kk": "Кей тексеру нәтижесі шыққанша бірнеше ауысымнан өтеді."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "18:51",
+          "if": "call",
+          "title": {
+            "en": "One last tick",
+            "ru": "Последняя галочка",
+            "kk": "Соңғы белгі"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The site lead confirms the pour is complete and care of the new concrete has been handed over. Daniyar opens his clipboard. There's a dried splash in the shape of a map on the back.",
+            "ru": "Руководитель площадки подтверждает завершение заливки и передачу ухода за бетоном следующей группе. Данияр открывает планшет. На обороте засохшая брызга в форме карты.",
+            "kk": "Алаң басшысы құю бітіп, бетон күтімі келесі топқа тапсырылғанын растады. Данияр тақтасын ашты. Артында картаға ұқсайтын кепкен тамшы бар."
+          },
+          "visitor": {
+            "id": "inspector",
+            "name": {
+              "en": "Daniyar, safety inspector",
+              "ru": "Данияр, инспектор по безопасности",
+              "kk": "Данияр, қауіпсіздік инспекторы"
+            },
+            "line": {
+              "en": "What should we keep from the rain delay for the next briefing?",
+              "ru": "Что из истории с дождём оставить на следующий инструктаж?",
+              "kk": "Жаңбыр кезінен келесі нұсқамаға нені қалдырайық?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show the time between the last drop and the signed review",
+                "ru": "Показать промежуток между последней каплей и итогом осмотра",
+                "kk": "Соңғы тамшы мен тексеру қорытындысының арасын көрсету"
+              },
+              "reply": {
+                "en": "I'll find the exact times. No guesses.",
+                "ru": "Точное время найду. На глаз не будем.",
+                "kk": "Нақты уақытын табам. Шамаламайық."
+              },
+              "feedback": {
+                "en": "The timeline makes the wait visible. You have to explain that next time the gap may be different. Daniyar makes a note of that beside the times.",
+                "ru": "На ленте пауза видна. Нужно пояснить, что в следующий раз она может оказаться другой. Данияр пишет это рядом с отметками времени.",
+                "kk": "Уақыт жолағында үзіліс көрінеді. Келесіде оның ұзақтығы басқа болуы мүмкін екенін түсіндіру керек. Данияр оны уақыт белгілерінің жанына жазды."
+              },
+              "fact": {
+                "en": "One day's timeline cannot set a rule for every weather delay.",
+                "ru": "По одному дню нельзя задать срок для всех остановок из-за погоды.",
+                "kk": "Бір күнге қарап ауа райына байланысты барлық үзілістің ұзақтығын белгілеуге болмайды."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Turn the two notices into a short dialogue for the crew",
+                "ru": "Собрать из двух объявлений короткий диалог для бригады",
+                "kk": "Екі хабардан топқа шағын диалог құрау"
+              },
+              "reply": {
+                "en": "I'll be the rain. I have the right coat.",
+                "ru": "Я буду дождём. У меня пальто подходящее.",
+                "kk": "Жаңбыр мен болайын. Пальтом сай келеді."
+              },
+              "feedback": {
+                "en": "His serious face makes you laugh. A rehearsal takes ten minutes you meant to spend sitting quietly.",
+                "ru": "От его серьёзного лица ты смеёшься. Репетиция съедает десять минут, которые хотелось посидеть в тишине.",
+                "kk": "Оның салмақты жүзіне күліп жібердің. Тыныш отырғың келген он минут жаттығуға кетті."
+              },
+              "fact": {
+                "en": "A short rehearsal can bring out questions a written note misses.",
+                "ru": "На репетиции возникают вопросы, которых не видно в тексте.",
+                "kk": "Жаттығуда мәтіннен байқалмайтын сұрақтар шығады."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "call",
+              "text": {
+                "en": "Daniyar still has the note he made during your call. Beside each reply is a time, and beside the very last one a tiny drawing of a phone.",
+                "ru": "Данияр сохранил листок с твоего звонка. У каждого ответа своё время, а у последнего ещё и крошечный телефон, нарисованный ручкой.",
+                "kk": "Данияр қоңырау кезіндегі қағазды сақтапты. Әр жауаптың уақыты бар. Соңғысының жанына қаламмен кішкентай телефон салыпты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:51",
+          "unless": "call",
+          "title": {
+            "en": "A sheet that went for a swim",
+            "ru": "Промокший список",
+            "kk": "Су болған тізім"
+          },
+          "place": "trailer",
+          "situation": {
+            "en": "The pour has finished and the site lead confirms that care of the new concrete has passed to the next team. Daniyar has brought the written replies from the door. One time has almost washed away under a muddy print.",
+            "ru": "Заливка завершена. Руководитель площадки подтверждает передачу ухода за бетоном следующей группе. Данияр приносит список письменных ответов с двери. Под мокрым следом от ботинка почти исчезло время одного ответа.",
+            "kk": "Құю бітті. Алаң басшысы бетон күтімі келесі топқа берілгенін растады. Данияр есіктегі жазбаша жауаптар тізімін әкелді. Су аяқкиім ізінің астында бір жауаптың уақыты көрінбей қалыпты."
+          },
+          "visitor": {
+            "id": "inspector",
+            "name": {
+              "en": "Daniyar, safety inspector",
+              "ru": "Данияр, инспектор по безопасности",
+              "kk": "Данияр, қауіпсіздік инспекторы"
+            },
+            "line": {
+              "en": "The original message is safe. How do we keep this copy useful for the next briefing?",
+              "ru": "Исходное сообщение цело. Как сохранить эту копию для следующего инструктажа?",
+              "kk": "Бастапқы хабар аман. Осы көшірмені келесі нұсқамаға қалай сақтаймыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Attach the original timed reply and mark the damaged line on the sheet",
+                "ru": "Приложить исходный ответ со временем и пометить пострадавшую строку на листе",
+                "kk": "Уақыты бар бастапқы жауапты тіркеп, қағаздағы бүлінген жолды белгілеу"
+              },
+              "reply": {
+                "en": "All right. The boot can stay anonymous.",
+                "ru": "Договорились. Фамилию ботинка выяснять не будем.",
+                "kk": "Келістік. Етіктің иесін іздемей-ақ қояйық."
+              },
+              "feedback": {
+                "en": "Daniyar finds the message and reads it back. The last time is clear again, though tomorrow's folder will need a slightly bigger clip.",
+                "ru": "Данияр находит сообщение и читает вслух. Последнее время снова видно. Для завтрашней папки понадобится зажим чуть побольше.",
+                "kk": "Данияр хабарды тауып, дауыстап оқыды. Соңғы уақыт қайта анық көрінді. Ертеңгі бумаға үлкенірек қысқыш керек."
+              },
+              "fact": {
+                "en": "Keeping the original nearby makes a correction easier to check later.",
+                "ru": "Когда рядом есть исходная запись, следующей смене проще проверить исправление.",
+                "kk": "Бастапқы жазба жанында тұрса, келесі ауысымға түзетуді тексеру оңай."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a clean briefing copy from the messages and file the wet sheet with it",
+                "ru": "Собрать по сообщениям чистый лист для инструктажа и подшить с ним мокрый",
+                "kk": "Хабарлардан нұсқамаға таза парақ жасап, дымқылын қоса тігу"
+              },
+              "reply": {
+                "en": "I'll read the times. You tell me when I'm going too fast.",
+                "ru": "Я читаю время. Если начну тараторить, остановите.",
+                "kk": "Уақытын оқимын. Тез оқып кетсем, тоқтатыңыз."
+              },
+              "feedback": {
+                "en": "It takes twice as long as replacing one line. The result is easy to read even across the table, and the wet sheet dries beside the kettle.",
+                "ru": "Времени уходит вдвое больше, чем на одну строку. Зато теперь всё видно с другого конца стола. Промокший лист сохнет у чайника.",
+                "kk": "Бір жолға кететін уақыттан екі есе ұзақ болды. Есесіне үстелдің арғы шетінен де оқылады. Дымқыл парақ шәйнек жанында кеуіп тұр."
+              },
+              "fact": {
+                "en": "The copy used to explain a job can look quite different from the record kept for the archive.",
+                "ru": "Лист для объяснения работы может сильно отличаться по виду от записи, которая хранится в архиве.",
+                "kk": "Жұмысты түсіндіруге арналған парақ пен мұрағатта сақталатын жазбаның түрі бөлек болуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "19:12",
+          "title": {
+            "en": "A line through zero",
+            "ru": "Черта под нулём",
+            "kk": "Нөлдің астындағы сызық"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Sholpan Kanatovna places the morning zero above the evening 24. She draws a line under each. The paper ring is still on support 6 of the little bridge. It looks almost too small to hold today's noise.",
+            "ru": "Шолпан Канатовна кладёт лист с утренним нулём над вечерними 24. Подчёркивает оба числа. На шестой опоре макета всё ещё бумажное колечко. С трудом верится, сколько шума в нём уместилось.",
+            "kk": "Шолпан Қанатқызы таңғы нөлді кешкі 24-тің үстіне қойып, екеуінің астын сызды. Макеттің алтыншы тірегінде қағаз сақина әлі тұр. Осынша шу соған қалай сыйған десеңші."
+          },
+          "visitor": {
+            "id": "chief",
+            "name": {
+              "en": "Sholpan Kanatovna, chief engineer",
+              "ru": "Шолпан Канатовна, главный инженер",
+              "kk": "Шолпан Қанатқызы, бас инженер"
+            },
+            "line": {
+              "en": "Which change to our records would you like to try tomorrow?",
+              "ru": "Какую перемену в учёте вы предложите на завтра?",
+              "kk": "Ертең есеп жүргізуде қандай өзгеріс ұсынар едіңіз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Add a separate box for a replacement trip",
+                "ru": "Добавить отдельное поле для повторного рейса",
+                "kk": "Қайта келген сапарға бөлек орын қосу"
+              },
+              "reply": {
+                "en": "Let's try it on today's sheet first.",
+                "ru": "Сначала попробуем на сегодняшнем листе.",
+                "kk": "Алдымен бүгінгі парақта сынайық."
+              },
+              "feedback": {
+                "en": "The two visits by truck 27 finally sit side by side. The form gets wider than your favourite folder.",
+                "ru": "Два приезда машины 27 наконец рядом. Бланк стал шире твоей любимой папки.",
+                "kk": "27-көліктің екі сапары қатар тұр. Бланк сүйікті бумаңнан кең болып кетті."
+              },
+              "fact": {
+                "en": "Adding useful detail can make a form harder to handle.",
+                "ru": "Полезные подробности иногда делают бланк неудобнее.",
+                "kk": "Пайдалы мәлімет қосылса, бланкті қолдану қиындауы мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Propose a joint read-through with the plant before dispatch",
+                "ru": "Предложить совместную сверку с заводом до выезда",
+                "kk": "Жолға шығар алдында зауытпен бірге тексеруді ұсыну"
+              },
+              "reply": {
+                "en": "That means an earlier call. I'll take the first one.",
+                "ru": "Значит, звонить раньше. Первый звонок беру на себя.",
+                "kk": "Онда ертерек хабарласамыз. Алғашқы қоңырауды өзім шалам."
+              },
+              "feedback": {
+                "en": "The form stays short. You spend the last part of the meeting fitting a new call into two busy mornings.",
+                "ru": "Бланк остаётся коротким. Остаток встречи вы встраиваете новый звонок в два плотных утренних графика.",
+                "kk": "Бланк қысқа қалды. Жиынның соңын екі тығыз таңғы кестеге бір қоңырау сыйғызуға жұмсадыңдар."
+              },
+              "fact": {
+                "en": "A shared check needs time from both sides. A new step in the day can mean a new time in two calendars.",
+                "ru": "Совместная проверка требует времени у обеих сторон. Один новый шаг в работе может изменить сразу два расписания.",
+                "kk": "Бірге тексеруге екі жақтың да уақыты керек. Жұмыстағы бір жаңа қадам екі кестені қатар өзгертуі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "plant",
+              "text": {
+                "en": "The plant has asked for the same change on its own sheet. Sholpan Kanatovna lines up the two pages with the edge of her ruler.",
+                "ru": "Завод просит заодно внести изменение и в их бланк. Шолпан Канатовна ровняет оба листа по краю линейки.",
+                "kk": "Зауыт өз бланкісін де бірге өзгертуді сұрады. Шолпан Қанатқызы екі парақты сызғыш шетімен теңестірді."
+              }
+            },
+            {
+              "unless": "plant",
+              "text": {
+                "en": "One of the old truck lists has finally turned up behind the kettle. Sholpan Kanatovna writes cancelled across it in red.",
+                "ru": "Один старый список машин наконец нашёлся за чайником. Шолпан Канатовна пишет поперёк красным «Отменено».",
+                "kk": "Ескі көлік тізімінің бірі ақыры шәйнек артынан табылды. Шолпан Қанатқызы қызылмен көлденеңінен «Күші жойылды» деп жазды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:33",
+          "title": {
+            "en": "One stubborn staple",
+            "ru": "Упрямая скобка",
+            "kk": "Қыңыр қапсырма"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The last staple goes in sideways. You open the folder again. The morning rejection and the new acceptance are on opposite sides of a thick divider. Tomorrow someone will have to find both.",
+            "ru": "Последняя скобка входит боком. Ты опять раскрываешь папку. Утренний отказ и дневная приёмка по разные стороны толстого разделителя. Завтра кому-то искать оба листа.",
+            "kk": "Соңғы қапсырма қисық түсті. Буманы қайта ашасың. Таңғы бас тарту мен күндізгі қабылдаудың арасында қалың бөлгіш тұр. Ертең біреу екі парақты да іздейді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make matching tabs for the two trip records",
+                "ru": "Сделать парные закладки для двух записей о рейсах",
+                "kk": "Екі сапар жазбасына жұп бетбелгі жасау"
+              },
+              "feedback": {
+                "en": "The tabs stick out just far enough. Your last sticky note goes on a folder instead of your shopping list.",
+                "ru": "Закладки выглядывают ровно на палец. Последний стикер уходит на папку, список покупок писать уже не на чем.",
+                "kk": "Бетбелгілер бір елі шығып тұр. Соңғы жапсырма бумаға кетті, алатын заттарыңды жазатын қағаз қалмады."
+              },
+              "fact": {
+                "en": "A paper archive needs a way to find related pages. A simple tab can save several minutes of turning pages.",
+                "ru": "В бумажном архиве важно быстро находить связанные записи. Простая закладка иногда экономит несколько минут листания.",
+                "kk": "Қағаз мұрағатта өзара байланысты жазбаларды тез табу маңызды. Қарапайым бетбелгі бірнеше минут парақтаудан құтқарады."
+              },
+              "traits": [
+                "attention",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Add both page numbers to the index by truck number",
+                "ru": "Вписать обе страницы в указатель по номерам машин",
+                "kk": "Көлік нөмірлері тізіміне екі бетті де енгізу"
+              },
+              "feedback": {
+                "en": "You have to count the pages again. This time the number 27 takes you to both trips without a search.",
+                "ru": "Приходится пересчитать страницы. Зато теперь номер 27 выводит к обоим рейсам без поисков.",
+                "kk": "Беттерді қайта санауға тура келді. Енді 27 нөмірінен екі сапарды да бірден табасың."
+              },
+              "fact": {
+                "en": "Preparing an index takes time now and saves search time later.",
+                "ru": "Указатель требует времени при сборке и экономит его при поиске.",
+                "kk": "Көрсеткіш жасауға уақыт кетеді, кейін іздегенде уақыт үнемделеді."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "sign",
+              "text": {
+                "en": "A paper six peeks out of the folder like the neck of a curious goose. You fold the edge back before reaching for another staple.",
+                "ru": "Бумажная шестёрка выглядывает из папки, как шея любопытного гуся. Ты загибаешь край, прежде чем взяться за новую скобку.",
+                "kk": "Қағаз алты бумадан елгезек қаздың мойнындай созылып тұр. Келесі қапсырманы алмас бұрын шетін бүктедің."
+              }
+            },
+            {
+              "unless": "sign",
+              "text": {
+                "en": "The river bend on Yerlan's plan has become your quickest way to find the right drawing. You can see the pencil line even through the back.",
+                "ru": "По знакомому изгибу на плане Ерлана ты быстрее всего находишь нужный чертёж. Карандашная линия просвечивает даже с изнанки.",
+                "kk": "Ерлан жоспарындағы таныс иіннен керекті сызбаны тез табасың. Қарындаш сызығы парақтың сыртынан да көрінеді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:54",
+          "title": {
+            "en": "A bridge of sugar",
+            "ru": "Сахарный мост",
+            "kk": "Қант көпір"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Yerlan has sent a photo. The spoon now rests on two very serious stacks of sugar. Beside the bridge a small paper sign says 6, with a firm line underneath.",
+            "ru": "Ерлан прислал фото. Ложка теперь лежит на двух очень серьёзных башнях из сахара. Рядом с мостом маленькая бумажка с шестёркой, внизу жирная черта.",
+            "kk": "Ерлан сурет жіберді. Қасық енді екі мығым қант мұнарасының үстінде жатыр. Көпір жанында алты жазылған қағаз, астында қалың сызық бар."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Send a voice note thanking the bridge builders",
+                "ru": "Наговорить благодарность строителям моста",
+                "kk": "Көпір салғандарға дауыстап рақмет жазып жіберу"
+              },
+              "feedback": {
+                "en": "It takes three tries to get through without laughing. When the note goes out the office is quiet again.",
+                "ru": "Без смеха получается с третьей попытки. Сообщение улетает, в бюро снова тихо.",
+                "kk": "Үшінші ретте күлмей айттың. Хабар кетті, кеңсе қайта тынышталды."
+              },
+              "fact": {
+                "en": "Shared jokes can help a team let go of a long day.",
+                "ru": "Общие шутки помогают команде выдохнуть после длинного дня.",
+                "kk": "Ортақ әзіл ұзақ күннен кейін топтың тынығуына көмектеседі."
+              },
+              "traits": [
+                "empathy",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw a tiny river under the model on your desk",
+                "ru": "Нарисовать речку под макетом на столе",
+                "kk": "Үстелдегі макет астына кішкентай өзен салу"
+              },
+              "feedback": {
+                "en": "The blue line runs off the page. You leave the paper there and put the cap back on the pen.",
+                "ru": "Синяя линия убегает за край листа. Ты оставляешь бумагу на месте и закрываешь ручку.",
+                "kk": "Көк сызық парақ шетінен асып кетті. Қағазды орнында қалдырып, қаламның қақпағын жаптың."
+              },
+              "fact": {
+                "en": "Models can make large structures feel easier to understand. They're also useful when explaining a project to someone new.",
+                "ru": "На макете проще представить большое сооружение целиком. Ещё по нему удобно знакомить с проектом новичка.",
+                "kk": "Макет үлкен құрылысты тұтас елестетуге көмектеседі. Жобаға жаңа келген адамға да сонымен түсіндірген ыңғайлы."
+              },
+              "traits": [
+                "attention",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Leave a reminder to follow up the lab results and go home",
+                "ru": "Оставить напоминание про результаты лаборатории и уйти домой",
+                "kk": "Зертхана нәтижесін еске салатын жазба қалдырып, үйге қайту"
+              },
+              "feedback": {
+                "en": "The reminder covers the little bridge for a moment. You move it to the side. Now the river is visible.",
+                "ru": "Записка на секунду закрывает мостик. Ты сдвигаешь её вбок. Теперь видно реку.",
+                "kk": "Жазба көпірді бір сәт жауып қалды. Шетке жылжыттың. Енді өзен көрінеді."
+              },
+              "fact": {
+                "en": "The day of a pour can end long before all the records are complete.",
+                "ru": "День заливки заканчивается задолго до того, как собраны все результаты.",
+                "kk": "Құю күні барлық нәтиже жиналмай тұрып аяқталады."
+              },
+              "traits": [
+                "responsibility",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "spoon",
+              "text": {
+                "en": "Your drawing is in the corner with a sugar cube on each edge.",
+                "ru": "В углу твой рисунок, по краям прижат кусочками сахара.",
+                "kk": "Бұрышта сенің суретің, шеттерін қантпен бастырып қойыпты."
+              }
+            },
+            {
+              "unless": "spoon",
+              "text": {
+                "en": "There are two little numbers on the spoon handle, 418 and 481.",
+                "ru": "На ручке ложки два маленьких числа, 418 и 481.",
+                "kk": "Қасық сабында екі кішкентай сан бар, 418 және 481."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

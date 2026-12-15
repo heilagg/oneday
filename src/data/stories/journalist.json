@@ -665,6 +665,3588 @@
           ]
         }
       ]
+    },
+    {
+      "id": "journalist",
+      "title": {
+        "en": "Live on air",
+        "ru": "Прямой эфир",
+        "kk": "Тікелей эфир"
+      },
+      "summary": {
+        "en": "A snowstorm, two yellow buses and a video you need to put back on the right day before you go live.",
+        "ru": "Снегопад, два жёлтых автобуса и видео, которое до вечернего эфира нужно вернуть в его настоящий день.",
+        "kk": "Қарлы боран, екі сары автобус және кешкі эфирге дейін қай күні түсірілгенін анықтау керек бір видео."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "08:00",
+          "title": {
+            "en": "Before the snow",
+            "ru": "До снега",
+            "kk": "Қар жаумай тұрып"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "The city on the weather screen is disappearing under white dots. Outside there is still sunlight on the windows. Yerlan hands you a microphone with a grey furry cover. Tonight at seven you go live about the snowfall in Almaty.",
+            "ru": "На карте погоды город исчезает под белыми точками. За окном на стёклах ещё солнце. Ерлан протягивает микрофон с серой меховой насадкой. В семь вечера у тебя прямой эфир о снегопаде в Алматы.",
+            "kk": "Ауа райы картасында қала ақ нүктелер астында жоғалып барады. Терезе сыртында әйнекке әлі күн түсіп тұр. Ерлан сұр түкті қабы бар микрофон ұсынды. Кешкі жетіде Алматыдағы қар туралы тікелей эфирге шығасың."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "Get me something we can compare with tonight. Where do you start?",
+              "ru": "Привезите что-нибудь для сравнения с вечером. С чего начнёте?",
+              "kk": "Кешке салыстыратын бірдеңе түсіріп келіңіз. Неден бастайсыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Film a wide view of the square with a clock in frame",
+                "ru": "Снять общий план площади с часами в кадре",
+                "kk": "Алаңды сағатпен бірге алыстан түсіру"
+              },
+              "reply": {
+                "en": "Leave a few seconds for people to look around.",
+                "ru": "Дайте людям пару секунд оглядеться.",
+                "kk": "Жұрт қарап үлгерсін, бірнеше секунд қалдырыңыз."
+              },
+              "feedback": {
+                "en": "You pack a tripod. The wide view will show the ground clearly, but the bag is suddenly twice as heavy. The furry microphone sticks out like a grey tail.",
+                "ru": "Ты берёшь штатив. Покрытие площади будет хорошо видно, зато сумка вдруг становится вдвое тяжелее. Меховой микрофон торчит из неё серым хвостом.",
+                "kk": "Үштағанды аласың. Алаңның жері анық көрінеді, есесіне сөмкең бірден екі есе ауырлады. Түкті микрофон сұр құйрықтай қылтиып тұр."
+              },
+              "fact": {
+                "en": "A wide shot helps viewers understand where a story takes place. People can use the same landmarks to follow later changes.",
+                "ru": "Общий план помогает зрителю понять, где происходит событие. По знакомым ориентирам потом легче следить за переменами.",
+                "kk": "Жалпы көрініс оқиға орнын түсінуге көмектеседі. Кейін таныс белгілер арқылы өзгерісті байқау жеңіл."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ],
+              "sets": "wide"
+            },
+            {
+              "text": {
+                "en": "Collect the morning sounds and ask permission to use one voice",
+                "ru": "Записать утренние звуки и получить согласие на один голос",
+                "kk": "Таңғы дыбыстарды жазып, бір адамның дауысын қолдануға келісім алу"
+              },
+              "reply": {
+                "en": "Bring the headphones. The left one squeaks.",
+                "ru": "Возьмите наушники. Левый пищит.",
+                "kk": "Құлаққапты алыңыз. Сол жағы шиқылдайды."
+              },
+              "feedback": {
+                "en": "The bag is light. You have to listen carefully to tell the city apart from the left ear of your headphones.",
+                "ru": "Сумка лёгкая. Теперь надо на слух отличать город от левого уха наушников.",
+                "kk": "Сөмке жеңіл. Енді қаланың дыбысын құлаққаптың сол жағынан шыққан үннен ажырату керек."
+              },
+              "fact": {
+                "en": "Location sound can tell a story even with the screen turned off. A quiet pause can be just as useful as a loud sound.",
+                "ru": "Звуки с места могут рассказать историю и с выключенным экраном. Пауза в шуме иногда говорит не меньше, чем сам шум.",
+                "kk": "Оқиға орнындағы дыбыс экран өшіп тұрса да көп нәрсе айтады. Кейде шу басылған сәттің өзі көп нәрсе айтады."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:21",
+          "title": {
+            "en": "A yellow corner",
+            "ru": "Жёлтый уголок",
+            "kk": "Сары бұрыш"
+          },
+          "place": "square",
+          "situation": {
+            "en": "Timur is crouching by the fountain with his camera. The yellow coffee kiosk fits neatly between two branches. A flock of birds lands on the bench as if they booked it.",
+            "ru": "Тимур присел с камерой у фонтана. Жёлтый кофейный киоск аккуратно влез между ветками. На лавку садится стая птиц, будто у них бронь.",
+            "kk": "Тимур субұрқақ жанында камерамен жүрелеп отыр. Екі бұтақ арасына сары кофе дүңгіршегі дәл сыйды. Орындыққа алдын ала орын алғандай бір топ құс қонды."
+          },
+          "visitor": {
+            "id": "cameraman",
+            "name": {
+              "en": "Timur, cameraman",
+              "ru": "Тимур, оператор",
+              "kk": "Тимур, оператор"
+            },
+            "line": {
+              "en": "I have a perfect shot. And the back of somebody's head in the middle.",
+              "ru": "Кадр идеальный. И чей-то затылок в самом центре.",
+              "kk": "Кадр керемет. Дәл ортасында біреудің желкесі тұр."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Wait for a clear view and record the time",
+                "ru": "Дождаться свободного кадра и записать время",
+                "kk": "Кадр босағанша күтіп, уақытын жазу"
+              },
+              "reply": {
+                "en": "There go my birds. All of them. Even the one with the fancy walk.",
+                "ru": "Вот и птицы улетели. Все. Даже та, с походочкой.",
+                "kk": "Құстарым ұшып кетті. Бәрі. Сәнденіп жүргені де кетті."
+              },
+              "feedback": {
+                "en": "At 08:24 you have a clean shot of dry paving. The bench looks sadly ordinary.",
+                "ru": "В 08:24 у тебя чистый кадр сухой плитки. Лавка стала до обидного обычной.",
+                "kk": "08:24-те құрғақ тас төсеніш анық түсті. Орындық тым қарапайым болып қалды."
+              },
+              "fact": {
+                "en": "Time notes help an editor put pictures in order. A wrong order can make an event look like the cause of something earlier.",
+                "ru": "Отметки времени помогают при монтаже выстроить кадры по порядку. Иначе легко принять за причину то, что случилось позже.",
+                "kk": "Уақыт белгілері монтажда кадрларды реттеуге көмектеседі. Әйтпесе кейін болған оқиғаны себеп деп ойлап қалу оңай."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask for a lower angle with the birds and the paving",
+                "ru": "Попросить снять ниже, чтобы остались птицы и плитка",
+                "kk": "Құстар мен тас көрінетіндей төменірек түсіруді сұрау"
+              },
+              "reply": {
+                "en": "My knees send their regards.",
+                "ru": "Колени передают привет.",
+                "kk": "Тіземнен сәлем."
+              },
+              "feedback": {
+                "en": "A row of pink feet crosses a dry stone at 08:24. The kiosk is now only a stripe of yellow.",
+                "ru": "Ряд розовых лапок пересекает сухую плитку в 08:24. От киоска остаётся жёлтая полоска.",
+                "kk": "08:24-те құрғақ тастың үстімен қызғылт аяқтар өтті. Дүңгіршектен сары жолақ қана қалды."
+              },
+              "fact": {
+                "en": "A camera angle changes what a viewer can recognise. A lower camera can make a very small thing look important.",
+                "ru": "От ракурса зависит, что зритель узнает в кадре. Если опустить камеру, даже мелочь может стать главной в кадре.",
+                "kk": "Көрерменнің нені танитыны камера бұрышына байланысты. Камераны төмен түсірсең, ұсақ нәрсе кадрда басты орын алады."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "wide",
+              "text": {
+                "en": "The tripod you carried all the way here fits neatly between two paving stones. The clock above the kiosk sits at the very edge of the picture.",
+                "ru": "Штатив, который ты тащишь через всю площадь, удачно встаёт между плитками. Часы над киоском на самом краю кадра.",
+                "kk": "Алаң бойы көтеріп келген үштағаның тастар арасына дәл тұрды. Дүңгіршек үстіндегі сағат кадрдың ең шетінде."
+              }
+            },
+            {
+              "unless": "wide",
+              "text": {
+                "en": "Through the headphones you hear coffee being made behind the birds. Even with your eyes shut you know exactly where the kiosk is.",
+                "ru": "В наушниках за птичьими голосами слышно, как готовят кофе. Даже с закрытыми глазами ты точно знаешь, где киоск.",
+                "kk": "Құлаққапта құстардың артынан кофе дайындаған дыбыс естіледі. Көзіңді жұмсаң да дүңгіршектің қайда екенін білесің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "08:42",
+          "title": {
+            "en": "A whistle in a pocket",
+            "ru": "Свисток в кармане",
+            "kk": "Қалтадағы ысқырық"
+          },
+          "place": "square",
+          "situation": {
+            "en": "Seit ata takes a little clay bird out of his coat. One breath and the real birds answer from the tree. He used to bring it here to call his grandchildren for lunch.",
+            "ru": "Сеит ата достаёт из пальто глиняную птичку. Один выдох, и с дерева отвечают настоящие. Когда-то он так звал внуков обедать на площади.",
+            "kk": "Сейіт ата пальтосынан саздан жасалған құс шығарды. Бір үрлеп еді, ағаштан шын құстар жауап берді. Бұрын алаңда немерелерін түскі асқа осылай шақырады екен."
+          },
+          "visitor": {
+            "id": "elder",
+            "name": {
+              "en": "Seit ata, resident",
+              "ru": "Сеит ата, житель района",
+              "kk": "Сейіт ата, аудан тұрғыны"
+            },
+            "line": {
+              "en": "You can record the bird. My singing costs extra.",
+              "ru": "Птичку записывайте. Сам я пою за отдельную плату.",
+              "kk": "Құсты жаза беріңіз. Өзім бөлек ақыға ән айтамын."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask to record his story too, with his first name only",
+                "ru": "Попросить записать и рассказ, назвав только имя",
+                "kk": "Тек атын атап, әңгімесін де жазуға рұқсат сұрау"
+              },
+              "reply": {
+                "en": "All right. Let me swallow my tea first.",
+                "ru": "Ладно. Дайте только чай проглотить.",
+                "kk": "Жарайды. Шайымды жұтып алайын."
+              },
+              "feedback": {
+                "en": "He agrees and tells it in one breath. Now you need to find room for a whole sentence in a very short report.",
+                "ru": "Он соглашается и рассказывает на одном дыхании. Теперь в коротком сюжете надо найти место целому предложению.",
+                "kk": "Келісіп, бір деммен айтып берді. Енді қысқа сюжетке тұтас сөйлем сыйғызуың керек."
+              },
+              "fact": {
+                "en": "Agreeing how to introduce a speaker can make an interview easier. Some people relax as soon as they know what will go on air.",
+                "ru": "Если заранее договориться о представлении, человеку легче говорить. Некоторые расслабляются, как только узнают, что попадёт в эфир.",
+                "kk": "Қалай таныстыратыныңды алдын ала келіссең, адамға сөйлеу жеңіл. Кей адам эфирге не шығатынын білсе, бірден еркін сөйлейді."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ],
+              "sets": "voice"
+            },
+            {
+              "text": {
+                "en": "Record just the whistle and the answering birds",
+                "ru": "Записать только свист и ответ птиц",
+                "kk": "Тек ысқырық пен құстардың жауабын жазу"
+              },
+              "reply": {
+                "en": "Now listen. That last one is showing off.",
+                "ru": "Слушайте. Последняя-то красуется.",
+                "kk": "Тыңдаңыз. Соңғысы мақтанып тұр."
+              },
+              "feedback": {
+                "en": "You get a bright clean sound. Without his story someone will have to explain the clay bird. Seit ata waves goodbye with one wing.",
+                "ru": "Звук чистый и звонкий. Без рассказа придётся отдельно объяснить, откуда тут глиняная птичка. На прощание Сеит ата машет тебе крылышком.",
+                "kk": "Дыбыс таза әрі сыңғырлаған. Әңгімесіз саз құстың қайдан шыққанын бөлек түсіндіру керек. Сейіт ата қоштасып, саған құстың қанатын бұлғады."
+              },
+              "fact": {
+                "en": "A few seconds of sound may need context to make sense.",
+                "ru": "Даже нескольким секундам звука бывает нужно пояснение.",
+                "kk": "Бірнеше секундтық дыбысқа да түсінік қажет болуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "09:03",
+          "title": {
+            "en": "Dry where?",
+            "ru": "Где сухо?",
+            "kk": "Қай жер құрғақ?"
+          },
+          "place": "square",
+          "situation": {
+            "en": "Your picture shows dry paving in one part of the square at 08:24. The forecast says snow later. Choose the caption the picture alone supports.",
+            "ru": "На записи сухая плитка в одной части площади в 08:24. По прогнозу позже снег. Выбери подпись, которую подтверждает сам кадр.",
+            "kk": "Жазбада 08:24-те алаңның бір бөлігіндегі тас құрғақ. Болжам бойынша кейін қар жауады. Кадрдың өзі растайтын жазуды таңда."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say all streets in Almaty are dry",
+                "ru": "Сказать, что во всём Алматы сухие улицы",
+                "kk": "Алматының барлық көшесі құрғақ деу"
+              },
+              "feedback": {
+                "en": "How many streets fit inside this shot?",
+                "ru": "Сколько улиц поместилось в кадр?",
+                "kk": "Кадрға неше көше сыйды?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Write that this part of the square was dry at 08:24",
+                "ru": "Написать, что здесь на площади в 08:24 было сухо",
+                "kk": "Алаңның осы тұсы 08:24-те құрғақ болды деп жазу"
+              },
+              "feedback": {
+                "en": "The caption is modest. Three hours from now those little numbers will matter more than the birds. You save the time in the file name as well.",
+                "ru": "Подпись скромная. Через три часа маленькие цифры будут важнее всех птиц. На всякий случай время попадает и в имя файла.",
+                "kk": "Қарапайым жазу. Үш сағаттан соң осы кішкентай сандар құстардан да маңызды болады. Уақытты файл атына да қосып қойдың."
+              },
+              "fact": {
+                "en": "A picture is evidence for a particular place and moment. The area outside the picture can look different.",
+                "ru": "Кадр подтверждает то, что видно в конкретном месте в конкретный момент. За краем кадра всё может выглядеть иначе.",
+                "kk": "Кадр белгілі сәт пен жерде көрінгенді растайды. Кадрдан тыс көрініс мүлдем бөлек болуы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Announce that the forecast is wrong",
+                "ru": "Объявить прогноз ошибочным",
+                "kk": "Болжам қате деп жариялау"
+              },
+              "feedback": {
+                "en": "When is the snow expected? Compare that with the time of filming.",
+                "ru": "Когда обещали снег? Сравни со временем съёмки.",
+                "kk": "Қар қашан жауады деген еді? Түсірген уақытпен салыстыр."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "wide",
+              "text": {
+                "en": "The little clock above the kiosk is at the edge of the frame. You can just make out which line the long hand has reached.",
+                "ru": "Часы над киоском с самого края кадра. Если прищуриться, можно разглядеть, до какой чёрточки дошла длинная стрелка.",
+                "kk": "Дүңгіршек үстіндегі сағат кадр шетінде тұр. Үңілсең, ұзын тіл қай сызыққа жеткенін көресің."
+              }
+            },
+            {
+              "unless": "wide",
+              "text": {
+                "en": "You begin each recording by saying the time and place. How did your voice sound so awake before nine in the morning?",
+                "ru": "В начале каждой записи ты называешь время и место. Откуда в твоём голосе до девяти утра столько бодрости?",
+                "kk": "Әр жазбаның басында уақыт пен орынды айтасың. Таңғы тоғызға дейін даусың қайдан сонша сергек болған?"
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:24",
+          "title": {
+            "en": "The first white line",
+            "ru": "Первая белая полоса",
+            "kk": "Алғашқы ақ жолақ"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Back at the desk a white line grows along the outside of the window. Phones are already buzzing. A local blogger called Max has posted a clip of a yellow bus buried in snow. The title says twenty people are stuck inside.",
+            "ru": "На внешнем краю окна редакции растёт белая полоска. Телефоны уже гудят. Местный блогер Макс выложил ролик с жёлтым автобусом в сугробе. По заголовку в салоне застряли двадцать человек.",
+            "kk": "Редакция терезесінің сыртында ақ жолақ қалыңдап келеді. Телефондар безілдеп кетті. Жергілікті блогер Макс қарға батқан сары автобус видеосын салды. Атауында ішінде жиырма адам қалып қойды дейді."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "Don't repeat the number on air. Which end of this thread do you want?",
+              "ru": "Цифру в эфир не даём. За какой конец ниточки возьмётесь?",
+              "kk": "Санды эфирде айтпаймыз. Қай ұшынан бастайсыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask Max for the original video and who filmed it",
+                "ru": "Запросить у Макса оригинал и спросить, кто снимал",
+                "kk": "Макстан бастапқы видеоны сұрап, кім түсіргенін білу"
+              },
+              "reply": {
+                "en": "I'll check with the city while you do.",
+                "ru": "Я пока свяжусь с городом.",
+                "kk": "Оған дейін мен қалаға хабарласамын."
+              },
+              "feedback": {
+                "en": "Max reads the message immediately. The three typing dots come and go for an uncomfortable length of time.",
+                "ru": "Макс читает сразу. Три точки набора текста то появляются, то исчезают мучительно долго.",
+                "kk": "Макс бірден оқыды. Хабар теріп жатқан үш нүкте бір көрініп, бір жоғалып, біраз күттірді."
+              },
+              "fact": {
+                "en": "A person who posts a clip may have received it from someone else. The search for the first recording can take hours.",
+                "ru": "Тот, кто выложил ролик, мог получить его от другого человека. Иногда на поиски первой записи уходят часы.",
+                "kk": "Видео салған адам оны басқа біреуден алуы мүмкін. Алғашқы жазбаны іздеуге кейде бірнеше сағат кетеді."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ],
+              "sets": "source"
+            },
+            {
+              "text": {
+                "en": "Find the street using visible public landmarks",
+                "ru": "Установить улицу по видимым городским ориентирам",
+                "kk": "Көрінген қала белгілерінен көшені анықтау"
+              },
+              "reply": {
+                "en": "I'll ask Max for the file. Send me the street when you have it.",
+                "ru": "Файл у Макса попрошу я. Улицу сразу пришлите.",
+                "kk": "Файлды Макстан өзім сұраймын. Көшені тапсаңыз, жіберіңіз."
+              },
+              "feedback": {
+                "en": "Two cream buildings and a row of firs match a street near the square. Many other details are hidden in snow.",
+                "ru": "Два светлых дома и ряд елей похожи на улицу у площади. Многое другое скрыто под снегом.",
+                "kk": "Екі ақшыл үй мен шыршалар алаң жанындағы көшеге ұқсайды. Өзге белгілерді қар басқан."
+              },
+              "fact": {
+                "en": "Landmarks can suggest a location without settling the date. A street can look much the same from one winter to the next.",
+                "ru": "По ориентирам можно предположить место, но дата останется под вопросом. От зимы к зиме одна улица может почти не меняться.",
+                "kk": "Белгілерден орынды болжауға болады, күні әлі белгісіз қалады. Бір қыстан келесі қысқа дейін көше сол күйі қалуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "voice",
+              "text": {
+                "en": "The first name on your morning recording is still just a pencil note. You type it out carefully in both languages used in the captions.",
+                "ru": "Имя на утренней записи пока подписано карандашом. Ты аккуратно набираешь его на обоих языках, на которых пойдут субтитры.",
+                "kk": "Таңғы жазбадағы есім әзірге қарындашпен жазылған. Оны субтитр шығатын екі тілде мұқият тересің."
+              }
+            },
+            {
+              "unless": "voice",
+              "text": {
+                "en": "The whistle and the birds are on a track of their own. You mark it so no one will add a name to a sound by mistake.",
+                "ru": "Свист и голоса птиц лежат на отдельной дорожке. Ты помечаешь её, чтобы никто по ошибке не подписал свист человеческим именем.",
+                "kk": "Ысқырық пен құстар үні бөлек дыбыс жолында. Біреу байқамай құс үніне адам атын жазбасын деп белгіледің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:45",
+          "title": {
+            "en": "How many sources?",
+            "ru": "Сколько источников?",
+            "kk": "Неше дереккөз?"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Three accounts show the same twelve seconds. Read how each got the video. How many separate recordings do you actually have?",
+            "ru": "Три аккаунта показывают одни и те же двенадцать секунд. Прочитай, откуда у каждого ролик. Сколько у тебя разных записей?",
+            "kk": "Үш парақшада бірдей он екі секунд көрсетілген. Әрқайсысы видеоны қайдан алғанын оқы. Қолыңда неше бөлек жазба бар?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Count one recording behind all three posts",
+                "ru": "Насчитать одну исходную запись у трёх публикаций",
+                "kk": "Үш жазбаға ортақ бір видео санау"
+              },
+              "feedback": {
+                "en": "Three arrows on your board lead to the same little square. Who made it is still a mystery. You write the one question the arrows can't answer underneath.",
+                "ru": "Три стрелки на доске ведут к одному квадратику. Кто снял, всё ещё загадка. Снизу ты пишешь вопрос, на который стрелки не отвечают.",
+                "kk": "Тақтадағы үш жебе бір шаршыға әкелді. Кім түсіргені әлі жұмбақ. Астына жебелер жауап бере алмайтын сұрақты жаздың."
+              },
+              "fact": {
+                "en": "Repeated copies do not provide independent confirmation. Count the original sources, even when the list of links is long.",
+                "ru": "Перепечатки одного сообщения не дают независимого подтверждения. Даже в длинном списке ссылок важно пересчитать первоисточники.",
+                "kk": "Бір хабардың көшірмелері тәуелсіз растау болмайды. Сілтеме қанша көп болса да, бастапқы дереккөздерді санаған жөн."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Count two because a city page shared it",
+                "ru": "Насчитать две из-за городской страницы",
+                "kk": "Қала парақшасын қосып, екеу деп санау"
+              },
+              "feedback": {
+                "en": "Did the page film anything of its own?",
+                "ru": "Страница сама что-нибудь сняла?",
+                "kk": "Парақша өзі бірдеңе түсірді ме?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Count three because a group has it too",
+                "ru": "Насчитать три с учётом группы",
+                "kk": "Топты қосып, үшеу деп санау"
+              },
+              "feedback": {
+                "en": "Follow the copy back one step at a time. Where does it lead?",
+                "ru": "Пройди по цепочке копий назад. Куда она ведёт?",
+                "kk": "Көшірмелерді кері ретпен қарап шық. Қайда апарады?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "source",
+              "text": {
+                "en": "Max says he can bring his copy over. He needs to ask before he can share the conversation that came with the file.",
+                "ru": "Макс пишет, что может принести свою копию. А вот на пересылку разговора вокруг файла надо получить согласие.",
+                "kk": "Макс өз көшірмесін әкеле алатынын жазды. Файл жайлы әңгімені жіберуге рұқсат сұрауы керек."
+              }
+            },
+            {
+              "unless": "source",
+              "text": {
+                "en": "You find three spellings of the street name in the reposts. You add all three to the list of things to search for.",
+                "ru": "В перепечатках три разных написания названия улицы. Ты включаешь все три в список для поиска.",
+                "kk": "Қайта жарияланған жазбаларда көше атауы үш түрлі жазылған. Іздеу тізіміне үшеуін де енгіздің."
+              }
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "The trail",
+              "ru": "След ролика",
+              "kk": "Видеоның ізі"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Max posted one file from a chat",
+                  "ru": "Макс выложил один файл из чата",
+                  "kk": "Макс чаттан бір файл салды"
+                }
+              },
+              {
+                "text": {
+                  "en": "A city page shared Max's post",
+                  "ru": "Городская страница поделилась публикацией Макса",
+                  "kk": "Қала парақшасы Макстың жазбасын бөлісті"
+                }
+              },
+              {
+                "text": {
+                  "en": "A group copied the city page's video",
+                  "ru": "Группа скопировала видео городской страницы",
+                  "kk": "Топ қала парақшасының видеосын көшірді"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "10:06",
+          "title": {
+            "en": "Three dots in person",
+            "ru": "Три точки собственной персоной",
+            "kk": "Үш нүктенің өзі"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Max turns up at the newsroom door with snow melting on his yellow shoes. He lives nearby. His phone shows hundreds of comments and a video paused on a window you can't see through.",
+            "ru": "Макс живёт рядом и уже стоит в дверях редакции. На жёлтых кроссовках тает снег. В телефоне сотни комментариев и ролик на паузе. За стеклом автобуса ничего не видно.",
+            "kk": "Редакция есігінен жақын тұратын Макс көрінді. Сары аяқкиіміндегі қар еріп жатыр. Телефонында жүздеген пікір мен тоқтап тұрған видео бар. Автобус әйнегінің ар жағы көрінбейді."
+          },
+          "visitor": {
+            "id": "blogger",
+            "name": {
+              "en": "Max, blogger",
+              "ru": "Макс, блогер",
+              "kk": "Макс, блогер"
+            },
+            "line": {
+              "en": "I thought if I put it up quickly someone would go and check.",
+              "ru": "Я думал, если выложу быстро, кто-нибудь поедет проверит.",
+              "kk": "Тез салсам, біреу барып тексерер деп ойладым."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Help him write a clear correction about the unconfirmed number now",
+                "ru": "Помочь сразу написать поправку про неподтверждённое число",
+                "kk": "Расталмаған санға бірден түзету жазуға көмектесу"
+              },
+              "reply": {
+                "en": "Above the clip? People don't open the comments.",
+                "ru": "Над роликом? Комментарии не все открывают.",
+                "kk": "Видеоның үстіне ме? Пікірді бәрі ашпайды ғой."
+              },
+              "feedback": {
+                "en": "He removes the number and marks the clip as unverified. An old screenshot keeps travelling without the note.",
+                "ru": "Он убирает число и отмечает, что ролик не проверен. Старый снимок экрана продолжает гулять без пометки.",
+                "kk": "Санды өшіріп, видео тексерілмегенін жазды. Бұрынғы экран суреті ескертусіз тарай берді."
+              },
+              "fact": {
+                "en": "A correction may reach fewer people than the first post. That is one reason to give it a place people can find easily.",
+                "ru": "Исправление может увидеть меньше людей, чем первую публикацию. Поэтому для неё стараются выбрать заметное место.",
+                "kk": "Түзетуді алғашқы жазбадан аз адам көруі мүмкін. Сондықтан оны көзге түсетін жерге орналастырған жөн."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ],
+              "sets": "edit"
+            },
+            {
+              "text": {
+                "en": "Ask him to take the post down while keeping a copy for checks",
+                "ru": "Попросить снять публикацию, сохранив копию для проверки",
+                "kk": "Тексеруге көшірме қалдырып, жазбаны алып тастауын сұрау"
+              },
+              "reply": {
+                "en": "I'll put a note in its place. I don't want to disappear too.",
+                "ru": "Я вместо неё объяснение оставлю. Не хочу тоже исчезнуть.",
+                "kk": "Орнына түсінік жазамын. Өзім де жоғалып кеткім келмейді."
+              },
+              "feedback": {
+                "en": "The clip comes down from his page. People who shared it still have copies and the old link now leads nowhere.",
+                "ru": "С его страницы ролик исчезает. У тех, кто им поделился, копии остаются, а старая ссылка ведёт в пустоту.",
+                "kk": "Парақшасынан видео алынды. Бөліскендерде көшірме қалды, ескі сілтеме енді ашылмайды."
+              },
+              "fact": {
+                "en": "Removing a post rarely removes every copy. A downloaded clip can come back with a different title.",
+                "ru": "После удаления публикации могут остаться её копии. Сохранённая копия может всплыть уже под новым заголовком.",
+                "kk": "Жазбаны өшірсе де, көшірмелері қалуы мүмкін. Сақталған көшірме жаңа атаумен қайта шығуы мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "source",
+              "text": {
+                "en": "The three typing dots were a single sentence. Max shows you the unfinished draft on his screen. It begins with I thought.",
+                "ru": "Из трёх прыгающих точек рождалась одна фраза. Макс показывает черновик на экране. Там всего два слова «Я думал».",
+                "kk": "Үш нүктеден бір ғана сөйлем туып жатыр екен. Макс экраннан аяқталмаған жауабын көрсетті. «Мен ойлап едім» деп басталады."
+              }
+            },
+            {
+              "unless": "source",
+              "text": {
+                "en": "Your map is still open on the desk. Max points to the very same row of firs and says they were the reason he believed the clip.",
+                "ru": "На столе ещё открыта карта. Макс указывает на тот самый ряд елей. Говорит, именно из-за них он и поверил ролику.",
+                "kk": "Үстелде картаң әлі ашық. Макс сол шыршалар қатарын көрсетіп, видеоға дәл соларға қарап сенгенін айтты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:27",
+          "title": {
+            "en": "A yellow bus for real",
+            "ru": "И правда жёлтый",
+            "kk": "Шынымен сары"
+          },
+          "place": "snow",
+          "situation": {
+            "en": "From a cleared public spot you can see a yellow bus half covered in snow. Timur points the lens at a street lamp. In Max's clip the lamp has two arms. Here there's only one.",
+            "ru": "С расчищенного места для прохожих виден жёлтый автобус наполовину в снегу. Тимур направляет объектив на фонарь. В ролике Макса у фонаря два рожка. Здесь один.",
+            "kk": "Тазаланған жаяу жерден жартылай қар басқан сары автобус көрінеді. Тимур камераны көше шамына бұрды. Макстың видеосында шам қос тармақты. Мұнда біреу."
+          },
+          "visitor": {
+            "id": "cameraman",
+            "name": {
+              "en": "Timur, cameraman",
+              "ru": "Тимур, оператор",
+              "kk": "Тимур, оператор"
+            },
+            "line": {
+              "en": "Same houses. Different haircut on the lamp.",
+              "ru": "Дома те же. У фонаря новая причёска.",
+              "kk": "Үйлер сол. Шам шашын өзгертіпті."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Match the angle of the old clip from the viewing area",
+                "ru": "Повторить ракурс ролика с места наблюдения",
+                "kk": "Бақылау орнынан видеодағы бұрышты қайталау"
+              },
+              "reply": {
+                "en": "Hold this picture beside the screen. There.",
+                "ru": "Подержи картинку рядом с экраном. Вот.",
+                "kk": "Суретті экран қасына ұсташы. Міне."
+              },
+              "feedback": {
+                "en": "The windows line up exactly. The lamp still looks different. Your glove is wet from holding the print.",
+                "ru": "Окна совпадают до последнего. Фонарь всё равно другой. Перчатка от мокрой распечатки промокла насквозь.",
+                "kk": "Терезелер түгел сәйкес. Шам бәрібір басқа. Дымқыл қағаздан қолғабың су болды."
+              },
+              "fact": {
+                "en": "Matching camera angles makes details easier to compare. A second arm may simply be hiding behind the first one.",
+                "ru": "При одинаковом ракурсе легче сравнивать детали. Один рожок фонаря может просто прятаться за другим.",
+                "kk": "Бір бұрыштан түсірсе, бөлшектерді салыстыру оңай. Шамның бір тармағы екіншісінің тасасында қалуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Timur to check the station's old street footage",
+                "ru": "Попросить Тимура проверить старые съёмки улицы в архиве",
+                "kk": "Тимурдан арна мұрағатындағы ескі көше жазбаларын тексеруді сұрау"
+              },
+              "reply": {
+                "en": "I remember that lamp. It ruined a whole shot once.",
+                "ru": "Я помню этот фонарь. Он мне однажды весь кадр испортил.",
+                "kk": "Бұл шам есімде. Бірде тұтас кадрымды бұзған."
+              },
+              "feedback": {
+                "en": "He sends a request to the archive. The answer will take time and you have less new footage. Timur draws two little arms in the air for good luck.",
+                "ru": "Он отправляет запрос в архив. Ответа ждать, а свежих кадров у тебя меньше. На удачу Тимур рисует в воздухе два рожка.",
+                "kk": "Мұрағатқа сұрау жіберді. Жауап күту керек, жаңа кадр да азайды. Тимур ырымдап, ауаға екі тармақ сызды."
+              },
+              "fact": {
+                "en": "Old local footage can help check a new claim. A local archive can be useful long after a report aired.",
+                "ru": "Архивные съёмки района помогают проверить новое утверждение. Местный архив бывает полезен спустя годы после эфира.",
+                "kk": "Ауданның ескі жазбалары жаңа мәліметті тексеруге көмектеседі. Жергілікті мұрағат эфирден көп жыл өткен соң да керекке жарайды."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make two lists of details that match and things you can't explain yet",
+                "ru": "Составить два списка деталей, совпадающих и пока непонятных",
+                "kk": "Сәйкес келген және әлі түсініксіз белгілерді екіге бөліп жазу"
+              },
+              "reply": {
+                "en": "Put the lamp at the top. It's looking right at us.",
+                "ru": "Фонарь наверх. Он так на нас смотрит.",
+                "kk": "Шамды басына қой. Бізге қарап тұр ғой."
+              },
+              "feedback": {
+                "en": "Five details match and one is different. That sounds convincing until you notice that three matches are just windows in the same house.",
+                "ru": "Пять совпадений и одно отличие. Звучит убедительно, пока не замечаешь, что три совпадения из пяти - окна одного дома.",
+                "kk": "Бес белгі сәйкес, біреуі бөлек. Бесеудің үшеуі бір үйдің терезесі екенін байқағанша, тізім сенімді көрінді."
+              },
+              "fact": {
+                "en": "Counting matching details can be misleading when several come from the same small part of a picture.",
+                "ru": "Число совпадений может обмануть, если несколько деталей относятся к одному и тому же кусочку кадра.",
+                "kk": "Бірнеше белгі кадрдың бір ғана бөлігінен табылса, сәйкестік саны жаңылыстыруы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "edit",
+              "text": {
+                "en": "The note above Max's video has brought in a useful comment. Someone remembers when the old lamps came down. You write it down as a lead.",
+                "ru": "Под поправкой Макса появился полезный комментарий. Кто-то помнит, когда снимали старые фонари. Ты записываешь это для проверки.",
+                "kk": "Макстың түзетуіне пайдалы пікір келді. Біреу ескі шамдардың қашан алынғанын біледі екен. Тексеруге жазып қойдың."
+              }
+            },
+            {
+              "unless": "edit",
+              "text": {
+                "en": "With the post gone you compare the street to the copy Max kept. Pausing it is easier now that messages no longer slide across it.",
+                "ru": "После снятия поста ты сверяешь улицу с сохранённой копией Макса. Ставить на паузу проще, новые сообщения уже не лезут поверх кадра.",
+                "kk": "Жазба өшкен соң көшені Макс сақтаған көшірмемен салыстырасың. Кадр үстінен хабар шықпайтындықтан тоқтату жеңіл."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:48",
+          "title": {
+            "en": "The orange jacket",
+            "ru": "Оранжевая куртка",
+            "kk": "Қызғылт сары күрте"
+          },
+          "place": "snow",
+          "situation": {
+            "en": "Dana meets you away from the working crew. Snow gathers on the edge of her radio. She has just checked this bus, which was parked empty before the heavy snow. Everyone in the area she checked is safe.",
+            "ru": "Дана встречает тебя в стороне от работающей группы. По краю рации нарастает снежный бортик. Она только что проверила автобус, который оставили пустым ещё до сильного снега. На проверенном участке все в порядке.",
+            "kk": "Дана жұмыс тобынан бөлек жерде қарсы алды. Рациясының шетіне қар жиналыпты. Ол тексерген автобус қалың қарға дейін бос қойылған екен. Тексерген жерде бәрі аман."
+          },
+          "visitor": {
+            "id": "rescuer",
+            "name": {
+              "en": "Dana, rescue worker",
+              "ru": "Дана, спасательница",
+              "kk": "Дана, құтқарушы"
+            },
+            "line": {
+              "en": "I've got one minute. Please keep the radio calls out of the sound.",
+              "ru": "У меня минута. Только переговоры по рации в запись не берите.",
+              "kk": "Бір минутым бар. Рациядағы әңгімені жазбаға қоспаңыздаршы."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Record a short answer with her permission between radio calls",
+                "ru": "С согласия Даны записать короткий ответ в паузе между вызовами",
+                "kk": "Дананың келісімімен шақыру арасында қысқа жауап жазу"
+              },
+              "reply": {
+                "en": "I'll say the street and the time first.",
+                "ru": "Сначала назову улицу и время.",
+                "kk": "Алдымен көше мен уақытты айтамын."
+              },
+              "feedback": {
+                "en": "You get nine clear seconds. A call cuts off the next question, so you stop recording. You note the exact place where the clear sound ends.",
+                "ru": "Есть девять чистых секунд. Следующий вопрос перебивает вызов, и ты останавливаешь запись. В блокноте ты ставишь отметку, где кончается чистый звук.",
+                "kk": "Тоғыз секунд таза дыбыс бар. Келесі сұрақты шақыру бөліп, жазуды тоқтатасың. Дәптерге таза дыбыс аяқталған тұсты белгіледің."
+              },
+              "fact": {
+                "en": "A short recorded answer can be useful if its limits are clear.",
+                "ru": "Короткая запись полезна, когда понятны границы сказанного.",
+                "kk": "Қысқа жауаптың қай жағдайға қатысты екені анық болса, пайдасы бар."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Take notes and read the wording back to her",
+                "ru": "Записать от руки и прочитать ей формулировку",
+                "kk": "Қолмен жазып, сөзін өзіне оқып беру"
+              },
+              "reply": {
+                "en": "Yes. This bus, at this time. Thank you.",
+                "ru": "Да. Этот автобус, на это время. Спасибо.",
+                "kk": "Иә. Осы автобус, осы уақыт. Рақмет."
+              },
+              "feedback": {
+                "en": "She confirms your note and returns to work. On air the audience will hear your voice instead of hers.",
+                "ru": "Она подтверждает запись и возвращается к работе. В эфире вместо её голоса прозвучит твой.",
+                "kk": "Жазбаңды растап, жұмысына оралды. Эфирде оның орнына сенің даусың шығады."
+              },
+              "fact": {
+                "en": "Reading notes back can prevent a mistake in a quote. A single missed word can make a statement much broader.",
+                "ru": "Если зачитать запись собеседнику, можно заметить ошибку в цитате. Одно пропущенное слово может сильно расширить смысл фразы.",
+                "kk": "Жазғаныңды қайта оқып берсең, дәйексөздегі қатені байқай аласың. Бір сөз түсіп қалса, сөйлемнің аясы кеңейіп кетуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "wide",
+              "text": {
+                "en": "Timur uses the same wide frame you practised at the fountain. A passing coat hides the bus for a moment. The camera keeps rolling.",
+                "ru": "Тимур берёт такой же общий план, как у фонтана. На секунду автобус загораживает чьё-то пальто. Камера продолжает снимать.",
+                "kk": "Тимур субұрқақ жанындағыдай жалпы көрініс алды. Бір сәт біреудің пальтосы автобусты жапты. Камера түсіре берді."
+              }
+            },
+            {
+              "unless": "wide",
+              "text": {
+                "en": "The headphones pick up the soft scrape of a broom from far away. You remember just how much a microphone can hear before asking Dana to speak.",
+                "ru": "В наушниках слышно даже далёкое шуршание метлы. Перед разговором с Даной ты вспоминаешь, как много улавливает микрофон.",
+                "kk": "Құлаққаптан алыстағы сыпырғыштың сыбдыры да естілді. Данамен сөйлесерде микрофонның көп дыбысты ұстайтыны есіңе түсті."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:09",
+          "title": {
+            "en": "What can go on air?",
+            "ru": "Что пойдёт в эфир?",
+            "kk": "Эфирге не шығады?"
+          },
+          "place": "snow",
+          "situation": {
+            "en": "Dana agreed to a report on the bus. She asked you to leave out radio calls. You also promised not to show private messages. Choose the usable material.",
+            "ru": "Дана согласилась на рассказ об автобусе. Просила убрать переговоры по рации. Ты также обещаешь не показывать личную переписку. Выбери пригодный материал.",
+            "kk": "Дана автобус туралы хабарға келісті. Рациядағы сөзді қоспауды сұрады. Сен жеке хаттарды көрсетпеуге уәде бердің. Қай материалды қолданасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Use the audio",
+                "ru": "Взять звук",
+                "kk": "Дыбысты алу"
+              },
+              "feedback": {
+                "en": "What exactly did Dana ask you to leave out?",
+                "ru": "Что именно Дана просила не брать?",
+                "kk": "Дана нақты нені қоспауды сұрады?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the silent shot",
+                "ru": "Взять немой кадр",
+                "kk": "Дыбыссыз кадрды алу"
+              },
+              "feedback": {
+                "en": "You mark it as today's footage. The shot shows the bus, and Dana's words will explain what the camera cannot see.",
+                "ru": "Ты помечаешь сегодняшнюю съёмку. Кадр покажет автобус, а слова Даны объяснят, чего камера не видит.",
+                "kk": "Бүгінгі жазба деп белгіледің. Кадр автобусты көрсетеді, камера көрмейтінін Дананың сөзі түсіндіреді."
+              },
+              "fact": {
+                "en": "Picture and sound need separate checks before broadcast. A quiet background voice can be picked up clearly on a recording.",
+                "ru": "Перед эфиром изображение и звук проверяют отдельно. Тихий голос на заднем плане может отчётливо звучать в записи.",
+                "kk": "Эфир алдында бейне мен дыбысты бөлек тексереді. Арттағы бәсең дауыс жазбада анық естілуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Show the phone",
+                "ru": "Показать телефон",
+                "kk": "Телефонды көрсету"
+              },
+              "feedback": {
+                "en": "What else will the audience read while looking at the screen?",
+                "ru": "Что ещё успеют прочитать зрители на экране?",
+                "kk": "Көрермен экраннан тағы не оқып үлгереді?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "source",
+              "text": {
+                "en": "Max's chat shows a tiny copy of the clip. Even at that size you can read the name above the picture quite clearly.",
+                "ru": "В чате Макса крошечная картинка с роликом. Даже при таком размере над ней можно прочитать имя.",
+                "kk": "Макстың чатындағы видео кішкентай терезеде тұр. Кішкентай болса да үстіндегі ат анық оқылады."
+              }
+            },
+            {
+              "unless": "source",
+              "text": {
+                "en": "The street name from your map is hard to read in the picture. Timur has a second shot with the sign in focus.",
+                "ru": "Название с твоей карты на записи почти не разобрать. У Тимура есть второй дубль, где табличка в фокусе.",
+                "kk": "Картадағы көше атауы кадрда әрең көрінеді. Тимурда тақтайша анық түскен екінші жазба бар."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Audio: a private radio call can be heard",
+                  "ru": "Звук: слышен служебный разговор по рации",
+                  "kk": "Дыбыс: рациядағы қызметтік әңгіме естіледі"
+                },
+                "icon": "📻"
+              },
+              {
+                "text": {
+                  "en": "Video: silent view of the bus, no faces or screens",
+                  "ru": "Видео: автобус без звука, лиц и экранов нет",
+                  "kk": "Бейне: дыбыссыз автобус, беттер мен экрандар жоқ"
+                },
+                "icon": "🎥"
+              },
+              {
+                "text": {
+                  "en": "Phone: close view of a private chat",
+                  "ru": "Телефон: крупно личный чат",
+                  "kk": "Телефон: жеке хаттар анық көрінеді"
+                },
+                "icon": "📱"
+              }
+            ]
+          }
+        },
+        {
+          "time": "11:30",
+          "if": "source",
+          "title": {
+            "en": "The person behind the dots",
+            "ru": "Кто печатал так долго",
+            "kk": "Ұзақ терген кім?"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Max has forwarded the earliest message he can find, with permission and names removed. It says, Remember last winter? The line vanished when the clip was shared again.",
+            "ru": "Макс с разрешения переслал самое раннее из найденных сообщений, убрав имена. «Помните прошлую зиму?» При пересылке дальше эта строчка исчезла.",
+            "kk": "Макс рұқсат алып, есімдерді өшіріп, тапқан ең ескі хабарды жіберді. «Өткен қыс естеріңізде ме?» Әрі қарай таратқанда осы жол жоғалған."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Look for an older public copy with the same frames",
+                "ru": "Искать старую открытую копию с теми же кадрами",
+                "kk": "Дәл сол кадрлары бар бұрынғы ашық көшірмені іздеу"
+              },
+              "feedback": {
+                "en": "A search by the lamp brings up last winter's street report. You still have to compare the moving pictures. The first frame takes an age to load.",
+                "ru": "Поиск по фонарю выводит на прошлогодний сюжет об улице. Впереди сравнение кадров в движении. Первый кадр грузится целую вечность.",
+                "kk": "Шам арқылы іздеп, өткен қыстағы көше сюжетін таптың. Енді қозғалыстағы кадрларды салыстыру керек. Алғашқы кадр ұзақ жүктелді."
+              },
+              "fact": {
+                "en": "A caption can suggest a date without proving it. A new caption can be added years after filming.",
+                "ru": "Подпись может подсказать дату, но сама по себе её не доказывает. Новую подпись могут добавить через годы после съёмки.",
+                "kk": "Жазу күнін меңзеуі мүмкін, бірақ жалғыз өзі дәлел болмайды. Жаңа жазу түсірілімнен бірнеше жыл өткен соң қосылуы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Max to help trace the sender privately",
+                "ru": "Попросить Макса лично уточнить цепочку пересылок",
+                "kk": "Макстан хабардың кімнен кімге жеткенін жеке сұрастыруын өтіну"
+              },
+              "feedback": {
+                "en": "He finds a link to a winter report. Waiting for permission to share it costs you the first half of lunch.",
+                "ru": "Он находит ссылку на зимний сюжет. Пока ждёшь согласия на пересылку, проходит половина обеда.",
+                "kk": "Қысқы сюжетке сілтеме тапты. Жіберуге рұқсат күтіп, түскі үзілістің жартысы өтті."
+              },
+              "fact": {
+                "en": "A private conversation can lead to material that is already public. The person who gave the lead may want to stay outside the story.",
+                "ru": "Личная беседа иногда выводит на уже открытый материал. Собеседник при этом может не хотеть сам становиться героем сюжета.",
+                "kk": "Жеке әңгіме бұрын жарияланған материалға жол ашуы мүмкін. Дерек берген адам өзі сюжетке шыққысы келмеуі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "unless": "source",
+          "title": {
+            "en": "One arm or two?",
+            "ru": "Один рожок или два?",
+            "kk": "Біреу ме, екеу ме?"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "The street matches a report from last winter. The lamp in that report has two arms. The archive also has a spring photo of a new lamp with one arm. You open the old video.",
+            "ru": "Улица совпадает с сюжетом прошлой зимы. Там у фонаря два рожка. В архиве есть и весеннее фото нового фонаря с одним рожком. Ты открываешь старую запись.",
+            "kk": "Көше өткен қыстағы сюжетпен сәйкес. Онда шам қос тармақты. Мұрағатта бір тармақты жаңа шамның көктемгі суреті де бар. Ескі жазбаны ашасың."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Line up still frames using the roof corners",
+                "ru": "Совместить стоп-кадры по углам крыш",
+                "kk": "Қозғалмайтын кадрларды шатыр бұрыштарымен беттестіру"
+              },
+              "feedback": {
+                "en": "The rooflines match and so do two dark patches of snow. A slow computer makes every adjustment a test of patience.",
+                "ru": "Крыши совпадают, и две тёмные проталины тоже. Медленный компьютер превращает каждый сдвиг в испытание терпения.",
+                "kk": "Шатыр сызығы да, қар еріген екі тұс та сәйкес. Баяу компьютермен әр жылжыту шыдамды сынайды."
+              },
+              "fact": {
+                "en": "Fixed features help compare images taken at different times. Cars and people, on the other hand, move all the time.",
+                "ru": "Неподвижные детали помогают сопоставлять снимки разных лет. А вот люди и припаркованные машины могут смениться за минуту.",
+                "kk": "Қозғалмайтын белгілер әр жылдағы суреттерді салыстыруға көмектеседі. Ал адамдар мен көліктер бір минутта ауысып кетуі мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the archive to confirm the date of the original report",
+                "ru": "Уточнить в архиве дату выхода исходного сюжета",
+                "kk": "Мұрағаттан алғашқы сюжеттің шыққан күнін нақтылау"
+              },
+              "feedback": {
+                "en": "The broadcast log confirms last winter. You wait for the file while the little wheel turns on your screen.",
+                "ru": "Журнал эфиров подтверждает прошлую зиму. Пока ждёшь файл, на экране крутится маленькое колесо.",
+                "kk": "Эфир журналы өткен қыс екенін растады. Файл күткенше экранда кішкентай дөңгелек айналады."
+              },
+              "fact": {
+                "en": "The date a report aired can show how early a picture already existed.",
+                "ru": "Дата выхода сюжета показывает, к какому дню кадр уже существовал.",
+                "kk": "Сюжет шыққан күн кадрдың қай кезге дейін түсіріліп қойғанын көрсетеді."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "11:51",
+          "title": {
+            "en": "A mitten in flight",
+            "ru": "Варежка в полёте",
+            "kk": "Ұшқан биялай"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Timur plays both clips side by side. A red mitten flies across the road, catches on a branch and drops. Exactly the same movement in both. The station aired that sequence last winter.",
+            "ru": "Тимур запускает два ролика рядом. Красная варежка летит через дорогу, цепляется за ветку и падает. Движение совпадает до мелочей. В архиве канала эта сцена вышла в эфир прошлой зимой.",
+            "kk": "Тимур екі видеоны қатар қосты. Қызыл биялай жолдан ұшып өтіп, бұтаққа ілінді де, құлады. Қимылы дәл бірдей. Арна мұрағатында бұл көрініс өткен қыста эфирге шыққан."
+          },
+          "visitor": {
+            "id": "cameraman",
+            "name": {
+              "en": "Timur, cameraman",
+              "ru": "Тимур, оператор",
+              "kk": "Тимур, оператор"
+            },
+            "line": {
+              "en": "The mitten has a better memory than all of us.",
+              "ru": "У варежки память лучше, чем у нас всех.",
+              "kk": "Биялайдың жады бәрімізден мықты екен."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Prepare a labelled split screen from the station archive and today",
+                "ru": "Подготовить разделённый экран с подписями «архив» и «сегодня»",
+                "kk": "Экранды бөліп, «мұрағат» пен «бүгін» деп белгілеу"
+              },
+              "reply": {
+                "en": "I'll give each side a big date too. Let's check the small screen too.",
+                "ru": "Я ещё дату крупно с каждой стороны поставлю. Ещё на маленьком экране глянем.",
+                "kk": "Екі жағына да күнін ірі етіп жазам. Кіші экраннан да көрейік."
+              },
+              "feedback": {
+                "en": "The lamp change is easy to see. On a small phone the buses become the size of stamps.",
+                "ru": "Перемена с фонарём видна сразу. На маленьком телефоне автобусы получаются размером с марку.",
+                "kk": "Шам өзгергені бірден көрінеді. Кішкентай телефонда автобустар маркадай болып қалды."
+              },
+              "fact": {
+                "en": "Side by side pictures make each image smaller. Details that looked obvious in the studio can vanish on a phone.",
+                "ru": "При сравнении на одном экране каждая картинка становится меньше. Детали, заметные в студии, на телефоне могут исчезнуть.",
+                "kk": "Бір экранда салыстырғанда әр сурет кішірейеді. Студияда анық көрінген белгі телефонда жоғалып кетуі мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ],
+              "sets": "pair"
+            },
+            {
+              "text": {
+                "en": "Keep the old clip off air and explain the match over today's shot",
+                "ru": "Оставить старый ролик за кадром и объяснить совпадение поверх сегодняшней съёмки",
+                "kk": "Ескі видеоны көрсетпей, бүгінгі кадр үстінен сәйкестікті түсіндіру"
+              },
+              "reply": {
+                "en": "Then the mitten is our little secret?",
+                "ru": "Варежка останется нашей тайной?",
+                "kk": "Биялай екеуіміздің құпиямыз болып қала ма?"
+              },
+              "feedback": {
+                "en": "The audience sees only today. You need a precise sentence about the archive to make up for the missing picture.",
+                "ru": "Зритель видит только сегодняшний день. Вместо второй картинки нужно очень точно сказать про архив.",
+                "kk": "Көрермен бүгінгі күнді ғана көреді. Екінші суреттің орнына мұрағат жайын нақты айту керек."
+              },
+              "fact": {
+                "en": "Showing a false claim again can give it a new audience.",
+                "ru": "Повторный показ спорного ролика может привести к нему новых зрителей.",
+                "kk": "Күмәнді видеоны қайта көрсету оған жаңа көрермен әкелуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "source",
+              "text": {
+                "en": "Max's old message is still beside the monitor. Next to last winter you put a tick. Next to the name of the person who filmed it, a question mark.",
+                "ru": "У монитора всё ещё записка с сообщением Макса. Возле «прошлой зимы» ты ставишь галочку. Возле имени автора видео вопросительный знак.",
+                "kk": "Монитор жанында Макстың хабары тұр. «Өткен қыс» тұсына белгі, видео авторының атына сұрақ белгісін қойдың."
+              }
+            },
+            {
+              "unless": "source",
+              "text": {
+                "en": "The old lamp finally earns its place on the board. Timur connects it to the red mitten with a piece of thread the exact same colour.",
+                "ru": "Старый фонарь наконец заслужил место на доске. Тимур соединяет его с красной варежкой ниткой точно такого же цвета.",
+                "kk": "Ескі шам ақыры тақтадан орын алды. Тимур оны қызыл биялаймен дәл сондай қызыл жіп арқылы жалғады."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:12",
+          "title": {
+            "en": "What the mitten proves",
+            "ru": "Что доказала варежка",
+            "kk": "Биялай нені дәлелдеді?"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "The same twelve seconds aired last winter. Today's bus is empty according to Dana. Which statement about Max's clip follows from the archive alone?",
+            "ru": "Те же двенадцать секунд вышли в эфир прошлой зимой. Сегодняшний автобус, по словам Даны, пуст. Какой вывод о ролике Макса можно сделать только по архиву?",
+            "kk": "Сол он екі секунд өткен қыста эфирде болған. Дананың айтуынша, бүгінгі автобус бос. Тек мұрағатқа сүйеніп, Макстың видеосы туралы не айта аласың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say Max knew the date all along",
+                "ru": "Заявить, что Макс с самого начала знал дату",
+                "kk": "Макс күнін әуелден білген деу"
+              },
+              "feedback": {
+                "en": "Does the old report tell you what Max knew today?",
+                "ru": "Старый сюжет рассказывает, что сегодня знал Макс?",
+                "kk": "Ескі сюжет Макстың бүгін не білгенін айта ма?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Say nobody was on the old bus",
+                "ru": "Сказать, что старый автобус тоже был пуст",
+                "kk": "Бұрынғы автобус та бос болды деу"
+              },
+              "feedback": {
+                "en": "Which bus did Dana actually check?",
+                "ru": "Какой именно автобус проверила Дана?",
+                "kk": "Дана нақты қай автобусты тексерді?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Say the clip was already on air last winter",
+                "ru": "Сообщить, что эти кадры выходили в эфир ещё прошлой зимой",
+                "kk": "Кадрлар өткен қыста эфирге шыққанын айту"
+              },
+              "feedback": {
+                "en": "You have a solid sentence for the opening. It leaves the old passengers and Max's thoughts out of it. You read the line once to hear how it sounds.",
+                "ru": "Есть крепкая фраза для начала. В ней нет догадок ни о старых пассажирах, ни о мыслях Макса. Ты тихо произносишь фразу, чтобы услышать, как она звучит.",
+                "kk": "Бастауға нақты сөйлем бар. Бұрынғы жолаушылар мен Макстың ойы туралы жорамал жоқ. Қалай естілетінін білуге сөйлемді ақырын оқыдың."
+              },
+              "fact": {
+                "en": "A check may settle one part of a claim and leave the rest open. Sometimes it takes several separate checks to write one line.",
+                "ru": "Проверка может прояснить одну часть сообщения и оставить вопросы к другой. Иногда ради одной строки нужны несколько отдельных проверок.",
+                "kk": "Тексеру хабардың бір бөлігін анықтап, екіншісін ашық қалдыруы мүмкін. Кейде бір жол үшін бірнеше бөлек тексеру қажет."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ],
+              "right": true
+            }
+          ],
+          "echoes": [
+            {
+              "if": "edit",
+              "text": {
+                "en": "The correction made it to the city page. Beside it, on a little picture of the bus, the old title still stands.",
+                "ru": "Поправка добралась до городской страницы. Рядом с ней на маленьком снимке автобуса красуется прежний заголовок.",
+                "kk": "Түзету қала парақшасына жетті. Қасындағы шағын автобус суретінде бұрынғы атау тұр."
+              }
+            },
+            {
+              "unless": "edit",
+              "text": {
+                "en": "The old video link now leads to an empty page. Good thing Max kept a copy before he removed the video.",
+                "ru": "По старой ссылке теперь пустая страница. Хорошо, что до удаления видео Макс сохранил копию.",
+                "kk": "Жазба орнында енді бос бет тұр. Макстың видеоны өшірмей тұрып көшірмесін сақтағаны жақсы болды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:33",
+          "title": {
+            "en": "The reply box",
+            "ru": "Поле ответа",
+            "kk": "Жауап терезесі"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Max sits with his thumbs over the screen. He shows you a message from a family who recognised the street. They spent an hour calling each other. He has typed sorry five times and deleted it five times.",
+            "ru": "Макс сидит, держа большие пальцы над экраном. Показывает сообщение семьи, узнавшей улицу. Они час обзванивали друг друга. Он пять раз набрал «извините» и пять раз стёр.",
+            "kk": "Макстың бас бармақтары экран үстінде қатып қалған. Көшені таныған отбасының хабарын көрсетті. Бір сағат бір-біріне қоңырау шалыпты. Ол бес рет «кешіріңіз» деп жазып, бес рет өшірді."
+          },
+          "visitor": {
+            "id": "blogger",
+            "name": {
+              "en": "Max, blogger",
+              "ru": "Макс, блогер",
+              "kk": "Макс, блогер"
+            },
+            "line": {
+              "en": "Can I tell them about the mitten yet?",
+              "ru": "Уже можно им про варежку?",
+              "kk": "Биялай туралы енді айта берсем бола ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Give him the public archive date and help phrase the correction",
+                "ru": "Дать дату открытого архива и помочь с текстом поправки",
+                "kk": "Ашық мұрағаттағы күнді беріп, түзету мәтініне көмектесу"
+              },
+              "reply": {
+                "en": "I'll write the apology myself.",
+                "ru": "А извинение я сам напишу.",
+                "kk": "Кешірімді өзім жазамын."
+              },
+              "feedback": {
+                "en": "His update gives the date and admits the mistake. You have less time to finish your own introduction.",
+                "ru": "В обновлении есть дата и признание ошибки. На собственную подводку у тебя остаётся меньше времени.",
+                "kk": "Жаңартуда күні де, қатесін мойындаған сөзі де бар. Өз кіріспеңе уақыт аз қалды."
+              },
+              "fact": {
+                "en": "A useful correction explains what changed and why. A date helps readers tell an update from an earlier version.",
+                "ru": "Понятная поправка объясняет, что изменилось и почему. По дате читателю легче отличить её от ранней версии.",
+                "kk": "Түсінікті түзету ненің неге өзгергенін айтады. Күні болса, оқырман оны ертерек нұсқадан оңай ажыратады."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Show him the archived report and let him describe it in his own words",
+                "ru": "Показать ему архивный сюжет и дать самому объяснить увиденное",
+                "kk": "Мұрағат сюжетін көрсетіп, көргенін өз сөзімен түсіндіруге мүмкіндік беру"
+              },
+              "reply": {
+                "en": "Wait. There it goes! I didn't even see it at first.",
+                "ru": "Стоп. Полетела! Я её вообще не заметил сначала.",
+                "kk": "Тоқтаңыз. Ұшты! Алғашында мүлде байқамаппын."
+              },
+              "feedback": {
+                "en": "He writes a careful update. You read it back together and lose another five minutes to the date format.",
+                "ru": "Он пишет осторожное уточнение. Вы перечитываете вместе и ещё пять минут спорите о том, как писать дату.",
+                "kk": "Асықпай түзету жазды. Бірге оқып, күнді қалай жазуға тағы бес минут жұмсадыңдар."
+              },
+              "fact": {
+                "en": "The same date can be read differently when written only in numbers.",
+                "ru": "Дату из одних цифр в разных местах могут прочитать по-разному.",
+                "kk": "Тек цифрмен жазылған күнді әр жерде әрқалай түсінуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "edit",
+              "text": {
+                "en": "His correction is above the clip, but copies of the old title still appear.",
+                "ru": "Поправка над роликом, но копии старого заголовка всё ещё всплывают.",
+                "kk": "Түзету видео үстінде, бірақ ескі атаудың көшірмелері әлі шығып жатыр."
+              }
+            },
+            {
+              "unless": "edit",
+              "text": {
+                "en": "His note replaced the post. People are asking what happened to the video.",
+                "ru": "На месте ролика объяснение. Люди спрашивают, куда делась запись.",
+                "kk": "Видео орнында түсінік тұр. Жұрт жазбаның қайда кеткенін сұрап жатыр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:54",
+          "title": {
+            "en": "A minute and a half",
+            "ru": "Полторы минуты",
+            "kk": "Бір жарым минут"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Your live slot is 90 seconds. The opening takes 18, the report takes 47 and the closing takes 15. How much time is left for a live update?",
+            "ru": "На весь выход 90 секунд. Начало занимает 18, сюжет 47, финал 15. Сколько остаётся для свежей сводки в прямом эфире?",
+            "kk": "Эфирге 90 секунд берілген. Кіріспе 18, сюжет 47, қорытынды 15 секунд. Жаңа хабарға қанша уақыт қалады?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Reserve ten seconds",
+                "ru": "Оставить десять секунд",
+                "kk": "Он секунд қалдыру"
+              },
+              "feedback": {
+                "en": "18 and 47 make 65, plus 15 makes 80. You write ten in thick ink. One slow breath and a sentence.",
+                "ru": "18 и 47 дают 65, ещё 15 дают 80. Ты жирно пишешь «десять». Один медленный вдох и предложение.",
+                "kk": "18 бен 47 қосылса 65, тағы 15 қоссаң 80. «Он» деп қалың жаздың. Бір баяу тыныс пен бір сөйлем."
+              },
+              "fact": {
+                "en": "A live script is measured in seconds as well as words. The same line takes longer with a pause or an unfamiliar name.",
+                "ru": "Текст для эфира измеряют и словами, и секундами. Пауза или непривычное имя могут удлинить одну и ту же строчку.",
+                "kk": "Эфир мәтіні сөзбен де, секундпен де өлшенеді. Кідіріс не бейтаныс есім бір жолдың өзін ұзарта алады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Reserve 25 seconds",
+                "ru": "Оставить 25 секунд",
+                "kk": "25 секунд қалдыру"
+              },
+              "feedback": {
+                "en": "Did you leave time to say goodbye?",
+                "ru": "В расчёте осталось время попрощаться?",
+                "kk": "Қоштасуға уақыт қалдырдың ба?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Reserve 15 seconds",
+                "ru": "Оставить 15 секунд",
+                "kk": "15 секунд қалдыру"
+              },
+              "feedback": {
+                "en": "One part already lasts that long. Add all three before subtracting.",
+                "ru": "Одна часть уже столько длится. Сначала сложи все три.",
+                "kk": "Бір бөлім осынша уақыт алады. Әуелі үшеуін қос."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "pair",
+              "text": {
+                "en": "Two dates on the same screen look simple enough. Saying both without rushing takes longer than the little arrow on your script suggests.",
+                "ru": "Две даты на одном экране выглядят просто. Чтобы произнести обе без спешки, нужно больше времени, чем сулит стрелочка в тексте.",
+                "kk": "Бір экрандағы екі күн оңай көрінеді. Екеуін де асықпай айтуға мәтіндегі жебе көрсеткеннен көбірек уақыт керек."
+              }
+            },
+            {
+              "unless": "pair",
+              "text": {
+                "en": "You've written an extra line about the archive because viewers won't see the old clip. The line is short until you try reading it aloud.",
+                "ru": "Без старых кадров у тебя появилась дополнительная фраза про архив. Короткая ровно до того момента, когда пытаешься её произнести.",
+                "kk": "Ескі кадрды көрсетпейтін болған соң мұрағат жайлы тағы бір сөйлем қостың. Дауыстап оқығанға дейін ғана қысқа екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "title": {
+            "en": "The ear that squeaks",
+            "ru": "Ухо, которое пищит",
+            "kk": "Шиқылдаған құлақ"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Timur lays two pairs of headphones on the desk. In the morning recording a tiny high note comes just before the whistle. You hear it even with the left ear covered.",
+            "ru": "Тимур кладёт на стол две пары наушников. На утренней записи прямо перед свистом тоненький писк. Его слышно, даже если закрыть левое ухо.",
+            "kk": "Тимур үстелге екі құлаққап қойды. Таңғы жазбада ысқырық алдында жіңішке үн бар. Сол құлағыңды жапсаң да естіледі."
+          },
+          "visitor": {
+            "id": "cameraman",
+            "name": {
+              "en": "Timur, cameraman",
+              "ru": "Тимур, оператор",
+              "kk": "Тимур, оператор"
+            },
+            "line": {
+              "en": "Did the bird bring a friend or is it our gear?",
+              "ru": "У птички подружка или это наша техника?",
+              "kk": "Құстың досы бар ма, әлде біздің құрал ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Listen to each original track on the spare headphones",
+                "ru": "Прослушать каждую исходную дорожку в запасных наушниках",
+                "kk": "Әр бастапқы дыбыс жолын қосалқы құлаққаппен тыңдау"
+              },
+              "reply": {
+                "en": "Again? I'll go make us tea.",
+                "ru": "Ещё раз? Я тогда за чаем.",
+                "kk": "Тағы ма? Онда шай әкелейін."
+              },
+              "feedback": {
+                "en": "The note is in both recordings. You still can't name it, but now you know it wasn't just the headphones.",
+                "ru": "Писк на обеих записях. Что это, пока непонятно, зато дело точно не только в наушниках.",
+                "kk": "Екі жазбада да сол дыбыс бар. Не екені белгісіз, бірақ тек құлаққаптан болмағаны анық."
+              },
+              "fact": {
+                "en": "Original tracks help separate recording problems from playback problems.",
+                "ru": "Исходные дорожки помогают отличить проблему записи от проблемы воспроизведения.",
+                "kk": "Бастапқы дыбыс жолы жазу мен ойнату ақауын ажыратуға көмектеседі."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Start the morning sound just after the note",
+                "ru": "Начать утренний звук сразу после писка",
+                "kk": "Таңғы дыбысты шиқылдан кейін бастау"
+              },
+              "reply": {
+                "en": "First clean whistle, then the birds. Nice.",
+                "ru": "Сначала чистый свист, потом птицы. Красота.",
+                "kk": "Алдымен таза ысқырық, сосын құстар. Әдемі."
+              },
+              "feedback": {
+                "en": "The mystery stays a mystery. You have a clean opening, but less room for the sound of the square.",
+                "ru": "Загадка остаётся. Начало чистое, только от шума площади остаётся совсем немного.",
+                "kk": "Жұмбақ шешілмеді. Басы таза, алаңның үніне аз ғана орын қалды."
+              },
+              "fact": {
+                "en": "An edit can shorten a recording without changing its meaning. That can take several tries even for a tiny sound.",
+                "ru": "Часть записи можно убрать, сохранив смысл. Даже с коротким звуком для этого бывает нужно несколько попыток.",
+                "kk": "Жазбаны мағынасын сақтап қысқартуға болады. Қысқа дыбысқа да кейде бірнеше рет әрекет жасау қажет."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "wide",
+              "text": {
+                "en": "The wide morning shot shows a phone lighting up beside the fountain.",
+                "ru": "На общем утреннем плане у фонтана загорается телефон.",
+                "kk": "Таңғы жалпы кадрда субұрқақ жанында телефон жарқ етті."
+              }
+            },
+            {
+              "unless": "wide",
+              "text": {
+                "en": "Your separate sound recording caught the note in the same place.",
+                "ru": "На отдельной звуковой записи писк в том же месте.",
+                "kk": "Бөлек дыбыс жазбасында да сол тұста шиқыл бар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:36",
+          "title": {
+            "en": "Lunch in subtitles",
+            "ru": "Обед в субтитрах",
+            "kk": "Түскі ас пен субтитр"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Your spoon pauses halfway to your mouth. The automatic captions have turned Seit ata's clay bird into a grey beard. The beard is real, but it never whistled on its own.",
+            "ru": "Ложка застывает на полпути ко рту. Автоматические субтитры превратили глиняную птичку Сеит ата в длинную спичку. Такого фокуса утром точно не было.",
+            "kk": "Қасығың аузыңа жетпей тоқтады. Автоматты субтитр Сейіт атаның саз құсын жазғы құсқа айналдырыпты. Маусым да ауысып кетті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check the captions word by word with the sound on",
+                "ru": "Сверить субтитры по словам с включённым звуком",
+                "kk": "Дыбысты қосып, субтитрді сөзбе-сөз тексеру"
+              },
+              "feedback": {
+                "en": "The bird returns. You also rescue the street name from an extra syllable. Lunch needs reheating.",
+                "ru": "Птичка возвращается. Заодно из названия улицы удаётся убрать лишний слог. Обед опять греть.",
+                "kk": "Құс қайтып келді. Көше атауынан артық буын да табылды. Асты қайта жылыту керек."
+              },
+              "fact": {
+                "en": "Automatic captions often need a human check, especially for names.",
+                "ru": "Автоматические субтитры стоит проверять, особенно имена и названия.",
+                "kk": "Автоматты субтитрді, әсіресе есім мен атауларды тексерген жөн."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Timur to read the text while you listen and mark differences",
+                "ru": "Попросить Тимура читать текст, слушать запись и отмечать расхождения",
+                "kk": "Тимурға мәтінді оқытып, өзің жазбамен салыстыру"
+              },
+              "feedback": {
+                "en": "You catch both the bird and a street name. Two lunches go cold instead of one.",
+                "ru": "Вы ловите и птичку, и ошибку в названии улицы. Остывают сразу два обеда.",
+                "kk": "Құсты да, көше атауындағы қатені де таптыңдар. Екі түскі ас қатар суыды."
+              },
+              "fact": {
+                "en": "Another reader can spot mistakes the author has stopped seeing. This is why scripts may pass through several hands.",
+                "ru": "Другой читатель замечает ошибки, которые автор уже не видит. Поэтому текст выпуска нередко проходит через несколько рук.",
+                "kk": "Өзге оқырман автордың көзі үйренген қатені байқауы мүмкін. Сондықтан шығарылым мәтінін бірнеше адам қарап шығады."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Set aside the captions and build fresh ones from the checked script",
+                "ru": "Отложить готовые субтитры и заново набрать их по проверенному тексту",
+                "kk": "Дайын субтитрді қойып, тексерілген мәтіннен қайта теру"
+              },
+              "feedback": {
+                "en": "The names are right at last. Getting each line to appear just as the voice starts takes the rest of the break.",
+                "ru": "Имена наконец написаны верно. На то, чтобы каждая строчка появлялась точно с началом фразы, уходит весь остаток перерыва.",
+                "kk": "Есімдер ақыры дұрыс жазылды. Әр жолды сөйлем басталған сәтке дәл келтіруге үзілістің қалғаны түгел кетті."
+              },
+              "fact": {
+                "en": "People read subtitles while following the picture. Timing matters as much as spelling.",
+                "ru": "Зрители читают субтитры и следят за картинкой одновременно. Время появления важно наравне с грамотностью.",
+                "kk": "Көрермен субтитрді оқып отырып көріністі де бақылайды. Қатесіз жазумен бірге шығатын сәті де маңызды."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "voice",
+              "text": {
+                "en": "In the line above the bird you find Seit ata's first name written three different ways. You use the spelling he gave you on the square.",
+                "ru": "Строчкой выше птички имя Сеит ата написано тремя способами. Ты берёшь тот, который он сам продиктовал на площади.",
+                "kk": "Құстың үстіндегі жолда Сейіт атаның есімі үш түрлі жазылған. Алаңда өзі айтып берген нұсқаны алдың."
+              }
+            },
+            {
+              "unless": "voice",
+              "text": {
+                "en": "The words about the clay bird are in your narration. You take the quotation marks off the screen so nobody mistakes them for Seit ata's words.",
+                "ru": "Про глиняную птичку говоришь ты. Ты убираешь кавычки с экрана, чтобы никто не принял эти слова за цитату Сеит ата.",
+                "kk": "Саз құс жайлы өзің айтып тұрсың. Сөзіңді Сейіт атаның дәйексөзі деп ойламас үшін тырнақшаны алып тастадың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:57",
+          "title": {
+            "en": "A quotation mark",
+            "ru": "Одна кавычка",
+            "kk": "Бір тырнақша"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Dana's checked words in your notes are: \"We checked this bus. It was empty.\" Which line can you put inside quotation marks exactly as it stands?",
+            "ru": "В проверенной записи слова Даны звучат так: «Мы проверили этот автобус. Он был пуст». Какую строку можно поставить в кавычки без изменений?",
+            "kk": "Тексерілген жазбада Дана былай деді: «Осы автобусты тексердік. Іші бос болды». Қай жолды өзгертпей тырнақшаға аласың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Use the first",
+                "ru": "Взять первую",
+                "kk": "Біріншісін алу"
+              },
+              "feedback": {
+                "en": "How many buses did she speak about?",
+                "ru": "О скольких автобусах она говорила?",
+                "kk": "Ол неше автобус туралы айтты?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the second",
+                "ru": "Взять вторую",
+                "kk": "Екіншісін алу"
+              },
+              "feedback": {
+                "en": "Every word matches. The little word this keeps the sentence on the right street. You draw a small box round it so you won't drop it on air.",
+                "ru": "Совпало каждое слово. Короткое «этот» удерживает фразу на нужной улице. Ты обводишь его рамкой, чтобы в эфире не проглотить.",
+                "kk": "Әр сөз сәйкес. Қысқа ғана «осы» сөзі әңгімені тиісті көшеде ұстап тұр. Эфирде жұтып қоймас үшін оны қоршап қойдың."
+              },
+              "fact": {
+                "en": "A direct quote should preserve the speaker's words and meaning. For a shorter retelling a reporter can use their own words outside quotes.",
+                "ru": "В прямой цитате сохраняют слова и смысл сказанного. Своими словами можно пересказать короче, уже без кавычек.",
+                "kk": "Тікелей дәйексөзде адамның сөзі мен мағынасы сақталады. Өз сөзіңмен қысқаша жеткізсең, тырнақша қойылмайды."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the third",
+                "ru": "Взять третью",
+                "kk": "Үшіншісін алу"
+              },
+              "feedback": {
+                "en": "Seeing from outside and checking are different actions. Which one is in the notes?",
+                "ru": "Смотреть снаружи и проверять - разные действия. Какое в записи?",
+                "kk": "Сыртынан қарау мен тексеру екі бөлек іс. Жазбада қайсысы тұр?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "pair",
+              "text": {
+                "en": "There's very little room below two pictures for a quote. You mark the words you may need to say out loud.",
+                "ru": "Под двумя картинками почти нет места для цитаты. Ты помечаешь слова, которые, возможно, придётся произнести вслух.",
+                "kk": "Екі сурет астына дәйексөз әрең сыяды. Дауыстап айтуға тура келетін сөздерді белгіледің."
+              }
+            },
+            {
+              "unless": "pair",
+              "text": {
+                "en": "The single shot leaves room for a long caption. You try a pale background and it disappears into the snow. Time to find a darker one.",
+                "ru": "Под одним кадром место для длинной надписи есть. Светлая подложка сливается со снегом. Нужна потемнее.",
+                "kk": "Жалғыз кадр астында ұзын жазуға орын бар. Ашық түс қарға сіңіп кетті. Күңгірттеу түс керек."
+              }
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Candidate lines",
+              "ru": "Варианты цитаты",
+              "kk": "Дәйексөз нұсқалары"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "We checked every bus. All were empty.",
+                  "ru": "Мы проверили все автобусы. Все были пусты.",
+                  "kk": "Барлық автобусты тексердік. Бәрі бос болды."
+                }
+              },
+              {
+                "text": {
+                  "en": "We checked this bus. It was empty.",
+                  "ru": "Мы проверили этот автобус. Он был пуст.",
+                  "kk": "Осы автобусты тексердік. Іші бос болды."
+                }
+              },
+              {
+                "text": {
+                  "en": "This bus looked empty from outside.",
+                  "ru": "Снаружи автобус казался пустым.",
+                  "kk": "Сыртынан автобус бос сияқты көрінді."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "14:18",
+          "title": {
+            "en": "A bird in the snow",
+            "ru": "Птица в снегу",
+            "kk": "Қардағы құс"
+          },
+          "place": "snow",
+          "situation": {
+            "en": "Back on the cleared side of the street, you find Seit ata by his building. The clay bird peeks out of his pocket. He saw the bus before breakfast and wants to help. The snow has covered his usual bench.",
+            "ru": "На расчищенной стороне улицы у своего дома стоит Сеит ата. Из кармана выглядывает глиняная птичка. Он видел автобус ещё до завтрака и хочет помочь. Его привычную лавку завалило снегом.",
+            "kk": "Көшенің тазаланған жағында өз үйінің тұсында Сейіт ата тұр. Қалтасынан саз құс сығалайды. Автобусты таңғы асқа дейін көріпті, көмектескісі келеді. Отыратын орындығын қар басыпты."
+          },
+          "visitor": {
+            "id": "elder",
+            "name": {
+              "en": "Seit ata, resident",
+              "ru": "Сеит ата, житель района",
+              "kk": "Сейіт ата, аудан тұрғыны"
+            },
+            "line": {
+              "en": "I can tell you when it arrived. Well, almost when.",
+              "ru": "Я вам скажу, во сколько он приехал. Ну, почти во сколько.",
+              "kk": "Қашан келгенін айтып берейін. Дәлірек айтсам, шамамен."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask what he remembers doing at the time",
+                "ru": "Спросить, что он делал в тот момент",
+                "kk": "Сол кезде не істеп жатқанын сұрау"
+              },
+              "reply": {
+                "en": "I was looking for the lid of the sugar bowl.",
+                "ru": "Искал крышку от сахарницы.",
+                "kk": "Қант салғыштың қақпағын іздегенмін."
+              },
+              "feedback": {
+                "en": "An ordinary morning comes into focus. He saw the parked bus before tea. The moment it arrived is still unknown.",
+                "ru": "Утро обрастает подробностями. До чая он видел уже стоящий автобус. Момент приезда всё ещё неизвестен.",
+                "kk": "Таңғы оқиға айқындала түсті. Шайға дейін тұрған автобусты көрген. Келген сәті әлі белгісіз."
+              },
+              "fact": {
+                "en": "A memory can give a time range without giving an exact minute. A familiar daily event can be a useful starting point.",
+                "ru": "Воспоминание помогает установить промежуток, даже если точной минуты нет. Привычное дело иногда помогает привязать рассказ ко времени.",
+                "kk": "Естелік нақты минутты айтпаса да, уақыт аралығын анықтауға көмектеседі. Күнделікті іс кейде оқиғаның уақытын анықтауға көмектеседі."
+              },
+              "traits": [
+                "analysis",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask whether he saw it arrive or saw it standing",
+                "ru": "Уточнить, видел ли он приезд или уже стоящую машину",
+                "kk": "Келгенін көрді ме, әлде тұрғанын ба, нақтылау"
+              },
+              "reply": {
+                "en": "Standing. I suppose I arrived, really.",
+                "ru": "Стоящий. Приехал, получается, я. К окну.",
+                "kk": "Тұрғанын. Келген өзім екен ғой. Терезеге."
+              },
+              "feedback": {
+                "en": "He laughs at himself. You lose a precise arrival time and gain a useful distinction for the report.",
+                "ru": "Он смеётся над собой. В сюжете не будет точного времени приезда, зато появляется важное уточнение.",
+                "kk": "Өзіне өзі күлді. Сюжетте нақты келген уақыт болмайды, есесіне маңызды анықтама бар."
+              },
+              "fact": {
+                "en": "Asking what someone actually saw can change a story. A witness can be sure of one detail and unsure of the next.",
+                "ru": "Уточнение, что человек видел лично, может изменить сюжет. Очевидец может помнить одну деталь точно, а в другой сомневаться.",
+                "kk": "Адамның өз көзімен не көргенін нақтылау сюжетті өзгертуі мүмкін. Куәгер бір жайтты анық біліп, екіншісіне күмәндануы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "voice",
+              "text": {
+                "en": "He asks to hear his recorded sentence. When you play it he smiles and says his voice sounds just like his older brother's.",
+                "ru": "Он просит дать послушать записанное предложение. Слушает, улыбается и говорит, что голос у него точь-в-точь как у старшего брата.",
+                "kk": "Жазған сөйлемін тыңдағысы келді. Тыңдап, жымиып, даусым ағамнан аумайды екен деді."
+              }
+            },
+            {
+              "unless": "voice",
+              "text": {
+                "en": "You play him the morning whistle. He immediately names the bird that answered first, then pauses and says he'd better check that too.",
+                "ru": "Ты даёшь ему послушать утренний свист. Он сразу называет птицу, которая ответила первой, потом решает на всякий случай проверить и это.",
+                "kk": "Таңғы ысқырықты тыңдаттың. Алғаш жауап берген құстың атын бірден айтты да, оны да тексеріп алайын деді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:39",
+          "title": {
+            "en": "A second look",
+            "ru": "Ещё один взгляд",
+            "kk": "Тағы бір қарау"
+          },
+          "place": "snow",
+          "situation": {
+            "en": "Dana has a minute for an update. Her team checked the same street again at 14:30. Everyone is fine. On your phone a new message claims the entire district is cut off.",
+            "ru": "У Даны минута на обновление. Группа ещё раз проверила эту улицу в 14:30. Все в порядке. В телефоне новое сообщение, будто весь район отрезан от города.",
+            "kk": "Дананың жаңа хабарға бір минуты бар. Тобы осы көшені 14:30-да тағы тексерді. Бәрі аман. Телефонға бүкіл аудан қаладан оқшау қалды деген хабар келді."
+          },
+          "visitor": {
+            "id": "rescuer",
+            "name": {
+              "en": "Dana, rescue worker",
+              "ru": "Дана, спасательница",
+              "kk": "Дана, құтқарушы"
+            },
+            "line": {
+              "en": "I can confirm the street. I can't speak for the whole district.",
+              "ru": "За улицу отвечу. За весь район говорить не могу.",
+              "kk": "Көше туралы айта аламын. Бүкіл аудан атынан сөйлей алмаймын."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask where to check the wider claim",
+                "ru": "Узнать, где проверить сообщение о районе",
+                "kk": "Аудан туралы ақпаратты қайдан тексеруге болатынын сұрау"
+              },
+              "reply": {
+                "en": "City transport desk. Ask for their latest map.",
+                "ru": "Городская транспортная служба. Просите свежую схему.",
+                "kk": "Қалалық көлік қызметі. Соңғы картасын сұраңыз."
+              },
+              "feedback": {
+                "en": "You have a lead. Waiting for the map will leave little time to practise your live lines.",
+                "ru": "Есть зацепка. Пока ждёшь схему, на репетицию прямого включения останется мало времени.",
+                "kk": "Дерек көзі табылды. Картаны күткенде эфирге дайындалуға аз уақыт қалады."
+              },
+              "fact": {
+                "en": "Different services may have information about different parts of a story.",
+                "ru": "У разных служб бывают данные о разных частях одной истории.",
+                "kk": "Әртүрлі қызмет бір оқиғаның әр бөлігі жайлы дерек білуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep the report to the checked street and pass the wider claim to the desk",
+                "ru": "Ограничиться проверенной улицей, а район передать на проверку в редакцию",
+                "kk": "Тексерілген көшемен шектеліп, ауданды редакцияға тексеруге беру"
+              },
+              "reply": {
+                "en": "Give them the time of our check too.",
+                "ru": "Время нашей проверки тоже передайте.",
+                "kk": "Біздің тексерген уақытымызды да айтыңыз."
+              },
+              "feedback": {
+                "en": "The story stays small and exact. The desk gets another job just before the afternoon bulletin.",
+                "ru": "Сюжет остаётся узким и точным. У редакции ещё одно дело прямо перед дневным выпуском.",
+                "kk": "Сюжет шағын әрі нақты қалды. Күндізгі шығарылым алдында редакцияға тағы бір жұмыс қосылды."
+              },
+              "fact": {
+                "en": "A newsroom often splits checks across several people. While one person calls, another can compare the pictures.",
+                "ru": "В редакции проверки часто делят между несколькими людьми. Пока один человек звонит, другой успевает сравнить кадры.",
+                "kk": "Редакцияда дерек тексеруді бірнеше адам бөлісіп атқарады. Бір адам хабарласқанда, екіншісі кадрларды салыстырып үлгереді."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "edit",
+              "text": {
+                "en": "Dana has seen the correction above the clip. She says people now ask about the street by name instead of just asking about a yellow bus.",
+                "ru": "Дана видела поправку над видео. Теперь, говорит, люди называют улицу, когда спрашивают, что там с жёлтым автобусом.",
+                "kk": "Дана видео үстіндегі түзетуді көріпті. Енді жұрт сары автобус жайлы сұрағанда көше атауын да айтады екен."
+              }
+            },
+            {
+              "unless": "edit",
+              "text": {
+                "en": "Dana has received a screenshot with no link at all. You recognise the edge of the lamp from the copy Max kept before taking the post down.",
+                "ru": "Дане прислали снимок экрана вообще без ссылки. По краю фонаря ты узнаёшь копию, которую Макс сохранил перед удалением поста.",
+                "kk": "Данаға сілтемесіз экран суретін жіберген. Шам шетінен Макстың жазбаны өшірмей тұрып сақтаған көшірмесін таныдың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "title": {
+            "en": "The red line",
+            "ru": "Красная линия",
+            "kk": "Қызыл сызық"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "The transport desk sends a map dated today at 14:50. Red means a temporary route change, grey means no information, blue means normal service. Which colour confirms a change?",
+            "ru": "Транспортная служба присылает сегодняшнюю схему на 14:50. Красным отмечен временный объезд, серым отсутствие данных, синим обычное движение. Где подтверждено изменение маршрута?",
+            "kk": "Көлік қызметі бүгінгі 14:50-дегі картаны жіберді. Қызыл уақытша айналма жолды, сұр дерек жоқтығын, көк қалыпты жүрісті білдіреді. Қай бағыттың өзгергені расталды?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Report a change in the north",
+                "ru": "Сообщить об изменении на севере",
+                "kk": "Солтүстікте өзгеріс бар деу"
+              },
+              "feedback": {
+                "en": "Is missing information a report of a change?",
+                "ru": "Если данных нет, можно ли говорить о перемене?",
+                "kk": "Дерек болмаса, өзгерді деуге бола ма?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Report a change in the east",
+                "ru": "Сообщить об изменении на востоке",
+                "kk": "Шығыста өзгеріс бар деу"
+              },
+              "feedback": {
+                "en": "Read the key again. What does blue stand for today?",
+                "ru": "Перечитай обозначения. Что сегодня значит синий?",
+                "kk": "Белгілерді қайта оқы. Бүгін көк нені білдіреді?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Report the southern detour",
+                "ru": "Сообщить о южном объезде",
+                "kk": "Оңтүстіктегі айналма жолды хабарлау"
+              },
+              "feedback": {
+                "en": "One detour and one normal route already tell a different story from the rumour. You keep the north marked unknown.",
+                "ru": "Один объезд и один обычный путь уже меняют картину по сравнению со слухом. На севере остаётся «нет данных».",
+                "kk": "Бір айналма жол мен бір қалыпты бағыттың өзі қауесеттен бөлек жағдайды көрсетті. Солтүстікте «дерек жоқ» қалды."
+              },
+              "fact": {
+                "en": "Reading a map starts with its key and date. Even the same colour can mean different things on two maps.",
+                "ru": "Чтение карты начинается с обозначений и даты. На двух схемах один цвет может означать разные вещи.",
+                "kk": "Картаны оқуды шартты белгілер мен күнінен бастайды. Екі картада бір түс бөлек мағына беруі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "wide",
+              "text": {
+                "en": "You use the wide view of the square to turn the map round the right way. There is the street where Timur stood with the camera.",
+                "ru": "Ты разворачиваешь карту по общему плану площади. Вот улица, где Тимур стоял с камерой.",
+                "kk": "Алаңның жалпы көрінісіне қарап картаны бұрдың. Міне, Тимур камерамен тұрған көше."
+              }
+            },
+            {
+              "unless": "wide",
+              "text": {
+                "en": "You lay the headphones on the desk to read the map. The left ear gives one last soft squeak from under the paper.",
+                "ru": "Чтобы прочитать схему, ты снимаешь наушники. Левое ухо в последний раз тихонько пищит из-под бумаги.",
+                "kk": "Картаны оқу үшін құлаққапты шештің. Сол жағы қағаз астынан соңғы рет ақырын шиқ етті."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "North: grey",
+                  "ru": "Север: серый",
+                  "kk": "Солтүстік: сұр"
+                },
+                "icon": "⚪"
+              },
+              {
+                "text": {
+                  "en": "East: blue",
+                  "ru": "Восток: синий",
+                  "kk": "Шығыс: көк"
+                },
+                "icon": "🔵"
+              },
+              {
+                "text": {
+                  "en": "South: red",
+                  "ru": "Юг: красный",
+                  "kk": "Оңтүстік: қызыл"
+                },
+                "icon": "🔴"
+              }
+            ]
+          }
+        },
+        {
+          "time": "15:21",
+          "title": {
+            "en": "A missing word",
+            "ru": "Пропущенное слово",
+            "kk": "Түсіп қалған сөз"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Yerlan puts two headlines on your desk. One reads \"Bus in the snow\" and the other \"Old clip returns in new snow\". Both are true. Neither mentions the people asking how to get home.",
+            "ru": "Ерлан кладёт на стол два заголовка. «Автобус в снегу» и «Старые кадры в новый снегопад». Оба верны. Ни слова о тех, кто спрашивает, как доехать домой.",
+            "kk": "Ерлан үстелге екі тақырып қойды. «Қардағы автобус» және «Жаңа боранда оралған ескі кадр». Екеуі де дұрыс. Үйге қалай жететінін сұрағандар жайлы сөз жоқ."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "We have room for one main thought. Where do we lead?",
+              "ru": "У нас место для одной главной мысли. С чего поведёте?",
+              "kk": "Бір негізгі ойға орын бар. Неден бастайсыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Open with the transport update and its time",
+                "ru": "Начать со сводки движения и её времени",
+                "kk": "Көлік хабарынан және оның уақытынан бастау"
+              },
+              "reply": {
+                "en": "Then I need a fresh check just before seven.",
+                "ru": "Тогда перед семью нужна новая сверка.",
+                "kk": "Онда жетіге қарай қайта тексеру керек."
+              },
+              "feedback": {
+                "en": "Useful news comes first. The archive explanation has to fit into the middle of the report.",
+                "ru": "Полезная новость идёт первой. Объяснение с архивом придётся втиснуть в середину сюжета.",
+                "kk": "Пайдалы хабар бірінші шығады. Мұрағат түсінігін сюжеттің ортасына сыйғызу керек."
+              },
+              "fact": {
+                "en": "Service information can go out of date before a show starts. A quick call before going live can change the headline.",
+                "ru": "Сведения о движении могут устареть ещё до начала выпуска. Один звонок перед эфиром иногда меняет заголовок выпуска.",
+                "kk": "Көлік жайлы дерек эфир басталмай жатып ескіруі мүмкін. Эфир алдындағы бір қоңырау хабар атауын өзгертуі мүмкін."
+              },
+              "traits": [
+                "decisiveness",
+                "communication"
+              ],
+              "sets": "route"
+            },
+            {
+              "text": {
+                "en": "Lead with the old video and finish with checked routes",
+                "ru": "Начать со старого видео и закончить проверенными маршрутами",
+                "kk": "Ескі видеодан бастап, тексерілген бағыттармен аяқтау"
+              },
+              "reply": {
+                "en": "No repeat of the scary title, please.",
+                "ru": "Только пугающий заголовок не повторяйте.",
+                "kk": "Тек үрейлі атауды қайталамаңыз."
+              },
+              "feedback": {
+                "en": "You settle the rumour early. People waiting for the travel update must stay to the end.",
+                "ru": "Со слухом разбираешься сразу. Тем, кто ждёт сводку движения, придётся досмотреть до конца.",
+                "kk": "Қауесетті бірден анықтайсың. Жол хабарын күткендер соңына дейін көреді."
+              },
+              "fact": {
+                "en": "Story order affects what someone hears if they tune out early.",
+                "ru": "От порядка тем зависит, что услышит зритель, который уйдёт раньше.",
+                "kk": "Ерте кететін көрерменнің не еститіні тақырып ретіне байланысты."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "source",
+              "text": {
+                "en": "You show Yerlan the chain of messages with all the names covered. The gap where the date disappeared takes up just one short line.",
+                "ru": "Ты показываешь Ерлану цепочку пересылок с закрытыми именами. Место, где исчезла дата, занимает всего одну короткую строчку.",
+                "kk": "Ерланға аттары жабылған хабарлар тізбегін көрсеттің. Күні жоғалған тұс бір ғана қысқа жол екен."
+              }
+            },
+            {
+              "unless": "source",
+              "text": {
+                "en": "You lay the spring photo of the new lamp on Yerlan's desk. He turns it over to check the date before looking at the front.",
+                "ru": "Ты кладёшь перед Ерланом весеннее фото нового фонаря. Он сначала переворачивает снимок и ищет дату на обороте.",
+                "kk": "Ерланның алдына жаңа шамның көктемгі суретін қойдың. Ол алдымен суретті аударып, артындағы күнді іздеді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:42",
+          "title": {
+            "en": "A chair that talks",
+            "ru": "Разговорчивый стул",
+            "kk": "Сөйлейтін орындық"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The studio chair gives a small squeak each time you say snow. On the fourth take you realise you lean forward on that word. Timur has drawn a tiny snowflake on the back of the script.",
+            "ru": "Стул в студии скрипит всякий раз, когда ты говоришь «снег». На четвёртом дубле замечаешь, что на этом слове наклоняешься вперёд. На обороте текста Тимур нарисовал снежинку.",
+            "kk": "Студиядағы орындық «қар» деген сайын сықырлайды. Төртінші ретте сол сөзге келгенде алға еңкейетініңді байқадың. Тимур мәтіннің сыртына қар ұлпасын салыпты."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Rehearse standing at the marked spot",
+                "ru": "Прорепетировать стоя на метке",
+                "kk": "Белгіленген жерде тұрып жаттығу"
+              },
+              "feedback": {
+                "en": "The chair falls silent. You feel more awake, but now the camera height needs another check.",
+                "ru": "Стул умолкает. Сон как рукой снимает, зато высоту камеры опять надо проверять.",
+                "kk": "Орындық тынды. Ұйқың ашылды, енді камера биіктігін қайта тексеру керек."
+              },
+              "fact": {
+                "en": "A presenter and camera operator rehearse movement together. A small step can take a face out of the light.",
+                "ru": "Движения в кадре ведущий и оператор отрабатывают вместе. Всего один шаг может увести лицо из света лампы.",
+                "kk": "Кадрдағы қимылды жүргізуші мен оператор бірге пысықтайды. Бір қадамнан бетке шам жарығы түспей қалуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Swap the chair and check the microphone again",
+                "ru": "Сменить стул и заново проверить микрофон",
+                "kk": "Орындықты ауыстырып, микрофонды қайта тексеру"
+              },
+              "feedback": {
+                "en": "The new chair is silent and slightly too comfortable. A second sound check eats up the break.",
+                "ru": "Новый стул тихий и чуть слишком уютный. Вторая проверка звука съедает перерыв.",
+                "kk": "Жаңа орындық тыныш әрі тым жайлы. Екінші дыбыс тексерісі үзілісті алып қойды."
+              },
+              "fact": {
+                "en": "Small noises become much clearer through a microphone. Even turning a sheet of paper can cover a quiet word.",
+                "ru": "Через микрофон мелкие шумы слышны гораздо отчётливее. Даже шелест страницы может заглушить тихое слово.",
+                "kk": "Микрофоннан ұсақ шу анық естіледі. Парақ сыбдырының өзі ақырын айтылған сөзді басып кетеді."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Try saying the hardest lines as a conversation with a friend waiting for a bus",
+                "ru": "Проговорить трудные места как в разговоре с другом на остановке",
+                "kk": "Қиын жерлерін аялдамадағы досыңа айтып тұрғандай жеткізіп көру"
+              },
+              "feedback": {
+                "en": "The answer is half as long and you stop leaning forward. You still have to put back the time and the source you forgot to mention.",
+                "ru": "Ответ вдвое короче, и ты перестаёшь наклоняться. Правда, в разговоре куда-то делись время и источник. Их нужно вернуть.",
+                "kk": "Жауабың екі есе қысқа, алға еңкеюді де қойдың. Бірақ әңгімеде уақыт пен дереккөз ұмыт қалыпты. Оларды қайтару керек."
+              },
+              "fact": {
+                "en": "One way to test a script is to explain the story to somebody who hasn't read it.",
+                "ru": "Один из способов проверить текст - пересказать новость человеку, который её ещё не читал.",
+                "kk": "Мәтінді тексерудің бір жолы - хабарды әлі оқымаған адамға айтып беру."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "route",
+              "text": {
+                "en": "Your script begins with a tongue twister about a temporary change of route. By the third try you have cut it down to two short verbs.",
+                "ru": "Текст начинается со скороговорки про временное изменение движения. С третьей попытки от неё остаются два коротких глагола.",
+                "kk": "Мәтін бағыттың уақытша өзгеруі туралы жаңылтпаштан басталады. Үшінші ретте одан екі қысқа етістік қалды."
+              }
+            },
+            {
+              "unless": "route",
+              "text": {
+                "en": "The first line about last winter comes out fine. The trouble starts on the way back to today. You put a pencil mark where you need a breath.",
+                "ru": "Первая строчка про прошлую зиму звучит легко. На обратном пути в сегодня сбивается дыхание. Ты ставишь карандашом метку для вдоха.",
+                "kk": "Өткен қыс туралы алғашқы жол жеңіл шықты. Бүгінге қайта оралғанда тынысың бұзылды. Дем алатын жерге қарындашпен белгі қойдың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:03",
+          "title": {
+            "en": "Five seconds too long",
+            "ru": "Пять лишних секунд",
+            "kk": "Артық бес секунд"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "A new map adds five seconds to the 90-second script. You must keep the dates and the source. Which single cut saves at least five seconds without losing either?",
+            "ru": "Новая карта добавила пять секунд к тексту на 90 секунд. Даты и источник нужно сохранить. Что одно убрать, чтобы сэкономить хотя бы пять секунд и оставить оба?",
+            "kk": "Жаңа карта 90 секундтық мәтінге бес секунд қосты. Күндер мен дереккөз қалуы керек. Екеуін сақтап, кемі бес секунд ұту үшін бір ғана нені қысқартасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Cut the repeated view",
+                "ru": "Убрать повтор",
+                "kk": "Қайталауды алып тастау"
+              },
+              "feedback": {
+                "en": "You finish in 89 seconds. There goes your prettiest snowflake. One second to breathe.",
+                "ru": "Получается 89 секунд. Самая красивая снежинка в сюжете пропала. Осталась секунда на вдох.",
+                "kk": "89 секунд шықты. Ең әдемі қар ұлпаң кетті. Дем алуға бір секунд қалды."
+              },
+              "fact": {
+                "en": "An editor may cut a beautiful shot to keep a necessary fact. The unused shots may still be saved in the archive.",
+                "ru": "Ради важного факта порой приходится убирать красивый кадр. Не вошедшие в выпуск планы при этом могут остаться в архиве.",
+                "kk": "Маңызды дерек үшін кейде әдемі кадрды алып тастауға тура келеді. Шығарылымға кірмеген кадрлар мұрағатта қалуы мүмкін."
+              },
+              "traits": [
+                "decisiveness",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Cut the archive date",
+                "ru": "Убрать дату архива",
+                "kk": "Мұрағат күнін алып тастау"
+              },
+              "feedback": {
+                "en": "The timing fits. How will people date the old pictures?",
+                "ru": "По времени подходит. А как зрители поймут возраст кадров?",
+                "kk": "Уақыт жетеді. Кадрдың қашанғы екенін жұрт қайдан біледі?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Cut the map source",
+                "ru": "Убрать источник карты",
+                "kk": "Карта дереккөзін алып тастау"
+              },
+              "feedback": {
+                "en": "Check both the number of seconds and what must stay.",
+                "ru": "Проверь и секунды, и то, что должно остаться.",
+                "kk": "Секундты да, қалуы керек деректі де тексер."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "route",
+              "text": {
+                "en": "Your map comes first. If the start takes too long, the last part of the broadcast may come out in a rush.",
+                "ru": "Карта идёт первой. Если затянуть начало, последние слова эфира, возможно, придётся произнести скороговоркой.",
+                "kk": "Карта бірінші шығады. Басы созылса, эфирдің соңғы сөздерін асығып айтуға тура келуі мүмкін."
+              }
+            },
+            {
+              "unless": "route",
+              "text": {
+                "en": "The map is your last picture. You hate the thought of running out of time just as you reach the travel news.",
+                "ru": "Карта у тебя в самом конце. Обидно будет, если время истечёт как раз перед словами о маршрутах.",
+                "kk": "Карта ең соңында тұр. Бағыттарды айтар кезде уақыт бітсе, өкінішті болар еді."
+              }
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Edit list",
+              "ru": "Лист монтажа",
+              "kk": "Монтаж парағы"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Repeated view of falling snow, 6 seconds",
+                  "ru": "Повтор снежинок, 6 секунд",
+                  "kk": "Қардың қайталанған көрінісі, 6 секунд"
+                }
+              },
+              {
+                "text": {
+                  "en": "Only archive date, 5 seconds",
+                  "ru": "Единственная дата архива, 5 секунд",
+                  "kk": "Мұрағат күні жалғыз рет, 5 секунд"
+                }
+              },
+              {
+                "text": {
+                  "en": "Name of the map source, 4 seconds",
+                  "ru": "Название источника карты, 4 секунды",
+                  "kk": "Карта дереккөзі, 4 секунд"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "16:24",
+          "title": {
+            "en": "No camera today",
+            "ru": "Сегодня без камеры",
+            "kk": "Бүгін камерасыз"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Max has returned with his update open on the phone. It gives the archive date at the top. A new comment asks for his home address so someone can come and explain things. He locks the screen.",
+            "ru": "Макс вернулся с открытой на телефоне поправкой. Наверху дата архива. В новом комментарии просят его домашний адрес, чтобы приехать и всё объяснить. Он гасит экран.",
+            "kk": "Макс телефонында түзетуін ашып, қайта келді. Жоғарыда мұрағат күні тұр. Жаңа пікірде біреу үйіне барып түсіндіру үшін мекенжайын сұрапты. Макс экранын өшірді."
+          },
+          "visitor": {
+            "id": "blogger",
+            "name": {
+              "en": "Max, blogger",
+              "ru": "Макс, блогер",
+              "kk": "Макс, блогер"
+            },
+            "line": {
+              "en": "I still want to explain. Could you leave my face out of it?",
+              "ru": "Я всё ещё хочу объяснить. Можно без моего лица?",
+              "kk": "Әлі де түсіндіргім келеді. Бетімді көрсетпесеңіздер бола ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Agree on a short statement read by you without his account name",
+                "ru": "Согласовать короткое заявление без ника, которое прочитаешь в эфире",
+                "kk": "Парақша атын атамай, өзің оқитын қысқа мәлімдемені келісу"
+              },
+              "reply": {
+                "en": "Say I shared it before I knew the date. That's what happened.",
+                "ru": "Скажите, что я переслал, не узнав дату. Так и было.",
+                "kk": "Күнін білмей бөліскенімді айтыңыз. Солай болды."
+              },
+              "feedback": {
+                "en": "He checks the wording twice. No face or handle goes on screen. People who saw the post may still recognise the story.",
+                "ru": "Он дважды сверяет текст. В кадре нет ни лица, ни ника. Видевшие публикацию всё равно могут узнать историю.",
+                "kk": "Мәтінді екі рет тексерді. Экранда беті де, аты да жоқ. Жазбаны көргендер оқиғаны бәрібір тануы мүмкін."
+              },
+              "fact": {
+                "en": "Leaving out a name does not always make a person unrecognisable.",
+                "ru": "Даже без имени человека иногда узнают по обстоятельствам.",
+                "kk": "Есімін айтпаса да, адамды кейде жағдайдан тануға болады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep his explanation on his page and report only the archive check",
+                "ru": "Оставить его объяснение на его странице, в эфир дать только итог проверки",
+                "kk": "Түсінігін өз парақшасында қалдырып, эфирге тек тексеру нәтижесін беру"
+              },
+              "reply": {
+                "en": "I'll pin it there, then.",
+                "ru": "Тогда закреплю его у себя.",
+                "kk": "Онда өз парақшамда бекітемін."
+              },
+              "feedback": {
+                "en": "The report gives less attention to Max. Viewers won't hear his own reason for sharing the clip.",
+                "ru": "В сюжете меньше внимания к Максу. Зрители не услышат его собственную причину пересылки ролика.",
+                "kk": "Сюжетте Максқа аз көңіл бөлінеді. Видео таратқан себебін көрермен өзінен естімейді."
+              },
+              "fact": {
+                "en": "A report can focus on a claim without naming everyone who shared it. Editors weigh what the name would add to the story.",
+                "ru": "Можно проверить утверждение, не перечисляя всех, кто его переслал. Редактор решает, что добавит к истории конкретное имя.",
+                "kk": "Мәліметті таратқандардың бәрін атамай-ақ тексеруге болады. Редактор нақты есімнің хабарға не қосатынын бағалайды."
+              },
+              "traits": [
+                "responsibility",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "edit",
+              "text": {
+                "en": "He shows you the old post with its correction above it. The first reply under the correction is a photo of a lamp with a single arm.",
+                "ru": "Он показывает тебе старую публикацию с поправкой сверху. Первый ответ под поправкой теперь фотография фонаря с одним рожком.",
+                "kk": "Түзетуі жоғарыда тұрған ескі жазбаны көрсетті. Түзетудің астындағы алғашқы жауап бір тармақты шамның суреті екен."
+              }
+            },
+            {
+              "unless": "edit",
+              "text": {
+                "en": "He has made a little guide to finding the archive report for people who keep sending him the dead link. Four steps and a drawing of a mitten.",
+                "ru": "Для тех, кто шлёт неработающую ссылку, он составил подсказку, как найти сюжет в архиве. Четыре шага и рисунок варежки.",
+                "kk": "Ашылмайтын сілтемені жібере беретіндерге мұрағаттан сюжетті табу жолын жазыпты. Төрт қадам мен биялайдың суреті бар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "if": "pair",
+          "title": {
+            "en": "A phone at arm's length",
+            "ru": "На вытянутой руке",
+            "kk": "Қол созым жерде"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "You try the split screen on a small phone at arm's length. Both dates are clear. The lamp looks like a sewing needle. Timur's little red circle around it covers half a fir tree.",
+            "ru": "Ты смотришь разделённый экран на маленьком телефоне с вытянутой руки. Обе даты видно. Фонарь похож на иголку. Красный кружок Тимура закрывает пол-ёлки.",
+            "kk": "Шағын телефонды қол созым жерде ұстап, бөлінген экранға қарадың. Екі күн де анық. Шам инедей ғана. Тимурдың қызыл шеңбері шыршаның жартысын жауып тұр."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Enlarge the lamp area equally on both sides and mark the crop",
+                "ru": "Одинаково увеличить оба фонаря и подписать увеличение",
+                "kk": "Екі шамды бірдей үлкейтіп, үлкейтілгенін жазу"
+              },
+              "feedback": {
+                "en": "The arms are visible. Most of the street is gone, so you need the wide shot first. The shot list grows an extra line.",
+                "ru": "Рожки видно. Улица почти вся исчезла, поэтому сначала нужен общий план. В монтажном листе прибавляется строчка.",
+                "kk": "Тармақтары көрінді. Көше түгелге жуық жоғалды, алдымен жалпы көрініс керек. Монтаж парағына тағы бір жол қосылды."
+              },
+              "fact": {
+                "en": "A close crop can hide useful details around the subject. A full picture can help people understand the close-up.",
+                "ru": "При сильном увеличении теряются детали вокруг объекта. Общий план помогает понять, откуда взялась крупная деталь.",
+                "kk": "Қатты үлкейткенде нысан айналасындағы бөлшектер жоғалады. Жалпы көрініс ірі бөлшектің қайдан алынғанын түсіндіреді."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep the full view and talk viewers through the two dates",
+                "ru": "Оставить полный вид и вслух сопоставить две даты",
+                "kk": "Толық көріністі қалдырып, екі күнді дауыстап салыстыру"
+              },
+              "feedback": {
+                "en": "The street stays recognisable. The script now has two dates close together and needs slow reading.",
+                "ru": "Улицу можно узнать. В тексте теперь две даты подряд, придётся проговаривать их медленно.",
+                "kk": "Көше танылып тұр. Мәтінде екі күн қатар келді, оларды баяу оқу керек."
+              },
+              "fact": {
+                "en": "Spoken dates can help viewers who can't read a small caption.",
+                "ru": "Даты вслух помогают тем, кому трудно разобрать мелкую подпись.",
+                "kk": "Күнді дауыстап айту ұсақ жазуды оқи алмайтындарға көмектеседі."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "unless": "pair",
+          "title": {
+            "en": "No old pictures",
+            "ru": "Без старых кадров",
+            "kk": "Ескі кадрсыз"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "With only today's shot on screen the sentence about last winter sounds odd. You play it back. For a moment even you think the fresh snow on the screen is old.",
+            "ru": "На экране только сегодняшняя съёмка, и фраза о прошлой зиме звучит странно. Ты включаешь повтор. На секунду даже тебе кажется, что свежий снег на экране прошлогодний.",
+            "kk": "Экранда тек бүгінгі көрініс, өткен қыс туралы сөз оғаш естіледі. Қайта қосасың. Бір сәт өзіңе де жаңа қар былтырғыдай көрінді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put a plain date card under the archive sentence",
+                "ru": "На фразу об архиве поставить простую заставку с датой",
+                "kk": "Мұрағат жайлы сөйлем тұсына күні жазылған бет қою"
+              },
+              "feedback": {
+                "en": "The date stands out. For three seconds the audience sees nothing of the street.",
+                "ru": "Дата бросается в глаза. Целых три секунды зритель не видит улицу.",
+                "kk": "Күні көзге түседі. Үш секунд бойы көрермен көшені көрмейді."
+              },
+              "fact": {
+                "en": "A plain graphic can separate two moments in a news report.",
+                "ru": "Простая заставка помогает разделить два момента в сюжете.",
+                "kk": "Қарапайым жазу сюжеттегі екі бөлек сәтті ажыратуға көмектеседі."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Stay on camera for that sentence and bring in the street later",
+                "ru": "Произнести эту фразу в кадре и чуть позже показать улицу",
+                "kk": "Осы сөйлемді камераға айтып, көшені кейінірек көрсету"
+              },
+              "feedback": {
+                "en": "The timing is clear now. You have one more camera cue to remember without looking down.",
+                "ru": "Со временем теперь ясно. У тебя ещё одна команда на переключение камеры, которую надо помнить без подсказки.",
+                "kk": "Уақыт түсінікті болды. Камера ауысатын тағы бір сәтті қағазға қарамай есте ұстауың керек."
+              },
+              "fact": {
+                "en": "The moment a picture appears can change the meaning of a sentence. Viewers tend to connect what they hear with what they see.",
+                "ru": "От момента смены кадра может измениться смысл фразы. Зритель связывает услышанное с тем, что видит в эту секунду.",
+                "kk": "Кадр ауысқан сәт сөйлемнің мағынасын өзгертуі мүмкін. Көрермен естігенін сол сәтте көргенімен байланыстырады."
+              },
+              "traits": [
+                "decisiveness",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:06",
+          "if": "voice",
+          "title": {
+            "en": "The voice note",
+            "ru": "Голосовое",
+            "kk": "Дауыстық хабар"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "A voice note from Seit ata arrives with a picture of the clay bird. He has found the sugar bowl lid in the bread bin. At the end he asks you to keep his exact building out of the report.",
+            "ru": "От Сеит ата приходит голосовое с фото глиняной птички. Крышка от сахарницы нашлась в хлебнице. В конце он просит не указывать его дом в сюжете.",
+            "kk": "Сейіт ата саз құстың суреті мен дауыстық хабар жіберді. Қант салғыштың қақпағы нан салғыштан табылды. Соңында үйін сюжетте көрсетпеуді өтінді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Take out the reference to his window and check the background",
+                "ru": "Убрать упоминание окна и проверить задний план",
+                "kk": "Терезе туралы сөзді алып, артқы көріністі тексеру"
+              },
+              "feedback": {
+                "en": "Nothing points to his door now. The part about seeing the bus loses a useful detail.",
+                "ru": "На его дверь больше ничего не указывает. В рассказе о том, как он заметил автобус, становится на одну деталь меньше.",
+                "kk": "Есігін нұсқайтын ештеңе қалмады. Автобусты қалай байқағаны туралы әңгімеден бір мәлімет кетті."
+              },
+              "fact": {
+                "en": "A background can identify a location as clearly as a street name. A house number or a shop sign can give it away.",
+                "ru": "Задний план иногда выдаёт место не хуже названия улицы. Номер дома или вывеска магазина могут выдать улицу.",
+                "kk": "Артқы көрініс кейде мекенді көше атауындай анық білдіреді. Үй нөмірі не дүкен маңдайшасы көшені білдіріп қояды."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep only the morning material from the square",
+                "ru": "Оставить только утренний материал с площади",
+                "kk": "Тек алаңдағы таңғы материалды қалдыру"
+              },
+              "feedback": {
+                "en": "His building stays out completely. You lose a witness to the parked bus and keep a fine bird concert.",
+                "ru": "Дома в сюжете точно нет. Ты теряешь свидетельство о стоящем автобусе, зато птичий концерт остаётся.",
+                "kk": "Үйі сюжетке мүлде кірмейді. Тұрған автобус туралы куәлік кетті, құстардың концерті қалды."
+              },
+              "fact": {
+                "en": "Some good material stays out of a report to respect an agreement.",
+                "ru": "Ради договорённости с героем часть хорошего материала остаётся за кадром.",
+                "kk": "Кейіпкермен келісімді сақтау үшін кей жақсы материал эфирге шықпай қалады."
+              },
+              "traits": [
+                "decisiveness",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "voice",
+              "text": {
+                "en": "He still agrees to the short morning story under his first name.",
+                "ru": "Утренний рассказ под своим именем он по-прежнему разрешает.",
+                "kk": "Таңғы әңгімені өз атымен беруге әлі келіседі."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:06",
+          "unless": "voice",
+          "title": {
+            "en": "A very small solo",
+            "ru": "Маленькое соло",
+            "kk": "Шағын жеке концерт"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "A message from Seit ata arrives with a picture of a clay bird. He asks you to leave his building out of the report. His voice was never on your morning track. But you can read his house number in the street shot.",
+            "ru": "Сеит ата присылает фото птички и просит не показывать его дом. Его голоса в утренней записи и так нет. А вот в уличном кадре на стене за его спиной можно разобрать номер дома.",
+            "kk": "Сейіт ата құстың суретін жіберіп, үйін көрсетпеуді сұрады. Таңғы жазбада даусы онсыз да жоқ. Бірақ көшедегі кадрда артындағы қабырғадан үй нөмірін анық оқуға болады."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep the whistle from the square and leave out the whole shot of the house",
+                "ru": "Оставить свист с площади, а кадр с домом целиком снять с эфира",
+                "kk": "Алаңдағы ысқырықты қалдырып, үй түскен кадрды толық алып тастау"
+              },
+              "feedback": {
+                "en": "You fill the space with a view of the snowy branches filmed today. The picture is a little less personal, but the sound is entirely his.",
+                "ru": "Место занимает сегодняшний кадр веток под снегом. В картинке чуть меньше личного, зато звук полностью его. Даже последняя дрожащая нотка.",
+                "kk": "Орнына бүгін түсірілген қарлы бұтақтар келді. Көріністе атаның ізі азайды, есесіне дыбыс түгел өзінікі. Соңғы дірілдеген үнге дейін."
+              },
+              "fact": {
+                "en": "There's often a second way to show a place if the first picture reveals a private detail.",
+                "ru": "Если первый кадр выдаёт личную подробность, у оператора нередко есть другой способ показать то же место.",
+                "kk": "Бір кадрда жеке мәлімет көрінсе, операторда сол орынды басқаша көрсететін кадр болуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call him back and agree on a close shot of the clay bird alone",
+                "ru": "Перезвонить и согласовать крупный план одной глиняной птички",
+                "kk": "Қайта хабарласып, саз құстың өзін ғана жақыннан көрсетуді келісу"
+              },
+              "feedback": {
+                "en": "He sends a second photo against a plain scarf and agrees you can use it. Now you have to label it as his photo and make the letters fit.",
+                "ru": "Он присылает второе фото на фоне однотонного шарфа и разрешает его показать. Теперь надо подписать, чьё фото, и уместить надпись в кадре.",
+                "kk": "Бір түсті мойынорағыш үстінде түсірген екінші суретін жіберіп, көрсетуге келісті. Енді сурет иесін жазып, кадрға сыйғызу керек."
+              },
+              "fact": {
+                "en": "An extra call about an image can give a speaker a real say in how they appear in a story.",
+                "ru": "Дополнительный звонок о фотографии даёт человеку возможность решить, каким он появится в сюжете.",
+                "kk": "Сурет жайлы қайта хабарлассаң, адам сюжетте қалай көрінетінін өзі шеше алады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "17:27",
+          "title": {
+            "en": "A call at six",
+            "ru": "Звонок в шесть",
+            "kk": "Алтыдағы қоңырау"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "It's nearly half past five. The city promises a new transport update at six. Yerlan has a pencil tucked behind each ear and is looking for a pencil. You point and he finds one.",
+            "ru": "Скоро половина шестого. Город обещает сводку движения в шесть. У Ерлана за каждым ухом по карандашу, и он ищет карандаш. По твоей подсказке один находится.",
+            "kk": "Бес жарымға жақын. Қала алтыда жол хабарын жаңартпақ. Ерланның екі құлағында екі қарындаш бар, өзі қарындаш іздеп жүр. Сен көрсетіп, біреуін тапты."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "What if the update comes while you're already speaking?",
+              "ru": "Если сводка придёт, когда вы уже говорите, как поступим?",
+              "kk": "Жаңа хабар сіз сөйлеп тұрғанда келсе, не істейміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Agree to use only a line he has checked and marked for air",
+                "ru": "Брать только строку, которую он проверит и пометит для эфира",
+                "kk": "Ол тексеріп, эфирге белгілеген жолды ғана алуға келісу"
+              },
+              "reply": {
+                "en": "I'll write the time first. Big numbers.",
+                "ru": "Время напишу первым. Крупно.",
+                "kk": "Уақытты бірінші жазам. Ірі етіп."
+              },
+              "feedback": {
+                "en": "The rule is clear. Part of a fresh update may have to wait for the next bulletin.",
+                "ru": "Порядок понятен. Часть свежих сведений, возможно, придётся оставить до следующего выпуска.",
+                "kk": "Тәртібі түсінікті. Жаңа деректің бір бөлігі келесі шығарылымға қалуы мүмкін."
+              },
+              "fact": {
+                "en": "Live updates need a clear route from the editor to the presenter.",
+                "ru": "Для срочных обновлений важно договориться, как редактор передаст их ведущему.",
+                "kk": "Жедел хабарды редактор жүргізушіге қалай беретінін келісіп алған жөн."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep a dated script and point to the next checked bulletin for changes",
+                "ru": "Оставить текст со временем и направить за изменениями к следующей сводке",
+                "kk": "Уақыты бар мәтінді сақтап, өзгерістер үшін келесі хабарға бағыттау"
+              },
+              "reply": {
+                "en": "Then say the time twice. Once for late arrivals.",
+                "ru": "Тогда время дважды. Для тех, кто включит попозже.",
+                "kk": "Онда уақытты екі рет айтыңыз. Кеш қосылғандар үшін."
+              },
+              "feedback": {
+                "en": "The script stays steady. Some viewers will wait longer for the newest route details.",
+                "ru": "Текст не меняется на ходу. Часть зрителей дольше ждёт самых свежих сведений о маршрутах.",
+                "kk": "Мәтін жолда өзгермейді. Кей көрермен жаңа бағыт деректерін ұзағырақ күтеді."
+              },
+              "fact": {
+                "en": "A time label helps people judge how current a report is. This matters when a clip is shared again the next day.",
+                "ru": "Отметка времени помогает понять, насколько свежа сводка. Это особенно заметно, когда фрагмент пересылают на следующий день.",
+                "kk": "Уақыт белгісі хабардың қаншалықты жаңа екенін көрсетеді. Үзіндіні ертеңіне қайта жібергенде мұның маңызы зор."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "pair",
+              "text": {
+                "en": "Yerlan checks the labels on the two pictures again. A line of fresh text at the bottom could cover both dates if you aren't careful.",
+                "ru": "Ерлан снова проверяет подписи на двух картинках. Новая строка снизу запросто закроет обе даты, если за этим не проследить.",
+                "kk": "Ерлан екі суреттің жазуын қайта тексерді. Байқамасаң, төмендегі жаңа жол екі күнді де жауып қалуы мүмкін."
+              }
+            },
+            {
+              "unless": "pair",
+              "text": {
+                "en": "He likes the pause before today's picture comes in. You find yourself measuring it with a finger beating quietly against the desk.",
+                "ru": "Ему нравится пауза перед сегодняшним кадром. Ты замечаешь, что уже отмеряешь её пальцем, тихонько постукивая по столу.",
+                "kk": "Оған бүгінгі кадр алдындағы кідіріс ұнады. Үстелді саусағыңмен ақырын тықылдатып, уақытын өлшеп отырғаныңды байқадың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:48",
+          "title": {
+            "en": "A glove on the lens",
+            "ru": "Перчатка перед камерой",
+            "kk": "Камера алдындағы қолғап"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Timur holds up your damp glove for a focus check, then puts it beside the lamp to dry. The map on the studio screen looks fine until you stand in front of it. Your shoulder covers the south.",
+            "ru": "Тимур держит твою сырую перчатку перед объективом для проверки резкости, потом кладёт сушиться рядом с лампой. Карта на студийном экране прекрасна, пока ты не встаёшь перед ней. Плечо закрывает юг.",
+            "kk": "Тимур анықтықты тексеру үшін дымқыл қолғабыңды объектив алдына ұстап, кейін шам жанына кептіруге қойды. Сен алдына тұрғанша экрандағы карта керемет еді. Иығың оңтүстікті жауып қалды."
+          },
+          "visitor": {
+            "id": "cameraman",
+            "name": {
+              "en": "Timur, cameraman",
+              "ru": "Тимур, оператор",
+              "kk": "Тимур, оператор"
+            },
+            "line": {
+              "en": "You just closed a road with one shoulder.",
+              "ru": "Ты сейчас одним плечом дорогу перекрываешь.",
+              "kk": "Бір иықпен жолды жауып тұрсың."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Move the mark and rehearse the turn again",
+                "ru": "Перенести метку и заново отработать поворот",
+                "kk": "Белгіні жылжытып, бұрылысты қайта пысықтау"
+              },
+              "reply": {
+                "en": "Two steps left. Your other left.",
+                "ru": "Два шага влево. В другое влево.",
+                "kk": "Екі қадам солға. Екінші солға."
+              },
+              "feedback": {
+                "en": "The south is visible. You now have to glance farther to see the countdown. You try it twice before Timur is happy.",
+                "ru": "Юг видно. Теперь до обратного отсчёта приходится сильнее поворачивать голову. Две попытки, прежде чем Тимур кивает.",
+                "kk": "Оңтүстік көрінді. Кері санақты көру үшін енді көбірек бұрылуың керек. Екі реттен кейін Тимур бас изеді."
+              },
+              "fact": {
+                "en": "Presenters practise where to stand so graphics stay visible.",
+                "ru": "В студии заранее выбирают место ведущего, чтобы не закрывать графику.",
+                "kk": "Жүргізуші графиканы жаппау үшін орнын алдын ала таңдайды."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask for a full-screen map during the route line",
+                "ru": "Попросить вывести карту на весь экран на время слов о маршрутах",
+                "kk": "Бағыттарды айтқанда картаны толық экранға шығаруды сұрау"
+              },
+              "reply": {
+                "en": "Your shoulder can go on holiday.",
+                "ru": "Плечо может идти в отпуск.",
+                "kk": "Иығың демалысқа шыға берсін."
+              },
+              "feedback": {
+                "en": "The map is easy to read. You add a new cue to a script already thick with pencil lines.",
+                "ru": "Карта хорошо читается. В текст, уже густо исчерченный карандашом, добавляется новая пометка.",
+                "kk": "Карта анық оқылады. Қарындаш ізі толған мәтінге тағы бір белгі қосылды."
+              },
+              "fact": {
+                "en": "Full-screen graphics need to be timed with the spoken words.",
+                "ru": "Показ графики на весь экран согласуют с текстом ведущего.",
+                "kk": "Толық экрандағы көріністі жүргізушінің сөзімен үйлестіреді."
+              },
+              "traits": [
+                "decisiveness",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "pair",
+              "text": {
+                "en": "Two dates need to stay clear on screen. Now there's a third little rectangle you have to keep in sight, the key to the map.",
+                "ru": "Две даты должны оставаться на виду. Теперь появился третий прямоугольник, который нельзя заслонять, с обозначениями карты.",
+                "kk": "Екі күн анық көрінуі керек. Енді жабуға болмайтын үшінші төртбұрыш бар, онда картаның шартты белгілері тұр."
+              }
+            },
+            {
+              "unless": "pair",
+              "text": {
+                "en": "With the old footage left out, the map is the busiest picture in the report. You give it a second look from the far end of the studio.",
+                "ru": "Раз старых кадров не будет, карта самая сложная картинка сюжета. Ты ещё раз смотришь на неё с дальнего конца студии.",
+                "kk": "Ескі кадр болмаған соң, ең күрделі көрініс карта болды. Студияның арғы шетінен оған тағы бір қарадың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:09",
+          "title": {
+            "en": "One message ahead",
+            "ru": "На сообщение вперёд",
+            "kk": "Бір хабар алда"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "At 18:09 the promised update is here. The southern detour ended at 18:00. The north is still unconfirmed. Choose the most recent checked line for the show.",
+            "ru": "В 18:09 обещанная сводка на месте. Южный объезд сняли в 18:00. По северу подтверждения всё ещё нет. Какую свежую проверенную строку взять в выпуск?",
+            "kk": "18:09-да күткен хабар келді. Оңтүстіктегі айналма жол тәртібі 18:00-де аяқталды. Солтүстік әлі расталған жоқ. Қай жаңа тексерілген жолды эфирге аласың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Use the afternoon line",
+                "ru": "Взять дневную строку",
+                "kk": "Күндізгі жолды алу"
+              },
+              "feedback": {
+                "en": "It was accurate then. What has happened since?",
+                "ru": "Тогда это было верно. Что случилось позже?",
+                "kk": "Сол кезде дұрыс еді. Кейін не өзгерді?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the six o'clock update",
+                "ru": "Взять сводку на шесть",
+                "kk": "Алтыдағы хабарды алу"
+              },
+              "feedback": {
+                "en": "You cross out a red arrow and change the line to past tense. The map and your voice agree again.",
+                "ru": "Ты вычёркиваешь красную стрелку и ставишь глагол в прошедшее время. Карта и голос снова согласны.",
+                "kk": "Қызыл жебені сызып, етістікті өткен шаққа қойдың. Карта мен сөзің қайта үйлесті."
+              },
+              "fact": {
+                "en": "A live script can change minutes before the broadcast. The copy on the screen needs the same change as the printed one.",
+                "ru": "Текст прямого эфира может измениться за минуты до начала. Правка нужна и в бумажном экземпляре, и на экране.",
+                "kk": "Тікелей эфир мәтіні басталардан бірнеше минут бұрын өзгеруі мүмкін. Түзетуді қағазға да, экранға да енгізу керек."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the newest post",
+                "ru": "Взять самый новый пост",
+                "kk": "Ең жаңа жазбаны алу"
+              },
+              "feedback": {
+                "en": "It's the newest. Who has checked the north?",
+                "ru": "Он самый свежий. Кто проверил север?",
+                "kk": "Ең жаңасы осы. Солтүстікті кім тексерді?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "14:50: the south has a detour",
+                  "ru": "14:50: на юге объезд",
+                  "kk": "14:50: оңтүстікте айналма жол бар"
+                },
+                "icon": "🕒"
+              },
+              {
+                "text": {
+                  "en": "18:00: transport desk confirms the southern detour has ended",
+                  "ru": "18:00: транспортная служба подтверждает отмену южного объезда",
+                  "kk": "18:00: көлік қызметі оңтүстіктегі айналма тәртіп аяқталғанын растады"
+                },
+                "icon": "🕕"
+              },
+              {
+                "text": {
+                  "en": "18:08: anonymous post says all routes are normal",
+                  "ru": "18:08: аноним пишет, что везде обычное движение",
+                  "kk": "18:08: белгісіз адам барлық бағыт қалыпты дейді"
+                },
+                "icon": "💬"
+              }
+            ]
+          }
+        },
+        {
+          "time": "18:30",
+          "title": {
+            "en": "The red pencil",
+            "ru": "Красный карандаш",
+            "kk": "Қызыл қарындаш"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Two sheets lie under the microphone. One still shows the old detour. Your initials are on both. The air in the studio feels warm enough to dry the last finger of your glove.",
+            "ru": "Под микрофоном два листа. На одном старый объезд. Твои инициалы на обоих. В студии так тепло, что даже последний палец перчатки наконец подсох.",
+            "kk": "Микрофон астында екі парақ бар. Бірінде ескі айналма жол тұр. Екеуінде де атыңның бас әріптері. Студия жылы, қолғабыңның соңғы саусағы да кепті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put the old page in the archive folder and mark the new time",
+                "ru": "Убрать старый лист в архивную папку и выделить новое время",
+                "kk": "Ескі парақты мұрағатқа салып, жаңа уақытты белгілеу"
+              },
+              "feedback": {
+                "en": "Only one script remains. You lose a few minutes looking for the folder under Timur's coat.",
+                "ru": "Текст остался один. Несколько минут уходят на поиски папки под курткой Тимура.",
+                "kk": "Бір мәтін қалды. Тимурдың күртесі астындағы буманы іздеуге бірнеше минут кетті."
+              },
+              "fact": {
+                "en": "Old scripts can be useful after a broadcast when checking how a story changed.",
+                "ru": "Старые тексты помогают после эфира проследить, как менялась новость.",
+                "kk": "Ескі мәтіндер эфирден кейін хабардың қалай өзгергенін көруге көмектеседі."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read the new page to the editor and have him take the old one",
+                "ru": "Прочитать новый лист редактору и отдать ему старый",
+                "kk": "Жаңа парақты редакторға оқып, ескісін соған беру"
+              },
+              "feedback": {
+                "en": "Yerlan spots a word that is hard to say fast. You replace it and start your last rehearsal late.",
+                "ru": "Ерлан замечает слово, которое трудно сказать быстро. Ты меняешь его и начинаешь последнюю репетицию с опозданием.",
+                "kk": "Ерлан тез айтуға қиын сөзді байқады. Ауыстырып, соңғы дайындықты кеш бастадың."
+              },
+              "fact": {
+                "en": "Reading aloud reveals problems that are easy to miss on paper. A long chain of place names can be hard to say in one breath.",
+                "ru": "При чтении вслух слышно то, что легко пропустить на бумаге. Например, длинный ряд названий трудно произнести на одном дыхании.",
+                "kk": "Дауыстап оқығанда қағазда байқалмаған тұстар естіледі. Мысалы, ұзын атаулар тізбегін бір деммен айту қиын."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a small card with just the latest time, route and source",
+                "ru": "Сделать маленькую карточку с последним временем, маршрутом и источником",
+                "kk": "Соңғы уақыт, бағыт пен дереккөз жазылған шағын карточка жасау"
+              },
+              "feedback": {
+                "en": "You set both scripts aside for rehearsal. The facts fit in one hand, but you have to find the words yourself each time.",
+                "ru": "На репетиции ты откладываешь оба листа. Факты умещаются в ладони, зато слова каждый раз надо подбирать заново.",
+                "kk": "Дайындықта екі парақты да шетке қойдың. Дерек алақанға сыйды, бірақ сөзін әр жолы өзің табуың керек."
+              },
+              "fact": {
+                "en": "Some presenters work from short notes. This leaves them freer to speak and more to remember.",
+                "ru": "Некоторые ведущие работают по коротким заметкам. Речь свободнее, а помнить нужно больше.",
+                "kk": "Кей жүргізуші қысқа жазбаға сүйенеді. Сөйлеу еркін, бірақ есте көбірек сақтау керек."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "route",
+              "text": {
+                "en": "The change is in your very first sentence. You read it slowly twice.",
+                "ru": "Изменение в самой первой фразе. Ты медленно читаешь её дважды.",
+                "kk": "Өзгеріс ең бірінші сөйлемде. Оны екі рет баяу оқисың."
+              }
+            },
+            {
+              "unless": "route",
+              "text": {
+                "en": "The last line changes. You draw a large arrow to the new ending.",
+                "ru": "Меняется последняя строчка. Ты рисуешь большую стрелку к новому финалу.",
+                "kk": "Соңғы жол өзгерді. Жаңа аяқталуына үлкен жебе салдың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:51",
+          "title": {
+            "en": "Nine minutes",
+            "ru": "Девять минут",
+            "kk": "Тоғыз минут"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "At 18:51 Yerlan comes in without the pencils. He has the final check from the transport desk. The six o'clock update still stands and there's still no news from the north. Your mouth is very dry.",
+            "ru": "В 18:51 Ерлан входит уже без карандашей. У него последняя сверка с транспортной службой. Сводка на шесть в силе, по северу по-прежнему нет данных. Во рту очень сухо.",
+            "kk": "18:51-де Ерлан қарындашсыз кірді. Көлік қызметімен соңғы рет нақтылапты. Алтыдағы хабар күшінде, солтүстік туралы дерек әлі жоқ. Аузың кеуіп кетті."
+          },
+          "visitor": {
+            "id": "editor",
+            "name": {
+              "en": "Yerlan, editor",
+              "ru": "Ерлан, редактор",
+              "kk": "Ерлан, редактор"
+            },
+            "line": {
+              "en": "You have a little time. How do you want to spend it?",
+              "ru": "У вас есть немного времени. На что потратите?",
+              "kk": "Аздап уақыт бар. Неге жұмсайсыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask him to stay for a quiet run through the first line",
+                "ru": "Попросить его остаться и тихо повторить первую фразу",
+                "kk": "Қасында қалуын сұрап, алғашқы сөйлемді ақырын қайталау"
+              },
+              "reply": {
+                "en": "I'll sit here. Pretend I'm the only one watching.",
+                "ru": "Сяду здесь. Считайте, что смотрю только я.",
+                "kk": "Осында отырамын. Мені ғана көріп отыр деп ойлаңыз."
+              },
+              "feedback": {
+                "en": "The first words start sounding like you again. You leave the rest of the script alone for once.",
+                "ru": "Первые слова снова звучат твоим голосом. До остального текста хоть раз руки не доходят.",
+                "kk": "Алғашқы сөздер өз даусыңмен қайта шықты. Бұл жолы мәтіннің қалғанына тиіспедің."
+              },
+              "fact": {
+                "en": "Some presenters picture one listener when talking to a large audience.",
+                "ru": "Некоторые ведущие представляют одного слушателя, когда говорят на большую аудиторию.",
+                "kk": "Кей жүргізуші көпшілікке сөйлегенде бір тыңдаушыны елестетеді."
+              },
+              "traits": [
+                "resilience",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Take a sip of water and check the hand signals with Timur",
+                "ru": "Глотнуть воды и сверить условные жесты с Тимуром",
+                "kk": "Су ішіп, Тимурмен шартты қимылдарды қайталау"
+              },
+              "reply": {
+                "en": "Good. That fist means finish, by the way.",
+                "ru": "Хорошо. Кулак, кстати, значит «заканчиваем».",
+                "kk": "Жақсы. Айтпақшы, жұдырық «аяқтаймыз» деген сөз."
+              },
+              "feedback": {
+                "en": "Your throat feels better. Checking the cues takes the time you saved for reading the opening once more.",
+                "ru": "Горлу полегче. На жесты уходит время, которое хотелось оставить на ещё одно чтение начала.",
+                "kk": "Тамағың жібіді. Белгілерді тексеруге кіріспені қайта оқитын уақытың кетті."
+              },
+              "fact": {
+                "en": "Silent cues help a studio team communicate on air. A hand signal can still work when speech would interrupt the show.",
+                "ru": "Беззвучные сигналы помогают студийной команде общаться в эфире. Жест выручает там, где голос помешал бы выпуску.",
+                "kk": "Дыбыссыз белгілер студия тобына эфирде тіл табысуға көмектеседі. Дауыс эфирге кедергі болатын кезде ым көмектеседі."
+              },
+              "traits": [
+                "decisiveness",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "voice",
+              "text": {
+                "en": "In your headphones Seit ata finishes his sentence a moment before the whistle. You know by heart the exact spot where he takes a breath.",
+                "ru": "В наушниках Сеит ата заканчивает фразу за мгновение до свиста. Ты уже наизусть знаешь, в каком месте он переведёт дыхание.",
+                "kk": "Құлаққапта Сейіт ата ысқырық алдында сөзін аяқтады. Оның қай жерде дем алатынын жатқа білесің."
+              }
+            },
+            {
+              "unless": "voice",
+              "text": {
+                "en": "The little clay bird gets the opening sound all to itself. For once even the left ear of the headphones behaves.",
+                "ru": "В начале из всех утренних звуков осталась одна глиняная птичка. Даже левое ухо наушников на этот раз ведёт себя прилично.",
+                "kk": "Таңғы дыбыстардан басында жалғыз саз құс қалды. Бұл жолы құлаққаптың сол жағы да тыныш."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:00",
+          "title": {
+            "en": "Live",
+            "ru": "В эфире",
+            "kk": "Эфирде"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The red light comes on at seven. The bird whistles, the picture changes and you're speaking. The studio screen asks, \"Is the north open too?\" No new information has come in.",
+            "ru": "В семь загорается красная лампа. Свистит птичка, меняется картинка, и ты говоришь. На студийном экране спрашивают «Север тоже открыт?» Новых данных нет.",
+            "kk": "Жетіде қызыл шам жанды. Құс ысқырып, кадр ауысты, сен сөйлеп тұрсың. Экраннан солтүстік те ашық па деп сұрап жатыр. Жаңа дерек түскен жоқ."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Guess it is open because the south is clear",
+                "ru": "Предположить, что открыт, раз на юге свободно",
+                "kk": "Оңтүстік ашық болса, солтүстік те ашық шығар деу"
+              },
+              "feedback": {
+                "en": "What did the last check say about this particular area?",
+                "ru": "Что последняя сверка показала именно об этом районе?",
+                "kk": "Соңғы тексеруде дәл осы аудан туралы не айтылды?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Say there is no confirmed update on the north yet",
+                "ru": "Сказать, что подтверждённых данных по северу пока нет",
+                "kk": "Солтүстік туралы расталған дерек әзірге жоқ екенін айту"
+              },
+              "feedback": {
+                "en": "It takes four of your ten seconds for updates. The red light goes out on time. You can hear someone in the studio let out a long breath. It's you.",
+                "ru": "На фразу уходят четыре секунды из десяти на сводку. Красная лампа гаснет вовремя. В студии кто-то очень долго выдыхает. Оказывается, ты.",
+                "kk": "Хабарға бөлінген он секундтың төртеуі осы сөйлемге кетті. Қызыл шам уақытында сөнді. Студияда біреу ұзақ дем шығарды. Өзің екенсің."
+              },
+              "fact": {
+                "en": "A clear statement of uncertainty can be a complete answer on air. The next update can give viewers what was missing.",
+                "ru": "Чёткое «пока неизвестно» бывает полноценным ответом в эфире. Уточнение может прозвучать в следующей сводке.",
+                "kk": "Эфирде «әзірге белгісіз» деген анық сөз толық жауап бола алады. Келесі хабарда оны нақтылауға болады."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Report a closure until someone proves otherwise",
+                "ru": "Объявить о закрытии, пока не докажут обратное",
+                "kk": "Кері дәлел келгенше жабық деп хабарлау"
+              },
+              "feedback": {
+                "en": "Missing information doesn't tell you which way the news will go.",
+                "ru": "По отсутствию данных нельзя угадать, какой окажется новость.",
+                "kk": "Дерек жоқ кезде хабардың қандай боларын болжай алмайсың."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "route",
+              "text": {
+                "en": "You have already given the time of the southern update. Now the question from the north has to fit in the space before the archive line.",
+                "ru": "Время южной сводки уже прозвучало. Ответ про север надо уместить до фразы об архиве.",
+                "kk": "Оңтүстіктегі хабардың уақыты айтылды. Солтүстік жайлы жауапты мұрағат туралы сөйлемге дейін сыйғызу керек."
+              }
+            },
+            {
+              "unless": "route",
+              "text": {
+                "en": "The archive line is behind you. You still have your closing seconds for the transport update, and Timur shows you how many are left.",
+                "ru": "Фраза про архив позади. На сводку движения остаются последние секунды, и Тимур показывает пальцами сколько.",
+                "kk": "Мұрағат туралы сөз артта қалды. Көлік хабарына соңғы секундтар қалды. Тимур санын саусақпен көрсетті."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:20",
+          "title": {
+            "en": "The second ending",
+            "ru": "Второй финал",
+            "kk": "Екінші аяқталу"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "Timur saves the broadcast. A checked update arrives at 19:18. The northern route is running again according to the transport desk. A recording of your live answer is already waiting to go online.",
+            "ru": "Тимур сохраняет эфир. В 19:18 приходит проверенная сводка. Транспортная служба сообщает, что северный маршрут снова работает. Запись твоего ответа уже ждёт публикации на сайте.",
+            "kk": "Тимур эфирді сақтады. 19:18-де расталған хабар келді. Көлік қызметі солтүстік бағыт қайта жүргенін айтты. Эфирдегі жауабың сайтқа шығуын күтіп тұр."
+          },
+          "visitor": {
+            "id": "cameraman",
+            "name": {
+              "en": "Timur, cameraman",
+              "ru": "Тимур, оператор",
+              "kk": "Тимур, оператор"
+            },
+            "line": {
+              "en": "Keep your answer? It's already old enough to need a history teacher.",
+              "ru": "Ответ оставляем? Ему уже пора учителя истории нанимать.",
+              "kk": "Жауабыңды қалдырамыз ба? Оған тарих мұғалімі керек болып қалды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep the dated broadcast and add a clear update above it",
+                "ru": "Сохранить эфир с датой и поставить над ним заметное обновление",
+                "kk": "Күні бар эфирді сақтап, үстіне анық жаңарту қою"
+              },
+              "reply": {
+                "en": "I'll put the new time right beside the player.",
+                "ru": "Новое время поставлю у самого плеера.",
+                "kk": "Жаңа уақытты ойнатқыш жанына қоямын."
+              },
+              "feedback": {
+                "en": "The record stays intact. Anyone sharing just the video could still miss the note.",
+                "ru": "Запись остаётся целой. Кто поделится одним видео, может упустить приписку.",
+                "kk": "Жазба тұтас қалды. Тек видеоны бөліскен адам қосымша жазуды байқамауы мүмкін."
+              },
+              "fact": {
+                "en": "Online recordings may outlive the information they contain. A short clip can reach new viewers a long time later.",
+                "ru": "Записи в интернете живут дольше, чем свежесть новостей в них. До новых зрителей фрагмент может дойти гораздо позже.",
+                "kk": "Желідегі жазба ішіндегі хабар ескірген соң да сақтала береді. Жаңа көрермен үзіндіні әлдеқайда кейін көруі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Record a dated follow-up for the web version and keep the original",
+                "ru": "Записать для сайта дополнение со временем, сохранив исходник",
+                "kk": "Түпнұсқаны сақтап, сайтқа уақыты бар қосымша жазу"
+              },
+              "reply": {
+                "en": "Back to the quiet chair, then.",
+                "ru": "Тогда возвращаемся к тихому стулу.",
+                "kk": "Онда тыныш орындыққа қайта барайық."
+              },
+              "feedback": {
+                "en": "The update travels with the web video. You have to switch the lamps back on for one sentence.",
+                "ru": "Уточнение поедет вместе с видео на сайте. Ради одного предложения придётся опять зажечь лампы.",
+                "kk": "Жаңарту сайттағы видеомен бірге жүреді. Бір сөйлем үшін шамдарды қайта жағу керек."
+              },
+              "fact": {
+                "en": "A web version can include clearly marked updates after a live show.",
+                "ru": "В версию для сайта можно добавить помеченные обновления после эфира.",
+                "kk": "Сайттағы нұсқаға эфирден кейін арнайы белгіленген жаңарту қосуға болады."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "edit",
+              "text": {
+                "en": "Max has added a link to the station under his correction. The old headline is still there on a few pictures of the post.",
+                "ru": "Макс добавил под поправкой ссылку на канал. На нескольких снимках публикации всё ещё видно прежний заголовок.",
+                "kk": "Макс түзету астына арна сілтемесін қосты. Жазбаның бірнеше суретінде бұрынғы атауы әлі тұр."
+              }
+            },
+            {
+              "unless": "edit",
+              "text": {
+                "en": "Max wants a working link for everyone who keeps finding the empty page. A good reason to label the update right down to the minute.",
+                "ru": "Макс просит рабочую ссылку для тех, кто натыкается на пустую страницу. Ещё одна причина указать время с точностью до минуты.",
+                "kk": "Макс бос бетке тап болғандарға ашылатын сілтеме сұрады. Уақытты минутына дейін жазуға тағы бір себеп бар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:54",
+          "title": {
+            "en": "A grey bird asleep",
+            "ru": "Серая птица спит",
+            "kk": "Сұр құс ұйықтады"
+          },
+          "place": "newsroom",
+          "situation": {
+            "en": "The furry microphone lies on your desk like a sleeping bird. Snow has covered the outside edge of the window completely. On the silent screen the red mitten catches on a branch one last time.",
+            "ru": "Меховой микрофон лежит на столе, как уснувшая птица. Наружный край окна полностью занесло. На беззвучном экране красная варежка в последний раз цепляется за ветку.",
+            "kk": "Түкті микрофон үстелде ұйықтаған құстай жатыр. Терезенің сыртқы ернеуін қар түгел басты. Дыбыссыз экранда қызыл биялай бұтаққа соңғы рет ілінді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Label the morning sound file before leaving",
+                "ru": "Подписать файл утреннего звука перед уходом",
+                "kk": "Кетерде таңғы дыбыс файлын белгілеу"
+              },
+              "feedback": {
+                "en": "You type clay bird, square, morning. Then the exact time. The last train of thought finally comes to a stop.",
+                "ru": "Ты пишешь «глиняная птица, площадь, утро». Потом точное время. Мысли наконец перестают бежать.",
+                "kk": "«Саз құс, алаң, таң» деп жаздың. Сосын нақты уақытын қостың. Ойың ақыры тынышталды."
+              },
+              "fact": {
+                "en": "Well-labelled recordings save time when a story comes back. A date and place can be more useful than a clever title.",
+                "ru": "Подписанные записи экономят время, когда тема возвращается. Дата и место бывают полезнее самого остроумного названия.",
+                "kk": "Белгіленген жазба тақырып қайта көтерілгенде уақыт үнемдейді. Күні мен орны тапқыр атаудан пайдалырақ болуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Listen once to the real birds answering",
+                "ru": "Послушать ещё раз, как отвечают настоящие птицы",
+                "kk": "Шын құстардың жауабын тағы тыңдау"
+              },
+              "feedback": {
+                "en": "You stay for twelve more seconds. The last bird really is showing off. You smile and put away the headphones.",
+                "ru": "Ты задерживаешься ещё на двенадцать секунд. Последняя птица и правда красуется. С улыбкой убираешь наушники.",
+                "kk": "Тағы он екі секунд кідірдің. Соңғы құс шынымен мақтанып тұр. Жымиып, құлаққапты жинайсың."
+              },
+              "fact": {
+                "en": "A small moment from an interview can stay with you after the news fades.",
+                "ru": "Деталь из разговора порой помнишь дольше самой новости.",
+                "kk": "Кейде әңгімедегі бір сәт жаңалықтың өзінен ұзақ есте қалады."
+              },
+              "traits": [
+                "empathy",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Mute the work alerts after handing over to the evening desk",
+                "ru": "Передать дела вечерней смене и выключить рабочие уведомления",
+                "kk": "Істі кешкі топқа тапсырып, жұмыс хабарламаларын өшіру"
+              },
+              "feedback": {
+                "en": "You nearly check the phone at the door. Then you feel the warm dry glove in your pocket and keep walking.",
+                "ru": "У двери рука почти тянется к телефону. В кармане тёплая сухая перчатка. Ты идёшь дальше.",
+                "kk": "Есік алдында қолың телефонға созыла жаздады. Қалтаңда жылы, құрғақ қолғап бар. Әрі қарай жүре бересің."
+              },
+              "fact": {
+                "en": "News keeps coming after a shift ends. A handover lets people rest. On busy days that rest can be hard to start.",
+                "ru": "Новости приходят и после конца смены. Передача дел даёт возможность отдохнуть. В шумные дни бывает трудно сразу переключиться на отдых.",
+                "kk": "Ауысым бітсе де хабар келе береді. Істі тапсыру тынығуға мүмкіндік береді. Қарбалас күні демалысқа бірден көшу қиын."
+              },
+              "traits": [
+                "resilience",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "wide",
+              "text": {
+                "en": "You pack the tripod. The wide morning view is still on the little screen, bright sun on a day you'll remember mostly in white.",
+                "ru": "Ты складываешь штатив. На маленьком экране утренний общий план с ярким солнцем в день, который запомнится почти целиком белым.",
+                "kk": "Үштағанды жинадың. Кішкентай экранда таңғы жалпы көрініс пен ашық күн тұр. Ал бұл күн есіңде аппақ болып қалатын шығар."
+              }
+            },
+            {
+              "unless": "wide",
+              "text": {
+                "en": "With the headphones off, the newsroom is surprisingly quiet. For a second you miss the tiny squeak on the left.",
+                "ru": "Без наушников в редакции на удивление тихо. На секунду тебе даже не хватает знакомого писка слева.",
+                "kk": "Құлаққапты шешкенде редакция тым тыныш болып кетті. Бір сәт сол жақтағы таныс шиқылды да сағынғандайсың."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

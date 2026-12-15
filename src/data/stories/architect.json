@@ -637,6 +637,3654 @@
           ]
         }
       ]
+    },
+    {
+      "id": "architect",
+      "title": {
+        "en": "A yard to live in",
+        "ru": "Двор, в котором живут",
+        "kk": "Тіршілігі қайнаған аула"
+      },
+      "summary": {
+        "en": "Fit six cars, a summer chess club and a yellow board into one old yard before the evening meeting.",
+        "ru": "До вечернего собрания тебе нужно уместить в старом дворе шесть машин, летний шахматный клуб и одну жёлтую доску.",
+        "kk": "Кешкі жиналысқа дейін ескі аулаға алты көлік, жазғы шахмат клубы мен бір сары тақтаны сыйғызуың керек."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "08:00",
+          "title": {
+            "en": "Six little cars",
+            "ru": "Шесть машинок",
+            "kk": "Алты ойыншық көлік"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Dinara tips six toy cars out of a silk bag. They land on your drawing of the old yard, right in the flower bed. Tonight you present the final design to the neighbours.",
+            "ru": "Динара вытряхивает из шёлкового мешочка шесть машинок. Все шесть приземляются на твой чертёж старого двора, прямо в клумбу. Вечером тебе защищать итоговый эскиз перед жителями.",
+            "kk": "Динара жібек дорбадан алты ойыншық көлікті төге салады. Алтауы да ескі ауланың сызбасындағы гүлзарға түсті. Кешке тұрғындар алдында соңғы нобайыңды қорғайсың."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "I need six spaces. And a view worth looking at from the fifth floor.",
+              "ru": "Нужно шесть мест. И чтобы с пятого этажа любоваться хотелось.",
+              "kk": "Алты орын керек. Бесінші қабаттан қарағанда да көз сүйсінсе деймін."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask for a photo from her balcony",
+                "ru": "Попросить фото с её балкона",
+                "kk": "Балконынан түсірген суретін сұрау"
+              },
+              "reply": {
+                "en": "Even with my socks in it?",
+                "ru": "Прямо с моими носками?",
+                "kk": "Шұлығым көрініп тұрса да ма?"
+              },
+              "feedback": {
+                "en": "The blue socks frame a perfect view of the paths. You spend the first minutes tracing them instead of parking cars. A little green triangle appears between the paths.",
+                "ru": "Между синими носками отлично видны тропинки. Первые минуты уходят на обводку тропинок, машинки пока в клумбе. Между дорожками зеленеет треугольник.",
+                "kk": "Көк шұлықтардың арасынан соқпақтар анық көрінеді. Алдымен соларды бастырып сызасың. Көліктер әзірге гүлзарда. Жолдар арасында жасыл үшбұрыш пайда болды."
+              },
+              "fact": {
+                "en": "Windows above a yard give it a second audience.",
+                "ru": "У двора есть и зрители сверху. Узор мощения часто виден только из окон.",
+                "kk": "Ауланы жоғарыдан тамашалайтындар да бар. Тас өрнегі кейде тек терезеден көрінеді."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ],
+              "sets": "top"
+            },
+            {
+              "text": {
+                "en": "Measure the toys against the drawing",
+                "ru": "Сверить размер машинок с масштабом плана",
+                "kk": "Көліктердің өлшемін сызба масштабымен салыстыру"
+              },
+              "reply": {
+                "en": "Oh. Have I brought you six buses?",
+                "ru": "Ой. Я вам шесть автобусов принесла?",
+                "kk": "Ой, мен сізге алты автобус әкелгенмін бе?"
+              },
+              "feedback": {
+                "en": "You cut six smaller cars out of card. They fit along the outer wall. The view from upstairs is still a mystery. Dinara puts the toy buses back in their silk garage.",
+                "ru": "Ты вырезаешь из картона шесть машин поменьше. Вдоль внешней стены влезают все. Как это выглядит сверху, пока загадка. Динара прячет игрушечные автобусы обратно в шёлковый гараж.",
+                "kk": "Қатырма қағаздан кішірек алты көлік қиып аласың. Сыртқы қабырға бойына бәрі сыйды. Жоғарыдан қалай көрінері әзірге белгісіз. Динара ойыншық автобустарды жібек гаражына қайта салды."
+              },
+              "fact": {
+                "en": "Even model cars need to be at the same scale as the houses. Otherwise even a whole street may look too narrow.",
+                "ru": "Даже машинки на макете подбирают в том же масштабе, что и дома. Иначе даже целая улица на столе может показаться слишком узкой.",
+                "kk": "Макеттегі көліктің де масштабы үйлердікімен бірдей болуы керек. Әйтпесе үстелдегі тұтас көшенің өзі тым тар көрінуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:21",
+          "title": {
+            "en": "One to a hundred",
+            "ru": "Один к ста",
+            "kk": "Бірге жүз"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "On your drawing one centimetre stands for a hundred real centimetres. The wall measures 16 cm on paper. How long is it outside? On the edge of the ruler someone has drawn a tiny house with a crooked chimney.",
+            "ru": "На твоём плане один сантиметр заменяет сто настоящих. На бумаге вдоль стены ровно 16 см. Сколько это во дворе? На ребре линейки кто-то нарисовал крошечный дом с кривой трубой.",
+            "kk": "Сызбадағы бір сантиметр шын өмірдегі жүз сантиметрге тең. Қағаздағы қабырғаның ұзындығы 16 см. Аулада ше? Сызғыш қырына біреу мұржасы қисық кішкентай үй салған."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Mark 1.6 metres",
+                "ru": "Отметить 1,6 метра",
+                "kk": "1,6 метр деп белгілеу"
+              },
+              "feedback": {
+                "en": "Try writing the answer in centimetres first. How many hundreds did you get?",
+                "ru": "Попробуй сначала записать ответ в сантиметрах. Сколько там сотен?",
+                "kk": "Әуелі жауабын сантиметрмен жазып көр. Неше жүздік шықты?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Mark 16 metres",
+                "ru": "Отметить 16 метров",
+                "kk": "16 метр деп белгілеу"
+              },
+              "feedback": {
+                "en": "That's 1,600 cm. The wall looks long enough, but the plan dates from before the last repairs.",
+                "ru": "Получается 1600 см. Стены вроде хватает, только план ещё до последнего ремонта.",
+                "kk": "1600 см шықты. Қабырға жететін сияқты, бірақ сызба соңғы жөндеуден бұрын жасалған."
+              },
+              "fact": {
+                "en": "An old drawing is a starting point. Walls can change. Measurements made years apart can disagree even on a familiar street.",
+                "ru": "Старый чертёж даёт отправную точку. Размеры на месте приходится проверять заново. Даже на знакомой улице замеры разных лет могут расходиться.",
+                "kk": "Ескі сызба бағыт береді. Өлшемдерді орнында қайта тексеруге тура келеді. Таныс көшенің өзінде әр жылдағы өлшемдер сәйкес келмеуі мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Mark 160 metres",
+                "ru": "Отметить 160 метров",
+                "kk": "160 метр деп белгілеу"
+              },
+              "feedback": {
+                "en": "That's quite a walk for one wall. Count the zeros when you change units.",
+                "ru": "Длинная прогулка вдоль одной стены. Пересчитай нули при переводе в метры.",
+                "kk": "Бір қабырғаның бойымен біраз жүретін болдық қой. Метрге ауыстырғанда нөлдерді санап көр."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "top",
+              "text": {
+                "en": "Your ruler slides over the balcony photo. The laundry line looks longer than the wall. You decide to trust the measured drawing.",
+                "ru": "Линейка скользит по фото с балкона. Бельевая верёвка длиннее стены. Для расчёта ты всё-таки берёшь обмерный план.",
+                "kk": "Сызғыш балкон суретінің үстімен сырғыды. Кір жібі қабырғадан ұзын. Есепке өлшемі бар жоспарды аласың."
+              }
+            },
+            {
+              "unless": "top",
+              "text": {
+                "en": "One of your paper cars has a tiny steering wheel. Somebody drew it while you were looking for the ruler. Dinara looks very busy.",
+                "ru": "У одной бумажной машинки крохотный руль. Кто-то подрисовал, пока ты ищешь линейку. У Динары очень занятый вид.",
+                "kk": "Қағаз көліктің бірінде кішкентай руль бар. Сызғыш іздеп жүргеніңде біреу салыпты. Динараның қолы тимей жатқан сияқты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "08:42",
+          "title": {
+            "en": "The missing seat",
+            "ru": "Пропавшее место",
+            "kk": "Жоғалған орын"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "Kulyash taps the round bench with her stick. Half of it shines from use. The rest is hot enough to warm your breakfast.",
+            "ru": "Куляш апа стучит палочкой по круглой скамейке. Одна половина отполирована до блеска. На второй можно греть завтрак.",
+            "kk": "Күләш апа дөңгелек орындықты таяғымен тықылдатады. Бір жағы адам отыра бергеннен жылтырап кетіпті. Екінші жағына таңғы асыңды жылытуға болады."
+          },
+          "visitor": {
+            "id": "grandmother",
+            "name": {
+              "en": "Kulyash, neighbour",
+              "ru": "Куляш апа, жительница двора",
+              "kk": "Күләш апа, аула тұрғыны"
+            },
+            "line": {
+              "en": "We play chess at four. By then one of us has to sit in the sun.",
+              "ru": "В четыре у нас шахматы. К этому времени один уже сидит на солнцепёке.",
+              "kk": "Төртте шахмат ойнаймыз. Сол кезде біреуіміз күннің астында қаламыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask her to set up a game",
+                "ru": "Попросить расставить фигуры",
+                "kk": "Шахмат тастарын тізіп беруін сұрау"
+              },
+              "reply": {
+                "en": "You'll be black. Don't look so worried. I only play for apricots.",
+                "ru": "Вы за чёрных. Да не волнуйтесь вы так. Я играю только на абрикосы.",
+                "kk": "Сіз қарамен ойнайсыз. Сонша уайымдамаңыз. Мен тек өрікке ойнаймын."
+              },
+              "feedback": {
+                "en": "The board rests on two knees. To take a pawn you both have to lean in. You lose a knight and gain a table idea.",
+                "ru": "Доска лежит на двух коленях. Чтобы взять пешку, приходится наклоняться обоим. Ты теряешь коня и находишь идею для стола.",
+                "kk": "Тақта екеуіңнің тізелеріңде тұр. Пешканы алу үшін екеуің де еңкейесіңдер. Атыңнан айырыласың, есесіне үстел туралы ой келеді."
+              },
+              "fact": {
+                "en": "Watching a whole activity helps you size the furniture.",
+                "ru": "Чтобы подобрать размеры мебели, полезно увидеть, как ей пользуются от начала до конца.",
+                "kk": "Жиһаздың өлшемін таңдау үшін оны қалай қолданатынын басынан аяғына дейін көрген жөн."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ],
+              "sets": "chess"
+            },
+            {
+              "text": {
+                "en": "Arrange to check the shade at four",
+                "ru": "Договориться проверить тень в четыре",
+                "kk": "Сағат төртте көлеңкені тексеруге келісу"
+              },
+              "reply": {
+                "en": "I'll save you the hot seat.",
+                "ru": "Я вам горячее место придержу.",
+                "kk": "Ыстық орынды сізге сақтап қояйын."
+              },
+              "feedback": {
+                "en": "She marks the sunny end with a ribbon. You get a date with the sun, but the afternoon is already packed. A little alarm appears on your phone with a sun for a face.",
+                "ru": "Она завязывает ленточку на солнечном краю. Свидание с солнцем назначено, хотя после обеда и так ни минуты свободной. В телефоне появляется будильник с солнцем вместо циферблата.",
+                "kk": "Күн түсетін шетіне таспа байлап қояды. Күнмен кездесу белгіленді. Түстен кейін онсыз да қолың тимейді. Телефонда бетінде күн тұрған оятқыш пайда болды."
+              },
+              "fact": {
+                "en": "Shade moves with the time of day and the season. A bench that is cool in spring may be hot in July.",
+                "ru": "Тень меняется и в течение дня, и от сезона к сезону. На скамье, где прохладно весной, в июле может быть жарко.",
+                "kk": "Көлеңке күннің уақытына да, жыл мезгіліне де қарай өзгереді. Көктемде салқын орындық шілдеде ыстық болуы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Borrow her stick for a moment to draw a second bench in the dust beside the first",
+                "ru": "Одолжить на минуту палочку и начертить в пыли вторую скамью рядом с первой",
+                "kk": "Таяғын бір сәтке сұрап, шаңға бірінші орындық қасына екіншісін сызу"
+              },
+              "reply": {
+                "en": "Let me add my ribbon. At four we'll see which bit stays cool.",
+                "ru": "Давайте я ленточку привяжу. В четыре увидим, где прохладнее.",
+                "kk": "Таспа байлап қояйын. Төртте қай жер салқын екенін көреміз."
+              },
+              "feedback": {
+                "en": "The two of you try three positions right there. A ribbon marks the old seat for a check at four. A passing shoe wipes out the best line.",
+                "ru": "Вы примеряете сразу три положения. Лента на старом сиденье напомнит про проверку в четыре. Лучшую линию тут же стирает чей-то ботинок.",
+                "kk": "Үш түрлі орынды сол жерде сынадыңдар. Ескі орындықтағы таспа төрттегі тексеруді еске салады. Ең жақсы сызықты біреу басып өшірді."
+              },
+              "fact": {
+                "en": "A quick drawing on site can give residents a chance to change a design while it's still easy to move things.",
+                "ru": "Быстрый рисунок на месте даёт жителям возможность изменить идею, пока всё ещё легко передвинуть.",
+                "kk": "Сол жерде тез салған сурет тұрғындарға бәрін оңай жылжытуға болатын кезде ой қосуға жол ашады."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "09:03",
+          "title": {
+            "en": "A very short concert",
+            "ru": "Очень короткий концерт",
+            "kk": "Өте қысқа концерт"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "A yellow skateboard goes rrrrr-CLACK. Aya, thirteen, catches it with her foot. She points to a line of broken paving by the blank wall.",
+            "ru": "Жёлтый скейт делает «р-р-р-КЛАЦ». Тринадцатилетняя Ая ловит его ногой. Вдоль глухой стены тянется ряд битых плит.",
+            "kk": "Сары скейт «дыр-р-р-тарс» етті. Он үш жасар Ая оны аяғымен тоқтатты. Терезесіз қабырға бойындағы сынған тақталарды көрсетеді."
+          },
+          "visitor": {
+            "id": "skater",
+            "name": {
+              "en": "Aya, skater",
+              "ru": "Ая, скейтерша",
+              "kk": "Ая, скейт тебетін қыз"
+            },
+            "line": {
+              "en": "Could I have a bit of smooth ground? I can bring my own audience.",
+              "ru": "Можно мне кусочек ровного пола? Зрителей я сама приведу.",
+              "kk": "Маған тегіс жерден кішкене орын бола ма? Көрерменді өзім әкелем."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Lend her chalk to draw a practice run",
+                "ru": "Дать мел, чтобы она нарисовала путь доски",
+                "kk": "Тақтаның жүретін жолын сызуға бор беру"
+              },
+              "reply": {
+                "en": "Can I draw the bit where I stop too?",
+                "ru": "А где я торможу, тоже рисовать?",
+                "kk": "Тоқтайтын жерімді де сызайын ба?"
+              },
+              "feedback": {
+                "en": "Her arrow has a long tail. It takes up most of the strip you had in mind for flowers. Aya carefully draws a flower at the tip anyway.",
+                "ru": "У стрелки длиннющий хвост. Он занимает почти всю полоску, где в голове уже цвели ирисы. На самом кончике Ая всё равно старательно рисует цветочек.",
+                "kk": "Жебенің құйрығы ұзын екен. Ойша құртқашаш егіп қойған жеріңнің көбін алып жатыр. Ая ең ұшына бәрібір кішкентай гүл салды."
+              },
+              "fact": {
+                "en": "A space for sport includes room to slow down.",
+                "ru": "В размер спортивной площадки закладывают и место для торможения.",
+                "kk": "Спорт алаңын жоспарлағанда жылдамдықты бәсеңдететін жер де ескеріледі."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ],
+              "sets": "chalk"
+            },
+            {
+              "text": {
+                "en": "Ask when she can practise in peace",
+                "ru": "Спросить, когда ей никто не мешает",
+                "kk": "Ешкім кедергі келтірмейтін уақытты сұрау"
+              },
+              "reply": {
+                "en": "During maths. Small problem there.",
+                "ru": "На математике. Есть небольшая проблема.",
+                "kk": "Математика сабағында. Бір кішкентай кедергі бар."
+              },
+              "feedback": {
+                "en": "After school the strip fills with shopping bags and bikes. You note the busy hour but still need the length. She puts a school bell on your plan, just in case.",
+                "ru": "После школы тут сплошные сумки и велосипеды. Час пик известен, а длину участка ещё предстоит выяснить. На всякий случай Ая рисует на плане школьный звонок.",
+                "kk": "Сабақтан кейін бұл жер сөмке мен велосипедке толады. Қай кезде қарбалас болатынын білдің, енді ұзындығын анықтау керек. Ая жоспарға мектеп қоңырауын да салды."
+              },
+              "fact": {
+                "en": "The same yard can serve very different groups at different hours. A single visit can miss the busiest part of the day.",
+                "ru": "В разное время одним двором пользуются совсем разные люди. За один визит можно так и не застать самый шумный час.",
+                "kk": "Бір ауланы әр уақытта әртүрлі адамдар пайдаланады. Бір рет барғанда ең қарбалас сәтке тап болмауың мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chess",
+              "text": {
+                "en": "Kulyash has just put the chessboard away. Aya asks how many moves you lasted. Apparently the yard keeps a record.",
+                "ru": "Куляш апа только что убрала доску. Ая спрашивает, сколько ходов удалось продержаться. Оказывается, во дворе ведут счёт.",
+                "kk": "Күләш апа шахматын жаңа жинады. Ая неше жүріске шыдағаныңды сұрады. Аулада есеп жүргізеді екен."
+              }
+            },
+            {
+              "unless": "chess",
+              "text": {
+                "en": "Aya sees the ribbon and tells you which knot will hold till four. She knows because the swing used to have a flag.",
+                "ru": "Ая замечает ленточку и показывает узел, который выдержит до четырёх. Знает, потому что на качелях раньше был флаг.",
+                "kk": "Ая таспаны көріп, төртке дейін шешілмейтін түйінді көрсетті. Әткеншекте бұрын жалау болған соң біледі екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:24",
+          "title": {
+            "en": "Two ends",
+            "ru": "Два конца",
+            "kk": "Екі шеті"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "The outer parking wall really is 16 m long. Leave half a metre free at EACH end for the two old posts. Find the error in your notes.",
+            "ru": "Внешняя стена у парковки и правда 16 м. У КАЖДОГО края оставь по полметра под старые столбики. Найди ошибку в записях.",
+            "kk": "Тұрақ жақтағы сыртқы қабырға расында 16 м екен. Екі шетіндегі бағандарға ЖАРТЫ метрден қалдыр. Жазбадағы қатені тап."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check the wall",
+                "ru": "Проверить стену",
+                "kk": "Қабырғаны тексеру"
+              },
+              "feedback": {
+                "en": "Both readings agree. What comes off the total?",
+                "ru": "Оба замера совпали. Что вычитаем из целого?",
+                "kk": "Екі өлшем бірдей. Жалпы ұзындықтан нені аламыз?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Check the sum",
+                "ru": "Проверить сумму",
+                "kk": "Қосындыны тексеру"
+              },
+              "feedback": {
+                "en": "Two halves do make a whole. Follow that metre into the next line. The two posts will stay exactly where they are on the drawing.",
+                "ru": "Две половины дают целое. Проследи судьбу этого метра дальше. Оба столбика останутся ровно там, где стоят на чертеже.",
+                "kk": "Екі жарты бір бүтін болады. Сол метр келесі жолда қайда кетті? Екі баған да сызбадағы өз орнында қалады."
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Correct the free length",
+                "ru": "Исправить остаток",
+                "kk": "Қалған ұзындықты түзету"
+              },
+              "feedback": {
+                "en": "Exactly 15 m. You cross out a very welcome half metre with a sigh.",
+                "ru": "Ровно 15 м. Со вздохом ты вычёркиваешь очень нужные полметра.",
+                "kk": "Тура 15 м. Аса қажет жарты метрді күрсініп тұрып сызып тастайсың."
+              },
+              "fact": {
+                "en": "A chain of small dimensions should add up to the total. A ruler and a little patience can save a return visit.",
+                "ru": "Сумма коротких отрезков на чертеже должна совпадать с общим размером. Линейка и немного терпения иногда экономят повторную поездку.",
+                "kk": "Сызбадағы қысқа бөліктердің қосындысы жалпы өлшемге тең болуы керек. Сызғыш пен аз ғана шыдам кейде екінші сапардан құтқарады."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Field notes",
+              "ru": "Замеры",
+              "kk": "Өлшемдер"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Wall measured twice: 16 m",
+                  "ru": "Два замера стены: 16 м",
+                  "kk": "Қабырға екі рет өлшенді: 16 м"
+                }
+              },
+              {
+                "text": {
+                  "en": "Posts together: 0.5 + 0.5 = 1 m",
+                  "ru": "Столбики вместе: 0,5 + 0,5 = 1 м",
+                  "kk": "Екі бағанға: 0,5 + 0,5 = 1 м"
+                }
+              },
+              {
+                "text": {
+                  "en": "Free length: 15.5 m",
+                  "ru": "Свободно: 15,5 м",
+                  "kk": "Бос жер: 15,5 м"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "09:45",
+          "title": {
+            "en": "Brick samples",
+            "ru": "Кирпичи на выбор",
+            "kk": "Кірпіш үлгілері"
+          },
+          "place": "site",
+          "situation": {
+            "en": "At the sample stand by the next building site, Marat rubs two paving blocks together. Red dust lands on his boots. He has kept a sample of your favourite colour for a month.",
+            "ru": "На стенде у соседней стройки Марат трёт две плитки друг о друга. На ботинки сыплется рыжая пыль. Образец твоего любимого цвета он берёг целый месяц.",
+            "kk": "Көрші құрылыс алаңының жанындағы сөреде Марат екі төсемтасты үйкеп тұр. Етігіне қызғылт шаң түсті. Саған ұнаған түстің үлгісін бір ай сақтапты."
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "We can get grey by Monday. Red comes in a month. How red is your heart set on red?",
+              "ru": "Серая будет в понедельник. Рыжая через месяц. Вы сильно к ней привязались?",
+              "kk": "Сұры дүйсенбіде келеді. Жирені бір айдан соң. Соған қатты бауыр басып қалдыңыз ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep red for a narrow band to be laid later",
+                "ru": "Оставить рыжую полосу на второй этап",
+                "kk": "Жирен жолақты екінші кезеңге қалдыру"
+              },
+              "reply": {
+                "en": "I'll price a second visit then.",
+                "ru": "Тогда второй выезд посчитаю.",
+                "kk": "Онда екінші рет келудің құнын есептейін."
+              },
+              "feedback": {
+                "en": "The design keeps its bright edge. Now you need a place where later work won't block the path.",
+                "ru": "У рисунка остаётся яркий край. Теперь надо найти место, где вторая укладка не перекроет проход.",
+                "kk": "Өрнектің ашық жиегі сақталды. Енді екінші жолы жұмыс жаяу жүргіншілерге бөгет болмайтын жерді табу керек."
+              },
+              "fact": {
+                "en": "Building in stages can mean paying for two trips. The order of work becomes part of the design discussion.",
+                "ru": "Разбивка на этапы иногда добавляет расходы на повторный выезд. Порядок работ приходится обсуждать уже при выборе рисунка.",
+                "kk": "Жұмысты кезеңге бөлсе, қайта келуге қосымша шығын кетуі мүмкін. Өрнек таңдап жатқанда жұмыстың ретін де талқылауға тура келеді."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ],
+              "sets": "stripe"
+            },
+            {
+              "text": {
+                "en": "Build a pattern by turning grey blocks",
+                "ru": "Сложить узор поворотом серых плиток",
+                "kk": "Сұр тастарды бұрып өрнек құрау"
+              },
+              "reply": {
+                "en": "Now that's a puzzle I have in stock. Want to try it in daylight?",
+                "ru": "Вот такой пазл у меня на складе есть. На свету попробуем?",
+                "kk": "Ондай құрастырма қоймада бар. Жарықта көрейік пе?"
+              },
+              "feedback": {
+                "en": "The blocks form little arrows. You get one delivery, but the drawing needs a new key.",
+                "ru": "Из плиток выходят ёлочки. Хватит одной поставки, зато условные знаки придётся менять.",
+                "kk": "Тастардан шырша өрнегі шықты. Бір жеткізу жетеді, есесіне шартты белгілерді өзгерту керек."
+              },
+              "fact": {
+                "en": "Direction and shadow can make a pattern in a single colour. A real sample helps you see it in different light.",
+                "ru": "Рисунок одного цвета строится на направлении швов и игре теней. На образце можно увидеть, как он меняется при разном свете.",
+                "kk": "Бір түсті өрнекті жіктердің бағыты мен көлеңке арқылы жасауға болады. Үлгіден жарыққа қарай қалай өзгеретінін көресің."
+              },
+              "traits": [
+                "creativity",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chalk",
+              "text": {
+                "en": "You bring Marat a photo of the chalk arrow. He turns it sideways. The tail runs across three different kinds of paving.",
+                "ru": "Ты показываешь Марату фото стрелки. Он поворачивает телефон боком. Хвост пересекает три разных вида покрытия.",
+                "kk": "Маратқа жебенің суретін көрсеттің. Ол телефонды көлденең бұрды. Құйрығы үш түрлі жабыннан өтеді екен."
+              }
+            },
+            {
+              "unless": "chalk",
+              "text": {
+                "en": "You tell Marat about the bikes after school. He puts a bicycle tyre beside his samples to show how wide a joint can look to a wheel.",
+                "ru": "Ты рассказываешь про велосипеды после школы. Марат прикладывает шину к образцам. Вот каким широким бывает шов для колеса.",
+                "kk": "Сабақтан кейінгі велосипедтерді айтасың. Марат үлгілерге шина тақап көрді. Дөңгелек үшін жік осынша кең екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:06",
+          "if": "top",
+          "title": {
+            "en": "Blue socks",
+            "ru": "Синие носки",
+            "kk": "Көк шұлық"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The balcony photo fills your screen. Behind one sock a dirt trail cuts across the corner of the proposed lawn. On the old map it ends at a wall. The photo is two days old and the map is twenty years old.",
+            "ru": "На весь экран фото с балкона. Из-за носка выныривает тропка и срезает угол будущего газона. На старой карте она упирается в стену. Снимку два дня, а карте двадцать лет.",
+            "kk": "Экран толы балконнан түскен сурет. Шұлықтың тасасынан шыққан соқпақ болашақ көгалдың бұрышын кесіп өтеді. Ескі картада жол қабырғаға тіреледі. Суретке екі күн, ал картаға жиырма жыл болды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Call Dinara about the far end",
+                "ru": "Позвонить Динаре насчёт дальнего конца",
+                "kk": "Арғы шетін сұрап Динараға қоңырау шалу"
+              },
+              "feedback": {
+                "en": "There's a new gate. You save the shortcut and give up a perfect square of grass. Dinara calls it the corner that everybody cuts.",
+                "ru": "Там новая калитка. Короткий путь спасён, идеальным квадратом газона приходится пожертвовать. Динара называет это место «угол, который все срезают».",
+                "kk": "Жаңа қақпа бар екен. Төте жол сақталды, көгал енді шаршы болмайды. Динара бұл жерді «бәрі кесіп өтетін бұрыш» деп атайды."
+              },
+              "fact": {
+                "en": "Footprints can tell you where a path is missing. Sometimes it is easier to follow the worn line than to keep planting grass.",
+                "ru": "Вытоптанная трава подсказывает, где не хватает дорожки. Иногда проще пойти по следу, чем каждый год заново сеять траву.",
+                "kk": "Тапталған шөп қай жерге жол керегін аңғартады. Кейде жылда шөп еккенше, жұрттың ізімен жол салған оңай."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Lay a clear sheet over the photo and trace feet and wheels",
+                "ru": "Обвести на плёнке следы ног и колёс",
+                "kk": "Мөлдір параққа аяқ пен дөңгелек іздерін түсіру"
+              },
+              "feedback": {
+                "en": "Two trails meet at a little gate. Your hand cramps, but now you know where to widen the path.",
+                "ru": "У калитки сходятся две тропы. Кисть сводит, зато видно, где расширить дорожку.",
+                "kk": "Кішкентай қақпа түбінде екі соқпақ түйіседі. Қолың талып кетті, есесіне жолды қай тұста кеңейту керегі көрінді."
+              },
+              "fact": {
+                "en": "Layers let you compare different uses of one space. You can lift one sheet to see what lies below it.",
+                "ru": "На прозрачных слоях удобно сравнивать маршруты разных людей. Приподнимаешь один лист и сразу видишь, что под ним.",
+                "kk": "Мөлдір қабаттарда әр адамның бағытын салыстыру ыңғайлы. Бір парақты көтерсең, астында не бары бірден көрінеді."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:06",
+          "unless": "top",
+          "title": {
+            "en": "A paper traffic jam",
+            "ru": "Бумажная пробка",
+            "kk": "Қағаз кептеліс"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "One cardboard car sticks to your sleeve. Under it you find a tiny gate on the latest survey. The old map shows solid wall. The cardboard car lies across both maps like a tiny bridge.",
+            "ru": "Одна картонная машина прилипает к рукаву. Под ней на свежем плане замеров крохотная калитка. На старой карте сплошная стена. Картонная машина лежит поперёк двух планов, как мостик.",
+            "kk": "Қағаз көлік жеңіңе жабысып қалды. Астындағы жаңа сызбада кішкентай қақпа тұр. Ескі картада тұтас қабырға. Қағаз көлік екі жоспарға көпірше болып тұр."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Line up the maps using the house corners",
+                "ru": "Совместить карты по углам домов",
+                "kk": "Карталарды үй бұрыштарына қарап беттестіру"
+              },
+              "feedback": {
+                "en": "The gate is just past the post. All six cars fit, but the last door needs a closer look.",
+                "ru": "Калитка сразу за столбиком. Шесть машин помещаются, только последнюю дверцу надо проверить отдельно.",
+                "kk": "Қақпа бағаннан кейін тұр. Алты көлік сыяды, соңғысының есігін бөлек тексеру керек."
+              },
+              "fact": {
+                "en": "Fixed points help align drawings from different years.",
+                "ru": "Чертежи разных лет совмещают по точкам, которые не менялись.",
+                "kk": "Әр жылғы сызбаларды өзгермеген нүктелер бойынша беттестіреді."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask Dinara to film the walk from the gate",
+                "ru": "Попросить Динару снять путь от калитки",
+                "kk": "Динарадан қақпадан бергі жолды видеоға түсіруін өтіну"
+              },
+              "feedback": {
+                "en": "You wait through a long download. The gate opens away from the cars, straight onto a shortcut. The gate squeaks louder than the swing. Who knew?",
+                "ru": "Видео грузится целую вечность. Калитка открывается от машин, прямо на короткую тропку. Калитка скрипит громче качелей. Кто бы мог подумать.",
+                "kk": "Видео ұзақ жүктелді. Қақпа көліктерден әрі қарай, төте жолға ашылады екен. Қақпа әткеншектен де қатты сықырлайды екен. Кім білген?"
+              },
+              "fact": {
+                "en": "A walk on video shows what a still plan can hide. Even which way a gate opens can matter.",
+                "ru": "На видео прогулки видно то, что теряется на плоском плане. Иногда всё решает то, в какую сторону открывается калитка.",
+                "kk": "Жүріп түсірген видеодан жазық сызбада байқалмайтын жайттар көрінеді. Кейде қақпаның қай жаққа ашылатыны бәрін шешеді."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:27",
+          "title": {
+            "en": "A sixth door",
+            "ru": "Шестая дверь",
+            "kk": "Алтыншы есік"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Dinara parks a pencil across the row. Each of the six spaces in this sketch takes 2.5 metres along the wall. That leaves exactly zero spare centimetres.",
+            "ru": "Динара кладёт карандаш поперёк ряда. На каждое из шести мест в эскизе отведено 2,5 метра вдоль стены. В запасе ровно ноль сантиметров.",
+            "kk": "Динара қарындашты қатарға көлденең қойды. Нобайда алты орынның әрқайсысына қабырға бойымен 2,5 метрден бөлінген. Артық бір сантиметр де жоқ."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "My mother gets out here with a walking frame. Can you show me how?",
+              "ru": "Мама тут выходит с ходунками. Покажете, как?",
+              "kk": "Анам осы жерде жүріс арбасымен түседі. Қалай түсетінін көрсетесіз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Move one space to the side pocket and widen the end bay",
+                "ru": "Перенести одно место в боковой карман и расширить крайнее",
+                "kk": "Бір орынды бүйірдегі алаңшаға көшіріп, шеткісін кеңейту"
+              },
+              "reply": {
+                "en": "Six still? Let me count.",
+                "ru": "Всё ещё шесть? Дайте пересчитаю.",
+                "kk": "Әлі де алтау ма? Санап көрейінші."
+              },
+              "feedback": {
+                "en": "Six. The pocket eats the space for a lilac bush. You mark the new layout for a turning check.",
+                "ru": "Шесть. Карман съедает место под куст сирени. Новую расстановку ещё нужно проверить на поворотах.",
+                "kk": "Алтау. Алаңшаға жұпаргүл егетін жер кетті. Енді көліктің бұрылуын тексеру керек."
+              },
+              "fact": {
+                "en": "Getting out of a parked car takes space too. Bags and walking aids can change the room people need.",
+                "ru": "Место нужно и машине, и человеку, который из неё выходит. Сумки и ходунки могут сильно изменить нужную ширину прохода.",
+                "kk": "Орын көлікке де, одан түсетін адамға да керек. Сөмке мен жүріс арбасы қажетті жол енін өзгерте алады."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ],
+              "sets": "bay"
+            },
+            {
+              "text": {
+                "en": "Propose five wider spaces with a clear side path",
+                "ru": "Предложить пять мест пошире со свободным проходом сбоку",
+                "kk": "Бүйірінде бос жолы бар бес кең орын ұсыну"
+              },
+              "reply": {
+                "en": "I'll have to explain the missing one upstairs.",
+                "ru": "Мне за шестое перед соседями отвечать.",
+                "kk": "Алтыншы орын үшін көршілерге жауап беретін болдым."
+              },
+              "feedback": {
+                "en": "She draws a small walking frame. It fits. The lost space gets a large question mark.",
+                "ru": "Она рисует крошечные ходунки. Помещаются. На месте шестой машины вырастает огромный вопросительный знак.",
+                "kk": "Ол кішкентай жүріс арбасын салды. Сыйды. Алтыншы көліктің орнында үлкен сұрақ белгісі пайда болды."
+              },
+              "fact": {
+                "en": "Sometimes the client needs help explaining a compromise. Drawings of everyday situations can help at a meeting.",
+                "ru": "Иногда заказчику нужны доводы, чтобы объяснить компромисс другим. На собрании для этого пригодятся рисунки обычных житейских ситуаций.",
+                "kk": "Кейде тапсырыс берушіге ортақ шешімді өзгелерге түсіндіру үшін дәлел керек. Жиында күнделікті жағдайдың суреттері көмектеседі."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "top",
+              "text": {
+                "en": "She recognises the shortcut you saved from the photo. On her way down this morning she had to step into the flower bed to use it.",
+                "ru": "Она узнаёт тропку с фотографии. Сегодня по пути с пятого этажа ей самой пришлось шагнуть в клумбу, чтобы попасть на эту тропку.",
+                "kk": "Суреттегі төте жолды таныды. Бүгін бесінші қабаттан түскенде сол соқпаққа шығу үшін өзі де гүлзарды басыпты."
+              }
+            },
+            {
+              "unless": "top",
+              "text": {
+                "en": "The little gate by the last car now has a bright circle around it. Dinara puts her smallest toy there and opens its tiny door.",
+                "ru": "У калитки возле последней машины теперь яркий кружок. Динара ставит туда самую маленькую игрушку и открывает крошечную дверцу.",
+                "kk": "Соңғы көлік жанындағы қақпа ашық түспен қоршалған. Динара ең кішкентай ойыншығын сонда қойып, есігін ашты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:48",
+          "title": {
+            "en": "From car to door",
+            "ru": "От машины до двери",
+            "kk": "Көліктен есікке дейін"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "You walk three routes with the sketch in hand. Which one reaches the entrance without steps or crossing the skating strip? The paper has softened at the folds from all the walking.",
+            "ru": "Ты проходишь три маршрута с эскизом в руке. Какой ведёт к подъезду без ступеней и не пересекает полосу для скейта? На сгибах бумага от прогулок уже совсем мягкая.",
+            "kk": "Нобайды ұстап үш жолмен жүріп өтесің. Қайсысымен кіреберіске баспалдақсыз, скейт жолағын кеспей жетесің? Көп жүргеннен қағаздың бүктелген жері жұмсарып кетті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Go west",
+                "ru": "Идти на запад",
+                "kk": "Батысқа жүру"
+              },
+              "feedback": {
+                "en": "Picture pushing a full shopping trolley by the swing. What happens there?",
+                "ru": "Представь полную тележку у качелей. Что там придётся сделать?",
+                "kk": "Әткеншек тұсына толы арбамен келдің делік. Не істеуге тура келеді?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Go north",
+                "ru": "Идти на север",
+                "kk": "Солтүстікке жүру"
+              },
+              "feedback": {
+                "en": "The ground is flat. Whose wheels will meet yours?",
+                "ru": "Земля ровная. А с чьими колёсами встретятся твои?",
+                "kk": "Жер тегіс. Ал жолда тағы кімнің дөңгелегі кездеседі?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Go east",
+                "ru": "Идти на восток",
+                "kk": "Шығысқа жүру"
+              },
+              "feedback": {
+                "en": "Your finger travels from car to door in one sweep. The walk is longer, past five windows smelling of fresh bread.",
+                "ru": "Палец проходит от машины до двери без остановки. Ногами дольше, мимо пяти окон, откуда пахнет свежим хлебом.",
+                "kk": "Саусағың көліктен есікке дейін кідірмей жетті. Жаяу сәл ұзақ, жаңа піскен нанның иісі шыққан бес терезенің жанынан өтесің."
+              },
+              "fact": {
+                "en": "A step-free route matters along its full length. A single step can change the whole trip for someone using wheels.",
+                "ru": "На доступном пути проверяют каждый участок от начала до конца. Для человека на колёсах одна ступенька может изменить весь маршрут.",
+                "kk": "Кедергісіз жолдың әр бөлігін басынан аяғына дейін тексереді. Дөңгелекпен жүрген адамға жалғыз саты бүкіл жолды өзгерте алады."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "bay",
+              "text": {
+                "en": "Start at the wide end space. The sixth car in the side pocket has to be clear of the start of the walk even with its door open.",
+                "ru": "Старт у расширенного места. У шестой машины в кармане даже открытая дверца не должна задевать начало пути.",
+                "kk": "Кеңейген орыннан бастайсың. Шеткі алаңшадағы алтыншы көліктің ашық есігі де жол басына шықпауы керек."
+              }
+            },
+            {
+              "unless": "bay",
+              "text": {
+                "en": "The strip you gained by dropping one car gives you space to turn towards the house. You mark that spot with a little star.",
+                "ru": "За счёт шестой машины появилось место развернуться к дому. Ты ставишь на этом месте маленькую звёздочку.",
+                "kk": "Алтыншы көлік орнын босатып, үйге қарай бұрылуға жер таптың. Сол тұсқа кішкентай жұлдызша қойдың."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "West: two steps by the swing",
+                  "ru": "Запад: две ступени у качелей",
+                  "kk": "Батыс: әткеншек түбінде екі саты"
+                },
+                "icon": "🪜"
+              },
+              {
+                "text": {
+                  "en": "North: level, across the practice strip",
+                  "ru": "Север: ровно, поперёк полосы",
+                  "kk": "Солтүстік: тегіс, жаттығу жолағын кесіп өтеді"
+                },
+                "icon": "🛹"
+              },
+              {
+                "text": {
+                  "en": "East: level, along the windows",
+                  "ru": "Восток: ровно, вдоль окон",
+                  "kk": "Шығыс: тегіс, терезе бойымен"
+                },
+                "icon": "🪟"
+              }
+            ]
+          }
+        },
+        {
+          "time": "11:09",
+          "title": {
+            "en": "Two wheels in the air",
+            "ru": "Два колеса в воздухе",
+            "kk": "Екі дөңгелек ауада"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "Aya sits on the board like a very low chair. A sheet on the line blows across her orange cap. Suddenly the best strip of smooth ground has a ceiling.",
+            "ru": "Ая сидит на доске, как на очень низком стуле. С верёвки ей на кепку налетает простыня. У самого ровного участка внезапно появился потолок.",
+            "kk": "Ая тақтаға аласа орындыққа отырғандай жайғасқан. Жел ұшырып, жіптегі жайма кепкасын жауып қалды. Ең тегіс жердің төбесі пайда болды."
+          },
+          "visitor": {
+            "id": "skater",
+            "name": {
+              "en": "Aya, skater",
+              "ru": "Ая, скейтерша",
+              "kk": "Ая, скейт тебетін қыз"
+            },
+            "line": {
+              "en": "Does laundry count as a roof?",
+              "ru": "А бельё считается крышей?",
+              "kk": "Жайма шатырға жата ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Turn the strip parallel to the lines",
+                "ru": "Развернуть полосу вдоль верёвок",
+                "kk": "Жолақты жіптерге қатарластыра бұру"
+              },
+              "reply": {
+                "en": "I'll be racing pillowcases!",
+                "ru": "Буду гонять наперегонки с наволочками!",
+                "kk": "Жастық тысымен жарысамын ғой!"
+              },
+              "feedback": {
+                "en": "There is room beside the laundry, away from the swing. The run gets shorter by a board length.",
+                "ru": "Рядом с бельём хватает места, до качелей далеко. Разбег становится короче на длину доски.",
+                "kk": "Кірдің қасында орын бар, әткеншек алыс. Екпін алатын жол бір тақтайға қысқарды."
+              },
+              "fact": {
+                "en": "Rotating a layout can free up space without moving buildings. That is why several quick sketches can be useful before a detailed plan.",
+                "ru": "Иногда достаточно повернуть площадку, чтобы освободить проход. Поэтому перед подробным планом полезно сделать несколько набросков.",
+                "kk": "Кейде өтетін жолды босату үшін алаңды бұру жеткілікті. Сондықтан толық жоспардан бұрын бірнеше нобай салып көрген пайдалы."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask her to measure the unused strip beyond the lines with you",
+                "ru": "Вместе промерить пустую полосу за верёвками",
+                "kk": "Жіптердің арғы жағындағы бос жолақты бірге өлшеу"
+              },
+              "reply": {
+                "en": "I get the end that rolls up! I promise not to let go.",
+                "ru": "Мне тот конец, который сматывается! Честно, не отпущу.",
+                "kk": "Жиналатын жағын мен ұстаймын! Шынымен жібермеймін."
+              },
+              "feedback": {
+                "en": "You measure twice in the wind. The far strip is long enough, but needs more new paving.",
+                "ru": "На ветру мерить приходится дважды. Длины хватает, зато менять там надо больше плит.",
+                "kk": "Желден екі рет өлшейсіңдер. Ұзындығы жетеді, бірақ ауыстыратын тас көбірек."
+              },
+              "fact": {
+                "en": "Reusing a surface depends on its condition. A plan alone may tell you little about the cracks.",
+                "ru": "Сколько старого покрытия удастся оставить, зависит от его состояния. По одному только плану о трещинах мало что узнаешь.",
+                "kk": "Ескі жабынның қанша бөлігін қалдыруға болатыны оның күйіне байланысты. Жоспардың өзінен жарықтар туралы көп біле алмайсың."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chalk",
+              "text": {
+                "en": "Her chalk arrow goes right under the sheet.",
+                "ru": "Меловая стрелка ныряет прямо под простыню.",
+                "kk": "Бормен сызған жебесі жайманың астына кіріп кетеді."
+              }
+            },
+            {
+              "unless": "chalk",
+              "text": {
+                "en": "Now you see why even an empty strip can be busy.",
+                "ru": "Теперь понятно, как пустая полоса бывает занята.",
+                "kk": "Бос көрінген жердің неге бос болмайтынын енді түсіндің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "title": {
+            "en": "A pocket full of sand",
+            "ru": "Карман песка",
+            "kk": "Бір қалта құм"
+          },
+          "place": "site",
+          "situation": {
+            "en": "Marat shakes sand out of a folded drawing. He has circled the hatch by the blank wall. Your new strip runs close to it.",
+            "ru": "Марат вытряхивает песок из сложенного чертежа. Кружком обведён люк у глухой стены. Твоя новая полоса проходит совсем рядом.",
+            "kk": "Марат бүктелген сызбадан құмды сілкіп түсірді. Терезесіз қабырға жанындағы люкті қоршап қойыпты. Жаңа жолақ соған тым жақын."
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "How do we get to this if we need to open it?",
+              "ru": "А сюда как подойти, если открывать придётся?",
+              "kk": "Мынаны ашу керек болса, қайдан келеміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Mark off the full access area first",
+                "ru": "Сначала обвести всю зону доступа",
+                "kk": "Алдымен люкке баратын жерді түгел белгілеу"
+              },
+              "reply": {
+                "en": "Good. Give me room for my elbows too.",
+                "ru": "Вот. И на локти мне оставьте.",
+                "kk": "Дұрыс. Шынтағыма да орын қалдырыңыз."
+              },
+              "feedback": {
+                "en": "The strip shifts sideways. There's less space to watch, but the hatch has a clear approach. Marat folds away the plan and the sand comes back.",
+                "ru": "Полоса сдвигается вбок. Зрителям теснее, зато к люку свободный подход. Марат складывает лист. Песок возвращается.",
+                "kk": "Жолақ шетке ығысты. Көрерменге тарлау, есесіне люкке жол ашық. Марат парақты бүктеді. Құм қайта төгілді."
+              },
+              "fact": {
+                "en": "Underground services need access above ground. The cover is often the only clue you can see on a visit.",
+                "ru": "Подземным сетям нужен доступ с поверхности. При осмотре участка крышка люка бывает единственной видимой подсказкой.",
+                "kk": "Жерасты желілеріне жер бетінен жететін жол қажет. Алаңды қарағанда көзге түсетін жалғыз белгі кейде люк қақпағы болады."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Shorten the end by the hatch and extend the other end",
+                "ru": "Укоротить край у люка и вытянуть противоположный",
+                "kk": "Люк жақты қысқартып, қарсы шетін ұзарту"
+              },
+              "reply": {
+                "en": "I'll put the access line on my copy.",
+                "ru": "Я у себя границу доступа отмечу.",
+                "kk": "Өз сызбама өту шегін белгілеп қояйын."
+              },
+              "feedback": {
+                "en": "The hatch stays clear. An extra rectangle of old paving now needs repair at the other end. Aya will get the same length of run she asked for.",
+                "ru": "Люк свободен. На дальнем конце прибавился прямоугольник старой плитки под замену. Зато у Аи будет разбег той длины, о которой она просила.",
+                "kk": "Люктің алды бос. Арғы шетте тағы бір бөліктің тасын ауыстыру керек. Есесіне Ая сұраған ұзындықта екпін ала алады."
+              },
+              "fact": {
+                "en": "A small move on paper can change the amount of work on site.",
+                "ru": "Небольшой сдвиг на плане может изменить объём работ на месте.",
+                "kk": "Сызбада сәл жылжытқанның өзі құрылыс көлемін өзгертуі мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "stripe",
+              "text": {
+                "en": "Marat has used your red strip as a bookmark. He pulls it out of the catalogue and lays it along the edge of the hatch.",
+                "ru": "Рыжая полоска служит Марату закладкой. Он вытягивает её из каталога и прикладывает к краю люка.",
+                "kk": "Жирен жолақ Маратқа бетбелгі болыпты. Каталогтан суырып алып, люктің жиегіне қойды."
+              }
+            },
+            {
+              "unless": "stripe",
+              "text": {
+                "en": "He has made your grey pattern out of six loose blocks. Around a circle the last two arrows point in opposite directions.",
+                "ru": "Твою серую ёлочку он сложил из шести свободных плиток. На повороте вокруг круга две последние стрелки смотрят в разные стороны.",
+                "kk": "Сұр шыршаңды алты тастан құрапты. Дөңгелекті айналғанда соңғы екі жебе екі жаққа қарап тұр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:51",
+          "title": {
+            "en": "A roll of tracing paper",
+            "ru": "Рулон кальки",
+            "kk": "Бір орам калька"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "You unroll thin paper over the plan. It curls back up like a sleepy cat. Two rulers and a pear hold it down. What goes on the top sheet?",
+            "ru": "Ты раскатываешь тонкую кальку поверх плана. Она сворачивается обратно, как сонный кот. Две линейки и груша держат оборону. Что нанести на верхний лист?",
+            "kk": "Сызбаның үстіне жұқа қағаз жаясың. Ұйқылы мысықтай қайта жиырыла береді. Екі сызғыш пен бір алмұрт басып тұр. Үстіңгі параққа не саласың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Draw everything that moves",
+                "ru": "Нарисовать всё, что движется",
+                "kk": "Қозғалатын заттың бәрін салу"
+              },
+              "feedback": {
+                "en": "The swing gets a fan shape and the cars get curves. The pear leaves a damp little island. You label it pear and leave it until the paper dries.",
+                "ru": "У качелей появляется веер, у машин дуги. Груша оставляет маленький мокрый остров. Ты подписываешь «груша» и оставляешь до высыхания бумаги.",
+                "kk": "Әткеншекке желпуіш, көліктерге доғалар салдың. Алмұрттың астында дымқыл арал қалды. «Алмұрт» деп жазып, қағаз кепкенше қалдырдың."
+              },
+              "fact": {
+                "en": "Plans often show the space moving objects take up. An open car door takes up more room than it seems.",
+                "ru": "На планах часто показывают и пространство, занятое предметом в движении. Открытая дверца машины занимает больше места, чем кажется.",
+                "kk": "Сызбада заттың қозғалғанда алатын орнын да жиі көрсетеді. Көліктің ашық есігі ойлағаннан көбірек орын алады."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Trace what must stay clear during repairs",
+                "ru": "Обвести, что должно остаться свободным при ремонте",
+                "kk": "Жөндеу кезінде бос тұратын жерлерді белгілеу"
+              },
+              "feedback": {
+                "en": "Every entrance has a way out. You trace the same bend four times before it stops cutting across the work area. By the end you could draw that curve with your eyes shut.",
+                "ru": "Из каждого подъезда есть выход. Один изгиб приходится обвести четыре раза, пока он не перестаёт залезать на участок работ. К концу этот изгиб можно нарисовать с закрытыми глазами.",
+                "kk": "Әр кіреберістен шығатын жол бар. Бір бұрылысты жұмыс аумағына кірмейтіндей етіп төрт рет сызасың. Соңында сол иінді көзіңді жұмып та сыза аласың."
+              },
+              "fact": {
+                "en": "People still live at home during yard repairs.",
+                "ru": "Пока двор ремонтируют, люди продолжают ходить домой.",
+                "kk": "Аула жөнделіп жатқанда да жұрт үйіне кіріп-шығып жүреді."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw the view from the height of a child on the swing",
+                "ru": "Нарисовать двор с высоты ребёнка на качелях",
+                "kk": "Ауланы әткеншектегі баланың көзімен салу"
+              },
+              "feedback": {
+                "en": "The hedge hides a whole bicycle. You lower it in the sketch and lose a bit of the green screen around the cars.",
+                "ru": "Изгородь прячет целый велосипед. Ты делаешь её ниже на эскизе, и теперь из-за зелени сильнее видны машины.",
+                "kk": "Бұта қоршау тұтас велосипедті жасырып тұр. Нобайда оны аласартқанда көліктер жасыл желектен көбірек көрінді."
+              },
+              "fact": {
+                "en": "The same planting can frame a view for an adult and block it for a child.",
+                "ru": "Одна и та же живая изгородь взрослому обрамляет вид, а ребёнку перекрывает обзор.",
+                "kk": "Бір бұта қоршау ересекке көріністің жиегі болса, баланың алдын түгел жабуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:12",
+          "title": {
+            "en": "How much to replace?",
+            "ru": "Сколько менять?",
+            "kk": "Қаншасын ауыстырамыз?"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The final repair patch is 8 metres by 3. Six square metres inside it are still good. How much surface needs replacing? Marat wants a number before he breaks for lunch.",
+            "ru": "Итоговый участок ремонта - прямоугольник 8 на 3 метра. Внутри него 6 квадратных метров ещё в порядке. Сколько покрытия менять? Марат ждёт цифру, прежде чем уйти обедать.",
+            "kk": "Жөндейтін жердің ұзындығы 8 метр, ені 3 метр. Оның ішіндегі 6 шаршы метр әлі жақсы. Қанша жабын ауыстырасың? Марат түскі асқа кетпей тұрып санын білгісі келеді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Order work for 18 square metres",
+                "ru": "Заказать работы на 18 квадратных метров",
+                "kk": "18 шаршы метрге тапсырыс беру"
+              },
+              "feedback": {
+                "en": "Eight rows of three make 24. Take away six and the repair fits the estimate, just. You outline the six good squares and send him the sketch.",
+                "ru": "Восемь рядов по три дают 24. Минус шесть, и ремонт влезает в смету впритык. Ты обводишь шесть целых квадратов и отправляешь Марату схему.",
+                "kk": "Үштен сегіз қатар 24 болады. Алтауын алсаң, жөндеу шығыны сметаға әрең сыяды. Алты бүтін шаршыны қоршап, Маратқа сызбасын жібердің."
+              },
+              "fact": {
+                "en": "The area to repair can be smaller than the whole space. On a plan these areas can be marked with different patterns.",
+                "ru": "Площадь ремонта бывает меньше площади площадки. На чертеже эти участки можно отличить по разной штриховке.",
+                "kk": "Жөнделетін жер алаңның толық ауданынан кіші болуы мүмкін. Сызбада бұл бөліктерді әртүрлі штрихпен ажыратуға болады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Order 24 square metres",
+                "ru": "Заказать 24 квадратных метра",
+                "kk": "24 шаршы метрге тапсырыс беру"
+              },
+              "feedback": {
+                "en": "That's the whole rectangle. Which part can stay?",
+                "ru": "Это весь прямоугольник. Что можно оставить?",
+                "kk": "Бұл бүкіл төртбұрыш қой. Қай бөлігін қалдыруға болады?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Order 30 square metres",
+                "ru": "Заказать 30 квадратных метров",
+                "kk": "30 шаршы метрге тапсырыс беру"
+              },
+              "feedback": {
+                "en": "Are the good squares inside the patch or beside it?",
+                "ru": "Целые квадраты внутри участка или рядом с ним?",
+                "kk": "Бүтін бөлік алаңның ішінде ме, әлде жанында ма?"
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "stripe",
+              "text": {
+                "en": "You draw the red border outside the repair patch. If you count it twice, the same strip of ground will cost money twice.",
+                "ru": "Рыжая кайма остаётся за границей ремонта. Попади она в оба списка, за одну и ту же полоску пришлось бы заплатить дважды.",
+                "kk": "Жирен жиек жөндеу шегінен тыс қалды. Екі тізімге де кірсе, бір жолаққа екі рет ақша төленер еді."
+              }
+            },
+            {
+              "unless": "stripe",
+              "text": {
+                "en": "You lay the grey pattern over the repair patch. Its arrows stop at the strip for wheels. Aya asked for that bit to stay smooth.",
+                "ru": "Серая ёлочка ложится на пятно ремонта. Её стрелки кончаются у дорожки для колёс. Ая просила оставить эту часть гладкой.",
+                "kk": "Сұр шырша жөндейтін жерге түсті. Жебелері дөңгелек жүретін тұста бітеді. Ая бұл бөліктің тегіс болғанын сұраған."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:33",
+          "if": "chess",
+          "title": {
+            "en": "The captive knight",
+            "ru": "Пленный конь",
+            "kk": "Тұтқындағы ат"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Something knocks inside your tube of drawings. It's the knight from the morning game. Kulyash has tucked in a note with the board size.",
+            "ru": "В тубусе что-то стучит. Конь из утренней партии! Куляш апа вложила и записку с размером доски.",
+            "kk": "Сызба салатын түтіктің ішінде бірдеңе тықылдайды. Таңертеңгі ойындағы ат! Күләш апа тақтаның өлшемін де жазып салыпты."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Try a shelf for captured pieces",
+                "ru": "Придумать полочку для съеденных фигур",
+                "kk": "Ұтылған тастарға сөре ойластыру"
+              },
+              "feedback": {
+                "en": "The knight stands proudly on a folded edge. The shelf will need regular cleaning. You blow a few crumbs into it as an experiment. They stay.",
+                "ru": "Конь гордо стоит на загнутом краю бумаги. Полочку придётся регулярно чистить. Для опыта ты сдуваешь туда пару крошек. Так и есть, застряли.",
+                "kk": "Ат қағаздың бүктелген шетінде маңғаз тұр. Сөрені жиі тазалау керек болады. Сынап көрмекке бірнеше қиқымды үрледің. Тұрып қалды."
+              },
+              "fact": {
+                "en": "Small outdoor details collect leaves and dirt.",
+                "ru": "В уличной мебели мелкие углубления собирают листья и грязь.",
+                "kk": "Дала жиһазының ұсақ ойықтарына жапырақ пен кір жиналады."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Test the reach to the far square on paper",
+                "ru": "Проверить на бумаге, легко ли дотянуться до дальней клетки",
+                "kk": "Арғы шаршыға қол жете ме, қағазда сынау"
+              },
+              "feedback": {
+                "en": "Your cuff knocks over the knight. You trim the wide rim you liked so much.",
+                "ru": "Манжета сбивает коня. Приходится сузить такой красивый широкий бортик.",
+                "kk": "Жеңің атты құлатты. Өзіңе ұнаған жалпақ жиекті жіңішкертесің."
+              },
+              "fact": {
+                "en": "Reach matters as much as the size of the top. Some designers try this out with a piece of cardboard first.",
+                "ru": "У стола важна и площадь, и то, до чего можно дотянуться сидя. Для примерки порой хватает куска картона нужного размера.",
+                "kk": "Үстелдің ауданымен қатар отырғанда қолдың қай жерге жететіні маңызды. Байқап көруге кейде өлшемі сай қатырма қағаз жетеді."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "top",
+              "text": {
+                "en": "From the balcony the round board in your first idea would look like another flower bed. You try a square and the knight fits in one corner.",
+                "ru": "С балкона круглый стол из первого наброска будет похож ещё на одну клумбу. Ты пробуешь квадрат, и конь помещается в уголке.",
+                "kk": "Балконнан алғашқы дөңгелек үстел тағы бір гүлзарға ұқсайды. Шаршы салып көрдің, ат бұрышына сыйды."
+              }
+            },
+            {
+              "unless": "top",
+              "text": {
+                "en": "The knight stands twice as tall as your paper cars. You draw an outline round his foot and put the real piece safely in a cup.",
+                "ru": "Конь вдвое выше бумажных машинок. Ты обводишь его основание на листе и для сохранности ставишь фигуру в стакан.",
+                "kk": "Ат қағаз көліктерден екі есе биік. Табанын қағазға бастырып, жоғалмасын деп стақанға салдың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:33",
+          "unless": "chess",
+          "title": {
+            "en": "A ribbon in the wind",
+            "ru": "Лента на ветру",
+            "kk": "Желбіреген таспа"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Your reminder for four has a photo of the ribbon. Zoom in and you see the ribbon is tied around a cracked board. The sketch says to keep the whole bench.",
+            "ru": "К напоминанию на четыре прикреплено фото ленты. Увеличиваешь, а под узлом треснувшая доска. В эскизе скамейку оставляют целиком.",
+            "kk": "Сағат төрттегі еске салғышта таспаның суреті тұр. Үлкейтсең, түйіннің астындағы тақтай жарылыпты. Нобайда орындық сол күйі қалады."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Mark the seat for inspection before reuse",
+                "ru": "Пометить сиденье для осмотра перед повторным использованием",
+                "kk": "Қайта қолданар алдында отырғышты тексеруді белгілеу"
+              },
+              "feedback": {
+                "en": "The bench gets its own line in the list. Its final cost has to wait. You add a close-up of the knot so the board is easy to find.",
+                "ru": "У скамейки своя строка в ведомости. С окончательной ценой придётся подождать. Рядом клеишь крупный снимок узла, чтобы доску было легко найти.",
+                "kk": "Тізімде орындыққа бір жол тиді. Нақты бағасын кейін білесің. Қасына тақтайды оңай табу үшін түйіннің ірі суретін жапсырдың."
+              },
+              "fact": {
+                "en": "A photo can raise a question that needs a closer look.",
+                "ru": "Фото помогает заметить проблему, которую надо проверить на месте.",
+                "kk": "Сурет орнында тексеретін мәселені байқауға көмектеседі."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw a replacement seat to fit the old curve",
+                "ru": "Нарисовать запасное сиденье по старой дуге",
+                "kk": "Ескі иінге сай жаңа отырғыш сызу"
+              },
+              "feedback": {
+                "en": "You have a backup if the frame is sound. Your lunch gets twelve minutes shorter.",
+                "ru": "Если каркас цел, есть запасной вариант. Обед укорачивается на двенадцать минут.",
+                "kk": "Қаңқасы бүтін болса, қосалқы нұсқаң бар. Түскі үзіліс он екі минутқа қысқарды."
+              },
+              "fact": {
+                "en": "Fitting new parts to old shapes takes careful measurement. Old curves rarely match a new standard part exactly.",
+                "ru": "Для новых деталей по старой форме нужны точные замеры. Старая дуга редко точно совпадает с новой готовой деталью.",
+                "kk": "Ескі пішінге жаңа бөлшек жасау үшін дәл өлшем керек. Ескі иін жаңа дайын бөлшекке сирек дәл келеді."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "top",
+              "text": {
+                "en": "You enlarge the balcony picture again. From up there the damaged board looks just like all the others. You save both views together.",
+                "ru": "Ты снова увеличиваешь снимок с балкона. Сверху доска с трещиной ничем не отличается от остальных. Ты сохраняешь оба вида рядом.",
+                "kk": "Балкон суретін қайта үлкейттің. Жоғарыдан жарылған тақтай басқалардан аумайды. Екі көріністі қатар сақтадың."
+              }
+            },
+            {
+              "unless": "top",
+              "text": {
+                "en": "You lay the paper car beside the little bench symbol and realise the seat on this drawing is only as thick as a pencil line.",
+                "ru": "Ты кладёшь бумажную машинку рядом со значком скамьи. На этом плане толщина сиденья всего в одну карандашную черту.",
+                "kk": "Қағаз көлікті орындық белгісі жанына қойдың. Бұл жоспарда отырғыштың қалыңдығы бір қарындаш сызығындай ғана."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:54",
+          "title": {
+            "en": "Soup and shadows",
+            "ru": "Суп и тени",
+            "kk": "Сорпа мен көлеңке"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Dinara brings two cups of soup. On the screen the tree casts a fine shadow over the bench. The little clock in the corner says noon in May.",
+            "ru": "Динара приносит два стаканчика супа. На экране от дерева чудесная тень на скамейке. Часики в углу показывают майский полдень.",
+            "kk": "Динара екі стақан сорпа әкелді. Экранда ағаштың көлеңкесі орындыққа әдемі түсіп тұр. Бұрыштағы сағат мамырдың тал түсін көрсетеді."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "Could this be the first picture tonight?",
+              "ru": "Может, с этой картинки начнём вечером?",
+              "kk": "Кешке осы суреттен бастасақ қайтеді?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep it and label the date and time",
+                "ru": "Оставить и крупно подписать дату и время",
+                "kk": "Суретті қалдырып, күні мен уақытын ірі етіп жазу"
+              },
+              "reply": {
+                "en": "May gets a title of its own, then. It's my favourite month anyway.",
+                "ru": "Тогда у мая будет свой заголовок. Всё равно это мой любимый месяц.",
+                "kk": "Онда мамырға бөлек тақырып қоямыз. Өзіме де сол ай ұнайды."
+              },
+              "feedback": {
+                "en": "The soup is still hot when you finish. You need a second view for the chess players.",
+                "ru": "Суп ещё горячий, когда подпись готова. Для шахматистов понадобится второй вид.",
+                "kk": "Жазуды бітіргенде сорпа әлі ыстық. Шахматшыларға тағы бір көрініс керек."
+              },
+              "fact": {
+                "en": "A picture of sunlight makes sense with a date and time. Even the direction the model faces makes a difference.",
+                "ru": "У картинки с тенями есть смысл, когда известны дата и время. Важно и то, как сама модель повёрнута по сторонам света.",
+                "kk": "Көлеңке түскен суретті түсіну үшін күні мен уақытын білген жөн. Үлгінің көкжиек тұстарына қарай орналасуы да әсер етеді."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a strip of pictures from noon to four",
+                "ru": "Собрать ленту картинок с полудня до четырёх",
+                "kk": "Түстен төртке дейінгі суреттерді қатар қою"
+              },
+              "reply": {
+                "en": "Your soup is getting a skin. Mine is gone.",
+                "ru": "У вас на супе уже пенка. А у меня уже нет супа.",
+                "kk": "Сорпаңыздың бетіне қабық тұрыпты. Ал менікінен түк қалмады."
+              },
+              "feedback": {
+                "en": "The shadow crawls off the bench in four frames. You watch twice and eat cold soup.",
+                "ru": "За четыре кадра тень сползает со скамьи. Ты смотришь дважды и ешь холодный суп.",
+                "kk": "Төрт кадрда көлеңке орындықтан сырғып түсті. Екі рет қарап, суыған сорпаңды ішесің."
+              },
+              "fact": {
+                "en": "Computer shadows depend on the model of the tree.",
+                "ru": "Точность тени на экране зависит и от того, как смоделировано дерево.",
+                "kk": "Экрандағы көлеңкенің дәлдігі ағаш үлгісіне де байланысты."
+              },
+              "traits": [
+                "creativity",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "top",
+              "text": {
+                "en": "Dinara holds her balcony photo up beside the screen. The tree in your model is quite a bit thinner. No wonder the shadows differ.",
+                "ru": "Динара подносит к экрану фото с балкона. Твоё дерево в модели заметно худее. Понятно, откуда разница в тенях.",
+                "kk": "Динара балконнан түсірген суретін экранға тақап тұр. Сенің үлгіңдегі ағаш әлдеқайда арық. Көлеңке неге бөлек екені түсінікті."
+              }
+            },
+            {
+              "unless": "top",
+              "text": {
+                "en": "She fishes a paper car out of her bag. It makes a fine little sunshade for the soup while she studies your picture.",
+                "ru": "Она выуживает из сумки бумажную машинку. Пока Динара изучает картинку, у супа есть маленький картонный зонтик от солнца.",
+                "kk": "Сөмкесінен қағаз көлік шығарды. Динара суретті зерттегенше, сорпаның үстінде күннен қорғайтын қағаз қолшатыр тұр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "title": {
+            "en": "The sun goes backwards",
+            "ru": "Солнце идёт назад",
+            "kk": "Күн кері жүрді"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The labels fell off three views of the same afternoon. Your notes say the shade on the seat steadily SHRANK from two to four. Which view belongs at three? You put the views in a row between two soup cups.",
+            "ru": "С трёх видов за один день слетели подписи. В записях тень на сиденье с двух до четырёх только УБЫВАЛА. Где три часа? Ты раскладываешь виды в ряд между стаканчиками из-под супа.",
+            "kk": "Бір күнгі үш суреттің жазуы өшіп қалды. Жазбаңа қарасаң, екіден төртке дейін орындықтағы көлеңке тек АЗАЙҒАН. Сағат үш қайсысы? Көріністерді сорпадан босаған екі стақан арасына тіздің."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Use the half-covered seat",
+                "ru": "Выбрать половину",
+                "kk": "Жартысын таңдау"
+              },
+              "feedback": {
+                "en": "Full, half, none. The last picture makes even your neck feel hot. The pencil keeps rolling to the picture with no shade.",
+                "ru": "Вся, половина, ничего. От последней картинки даже шею припекает. Карандаш всё время укатывается к картинке без тени.",
+                "kk": "Түгел, жартысы, дым жоқ. Соңғы суреттен желкеңе ыстық тигендей. Қарындаш көлеңкесіз суретке қарай домалай береді."
+              },
+              "fact": {
+                "en": "A series of views helps explain a change over time. This can be clearer than arrows on a single picture.",
+                "ru": "Серия видов помогает объяснить перемены во времени. Так бывает нагляднее, чем рисовать все стрелки на одной картинке.",
+                "kk": "Бірнеше көрініс уақыт өте не өзгеретінін түсіндіруге көмектеседі. Бұл кейде жебенің бәрін бір суретке салғаннан түсініктірек."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Choose full shade",
+                "ru": "Выбрать полную тень",
+                "kk": "Түгел көлеңкені таңдау"
+              },
+              "feedback": {
+                "en": "Could there be even more shade an hour earlier?",
+                "ru": "Могло ли часом раньше тени быть ещё больше?",
+                "kk": "Бір сағат бұрын көлеңке бұдан да көп бола ала ма?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Choose the sunny seat",
+                "ru": "Выбрать солнце",
+                "kk": "Күн түскенін таңдау"
+              },
+              "feedback": {
+                "en": "What shade would be left to lose after three?",
+                "ru": "Что тогда останется убывать после трёх?",
+                "kk": "Үштен кейін азаятын не қалады?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "A: half in shade",
+                  "ru": "А: половина в тени",
+                  "kk": "А: жартысы көлеңкеде"
+                },
+                "icon": "🌓"
+              },
+              {
+                "text": {
+                  "en": "B: all in shade",
+                  "ru": "Б: всё в тени",
+                  "kk": "Ә: түгел көлеңкеде"
+                },
+                "icon": "🌑"
+              },
+              {
+                "text": {
+                  "en": "C: no shade",
+                  "ru": "В: тени нет",
+                  "kk": "Б: көлеңке жоқ"
+                },
+                "icon": "☀️"
+              }
+            ]
+          }
+        },
+        {
+          "time": "13:36",
+          "title": {
+            "en": "A joint in the middle",
+            "ru": "Стык посередине",
+            "kk": "Ортадағы жік"
+          },
+          "place": "site",
+          "situation": {
+            "en": "Marat lays two sample boards on a table. The join runs right across the middle of your chess table. A coin slips through.",
+            "ru": "Марат кладёт на стол две доски для образца. Стык проходит ровно посередине будущего шахматного столика. Монетка проваливается насквозь.",
+            "kk": "Марат үстелге үлгіге екі тақтай қойды. Жік болашақ шахмат үстелінің дәл ортасынан өтеді. Тиын түсіп кетті."
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "That was my coin, by the way.",
+              "ru": "Монета, между прочим, моя.",
+              "kk": "Айтпақшы, тиын менікі еді."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Draw a solid centre with separate edges",
+                "ru": "Нарисовать цельную середину и отдельные края",
+                "kk": "Ортасын тұтас, жиектерін бөлек сызу"
+              },
+              "reply": {
+                "en": "And a little tray for my money?",
+                "ru": "А мне лоточек для денег?",
+                "kk": "Ал менің ақшама шағын науа ше?"
+              },
+              "feedback": {
+                "en": "The board sits flat. Now three different parts need dimensions.",
+                "ru": "Доска лежит ровно. Теперь размеры нужны для трёх разных деталей.",
+                "kk": "Тақта тегіс жатты. Енді үш түрлі бөлшектің өлшемі керек."
+              },
+              "fact": {
+                "en": "Joints are a common reason for larger detail drawings. At the scale of the whole yard a gap can disappear into a line.",
+                "ru": "Стыки часто рисуют отдельно в крупном масштабе. В масштабе всего двора зазор может исчезнуть в толщине линии.",
+                "kk": "Жіктерді көбіне ірі масштабпен бөлек сызады. Аула масштабында саңылау бір сызықтан жіңішке болуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask for the price of a ready-made outdoor table",
+                "ru": "Запросить цену готового уличного стола",
+                "kk": "Дайын дала үстелінің бағасын сұрату"
+              },
+              "reply": {
+                "en": "They come in one colour. Guess which.",
+                "ru": "Цвет один. Угадайте какой.",
+                "kk": "Бір-ақ түсті. Қандай деп ойлайсыз?"
+              },
+              "feedback": {
+                "en": "Grey again. The top comes in one piece, but the legs may get in the way of knees. You trace the shape of the base on the back of the price list.",
+                "ru": "Опять серый. Верх цельный, только ножки ещё надо проверить - куда денутся колени? Ты обводишь форму основания на обороте прайса.",
+                "kk": "Тағы да сұр. Беті тұтас, енді аяқтарын тексеру керек. Тізе қайда сыяды? Баға парағының артына тұғырдың пішінін салып алдың."
+              },
+              "fact": {
+                "en": "Standard products save drawing time but come in fixed sizes.",
+                "ru": "Готовые изделия экономят время на чертежах, но выбор размеров ограничен.",
+                "kk": "Дайын бұйым сызуға кететін уақытты үнемдейді, бірақ өлшем таңдауы шектеулі."
+              },
+              "traits": [
+                "communication",
+                "analysis"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chess",
+              "text": {
+                "en": "You set the captured knight on the join. He tips over at once. For a wooden horse he's very good at pointing out problems.",
+                "ru": "Ты ставишь пленного коня на стык. Он тут же валится на бок. Для деревянной лошади у него отличный глаз на недочёты.",
+                "kk": "Тұтқын атты жікке қойдың. Бірден бүйіріне құлады. Ағаш ат болса да кемшілікті жақсы табады екен."
+              }
+            },
+            {
+              "unless": "chess",
+              "text": {
+                "en": "The cracked seat in the ribbon photo comes back to you. Marat adds a check of the old timber to the list for tomorrow.",
+                "ru": "Вспоминается трещина под ленточкой. В план Марата на завтра попадает осмотр старых досок скамьи.",
+                "kk": "Таспа астындағы жарық есіңе түсті. Марат ертеңгі жоспарға ескі орындықтың тақтайларын тексеруді қосты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:57",
+          "title": {
+            "en": "A club for two?",
+            "ru": "Клуб на двоих?",
+            "kk": "Екі адамдық клуб па?"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "Kulyash opens a tin of buttons. She uses two for the players and five more for the people who always know a better move. The lid is your table.",
+            "ru": "Куляш апа открывает жестянку с пуговицами. Две за игроков и ещё пять за тех, кто всегда знает ход получше. Крышка изображает твой стол.",
+            "kk": "Күләш апа түйме толы қаңылтыр қорапты ашты. Екеуі ойыншы, тағы бесеуі қай жүріс дұрыс екенін үнемі білетіндер. Қақпағы сенің үстелің."
+          },
+          "visitor": {
+            "id": "grandmother",
+            "name": {
+              "en": "Kulyash, neighbour",
+              "ru": "Куляш апа, жительница двора",
+              "kk": "Күләш апа, аула тұрғыны"
+            },
+            "line": {
+              "en": "Where do my advisers go?",
+              "ru": "Куда я своих советников дену?",
+              "kk": "Ақылшыларымды қайда отырғызам?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Bend the new seat into a shallow arc",
+                "ru": "Слегка изогнуть новую скамью дугой",
+                "kk": "Жаңа орындықты сәл доғалап қою"
+              },
+              "reply": {
+                "en": "Now they can advise each other too.",
+                "ru": "Теперь они и друг другу насоветуют.",
+                "kk": "Енді бір-біріне де ақыл айтады."
+              },
+              "feedback": {
+                "en": "Every button faces the lid. The curved seat needs special ends. One little button has a perfect view straight between the players.",
+                "ru": "Все пуговицы глядят на крышку. Для скамьи дугой понадобятся особые торцы. Одной маленькой пуговице видно всю доску между игроками.",
+                "kk": "Түймелердің бәрі қақпаққа қарап тұр. Иілген орындықтың екі шетін бөлек жасау керек. Бір кішкене түймеге ойыншылар арасынан бүкіл тақта көрінеді."
+              },
+              "fact": {
+                "en": "The angle between seats changes who can see whom. A slight turn can make a long talk much more comfortable.",
+                "ru": "От угла между сиденьями зависит, кто кого видит. Лёгкий поворот иногда делает долгую беседу гораздо удобнее.",
+                "kk": "Орындықтардың бұрышы кімнің кімді көретінін өзгертеді. Сәл бұрсаң, ұзақ әңгімелесіп отыру әлдеқайда ыңғайлы болуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ],
+              "sets": "arc"
+            },
+            {
+              "text": {
+                "en": "Set two straight benches at an angle",
+                "ru": "Поставить две прямые скамьи углом",
+                "kk": "Екі түзу орындықты бұрыштап қою"
+              },
+              "reply": {
+                "en": "I'll put the loud ones on the far end.",
+                "ru": "Громких посажу с дальнего края.",
+                "kk": "Дауысы зорларды арғы шетке отырғызам."
+              },
+              "feedback": {
+                "en": "Standard benches fit neatly. One button has to turn sideways to see the board.",
+                "ru": "Обычные скамьи встают аккуратно. Одной пуговице придётся смотреть на партию боком.",
+                "kk": "Кәдімгі орындықтар жақсы сыйды. Бір түймеге ойынды қырындап көруге тура келеді."
+              },
+              "fact": {
+                "en": "Simple shapes are easier to repeat and replace.",
+                "ru": "Простые формы легче повторить и заменить.",
+                "kk": "Қарапайым пішінді қайталау да, ауыстыру да оңай."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "bay",
+              "text": {
+                "en": "The sixth car in the pocket is just visible past the lid. Kulyash asks if a blue button can stand for the missing lilac bush.",
+                "ru": "Из-за крышки выглядывает шестая машина в кармане. Куляш апа спрашивает, можно ли синей пуговицей обозначить сирень, которой уже нет.",
+                "kk": "Қақпақ артынан шеткі алтыншы көлік көрінді. Күләш апа жоғалған жұпаргүл орнына көк түйме қоюға бола ма деп сұрады."
+              }
+            },
+            {
+              "unless": "bay",
+              "text": {
+                "en": "With no car in the side pocket the lilac bush can stay. Kulyash gives it the largest purple button in the tin.",
+                "ru": "В боковом кармане машины нет, сирень можно оставить. Куляш апа выдаёт ей самую большую фиолетовую пуговицу из жестянки.",
+                "kk": "Шеткі алаңшада көлік жоқ, жұпаргүл қалады. Күләш апа оған қораптағы ең үлкен күлгін түймені берді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:18",
+          "title": {
+            "en": "A walk with buttons",
+            "ru": "Прогулка с пуговицами",
+            "kk": "Түймелер серуені"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "A green button stands for a pushchair. On today's sketch a clear path must be at least 1.8 m wide throughout. Find the one narrow point.",
+            "ru": "Зелёная пуговица теперь коляска. По условиям нашего эскиза свободный путь везде не уже 1,8 м. Найди узкое место.",
+            "kk": "Жасыл түйме енді бала арбасы. Бүгінгі нобайдың шарты бойынша бос жол барлық жерде кемінде 1,8 м. Тар тұсын тап."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Widen the gate",
+                "ru": "Расширить калитку",
+                "kk": "Қақпаны кеңейту"
+              },
+              "feedback": {
+                "en": "The gate has room to spare. Look for something taking up part of a width.",
+                "ru": "У калитки есть запас. Где часть ширины уже занята?",
+                "kk": "Қақпада орын артық. Қай жерде еннің бір бөлігін зат алып тұр?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Move the bin",
+                "ru": "Передвинуть урну",
+                "kk": "Жәшікті жылжыту"
+              },
+              "feedback": {
+                "en": "Only 1.7 m left there. You tuck the bin into a side recess and the button rolls on. Kulyash gives it a push all the way to the gate.",
+                "ru": "Там оставалось 1,7 м. Ты убираешь урну в нишу сбоку, и пуговица катится дальше. Куляш апа одним щелчком отправляет её до самой калитки.",
+                "kk": "Онда 1,7 м ғана қалыпты. Жәшікті шеттегі қуысқа қойдың, түйме әрі қарай домалап кетті. Күләш апа бір шертіп, оны қақпаға дейін жеткізді."
+              },
+              "fact": {
+                "en": "Clear width is measured between actual obstacles. A bin or post can take part of the width shown on a plan.",
+                "ru": "Свободную ширину считают между реальными препятствиями. Часть ширины на плане могут занять урна или столбик.",
+                "kk": "Бос жолдың енін нақты кедергілердің арасынан өлшейді. Жоспардағы еннің бір бөлігін жәшік не баған алуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Open up the bend",
+                "ru": "Расширить поворот",
+                "kk": "Бұрылысты кеңейту"
+              },
+              "feedback": {
+                "en": "The minimum itself is allowed. Check the widths after subtraction.",
+                "ru": "Ровно столько разрешено. Проверь ширину после вычитания.",
+                "kk": "Дәл осы енге рұқсат бар. Азайтқаннан кейінгі енді тексер."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Clear widths",
+              "ru": "Ширина в свету",
+              "kk": "Бос жолдың ені"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Gate 2.1 m",
+                  "ru": "Калитка 2,1 м",
+                  "kk": "Қақпа 2,1 м"
+                }
+              },
+              {
+                "text": {
+                  "en": "By the bench 2 m minus 0.3 m for the bin",
+                  "ru": "У скамьи 2 м минус 0,3 м под урну",
+                  "kk": "Орындық тұсы 2 м, одан қоқыс жәшігіне 0,3 м кетеді"
+                }
+              },
+              {
+                "text": {
+                  "en": "Bend 1.8 m",
+                  "ru": "Поворот 1,8 м",
+                  "kk": "Бұрылыс 1,8 м"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "14:39",
+          "title": {
+            "en": "A long list of legs",
+            "ru": "Список ножек",
+            "kk": "Аяқтар тізімі"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The furniture list has fourteen columns. By column nine the word leg looks strange. Your wrist has a red line from the desk.",
+            "ru": "В ведомости мебели четырнадцать колонок. На девятой слово «ножка» начинает выглядеть странно. На запястье красная полоска от стола.",
+            "kk": "Жиһаз тізімінде он төрт баған бар. Тоғызыншысына жеткенде «аяқ» сөзі біртүрлі көріне бастады. Білегіңе үстелдің қызыл ізі түсіпті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Read the rows backwards after a stretch",
+                "ru": "Размяться и сверить строки снизу вверх",
+                "kk": "Бой жазып, жолдарды төменнен жоғары тексеру"
+              },
+              "feedback": {
+                "en": "You catch a table counted twice. The printer queue has grown by six jobs. Now you understand why the printer has a chair of its own.",
+                "ru": "Находится стол, посчитанный дважды. Очередь на печать выросла на шесть документов. Теперь понятно, зачем у принтера свой отдельный стул.",
+                "kk": "Екі рет саналған үстел табылды. Баспа кезегіне алты құжат қосылыпты. Принтерге неге жеке орындық қойғанын енді түсіндің."
+              },
+              "fact": {
+                "en": "Schedules of items can take hours to check. It's also a chance to find out where the extra money went.",
+                "ru": "Сверка перечней изделий бывает делом на несколько часов. Заодно можно выяснить, откуда в смете взялась лишняя сумма.",
+                "kk": "Бұйымдар тізімін тексеруге бірнеше сағат кетуі мүмкін. Сметада артық сома қайдан шыққанын да анықтауға болады."
+              },
+              "traits": [
+                "resilience",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Match each row to a coloured dot on the plan",
+                "ru": "Сопоставить каждой строке цветную точку на плане",
+                "kk": "Әр жолға жоспардан түрлі түсті нүкте қою"
+              },
+              "feedback": {
+                "en": "One dot lands on another. You remove a spare table, then spend ten minutes hiding the dots for printing.",
+                "ru": "Одна точка ложится поверх другой. Лишний стол уходит, ещё десять минут уходят на то, чтобы скрыть точки перед печатью.",
+                "kk": "Екі нүкте беттесті. Артық үстелді алып тастап, баспа алдында нүктелерді жасыруға тағы он минут жұмсайсың."
+              },
+              "fact": {
+                "en": "Drawings and lists have to agree even after many changes.",
+                "ru": "После множества правок план и перечень всё ещё должны совпадать.",
+                "kk": "Қанша түзетсең де, жоспар мен тізім сәйкес болуы керек."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call Marat and agree which items need a separate price today",
+                "ru": "Позвонить Марату и решить, что сегодня надо оценить отдельно",
+                "kk": "Маратқа хабарласып, бүгін нені бөлек бағалайтынын келісу"
+              },
+              "feedback": {
+                "en": "He reads out three items. The list gets much shorter, but the full set of fourteen columns is still waiting for tomorrow.",
+                "ru": "Он диктует три позиции. Список заметно худеет, зато завтра тебя встретят всё те же четырнадцать колонок во всей красе.",
+                "kk": "Үш бұйымды атады. Тізім кәдімгідей қысқарды, бірақ ертең баяғы он төрт баған сені түгел қарсы алады."
+              },
+              "fact": {
+                "en": "A rough estimate for discussion and a detailed order can require different lists.",
+                "ru": "Для примерной оценки на встрече и точного заказа могут понадобиться разные перечни.",
+                "kk": "Жиындағы шамамен баға мен нақты тапсырысқа бөлек тізімдер керек болуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "arc",
+              "text": {
+                "en": "The ends of the curved bench get their own numbers.",
+                "ru": "У торцов скамьи дугой теперь свои номера.",
+                "kk": "Доға орындықтың екі шетіне бөлек нөмір берілді."
+              }
+            },
+            {
+              "unless": "arc",
+              "text": {
+                "en": "Both straight benches share a drawing but need two marks on the plan.",
+                "ru": "У прямых скамеек чертёж один, а отметок на плане две.",
+                "kk": "Түзу орындықтардың сызбасы біреу, жоспарда белгісі екеу."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "title": {
+            "en": "Two prices for grey",
+            "ru": "Две цены на серый",
+            "kk": "Сұр түстің екі бағасы"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "Only 90 thousand tenge remain for the table, including delivery. The top must be solid. Which offer fits both conditions?",
+            "ru": "На стол осталось 90 тысяч тенге вместе с доставкой. Верх нужен цельный. Какое предложение подходит по обоим условиям?",
+            "kk": "Үстелге жеткізуімен қоса 90 мың теңге қалды. Беті тұтас болуы керек. Екі шартқа қайсысы сай?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Choose Birch",
+                "ru": "Выбрать «Берёзу»",
+                "kk": "«Қайыңды» таңдау"
+              },
+              "feedback": {
+                "en": "Add the trip to the price before comparing.",
+                "ru": "Перед сравнением прибавь поездку к цене.",
+                "kk": "Салыстырмас бұрын жол құнын қос."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Choose Stone",
+                "ru": "Выбрать «Камень»",
+                "kk": "«Тасты» таңдау"
+              },
+              "feedback": {
+                "en": "The price fits. Remember Marat's coin?",
+                "ru": "Цена подходит. Помнишь монету Марата?",
+                "kk": "Бағасы келеді. Мараттың тиыны есіңде ме?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Choose Cloud",
+                "ru": "Выбрать «Облако»",
+                "kk": "«Бұлтты» таңдау"
+              },
+              "feedback": {
+                "en": "Exactly 90 thousand. Grey has a very pretty name when you can afford it. You check once more that the price includes getting it to the yard.",
+                "ru": "Ровно 90 тысяч. Какое красивое имя у серого цвета, когда на него хватает денег. Ты ещё раз проверяешь, что за эти деньги стол довезут до самого двора.",
+                "kk": "Тура 90 мың. Ақшаң жетіп тұрғанда сұр түстің аты да әдемі екен. Осы ақшаға үстелді аулаға дейін жеткізетінін қайта тексердің."
+              },
+              "fact": {
+                "en": "Delivery can change which offer costs less. To compare fairly, list what is included in each price.",
+                "ru": "Доставка может изменить порядок цен в сравнении предложений. Для сравнения удобно выписать, что входит в каждую цену.",
+                "kk": "Жеткізу құнын қосқанда қай ұсыныс арзан екені өзгеруі мүмкін. Салыстыру үшін әр бағаға не кіретінін жазып алған ыңғайлы."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Birch: solid, 84 plus 9 delivery, in thousands",
+                  "ru": "Берёза: цельный, 84 плюс 9 за доставку, в тысячах",
+                  "kk": "Қайың: тұтас, 84 пен жеткізуге 9, мың теңгемен"
+                },
+                "icon": "🌿"
+              },
+              {
+                "text": {
+                  "en": "Stone: two halves, 76 delivered",
+                  "ru": "Камень: две половинки, 76 тысяч с доставкой",
+                  "kk": "Тас: екі бөлік, жеткізуімен 76 мың"
+                },
+                "icon": "🪨"
+              },
+              {
+                "text": {
+                  "en": "Cloud: solid, 82 plus 8 delivery, in thousands",
+                  "ru": "Облако: цельный, 82 плюс 8 за доставку, в тысячах",
+                  "kk": "Бұлт: тұтас, 82 мен жеткізуге 8, мың теңгемен"
+                },
+                "icon": "☁️"
+              }
+            ]
+          }
+        },
+        {
+          "time": "15:21",
+          "title": {
+            "en": "A dry run",
+            "ru": "Репетиция сборки",
+            "kk": "Құрастырып көру"
+          },
+          "place": "site",
+          "situation": {
+            "en": "Marat has drawn the table legs on packing paper. You sit on a stool in the sample area. Your knee meets a thick black line.",
+            "ru": "Марат начертил ножки стола на упаковочной бумаге. Ты садишься на табурет у образцов. Колено упирается в толстую чёрную линию.",
+            "kk": "Марат орама қағазға үстелдің аяқтарын сызыпты. Үлгілер жанындағы аласа орындыққа отырасың. Тізең жуан қара сызыққа тіреледі."
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "Good thing we built it out of ink first.",
+              "ru": "Хорошо, что сначала из чернил построили.",
+              "kk": "Әуелі сиядан жасағанымыз жақсы болды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Turn the table so people sit on the long sides",
+                "ru": "Повернуть стол длинными сторонами к игрокам",
+                "kk": "Үстелдің ұзын жағын ойыншыларға қарату"
+              },
+              "reply": {
+                "en": "Try sitting down again. Both knees this time.",
+                "ru": "Садитесь ещё раз. Теперь с обоими коленями.",
+                "kk": "Қайта отырып көріңіз. Бұл жолы екі тізеңізді де әкеліңіз."
+              },
+              "feedback": {
+                "en": "Knees clear. The new position takes a bite out of the viewing area. You put a little cross on the paper where your knee was.",
+                "ru": "Колени свободны. Новый поворот откусывает кусочек места у зрителей. На память в том месте, где было колено, остаётся крестик.",
+                "kk": "Тізеге орын бар. Үстелді бұрғанда көрермен орны сәл тарылды. Тізең тұрған тұсқа кішкентай белгі қойдың."
+              },
+              "fact": {
+                "en": "Full-size outlines can reveal awkward fits. Paper is cheap enough to let you try again right away.",
+                "ru": "Контур в натуральную величину помогает заметить неудобство. Бумагу можно сразу передвинуть и проверить другой вариант.",
+                "kk": "Нақты өлшеммен сызылған пішін қолайсыздықты байқауға көмектеседі. Қағазды бірден жылжытып, басқа нұсқаны байқауға болады."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask to see the other base offered at the same price",
+                "ru": "Попросить показать второе основание за ту же цену",
+                "kk": "Сол бағадағы екінші тұғырды көрсетуді сұрау"
+              },
+              "reply": {
+                "en": "One central leg. A very serious mushroom.",
+                "ru": "Одна ножка по центру. Очень серьёзный гриб.",
+                "kk": "Ортада бір аяқ. Өте салмақты саңырауқұлақ."
+              },
+              "feedback": {
+                "en": "The base clears your knees. Marat needs another sheet to check where it meets the ground.",
+                "ru": "Тумба коленям не мешает. Марату нужен ещё лист, чтобы проверить крепление к земле.",
+                "kk": "Тұғыр тізеге тимейді. Жерге қалай бекитінін тексеруге Маратқа тағы бір парақ керек."
+              },
+              "fact": {
+                "en": "Changing a base can change the fixing details too. That can mean another talk with the people doing the building.",
+                "ru": "При смене основания могут измениться и крепления. Значит, предстоит ещё один разговор со строителями.",
+                "kk": "Тұғырмен бірге бекіту тәсілі де өзгеруі мүмкін. Демек, құрылысшылармен тағы бір сөйлесу керек."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "arc",
+              "text": {
+                "en": "Marat has bent a tape measure into your arc. It keeps springing straight again, as if it has a strong opinion about benches.",
+                "ru": "Марат выгнул рулетку по твоей дуге. Она упорно распрямляется, будто у неё своё мнение о том, какими должны быть скамьи.",
+                "kk": "Марат өлшеуішті сенің доғаңдай иді. Орындық жайлы өз пікірі бардай, өлшеуіш қайта-қайта түзеліп кетеді."
+              }
+            },
+            {
+              "unless": "arc",
+              "text": {
+                "en": "Two planks on the ground mark your straight benches. Marat has put his hat at the far end, where the loud advisers will sit.",
+                "ru": "Две доски на земле обозначают прямые скамьи. На дальний край, для громких советников, Марат положил свою кепку.",
+                "kk": "Жердегі екі тақтай түзу орындықтарды белгілейді. Марат қатты сөйлейтін ақылшылар отыратын шетке кепкасын қойды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:42",
+          "if": "bay",
+          "title": {
+            "en": "A quiet landing",
+            "ru": "Тихое приземление",
+            "kk": "Тыныш қону"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "Aya rolls one wheel over a sample joint. Click. She tries again and hears another click. An open window above seems to be listening.",
+            "ru": "Ая прокатывает одно колесо по пробному стыку. Щёлк. Ещё раз - и снова щёлк. Открытое окно сверху будто прислушивается.",
+            "kk": "Ая бір дөңгелекті сынама жіктен өткізді. Тық. Тағы өткізсе, тағы тық етті. Жоғарыдағы ашық терезе құлақ түріп тұрғандай."
+          },
+          "visitor": {
+            "id": "skater",
+            "name": {
+              "en": "Aya, skater",
+              "ru": "Ая, скейтерша",
+              "kk": "Ая, скейт тебетін қыз"
+            },
+            "line": {
+              "en": "My room is up there. I hear it even when I'm doing homework.",
+              "ru": "Там моя комната. Даже за уроками слышно.",
+              "kk": "Жоғарыда менің бөлмем. Сабақ оқып отырсам да естіледі."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask her to suggest quiet hours at the meeting",
+                "ru": "Предложить ей самой назвать часы тишины на собрании",
+                "kk": "Жиналыста тыныштық уақытын өзі ұсынсын деп айту"
+              },
+              "reply": {
+                "en": "Me? With the microphone? Can I write it down first?",
+                "ru": "Я? В микрофон? А можно сначала на бумажке?",
+                "kk": "Мен бе? Микрофонға ма? Алдымен жазып алсам бола ма?"
+              },
+              "feedback": {
+                "en": "She writes a careful little speech. It gives her a voice and a real case of nerves. She folds the page small enough to fit inside her cap.",
+                "ru": "Она старательно пишет крошечную речь. У неё будет слово, а пока от волнения дрожит листок. Она складывает листок так мелко, что он помещается в кепку.",
+                "kk": "Шағын сөзін мұқият жазып шықты. Енді өз пікірін айта алады, әзірге қобалжудан қағазы дірілдейді. Парағын кепкасына сыятындай етіп бүктеп алды."
+              },
+              "fact": {
+                "en": "The people who use a space can help agree on its hours. Their ideas about a quiet hour can differ even in one house.",
+                "ru": "Режим использования площадки можно обсуждать с теми, кто на ней бывает. Даже в одном доме представления о тихом часе бывают разными.",
+                "kk": "Алаңды пайдалану уақытын сонда келетіндермен бірге талқылауға болады. Бір үйде тұрса да, жұрт тыныштық уақытын әрқалай түсінеді."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Record the sound at two different joints with her",
+                "ru": "Записать с ней звук на двух разных стыках",
+                "kk": "Екі түрлі жіктің дыбысын бірге жазу"
+              },
+              "reply": {
+                "en": "Wait. That big noise was my stomach.",
+                "ru": "Стоп. Это громкое было у меня в животе.",
+                "kk": "Тоқтай тұрыңыз. Әлгі қатты дыбыс менің ішімнен шықты."
+              },
+              "feedback": {
+                "en": "One joint sounds softer. Wind spoils the recording, so you can only ask for a proper test.",
+                "ru": "Один стык звучит тише. Ветер портит запись, пока можно только попросить о полноценном испытании.",
+                "kk": "Бір жіктің дыбысы бәсеңдеу. Жел жазбаны бұзды, әзірге толық сынақ сұрауға ғана болады."
+              },
+              "fact": {
+                "en": "Phone recordings can help describe a sound without measuring it precisely.",
+                "ru": "Запись на телефон помогает описать звук, но не даёт точного замера.",
+                "kk": "Телефон жазбасы дыбысты сипаттауға көмектеседі, дәл өлшем бермейді."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chalk",
+              "text": {
+                "en": "The morning arrow has almost rubbed off. Aya redraws the end well away from the access space you left for Marat.",
+                "ru": "От утренней стрелки почти ничего не осталось. Ая заново рисует хвост подальше от прохода, который ты оставляешь Марату.",
+                "kk": "Таңғы жебе өшуге жақын. Ая құйрығын Маратқа қалдырған жолдан аулағырақ қайта сызды."
+              }
+            },
+            {
+              "unless": "chalk",
+              "text": {
+                "en": "The hour Aya warned you about has arrived. Two bikes go by and a bag of potatoes comes to rest right where you first wanted the strip.",
+                "ru": "Настал тот час, о котором говорила Ая. Мимо проезжают два велосипеда, а на месте первого варианта полосы отдыхает мешок картошки.",
+                "kk": "Ая айтқан уақыт келді. Екі велосипед өтіп кетті, жолақтың алғашқы орнында бір қап картоп демалып жатыр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:42",
+          "unless": "bay",
+          "title": {
+            "en": "The quiet corner",
+            "ru": "Уголок для тишины",
+            "kk": "Тыныш бұрыш"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "With the sixth car gone the lilac corner is free. Aya wants to sit there and change her shoes. She taps the board against her sole to get the dust off. The sound comes right back from the wall.",
+            "ru": "Без шестой машины угол у сирени свободен. Ая хочет там переобуваться. Она стукает доской по подошве, чтобы стряхнуть пыль. От стены тут же прилетает второй стук.",
+            "kk": "Алтыншы көліксіз жұпаргүл түбі бос қалды. Ая сол жерде аяқкиімін ауыстырғысы келеді. Шаңын қағу үшін тақтасын табанына соқты. Қабырғадан екінші тықыл естілді."
+          },
+          "visitor": {
+            "id": "skater",
+            "name": {
+              "en": "Aya, skater",
+              "ru": "Ая, скейтерша",
+              "kk": "Ая, скейт тебетін қыз"
+            },
+            "line": {
+              "en": "Did you hear that? My window is right above us. My own mum will be first to complain.",
+              "ru": "Слышите? Над нами моё окно. Первая жалоба будет от моей же мамы.",
+              "kk": "Естідіңіз бе? Жоғарыда біздің терезе. Ең бірінші өз анам шағымданады."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Help Aya write a proposal for a quiet hour to read at the meeting",
+                "ru": "Помочь Ае записать для собрания предложение о тихом часе",
+                "kk": "Аяға жиналысқа тыныштық уақыты туралы ұсыныс жазуға көмектесу"
+              },
+              "reply": {
+                "en": "What if I say I also need time to do maths?",
+                "ru": "А если скажу, что мне самой надо делать математику?",
+                "kk": "Өзімнің де математика оқуым керек десем ше?"
+              },
+              "feedback": {
+                "en": "She writes it on the back of today's homework. It takes three tries to find words that sound fair to people who get home late.",
+                "ru": "Она пишет на обороте домашнего задания. С третьей попытки находятся слова, с которыми могут согласиться и те, кто поздно приходит домой.",
+                "kk": "Үй жұмысының артына жазды. Үйге кеш келетіндер де келісетін сөзді үшінші ретте тапты."
+              },
+              "fact": {
+                "en": "A good location still needs a discussion about when and how people will use it.",
+                "ru": "Даже для удачно выбранного места стоит обсудить, когда и как им будут пользоваться.",
+                "kk": "Орын сәтті таңдалса да, оны қашан және қалай пайдаланатынын талқылаған жөн."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw a place for shoes and boards away from the wall, beside the practice strip",
+                "ru": "Нарисовать место для сменки и досок подальше от стены, рядом с полосой",
+                "kk": "Аяқкиім мен тақталарға қабырғадан әрі, жолақ жанынан орын сызу"
+              },
+              "reply": {
+                "en": "Can I draw a little shoe so people know what it's for?",
+                "ru": "А я ботинок нарисую, чтобы все поняли, зачем оно?",
+                "kk": "Не үшін екенін түсінсін деп аяқкиім суретін салайын ба?"
+              },
+              "feedback": {
+                "en": "The board can rest flat. Lilacs keep their corner, but the new patch takes up a little more of the old flower bed.",
+                "ru": "Доску можно положить плашмя. Угол остаётся сирени, а вот от старой клумбы придётся отдать ещё кусочек.",
+                "kk": "Тақтаны жатқызып қоюға болады. Бұрыш жұпаргүлге қалды, бірақ ескі гүлзардың тағы бір бөлігін беруге тура келеді."
+              },
+              "fact": {
+                "en": "A place to change shoes or set down a bag is easy to forget when drawing an activity area.",
+                "ru": "Когда рисуешь площадку для занятий, легко забыть место, где можно переобуться или поставить сумку.",
+                "kk": "Жаттығу алаңын сызғанда аяқкиім ауыстырып, сөмке қоятын жерді ұмытып кету оңай."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:03",
+          "title": {
+            "en": "The fourth hour",
+            "ru": "Четыре без минуты",
+            "kk": "Төртке бір минут қалды"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "Your watch is fast. You wait for four, moving a paper seat along the edge of the tree shadow. Today's shade reaches the east patch, but stops short of the old bench. Where can you promise shade today?",
+            "ru": "Часы спешат. До четырёх ты двигаешь бумажное сиденье по краю тени. Сегодня в четыре тень закрывает восточный пятачок, до старой скамьи не достаёт. Где сейчас будет тень?",
+            "kk": "Сағатың алда екен. Төртке дейін қағаз орындықты көлеңке жиегімен жылжытасың. Бүгін төртте көлеңке шығыстағы алаңқайды жапты, ескі орындыққа жетпеді. Дәл қазір қайда сая бар?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep the players on the old bench",
+                "ru": "Оставить игроков на старой скамье",
+                "kk": "Ойыншыларды ескі орындықта қалдыру"
+              },
+              "feedback": {
+                "en": "Check the edge of the real shadow against the seat.",
+                "ru": "Сверь край настоящей тени с сиденьем.",
+                "kk": "Нақты көлеңкенің шетін отырғышпен салыстыр."
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Place the table on the east patch",
+                "ru": "Поставить стол на восточном пятачке",
+                "kk": "Үстелді шығыстағы алаңқайға қою"
+              },
+              "feedback": {
+                "en": "Both seats fall inside the shade today. You write the date next to the little circle. You take a photo with the real bench in the background.",
+                "ru": "Сегодня оба места в тени. Рядом с кружком ты пишешь дату. Для сравнения на фото попадает и старая скамейка вдали.",
+                "kk": "Бүгін екі орын да көлеңкеде. Дөңгелектің жанына күнін жазасың. Салыстыру үшін алыстағы ескі орындықты да суретке түсірдің."
+              },
+              "fact": {
+                "en": "One visit shows conditions on one particular day. A visit a month later may give you quite a different picture.",
+                "ru": "Один выезд показывает условия конкретного дня. Через месяц на том же месте можно застать совсем другую картину.",
+                "kk": "Бір рет барып көргенде сол күнгі жағдайды ғана білесің. Бір айдан соң дәл осы жерде мүлде басқа көрініс болуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Promise shade everywhere under the branches",
+                "ru": "Обещать тень везде под ветками",
+                "kk": "Бұтақ астындағы барлық жерге көлеңке уәде ету"
+              },
+              "feedback": {
+                "en": "Light comes in at an angle. What did you see on the ground?",
+                "ru": "Свет падает под углом. Что видно на земле?",
+                "kk": "Жарық қиғаш түседі. Жерден не көрдің?"
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chess",
+              "text": {
+                "en": "You try the reach to the far corner again, this time in real shade. The paper knight casts a long thin shadow of his own.",
+                "ru": "Ты снова тянешься к дальней клетке, теперь в настоящей тени. У коня на бумаге своя длинная тонкая тень.",
+                "kk": "Арғы шаршыға бұл жолы шын көлеңкеде қайта қол создың. Қағаздағы аттың өзінің ұзын жіңішке көлеңкесі бар."
+              }
+            },
+            {
+              "unless": "chess",
+              "text": {
+                "en": "The ribbon you arranged to meet at four is warm when you touch it. Kulyash has tied a second knot just in case.",
+                "ru": "У ленточки, с которой назначена встреча на четыре, тёплый на ощупь край. Куляш апа на всякий случай завязала второй узел.",
+                "kk": "Төртте кездесетін таспаңның шеті жылы екен. Күләш апа сақтық үшін екінші түйін байлапты."
+              }
+            },
+            {
+              "if": "arc",
+              "text": {
+                "en": "The two ends of the arc get different amounts of sun. For the first time the seats have a left end and a right end in your notes.",
+                "ru": "На края дуги солнце падает по-разному. Впервые в твоих заметках у скамьи появляются левый и правый концы.",
+                "kk": "Доғаның шеттеріне күн әрқалай түседі. Жазбаңда орындықтың сол және оң шеті алғаш рет бөлек аталды."
+              }
+            },
+            {
+              "unless": "arc",
+              "text": {
+                "en": "You fold two paper seats into the same angle you tried with the buttons. A little breeze makes the front row shuffle sideways.",
+                "ru": "Два бумажных сиденья встают под знакомым по пуговицам углом. От лёгкого ветра первый ряд потихоньку съезжает вбок.",
+                "kk": "Екі қағаз орындықты түймемен сынаған бұрышқа қойдың. Самал желден алдыңғы қатар ақырын сырғи бастады."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:24",
+          "title": {
+            "en": "A shadow with ears",
+            "ru": "Тень с ушами",
+            "kk": "Құлақты көлеңке"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "Kulyash puts two buttons in the shade. Then she lifts her hands over them like rabbit ears. The rabbits have a serious talk about winter.",
+            "ru": "Куляш апа кладёт в тень две пуговицы. Делает над ними руками заячьи уши. Зайцы серьёзно совещаются насчёт зимы.",
+            "kk": "Күләш апа көлеңкеге екі түйме қойды. Қолымен қоянның құлағын жасап тұр. Қояндар қыс жайын қызу талқылауда."
+          },
+          "visitor": {
+            "id": "grandmother",
+            "name": {
+              "en": "Kulyash, neighbour",
+              "ru": "Куляш апа, жительница двора",
+              "kk": "Күләш апа, аула тұрғыны"
+            },
+            "line": {
+              "en": "Where will the snow go when they clear the path?",
+              "ru": "А снег с дорожки зимой куда сгребут?",
+              "kk": "Қыста жолдың қарын қайда үйеді?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Mark a storage patch away from the path and tree",
+                "ru": "Наметить место под снег вдали от пути и дерева",
+                "kk": "Қарға жол мен ағаштан алыс жер белгілеу"
+              },
+              "reply": {
+                "en": "Good. My spring tulips are over here. They've had a hard enough life already.",
+                "ru": "Хорошо. Тюльпаны у меня вот тут. Они у меня и так натерпелись.",
+                "kk": "Жақсы. Менің қызғалдақтарым мына тұста. Олар онсыз да көпті көрді."
+              },
+              "feedback": {
+                "en": "The tulips survive on paper. A corner you hoped to plant stays empty. You write snow in the warmest colour you have, bright orange.",
+                "ru": "Тюльпаны на бумаге спасены. Уголок, который хотелось засадить, остаётся пустым. «Снег» ты пишешь самым тёплым цветом, ярко-оранжевым.",
+                "kk": "Қағаздағы қызғалдақтар аман. Гүл еккің келген бұрыш бос қалады. «Қар» сөзін ең жылы түспен, ашық сарымен жаздың."
+              },
+              "fact": {
+                "en": "Seasonal maintenance needs space in the design. A summer visit can make it easy to forget how much room snow takes.",
+                "ru": "Для сезонной уборки на плане тоже нужно место. На летней встрече легко забыть, сколько места зимой занимает снег.",
+                "kk": "Маусымдық тазалыққа да жоспарда орын керек. Жазғы жиында қыста қардың қанша орын алатынын ұмыту оңай."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask where meltwater gathered last spring",
+                "ru": "Спросить, где весной стояла вода",
+                "kk": "Көктемде су қайда жиналғанын сұрау"
+              },
+              "reply": {
+                "en": "Right where your nice shoes are.",
+                "ru": "Как раз под вашими красивыми ботинками.",
+                "kk": "Дәл әдемі аяқкиіміңіз тұрған жерде."
+              },
+              "feedback": {
+                "en": "You draw a blue oval around your shoes. The spot needs a level check before it can take snow.",
+                "ru": "Вокруг ботинок появляется синий овал. Прежде чем свозить сюда снег, надо проверить высоты.",
+                "kk": "Аяқкиіміңді көк сопақпен қоршадың. Мұнда қар жинамас бұрын жер биіктігін тексеру керек."
+              },
+              "fact": {
+                "en": "Local memories can point to drainage problems.",
+                "ru": "Рассказы жителей помогают найти места, где плохо уходит вода.",
+                "kk": "Тұрғындардың әңгімесі су кетпейтін тұстарды табуға көмектеседі."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "title": {
+            "en": "A tiny forest",
+            "ru": "Крошечный лес",
+            "kk": "Кішкентай орман"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "There are twelve model trees in a box and just one real tree in the yard. The presentation model looks bare. The box is terribly tempting. The trees even smell faintly of pine.",
+            "ru": "В коробке двенадцать деревьев для макета, во дворе одно настоящее. Макет для защиты выглядит голым. Коробка страшно соблазнительная. От деревьев даже чуть пахнет хвоей.",
+            "kk": "Қорапта макетке арналған он екі ағаш бар, аулада бір-ақ ағаш өседі. Жиналысқа апаратын макет жұтаң көрінеді. Қорапқа қолың созыла береді. Ағаштардан қылқанның иісі де сәл шығады."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make a crown the size of the real one",
+                "ru": "Собрать крону размером как у настоящего дерева в масштабе",
+                "kk": "Ағаштың ұшар басын масштабқа сай жасау"
+              },
+              "feedback": {
+                "en": "Three bits of sponge become one grand tree. Your fingers are green for the meeting. Even soap leaves a little green crescent under each nail.",
+                "ru": "Три куска губки превращаются в одно роскошное дерево. На защиту ты идёшь с зелёными пальцами. Даже после мыла под каждым ногтем зелёный полумесяц.",
+                "kk": "Үш жөке бір зәулім ағашқа айналды. Жиналысқа саусақтарың жап-жасыл болып барасың. Сабынмен жусаң да әр тырнақ астында жасыл ай қалды."
+              },
+              "fact": {
+                "en": "Tree crowns matter when showing the space below. A flat green circle can hide a table or part of a path.",
+                "ru": "Для показа места под деревом важен размер кроны. Плоский зелёный кружок может скрыть стол и часть дорожки.",
+                "kk": "Ағаш түбіндегі орынды көрсеткенде ұшар басының көлемі маңызды. Жазық жасыл шеңбер үстел мен жолдың бір бөлігін жауып қалады."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Show just the outline in clear plastic",
+                "ru": "Показать только контур кроны на прозрачном пластике",
+                "kk": "Мөлдір пластикке ағаштың сұлбасын ғана түсіру"
+              },
+              "feedback": {
+                "en": "The table stays visible from above. You need a label so nobody mistakes the tree for a pond.",
+                "ru": "Стол видно сверху. Нужна подпись, иначе дерево легко принять за пруд.",
+                "kk": "Үстел жоғарыдан көрінеді. Жазып қоймасаң, ағашты тоған деп ойлауы мүмкін."
+              },
+              "fact": {
+                "en": "Transparent models can show several levels at once. In a crowded yard this can make the paths much easier to see.",
+                "ru": "Прозрачные детали макета позволяют видеть несколько уровней сразу. В тесном дворе так бывает проще показать все проходы.",
+                "kk": "Макеттің мөлдір бөлшектері бірнеше деңгейді қатар көрсетеді. Тар аулада барлық өтетін жолды осылай көрсеткен оңай."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Make a removable tree so people can lift it and check the paths below",
+                "ru": "Сделать дерево съёмным, чтобы на защите можно было рассмотреть дорожки под ним",
+                "kk": "Астындағы жолды жиналыста көру үшін ағашты алынбалы етіп жасау"
+              },
+              "feedback": {
+                "en": "A little peg holds the trunk. You have to carry the tree in your coat pocket all the way to the hall. One branch keeps tickling your wrist.",
+                "ru": "Ствол держится на маленьком штырьке. До зала дерево придётся везти в кармане. Одна веточка так и норовит пощекотать запястье.",
+                "kk": "Діңі кішкентай қазыққа бекіді. Залға дейін ағашты қалтаңа салып апарасың. Бір бұтағы білегіңді қытықтай береді."
+              },
+              "fact": {
+                "en": "Model makers sometimes leave parts loose so the people at a meeting can try out changes with their own hands.",
+                "ru": "На макете иногда оставляют подвижные детали, чтобы на встрече люди могли сами попробовать что-то изменить.",
+                "kk": "Жиында адамдар өз қолымен өзгертіп көруі үшін макеттің кей бөлігін жылжымалы етіп жасайды."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "top",
+              "text": {
+                "en": "You count the balcony rails in Dinara's photo to judge the width of the crown. The blue socks have become part of your measuring kit.",
+                "ru": "Ширину кроны ты прикидываешь по секциям балкона на снимке Динары. Синие носки уже почти измерительный инструмент.",
+                "kk": "Динара суретіндегі балкон бөліктеріне қарап ағаш енін шамалайсың. Көк шұлық өлшеу құралыңа айнала жаздады."
+              }
+            },
+            {
+              "unless": "top",
+              "text": {
+                "en": "You line the cardboard cars up under the tree to get a sense of scale. A tiny paper bumper is sticking to your thumb again.",
+                "ru": "Для масштаба ты выстраиваешь машины из картона под деревом. К большому пальцу опять прилип крошечный бумажный бампер.",
+                "kk": "Масштабты байқау үшін қағаз көліктерді ағаш астына тіздің. Бас бармағыңа кішкентай қағаз бампер тағы жабысты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:06",
+          "title": {
+            "en": "The drawing that escaped",
+            "ru": "Сбежавший чертёж",
+            "kk": "Қашып кеткен сызба"
+          },
+          "place": "studio",
+          "situation": {
+            "en": "The final plan puts the chess table EAST of the trunk. You sort the prints on the floor. Which line describes a sheet from the old set? A paper clip catches on your sleeve every time you reach for the next pile.",
+            "ru": "В итоговом плане шахматный стол к ВОСТОКУ от ствола. Ты разбираешь распечатки на полу. Какая строка описывает лист из старого комплекта? За рукав цепляется скрепка каждый раз, когда ты тянешься к следующей стопке.",
+            "kk": "Соңғы жоспарда шахмат үстелі ағаш діңінің ШЫҒЫС жағында. Едендегі қағаздарды реттеп отырсың. Қай жолда ескі сызба сипатталған? Келесі бумаға қол созған сайын жеңіңе қыстырғыш іліне береді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Replace the plan",
+                "ru": "Заменить план",
+                "kk": "Жоспарды ауыстыру"
+              },
+              "feedback": {
+                "en": "Match the direction to the final decision.",
+                "ru": "Сравни сторону света с последним решением.",
+                "kk": "Бағытты соңғы шешіммен салыстыр."
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Replace the view",
+                "ru": "Заменить вид",
+                "kk": "Көріністі ауыстыру"
+              },
+              "feedback": {
+                "en": "The old table goes into the scrap pile. The new print takes the last of the green ink. You wait for the paper to dry before rolling it up.",
+                "ru": "Старый стол отправляется в черновики. На новый вид уходят последние зелёные чернила. Прежде чем свернуть бумагу, ты ждёшь, пока она высохнет.",
+                "kk": "Ескі үстелдің суреті шимай қағазға кетті. Жаңа көрініске жасыл сияның соңғы тамшысы жұмсалды. Қағазды орамас бұрын кепкенін күтесің."
+              },
+              "fact": {
+                "en": "Views can fall behind the plan during revisions. A final check of all the sheets can catch that before the meeting.",
+                "ru": "При правках картинки порой отстают от плана. Общая сверка всех листов помогает поймать это до встречи.",
+                "kk": "Түзету кезінде көріністер жоспардан қалып қоюы мүмкін. Парақтарды түгел салыстырсаң, оны кездесуге дейін байқайсың."
+              },
+              "traits": [
+                "attention",
+                "analysis"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Replace the furniture sheet",
+                "ru": "Заменить лист мебели",
+                "kk": "Жиһаз парағын ауыстыру"
+              },
+              "feedback": {
+                "en": "Where was the shade at four? Check all three lines against that spot.",
+                "ru": "Где была тень в четыре? Сверь с этим местом все три строки.",
+                "kk": "Төртте көлеңке қайда еді? Үш жолды да сол жермен салыстыр."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Print list",
+              "ru": "Листы",
+              "kk": "Парақтар"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Plan: table east",
+                  "ru": "План: стол на востоке",
+                  "kk": "Жоспар: үстел шығыста"
+                }
+              },
+              {
+                "text": {
+                  "en": "View: table west",
+                  "ru": "Вид: стол на западе",
+                  "kk": "Көрініс: үстел батыста"
+                }
+              },
+              {
+                "text": {
+                  "en": "Furniture: table east",
+                  "ru": "Мебель: стол на востоке",
+                  "kk": "Жиһаз: үстел шығыста"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "17:27",
+          "title": {
+            "en": "Before the doors open",
+            "ru": "Пока двери закрыты",
+            "kk": "Есік ашылғанша"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "Dinara lines up chairs. She has brought the silk bag again. You can hear little wheels knocking together inside.",
+            "ru": "Динара ровняет стулья. С ней опять шёлковый мешочек. Внутри тихонько стукаются колёса.",
+            "kk": "Динара орындықтарды түзеп жүр. Жібек дорбасын тағы әкеліпті. Ішінен дөңгелектердің тықылы естіледі."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "I'll explain the parking. How do we start?",
+              "ru": "Про парковку я сама объясню. С чего начнём?",
+              "kk": "Тұрақты өзім түсіндіремін. Неден бастаймыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Open with the walk from car to door",
+                "ru": "Начать с пути от машины до двери",
+                "kk": "Көліктен есікке дейінгі жолдан бастау"
+              },
+              "reply": {
+                "en": "Let me hold the green button. I want to show them the turn myself.",
+                "ru": "Дайте мне зелёную пуговицу. Я сама хочу показать этот поворот.",
+                "kk": "Жасыл түймені маған беріңізші. Бұрылысты өзім көрсеткім келеді."
+              },
+              "feedback": {
+                "en": "She practises moving it without shaking. The big view has to wait for the second slide.",
+                "ru": "Она тренируется вести её ровной рукой. Общий вид отодвигается на второй слайд.",
+                "kk": "Ол қолын дірілдетпей жылжытуға жаттығады. Жалпы көрініс екінші слайдқа қалды."
+              },
+              "fact": {
+                "en": "A familiar trip helps people read a plan. People often look for their own entrance before they read the labels.",
+                "ru": "Знакомый маршрут помогает разобраться в плане. Часто люди первым делом ищут на листе свой подъезд.",
+                "kk": "Таныс бағыт жоспарды түсінуге көмектеседі. Жұрт көбіне алдымен қағаздан өз кіреберісін іздейді."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Start with the sound of the old swing",
+                "ru": "Начать со звука старых качелей",
+                "kk": "Ескі әткеншектің үнінен бастау"
+              },
+              "reply": {
+                "en": "Five floors will know that squeak.",
+                "ru": "Этот скрип все пять этажей узнают.",
+                "kk": "Бұл сықырды бес қабаттың бәрі таниды."
+              },
+              "feedback": {
+                "en": "You find three clean seconds on your yard video. There goes the last rehearsal.",
+                "ru": "На записи из двора находятся три чистые секунды. На последний прогон времени уже нет.",
+                "kk": "Ауладағы видеодан үш секунд таза дыбыс таптың. Соңғы рет қайталауға уақыт қалмады."
+              },
+              "fact": {
+                "en": "Sound can help an audience recognise a place. For old neighbourhoods that can be part of what people want to keep.",
+                "ru": "Звук тоже помогает узнать место на презентации. В старых кварталах жители иногда хотят сохранить и привычные звуки.",
+                "kk": "Таныстырылымда орынды дыбысынан да тануға болады. Ескі аудандарда тұрғындар үйренген дыбысты да сақтағысы келеді."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "bay",
+              "text": {
+                "en": "Six cars, one to the side. She has drawn their turns on a separate sheet.",
+                "ru": "Шесть машин, одна сбоку. Их повороты она вынесла на отдельный лист.",
+                "kk": "Алты көлік, біреуі шетте. Бұрылысын бөлек параққа түсіріпті."
+              }
+            },
+            {
+              "unless": "bay",
+              "text": {
+                "en": "Five places. She leaves the sixth toy inside the bag.",
+                "ru": "Пять мест. Шестую машинку она оставляет в мешочке.",
+                "kk": "Бес орын. Алтыншы көлікті дорбаға қалдырды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:48",
+          "title": {
+            "en": "A sea of coats",
+            "ru": "Море курток",
+            "kk": "Толған күрте"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "The seats fill up. Someone has hung a coat over the corner of the model. You move it and see a tiny car has come loose. Your name rings out.",
+            "ru": "Стулья заполняются. На угол макета кто-то повесил куртку. Под ней отклеилась крохотная машинка. И тут вслух звучит твоё имя.",
+            "kk": "Орындар толып келеді. Макеттің бұрышына біреу күртесін іліпті. Астындағы шағын көлік ажырап қалған. Осы кезде атың аталды."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Take one breath and use the screen first",
+                "ru": "Перевести дыхание и сперва показать экран",
+                "kk": "Дем алып, алдымен экранды көрсету"
+              },
+              "feedback": {
+                "en": "The first sentence comes out slowly. By the second your hands stop looking for glue. Dinara slides the glue out of reach just in case.",
+                "ru": "Первая фраза тянется долго. Ко второй руки уже не ищут клей. Динара на всякий случай отодвигает клей подальше.",
+                "kk": "Бірінші сөйлем ұзаққа созылды. Екіншісіне келгенде қолың желім іздеуді қойды. Динара желімді алысырақ сырғытып қойды."
+              },
+              "fact": {
+                "en": "Public speaking is part of many architects' working days.",
+                "ru": "Во многих бюро архитекторам приходится выступать перед людьми.",
+                "kk": "Көп бюрода сәулетшілер жұрт алдында сөйлейді."
+              },
+              "traits": [
+                "resilience",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the loose car to show the turn by hand",
+                "ru": "Показать поворот отклеившейся машинкой",
+                "kk": "Ажыраған көлікпен бұрылысты көрсету"
+              },
+              "feedback": {
+                "en": "The front row leans in. You repeat it under the camera for the back row. This time even the people by the door can see the tiny turn.",
+                "ru": "Первый ряд наклоняется вперёд. Для заднего приходится повторять под камерой. На этот раз крошечный поворот виден даже от двери.",
+                "kk": "Алдыңғы қатар еңкейді. Арттағыларға камера астында қайталап көрсетесің. Бұл жолы кішкентай бұрылыс есік жақтан да көрінді."
+              },
+              "fact": {
+                "en": "Small models can be hard to see in a large hall. A camera above the table can give everyone the same view.",
+                "ru": "В большом зале мелкие детали макета видно не всем. Камера над столом помогает показать одну деталь сразу всем.",
+                "kk": "Үлкен залда макеттің ұсақ бөлшектері бәріне бірдей көрінбейді. Үстел үстіндегі камера бір бөлшекті бәріне бірдей көрсетеді."
+              },
+              "traits": [
+                "creativity",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "stripe",
+              "text": {
+                "en": "The red band on your model has already attracted a question. You write down which part of the work will need a second visit.",
+                "ru": "Рыжая полоса на макете уже вызвала вопрос. Ты записываешь, ради какой части работы придётся приехать второй раз.",
+                "kk": "Макеттегі жирен жолақ туралы сұрақ түсіп үлгерді. Қай жұмыс үшін екінші рет келу керегін жазып қойдың."
+              }
+            },
+            {
+              "unless": "stripe",
+              "text": {
+                "en": "From the back row the grey arrows look like ripples on water. Up close you can still see a pencil line between the blocks.",
+                "ru": "Из последнего ряда серая ёлочка похожа на рябь на воде. Вблизи всё ещё видно след карандаша между плитками.",
+                "kk": "Соңғы қатардан сұр шырша су бетіндегі толқынға ұқсайды. Жақыннан тастар арасында қарындаш ізі әлі көрінеді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:09",
+          "if": "stripe",
+          "title": {
+            "en": "The second visit",
+            "ru": "Второй выезд",
+            "kk": "Екінші сапар"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "Marat raises his hand from the aisle. The question from the floor is simple. How long will people have to step around the paving work?",
+            "ru": "Марат поднимает руку из прохода. Из зала простой вопрос. Сколько придётся обходить участок, где меняют плитку?",
+            "kk": "Марат ортадан қол көтерді. Залдан қарапайым сұрақ түсті. Тас ауыстыратын жерді қанша уақыт айналып жүру керек?"
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "I have the order of work. Dates depend on delivery.",
+              "ru": "Порядок работ у меня есть. Даты зависят от поставки.",
+              "kk": "Жұмыс реті қолымда. Күні жеткізуге байланысты."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show which entrance stays open at each stage",
+                "ru": "Показать проход к каждому подъезду по этапам",
+                "kk": "Әр кезеңде кіреберіске қалай жететінін көрсету"
+              },
+              "reply": {
+                "en": "I'll hold the sheets. You turn them.",
+                "ru": "Я держу листы. Вы переворачивайте.",
+                "kk": "Мен ұстайын. Сіз парақтаңыз."
+              },
+              "feedback": {
+                "en": "People find their windows. It takes six minutes and nobody gets an exact date.",
+                "ru": "Каждый находит свои окна. Уходит шесть минут, точной даты по-прежнему нет.",
+                "kk": "Жұрт өз терезесін тапты. Алты минут кетті, нақты күн әлі белгісіз."
+              },
+              "fact": {
+                "en": "Access during work deserves its own drawing. The route can change several times before the yard is ready.",
+                "ru": "Для прохода во время работ бывает нужен отдельный чертёж. До конца ремонта путь может измениться несколько раз.",
+                "kk": "Жұмыс кезіндегі жолға бөлек сызба қажет болуы мүмкін. Жөндеу біткенше жол бірнеше рет өзгеруі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Agree when to post the schedule after delivery is confirmed",
+                "ru": "Договориться, когда вывесить график после подтверждения поставки",
+                "kk": "Жеткізу расталған соң кестені қашан ілетінін келісу"
+              },
+              "reply": {
+                "en": "Same evening. I'll bring tape. If I can find the end of the roll.",
+                "ru": "В тот же вечер. Скотч принесу. Если найду, где у него начало.",
+                "kk": "Сол күні кешке. Жабысқақ таспа әкелем. Ұшын тапсам, әрине."
+              },
+              "feedback": {
+                "en": "The hall gets a clear next step. You owe a separate notice at every entrance.",
+                "ru": "Зал знает, когда ждать новостей. Теперь тебе готовить объявления для всех подъездов.",
+                "kk": "Жұрт жаңалықты қашан күтетінін білді. Енді әр кіреберіске хабарландыру дайындайсың."
+              },
+              "fact": {
+                "en": "A design team may also prepare notices for residents.",
+                "ru": "Проектная команда порой готовит и объявления для жителей.",
+                "kk": "Жоба тобы кейде тұрғындарға хабарландыру да әзірлейді."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "stripe",
+              "text": {
+                "en": "The red band needs a later visit. Marat has kept it outside the main path.",
+                "ru": "За рыжей полосой придётся вернуться. Марат вынес её за основной проход.",
+                "kk": "Жирен жолаққа қайта келу керек. Марат оны негізгі жолдан тыс қалдырды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:09",
+          "unless": "stripe",
+          "title": {
+            "en": "Six grey blocks",
+            "ru": "Шесть серых плиток",
+            "kk": "Алты сұр тас"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "Marat comes to the front carrying six grey blocks in a bag. The front row asked what happens if a repair breaks up the pattern you made by turning them. He lays them out on a sheet of old newspaper.",
+            "ru": "Марат выходит с шестью серыми плитками в сумке. В первом ряду спрашивают, что станет с твоей ёлочкой, если когда-нибудь придётся вскрыть дорожку для ремонта. Он раскладывает плитки на старой газете.",
+            "kk": "Марат сөмкесіне алты сұр тас салып шықты. Алдыңғы қатардағылар жолды жөндеу үшін ашса, шырша өрнегің не болады деп сұрады. Ол тастарды ескі газетке тізді."
+          },
+          "visitor": {
+            "id": "foreman",
+            "name": {
+              "en": "Marat, foreman",
+              "ru": "Марат, прораб",
+              "kk": "Марат, прораб"
+            },
+            "line": {
+              "en": "I can put them back three ways. Only one will make our architect smile.",
+              "ru": "Могу собрать тремя способами. Архитектору из них понравится только один.",
+              "kk": "Үш түрлі жинай аламын. Сәулетшіге біреуі ғана ұнайды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Invite someone from the front row to restore the pattern using your drawing",
+                "ru": "Предложить первому ряду собрать узор по твоей схеме",
+                "kk": "Алдыңғы қатарға сызбаң бойынша өрнекті жинап көруді ұсыну"
+              },
+              "reply": {
+                "en": "That one goes... no, my hands are staying in my pockets.",
+                "ru": "Вот эту сюда... Всё, руки в карманы, молчу.",
+                "kk": "Мынаны осында... Болды, қолымды қалтама салып, үндемеймін."
+              },
+              "feedback": {
+                "en": "A hand turns the last block the wrong way. The audience laughs, then helps you find where a small arrow is missing on the drawing.",
+                "ru": "Последнюю плитку кладут наоборот. Зал смеётся, а потом помогает найти место на схеме, где не хватает маленькой стрелки.",
+                "kk": "Соңғы тасты теріс қойды. Зал күліп алды да, сызбадан кішкене жебе жетпейтін жерді табуға көмектесті."
+              },
+              "fact": {
+                "en": "Another person trying to follow your drawing can show where the instructions are unclear.",
+                "ru": "Когда по твоей схеме пробует работать другой человек, сразу видны непонятные места.",
+                "kk": "Сызбаңмен өзге адам жұмыс істеп көрсе, түсініксіз тұстары бірден байқалады."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Photograph the pattern beside a ruler and add it to the maintenance notes",
+                "ru": "Снять узор рядом с линейкой для памятки по ремонту",
+                "kk": "Жөндеу жадынамасына өрнекті сызғышпен бірге түсіру"
+              },
+              "reply": {
+                "en": "Give me a second to take the newspaper out. The crossword's showing.",
+                "ru": "Секунду, газету вытащу. Там мой кроссворд видно.",
+                "kk": "Газетті алайыншы. Сөзжұмбағым көрініп тұр."
+              },
+              "feedback": {
+                "en": "The picture shows the order clearly. You need a second picture for the turn, so Marat has to empty his bag all over again.",
+                "ru": "На фото порядок понятен. Для поворота нужна ещё одна картинка. Марат вздыхает и снова вытряхивает сумку на стол.",
+                "kk": "Суреттен реті анық көрінеді. Бұрылысқа тағы бір сурет керек. Марат күрсініп, сөмкесін үстелге қайта төкті."
+              },
+              "fact": {
+                "en": "A repair guide can help keep a pattern intact long after the designers have moved on.",
+                "ru": "Памятка по ремонту помогает сохранить узор и через годы, когда проектировщики уже заняты другими дворами.",
+                "kk": "Жөндеу жадынамасы жылдар өткен соң да, сәулетшілер басқа аулада жүргенде де өрнекті сақтауға көмектеседі."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chalk",
+              "text": {
+                "en": "Aya's chalk arrow turns up on the screen. Someone in the back row recognises the bit she drew round a crack near the wall.",
+                "ru": "На экране появляется стрелка Аи. В заднем ряду узнают загогулину, которой она обвела трещину у стены.",
+                "kk": "Экранда Аяның жебесі шықты. Артқы қатардағылар қабырғадағы жарықты айналып сызған ирегін таныды."
+              }
+            },
+            {
+              "unless": "chalk",
+              "text": {
+                "en": "You mark the busy hour next to the paving plan. Marat points out where his crew can leave materials without taking over the bicycle path.",
+                "ru": "Рядом со схемой плитки ты ставишь час пик. Марат показывает, где можно оставить материалы, не занимая место велосипедов.",
+                "kk": "Тас сызбасының жанына қарбалас уақытты жаздың. Марат велосипед жолын жаппай материал қоятын жерді көрсетті."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "title": {
+            "en": "The smallest speaker",
+            "ru": "Самый низкий микрофон",
+            "kk": "Ең аласа микрофон"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "Aya lowers the microphone. She has written three lines on the back of a maths worksheet. The hall goes quiet enough to hear the paper unfold.",
+            "ru": "Ая опускает микрофон. На обороте листка по математике три строчки. В зале так тихо, что слышно, как разворачивается бумага.",
+            "kk": "Ая микрофонды төмен түсірді. Математика парағының сыртында үш жол жазу бар. Зал тып-тыныш, қағаздың ашылғаны естіледі."
+          },
+          "visitor": {
+            "id": "skater",
+            "name": {
+              "en": "Aya, skater",
+              "ru": "Ая, скейтерша",
+              "kk": "Ая, скейт тебетін қыз"
+            },
+            "line": {
+              "en": "Can we try the hours for a week before we paint them on a sign?",
+              "ru": "Давайте неделю попробуем режим, а потом уже писать на табличке?",
+              "kk": "Уақытты тақтайшаға жазбай тұрып бір апта сынап көрсек ше?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Invite her to collect comments after the trial",
+                "ru": "Предложить ей собрать отзывы после пробы",
+                "kk": "Сынақтан кейін пікір жинауды оған ұсыну"
+              },
+              "reply": {
+                "en": "Can I count my own window too?",
+                "ru": "Моё окно тоже считать?",
+                "kk": "Өз тереземді де санасам бола ма?"
+              },
+              "feedback": {
+                "en": "She nods at the front row. You will have to help her sort very different opinions. She takes a deep breath and starts again without the paper.",
+                "ru": "Она кивает первому ряду. Тебе ещё помогать ей разбирать очень разные мнения. Она глубоко вдыхает и начинает сначала, уже без бумажки.",
+                "kk": "Ол алдыңғы қатарға бас изеді. Түрлі пікірді саралауға кейін оған көмектесесің. Терең дем алып, қағазсыз қайта бастады."
+              },
+              "fact": {
+                "en": "A trial can reveal disagreements a drawing cannot show. One week can be enough to collect the first questions.",
+                "ru": "Пробный режим выявляет споры, которых на чертеже не видно. Даже за неделю можно собрать первые вопросы жителей.",
+                "kk": "Сынақ кезінде сызбада көрінбейтін келіспеушіліктер шығады. Бір аптаның өзінде тұрғындардың алғашқы сұрақтарын жинауға болады."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sketch a sign with a replaceable time strip",
+                "ru": "Набросать табличку со сменной полоской времени",
+                "kk": "Уақытын ауыстыруға болатын тақтайша сызу"
+              },
+              "reply": {
+                "en": "I'll do the little wheel in the corner.",
+                "ru": "Колёсико в углу я нарисую.",
+                "kk": "Бұрышына дөңгелекті өзім салам."
+              },
+              "feedback": {
+                "en": "Her wheel gets applause. The sign needs a keeper and a place in the budget.",
+                "ru": "Колесу хлопают. Для таблички нужны ответственный и строчка в смете.",
+                "kk": "Дөңгелекке қол соқты. Тақтайшаға жауапты адам мен сметадан орын керек."
+              },
+              "fact": {
+                "en": "Even a small sign needs someone to update it. Someone also needs to be able to reach it easily.",
+                "ru": "Даже маленькую табличку кому-то придётся обновлять. А значит, к ней ещё нужно удобно подойти.",
+                "kk": "Шағын тақтайшаның өзін біреу жаңартып тұруы керек. Демек, оған жақындау да ыңғайлы болуы керек."
+              },
+              "traits": [
+                "creativity",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chalk",
+              "text": {
+                "en": "Aya lays her chalk beside the model. The little stub is just long enough to show the distance from the strip to the nearest window.",
+                "ru": "Ая кладёт мелок рядом с макетом. Огрызка как раз хватает показать расстояние от полосы до ближайшего окна.",
+                "kk": "Ая борын макет жанына қойды. Қалған кішкентай бөлігі жолақтан жақын терезеге дейінгі қашықтықты көрсетуге дәл жетті."
+              }
+            },
+            {
+              "unless": "chalk",
+              "text": {
+                "en": "She has added the busy hour you asked about to her speech. Next to it she has drawn a bicycle with an enormous bag.",
+                "ru": "В речь попал тот самый час пик из утреннего разговора. Рядом Ая нарисовала велосипед с огромной сумкой.",
+                "kk": "Сөзіне таңертең сұраған қарбалас уақытты қосты. Жанына үлкен сөмкесі бар велосипед салыпты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:51",
+          "title": {
+            "en": "What goes in the minutes?",
+            "ru": "Что в протоколе?",
+            "kk": "Хаттамаға не жазамыз?"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "The hall agrees to try the hours for a week after the strip opens. No permanent times yet. Choose the line that records exactly that. A pen rolls down the sloping table towards you.",
+            "ru": "Зал согласен неделю пробовать режим после открытия полосы. Постоянных часов пока нет. Как это точно записать? По наклонному столу к тебе катится ручка.",
+            "kk": "Жұрт жолақ ашылған соң уақытты бір апта сынауға келісті. Тұрақты кесте әлі жоқ. Мұны қалай дәл жазасың? Көлбеу үстелмен саған қарай қалам домалап келеді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write that the hours are final",
+                "ru": "Записать, что часы утверждены навсегда",
+                "kk": "Уақыт біржола бекітілді деп жазу"
+              },
+              "feedback": {
+                "en": "What is the week for, then?",
+                "ru": "А для чего тогда неделя?",
+                "kk": "Онда бір апта не үшін керек?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Start the trial tomorrow",
+                "ru": "Начать пробу завтра",
+                "kk": "Сынақты ертең бастау"
+              },
+              "feedback": {
+                "en": "Look for the event that starts the clock. Is the strip ready?",
+                "ru": "Вспомни, от чего считают срок. Полоса уже готова?",
+                "kk": "Мерзім қай кезден басталады? Жолақ дайын ба?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Record a week from opening, then a review",
+                "ru": "Записать неделю с открытия, потом обсуждение",
+                "kk": "Ашылғаннан бастап бір апта сынап, кейін талқылауды жазу"
+              },
+              "feedback": {
+                "en": "Aya circles the word opening. The word tomorrow disappears under a neat black line. A tiny wheel takes the place of the full stop.",
+                "ru": "Ая обводит слово «открытие». Слово «завтра» исчезает под аккуратной чёрной чертой. Вместо точки в конце строки появляется маленькое колесо.",
+                "kk": "Ая «ашылу» сөзін қоршады. «Ертең» деген сөздің үстінен түзу қара сызық өтті. Жол соңындағы нүкте орнына кішкентай дөңгелек салынды."
+              },
+              "fact": {
+                "en": "Minutes keep temporary agreements from becoming permanent by accident.",
+                "ru": "Протокол помогает не превратить пробное решение в постоянное по ошибке.",
+                "kk": "Хаттама уақытша шешімді қателесіп тұрақты етіп алмауға көмектеседі."
+              },
+              "traits": [
+                "communication",
+                "attention"
+              ],
+              "right": true
+            }
+          ]
+        },
+        {
+          "time": "19:12",
+          "title": {
+            "en": "Seven buttons",
+            "ru": "Семь пуговиц",
+            "kk": "Жеті түйме"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "Kulyash sets seven buttons round the model table. From the back comes a question about shade in September. She looks to you.",
+            "ru": "Куляш апа расставляет семь пуговиц вокруг стола на макете. Сзади спрашивают про тень в сентябре. Она оборачивается к тебе.",
+            "kk": "Күләш апа макеттегі үстелдің айналасына жеті түйме қойды. Арт жақтан қыркүйектегі көлеңкені сұрады. Апа саған бұрылды."
+          },
+          "visitor": {
+            "id": "grandmother",
+            "name": {
+              "en": "Kulyash, neighbour",
+              "ru": "Куляш апа, жительница двора",
+              "kk": "Күләш апа, аула тұрғыны"
+            },
+            "line": {
+              "en": "We only met the summer sun today. Right?",
+              "ru": "Мы же сегодня только с летним солнцем знакомились. Верно?",
+              "kk": "Бүгін жазғы күнмен ғана таныстық қой. Солай ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show the dated photo and offer an autumn study",
+                "ru": "Показать дату снимка и предложить расчёт на осень",
+                "kk": "Суреттің күнін көрсетіп, күзге есеп жасауды ұсыну"
+              },
+              "reply": {
+                "en": "Put the date in big numbers for me.",
+                "ru": "Напишите мне дату покрупнее.",
+                "kk": "Күнін маған ірі етіп жазып беріңіз."
+              },
+              "feedback": {
+                "en": "The answer is clear. September now takes up a page in your notebook. Dinara lends you a bookmark made of red ribbon.",
+                "ru": "Ответ понятен. Сентябрь занимает целую страницу в твоём блокноте. Динара одалживает тебе закладку из красной ленты.",
+                "kk": "Жауап түсінікті. Қыркүйек қойын дәптеріңнен бір бет алды. Динара қызыл таспадан жасаған бетбелгісін берді."
+              },
+              "fact": {
+                "en": "Sun studies can be made for several seasons. Architects use them to choose places for sitting or playing.",
+                "ru": "Расчёт теней можно делать для разных сезонов. По ним выбирают места для отдыха или игр.",
+                "kk": "Көлеңкені бірнеше маусымға есептеуге болады. Сол есепке қарап демалатын не ойнайтын жер таңдайды."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Arrange another game on site in September",
+                "ru": "Договориться о партии на месте в сентябре",
+                "kk": "Қыркүйекте осында шахмат ойнауға келісу"
+              },
+              "reply": {
+                "en": "I'll bring a spare knight.",
+                "ru": "Я запасного коня возьму.",
+                "kk": "Қосымша ат ала келем."
+              },
+              "feedback": {
+                "en": "She puts a button in your palm as a reminder. The answer will have to wait months.",
+                "ru": "На память она кладёт в твою ладонь пуговицу. Ответа придётся ждать несколько месяцев.",
+                "kk": "Еске салсын деп алақаныңа түйме салды. Жауабын бірнеше ай күтуге тура келеді."
+              },
+              "fact": {
+                "en": "Returning to a site can teach you what your drawing missed. People often find uses for a space that nobody predicted.",
+                "ru": "На повторном выезде можно увидеть то, чего не хватало на чертеже. Люди порой находят месту совершенно неожиданное применение.",
+                "kk": "Қайта барған кезде сызбада ескерілмеген нәрсені көруге болады. Жұрт кейде бір жерді ешкім ойламаған іске пайдаланады."
+              },
+              "traits": [
+                "empathy",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "arc",
+              "text": {
+                "en": "The button in the middle of the arc keeps rolling towards the table. Kulyash calls it the adviser who simply must move a piece himself.",
+                "ru": "Пуговица в середине дуги всё катится к столу. По словам Куляш апа, это тот советник, которому обязательно надо самому сделать ход.",
+                "kk": "Доға ортасындағы түйме үстелге домалай береді. Күләш апаның айтуынша, бұл жүрісті өзі жасамай қоймайтын ақылшы екен."
+              }
+            },
+            {
+              "unless": "arc",
+              "text": {
+                "en": "She turns the last button on the straight bench sideways, just as you expected. Then she puts a little mirror in front of it.",
+                "ru": "Крайнюю пуговицу на прямой скамье она поворачивает боком, как и ожидалось. А потом ставит перед ней крохотное зеркальце.",
+                "kk": "Түзу орындықтың шетіндегі түймені сен ойлағандай қырынан бұрды. Сосын алдына кішкентай айна қойды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:33",
+          "title": {
+            "en": "A show of hands",
+            "ru": "Лес рук",
+            "kk": "Қол көтеру"
+          },
+          "place": "hall",
+          "situation": {
+            "en": "Most hands go up for the sketch. A few stay folded over coats. Dinara ties the silk bag and hands you the sheet of comments.",
+            "ru": "За эскиз поднимается большинство рук. Несколько остаются лежать на куртках. Динара завязывает мешочек и отдаёт тебе лист замечаний.",
+            "kk": "Көпшілік нобайды қолдап қол көтерді. Бірнеше қол күрте үстінде қалды. Динара дорбасын байлап, саған ескертулер жазылған парақты берді."
+          },
+          "visitor": {
+            "id": "client",
+            "name": {
+              "en": "Dinara, client",
+              "ru": "Динара, заказчица",
+              "kk": "Динара, тапсырыс беруші"
+            },
+            "line": {
+              "en": "I thought I'd be defending cars. I ended up showing people how Mum walks.",
+              "ru": "Думала, буду защищать машины. А показывала, как мама ходит.",
+              "kk": "Көліктерді қорғаймын деп едім. Анамның қалай жүретінін көрсеттім."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Read the remaining conditions aloud",
+                "ru": "Зачитать вслух оставшиеся условия",
+                "kk": "Қалған шарттарды дауыстап оқу"
+              },
+              "reply": {
+                "en": "Slowly, please. I'm writing too.",
+                "ru": "Помедленнее, пожалуйста. Я тоже пишу.",
+                "kk": "Асықпай оқыңызшы. Мен де жазып отырмын."
+              },
+              "feedback": {
+                "en": "The hall empties slowly. Two different versions of the parking note become one.",
+                "ru": "Зал пустеет медленно. Две версии записи о парковке превращаются в одну.",
+                "kk": "Зал баяу босады. Тұрақ туралы екі түрлі жазба бір нұсқаға келді."
+              },
+              "fact": {
+                "en": "Support for a sketch can come with conditions. The details may take several more meetings to settle.",
+                "ru": "Эскиз могут поддержать с оговорками. Чтобы договориться о деталях, иногда нужно ещё несколько встреч.",
+                "kk": "Нобайды белгілі шарттармен қолдауы мүмкін. Бөлшектерін келісуге кейде тағы бірнеше кездесу керек."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Attach a marked plan to the comments",
+                "ru": "Приложить к замечаниям план с пометками",
+                "kk": "Ескертулерге белгіленген жоспарды тіркеу"
+              },
+              "reply": {
+                "en": "Here, use my red pen.",
+                "ru": "Вот, возьмите мою красную ручку.",
+                "kk": "Міне, қызыл қаламымды алыңыз."
+              },
+              "feedback": {
+                "en": "Every question has an address. The prettiest print goes home covered in circles.",
+                "ru": "У каждого вопроса есть адрес. Самая красивая распечатка уезжает домой вся в кружках.",
+                "kk": "Әр сұрақтың орны белгілі. Ең әдемі парақ үйге дөңгелек белгілерге толып қайтты."
+              },
+              "fact": {
+                "en": "Marking a location can make a comment much clearer. Even two entrances to the same building can be hard to tell apart in words.",
+                "ru": "Пометка на плане помогает понять, к чему относится замечание. Даже два подъезда одного дома бывает сложно различить на словах.",
+                "kk": "Жоспардағы белгі ескертудің қай жерге қатысты екенін түсіндіреді. Бір үйдің екі кіреберісін сөзбен ажырату да қиын болуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "bay",
+              "text": {
+                "en": "The side space stays, subject to a check of the turn.",
+                "ru": "Боковое место остаётся при условии проверки поворота.",
+                "kk": "Бұрылысты тексеру шартымен шеткі орын қалды."
+              }
+            },
+            {
+              "unless": "bay",
+              "text": {
+                "en": "Five spaces stay. The sixth is first on the list of objections.",
+                "ru": "Остаётся пять мест. Первым в возражениях идёт шестое.",
+                "kk": "Бес орын қалды. Қарсылық тізімінде бірінші тұрғаны алтыншы орын."
+              }
+            },
+            {
+              "if": "arc",
+              "text": {
+                "en": "A note on the back asks whether the curved bench can be repaired one board at a time. Marat has already drawn a little diagram beside it.",
+                "ru": "На обороте вопрос, можно ли чинить изогнутую скамью по одной дощечке. Марат уже успел рядом набросать схему.",
+                "kk": "Артында доға орындықты бір тақтайдан жөндеуге бола ма деген сұрақ бар. Марат қасына сызба салып үлгеріпті."
+              }
+            },
+            {
+              "unless": "arc",
+              "text": {
+                "en": "The two straight benches have acquired names in the minutes. One is for players in waiting and one for people who know better.",
+                "ru": "У двух прямых скамеек в протоколе появились имена. Одна для тех, кто ждёт партии, другая для тех, кто лучше знает.",
+                "kk": "Екі түзу орындық хаттамада атауға ие болды. Бірі ойын кезегін күткендерге, екіншісі ақыл айтушыларға."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:54",
+          "title": {
+            "en": "The last square",
+            "ru": "Последняя клетка",
+            "kk": "Соңғы шаршы"
+          },
+          "place": "yard",
+          "situation": {
+            "en": "The yard is just as it was this morning. A sheet stirs on the line. Under the tree two pale squares of light touch like corners of a chessboard.",
+            "ru": "Во дворе всё как утром. На верёвке шевелится простыня. Под деревом два светлых квадрата касаются уголками, как клетки шахматной доски.",
+            "kk": "Аула таңертеңгідей. Жіптегі жайма желбірейді. Ағаш түбінде екі жарық шаршы шахмат тақтасындағыдай бұрыш түйістірді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Draw the squares in the margin",
+                "ru": "Зарисовать клетки на полях",
+                "kk": "Шаршыларды парақ шетіне салу"
+              },
+              "feedback": {
+                "en": "You miss your bus by one minute. On the paper the light stays a little longer. The next bus comes in twelve minutes. You have time to draw a third square.",
+                "ru": "До автобуса не хватает минуты. На бумаге свет задерживается чуть дольше. Следующий через двенадцать минут. Как раз можно дорисовать третью клетку.",
+                "kk": "Автобусқа бір минут кешіктің. Қағаз бетінде жарық сәл ұзақ қалды. Келесісі он екі минуттан соң келеді. Үшінші шаршыға уақыт бар."
+              },
+              "fact": {
+                "en": "Quick sketches are a way to remember light. The lines don't need to be perfect if they bring the moment back.",
+                "ru": "Быстрый набросок помогает запомнить свет. Линии могут быть кривыми, если по ним удаётся вспомнить этот момент.",
+                "kk": "Жылдам салған нобай жарықты есте сақтауға көмектеседі. Сол сәтті еске түсірсе, сызықтардың қисық болғаны да жарайды."
+              },
+              "traits": [
+                "creativity",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Sit on the old bench without measuring it",
+                "ru": "Посидеть на старой скамье без рулетки",
+                "kk": "Ескі орындықта өлшеуішсіз отыру"
+              },
+              "feedback": {
+                "en": "The wood is still warm. The folder slips from your knees and for once you let it lie. Eventually you have to bend down for it. A leaf has slipped between the pages.",
+                "ru": "Дерево ещё тёплое. Папка сползает с колен, и хоть раз можно её не поднимать. Потом всё же приходится нагнуться. Между страницами застрял листок с дерева.",
+                "kk": "Ағаш әлі жылы. Папка тізеңнен сырғып түсті. Бір жолға көтермей қоя тұрсаң болады. Ақыры еңкейдің. Екі парақтың арасына ағаш жапырағы кіріпті."
+              },
+              "fact": {
+                "en": "You can learn about a seat just by sitting on it. The height, the edge and the view all have a say in how long you stay.",
+                "ru": "О сиденье многое узнаёшь, просто посидев на нём. От высоты, края и вида перед глазами зависит, долго ли захочется сидеть.",
+                "kk": "Орындыққа отырып көрсең де көп нәрсе білесің. Биіктігі, жиегі мен көрінісіне қарай ұзақ отырғың келуі мүмкін."
+              },
+              "traits": [
+                "empathy",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Walk the long path past the windows once more",
+                "ru": "Ещё раз пройти длинным путём мимо окон",
+                "kk": "Терезе бойындағы ұзақ жолмен тағы бір жүру"
+              },
+              "feedback": {
+                "en": "Your feet ache by the fifth window. This time it smells of toast. You close the folder.",
+                "ru": "У пятого окна ноют ноги. Теперь пахнет гренками. Ты закрываешь папку.",
+                "kk": "Бесінші терезеге жеткенде аяғың сыздады. Енді қуырылған нанның иісі шығады. Папкаңды жабасың."
+              },
+              "fact": {
+                "en": "The walk home can feel different from a line on a plan. Walking a route is one of the quieter pleasures of the job.",
+                "ru": "Путь домой ощущается иначе, чем линия на плане. Пройти нарисованный маршрут ногами бывает одним из удовольствий в этой работе.",
+                "kk": "Үйге барар жолдың әсері сызбадағы сызықтан бөлек. Өзің сызған жолмен жүріп өту осы жұмыстың бір рақаты."
+              },
+              "traits": [
+                "responsibility",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "chess",
+              "text": {
+                "en": "You finally return the knight. On your way out of the hall Kulyash slipped a note into your folder. White to move, September.",
+                "ru": "Конь наконец вернулся домой. На выходе из зала Куляш апа сунула тебе в папку записку. «Белые начинают. Сентябрь».",
+                "kk": "Ат ақыры үйіне қайтты. Залдан шығарда Күләш апа бумаңа хат салыпты. «Ақтар бастайды. Қыркүйек»."
+              }
+            },
+            {
+              "unless": "chess",
+              "text": {
+                "en": "The ribbon has gone from the old bench. You find it tied around your roll of drawings in a very neat blue bow.",
+                "ru": "Ленточки на старой скамейке уже нет. Зато на рулоне твоих чертежей откуда-то появился очень аккуратный синий бант.",
+                "kk": "Ескі орындықтағы таспа жоқ. Есесіне сызбалар орамына біреу әдемілеп көк бантик байлапты."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

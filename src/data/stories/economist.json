@@ -664,6 +664,3525 @@
           ]
         }
       ]
+    },
+    {
+      "id": "economist",
+      "title": {
+        "en": "Bus number seven",
+        "ru": "Автобус номер семь",
+        "kk": "Жетінші автобус"
+      },
+      "summary": {
+        "en": "Before the city cuts a bus route, find out what a nearly empty bus carries home from the market.",
+        "ru": "Прежде чем город закроет маршрут, тебе нужно выяснить, что везёт с рынка почти пустой автобус.",
+        "kk": "Қала бір бағытты жаппай тұрып, бос дерлік автобус базардан үйге не апаратынын анықтауың керек."
+      },
+      "minutes": 30,
+      "scenes": [
+        {
+          "time": "08:00",
+          "title": {
+            "en": "A red seven",
+            "ru": "Красная семёрка",
+            "kk": "Қызыл жеті"
+          },
+          "place": "office",
+          "situation": {
+            "en": "A red 7 fills the left screen. The right one shows a row of minus signs. Your office studies costs for the city, and tonight you have to recommend whether to keep the bus to the edge of town.",
+            "ru": "На левом экране красная семёрка во весь рост. На правом ряд минусов. Ваше бюро считает расходы для города. К вечеру от тебя ждут совета, оставлять ли автобус на окраину.",
+            "kk": "Сол жақ экранда үлкен қызыл жеті тұр. Оң жақта кілең минус. Сендердің бюро қала шығынын есептейді. Кешке дейін шет ауданға баратын автобусты қалдыру жөнінде ұсыныс беруің керек."
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "The city can read a minus sign. What can we tell them that they don't know?",
+              "ru": "Минус в акимате и без нас видят. Что нового вы им скажете?",
+              "kk": "Әкімдік минусты бізсіз де көреді. Сіз оларға қандай тың дерек айтасыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Start with the bills that would survive closure",
+                "ru": "Начать со счетов, которые останутся и после закрытия",
+                "kk": "Бағыт жабылса да қалатын төлемдерден бастау"
+              },
+              "reply": {
+                "en": "Good. The garage won't turn into a pumpkin at midnight.",
+                "ru": "Верно. Парк в полночь в тыкву не превратится.",
+                "kk": "Дұрыс. Парк түн ортасында асқабаққа айналмайды ғой."
+              },
+              "feedback": {
+                "en": "You ask for the garage agreement. It's forty pages long. The route map stays folded under your mug.",
+                "ru": "Ты запрашиваешь договор на гараж. В нём сорок страниц, а карта маршрута лежит под кружкой, сложенная вчетверо.",
+                "kk": "Гараж шартын сұратасың. Қырық бет екен. Бағыт картасы кесеңнің астында төрт бүктеліп жатыр."
+              },
+              "fact": {
+                "en": "An expense on a route's books may stay even if the route goes. For example, a city may rent space for a whole fleet at once.",
+                "ru": "Часть расходов, записанных на маршрут, может остаться после его закрытия. Например, город может снимать помещение сразу для целого парка машин.",
+                "kk": "Бағытқа жазылған шығынның бір бөлігі ол жабылса да қалуы мүмкін. Мысалы, қала бүкіл көлік паркіне бірден орын жалдауы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "sets": "cost"
+            },
+            {
+              "text": {
+                "en": "Find out who has no other bus",
+                "ru": "Выяснить, у кого нет другого автобуса",
+                "kk": "Кімге басқа автобус жүрмейтінін анықтау"
+              },
+              "reply": {
+                "en": "Take the big map. The little one ends at the last nice street.",
+                "ru": "Берите большую карту. Маленькая кончается на последней красивой улице.",
+                "kk": "Үлкен картаны алыңыз. Кішісі соңғы әдемі көшеден үзіледі."
+              },
+              "feedback": {
+                "en": "Three stops sit alone beyond the last turn. You pin the map to the wall and lose the only free space for figures. You move the calendar to the back of the door.",
+                "ru": "За последним поворотом одиноко стоят три остановки. Ты прикалываешь карту на стену, занимая последнее свободное место для расчётов. Календарь переезжает на обратную сторону двери.",
+                "kk": "Соңғы бұрылыстан әрі үш аялдама жалғыз қалыпты. Картаны қабырғаға ілесің. Есепке арналған соңғы бос орын да кетті. Күнтізбе есіктің ішкі жағына көшті."
+              },
+              "fact": {
+                "en": "Who pays for a change is a question economists ask alongside how much.",
+                "ru": "Кроме суммы экономисту важно знать, на кого лягут расходы.",
+                "kk": "Экономист үшін шығынның көлемімен бірге оны кім көтеретіні де маңызды."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "08:21",
+          "title": {
+            "en": "A day in tenge",
+            "ru": "День в тенге",
+            "kk": "Бір күннің есебі"
+          },
+          "place": "office",
+          "situation": {
+            "en": "For this study every paid trip brings in 100 tenge. Yesterday there were 300. Check the daily sheet for a mistake. Your pencil has already rolled under the keyboard twice.",
+            "ru": "В нашем расчёте каждая оплаченная поездка приносит 100 тенге. Вчера таких поездок было 300. Проверь дневной лист на ошибку. Карандаш уже дважды закатился под клавиатуру.",
+            "kk": "Біздің есепте әр ақылы сапардан 100 теңге түседі. Кеше 300 сапар болды. Күндік есептен қатені тап. Қарындашың пернетақта астына екі рет домалап кетті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Check ticket income",
+                "ru": "Проверить выручку",
+                "kk": "Түсімді тексеру"
+              },
+              "feedback": {
+                "en": "Try putting two zeros after the number of trips. What do you get?",
+                "ru": "Припиши к числу поездок два нуля. Что выходит?",
+                "kk": "Сапар санының соңына екі нөл тірке. Қанша шықты?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Check total costs",
+                "ru": "Проверить сумму затрат",
+                "kk": "Жалпы шығынды тексеру"
+              },
+              "feedback": {
+                "en": "Add the thousands first. Does the next line use the whole amount?",
+                "ru": "Сложи сначала тысячи. В следующую строку попала вся сумма?",
+                "kk": "Әуелі мыңдықтарды қос. Келесі жолға толық сома кірді ме?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Correct the gap",
+                "ru": "Исправить разницу",
+                "kk": "Айырманы түзету"
+              },
+              "feedback": {
+                "en": "It's 20,000. The old formula left out the garage. You colour the cell orange to remind yourself to come back.",
+                "ru": "Получается 20 тысяч. Старая формула пропустила гараж. Ты красишь клетку оранжевым, чтобы к ней вернуться.",
+                "kk": "20 мың шықты. Ескі формула гаражды есепке алмапты. Кейін оралу үшін ұяшықты қызғылт сарыға бояйсың."
+              },
+              "fact": {
+                "en": "A total can be right even when a later formula uses only part of it. Reading the formula can be more useful than staring at the answer.",
+                "ru": "Итог бывает верным, а следующая формула берёт только его часть. Иногда полезнее читать саму формулу, чем всматриваться в ответ.",
+                "kk": "Жиынтық дұрыс болса да, келесі формула оның бір бөлігін ғана алуы мүмкін. Кейде жауапқа үңілгенше, формуланы оқыған пайдалы."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "page",
+            "title": {
+              "en": "Yesterday, tenge",
+              "ru": "Вчера, тенге",
+              "kk": "Кеше, теңгемен"
+            },
+            "items": [
+              {
+                "text": {
+                  "en": "Fares: 300 times 100 = 30,000",
+                  "ru": "Билеты: 300 по 100 = 30 000",
+                  "kk": "Жолақы: 300 рет 100-ден = 30 000"
+                }
+              },
+              {
+                "text": {
+                  "en": "Costs: 42,000 plus 8,000 = 50,000",
+                  "ru": "Расходы: 42 000 плюс 8000 = 50 000",
+                  "kk": "Шығын: 42 000 мен 8000 = 50 000"
+                }
+              },
+              {
+                "text": {
+                  "en": "Gap: costs minus fares = 12,000",
+                  "ru": "Не хватает: расходы минус билеты = 12 000",
+                  "kk": "Тапшылық: шығыннан жолақыны алсақ = 12 000"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "time": "08:42",
+          "title": {
+            "en": "A red folder",
+            "ru": "Красная папка",
+            "kk": "Қызыл папка"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Serik opens a red folder. Inside are two requests for the same money. The second is for repairs to bus shelters. A photo shows a bench under a large, very blue piece of sky.",
+            "ru": "Серик открывает красную папку. Внутри две заявки на одни деньги. Вторая на ремонт остановок. На фото над скамьёй большой, очень синий кусок неба.",
+            "kk": "Серік қызыл папкасын ашты. Ішінде бір қаржыға екі өтінім жатыр. Екіншісі аялдамаларды жөндеуге арналған. Суретте орындық үстінен көк аспан анық көрінеді."
+          },
+          "visitor": {
+            "id": "official",
+            "name": {
+              "en": "Serik, city official",
+              "ru": "Серик, сотрудник акимата",
+              "kk": "Серік, әкімдік қызметкері"
+            },
+            "line": {
+              "en": "That's where the roof was. I have 15,000 a day for the Seven, including the garage.",
+              "ru": "Вот тут была крыша. На семёрку у меня 15 тысяч в день, вместе с гаражом.",
+              "kk": "Мына жерде шатыр болған. Жетінші бағытқа гаражды қосқанда күніне 15 мыңым бар."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Confirm whether the limit applies to each day or an average",
+                "ru": "Уточнить, лимит на каждый день или в среднем",
+                "kk": "Шек әр күнге ме, орташа есепке ме, нақтылау"
+              },
+              "reply": {
+                "en": "Average per day over the trial week. Give me that in writing.",
+                "ru": "В среднем за день пробной недели. Запишите, пожалуйста.",
+                "kk": "Сынақ аптасында күніне орташа. Жазып қойыңызшы."
+              },
+              "feedback": {
+                "en": "One busy day can help a quiet one. Now you owe him seven columns instead of one. Your notebook just got too narrow for the week.",
+                "ru": "Бойкий день может выручить тихий. Теперь вместо одной колонки Серик ждёт от тебя семь. Для целой недели блокнот оказался узковат.",
+                "kk": "Адам көп күн тыныш күннің орнын толтыра алады. Енді Серік сенен бір бағанның орнына жетеуін күтеді. Толық аптаға дәптерің тар болып шықты."
+              },
+              "fact": {
+                "en": "A daily limit and a daily average can lead to different plans.",
+                "ru": "Дневной предел и среднее за сутки могут привести к разным решениям.",
+                "kk": "Күндік шек пен тәуліктік орташа сан әртүрлі шешімге әкелуі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask what happens to the roof if the Seven costs more",
+                "ru": "Узнать, что будет с крышей, если семёрка выйдет дороже",
+                "kk": "Жетінші бағыт қымбатқа түссе, шатыр не болатынын сұрау"
+              },
+              "reply": {
+                "en": "Over 15,000 a day on average for the week? We put off one roof.",
+                "ru": "Больше 15 тысяч в среднем за день недели? Одну крышу отложим.",
+                "kk": "Аптада күніне орташа 15 мыңнан асса ма? Бір шатырды кейінге қалдырамыз."
+              },
+              "feedback": {
+                "en": "You have a real picture of the trade. It's harder to ask for extra money now.",
+                "ru": "Теперь у выбора есть фотография. Просить ещё денег после неё заметно труднее.",
+                "kk": "Таңдаудың енді суреті бар. Мұны көрген соң қосымша ақша сұрау қиындады."
+              },
+              "fact": {
+                "en": "Spending on one project can mean waiting longer for another. To compare them, it's useful to know who will have to wait.",
+                "ru": "Деньги на один проект иногда означают отсрочку другого. Для сравнения полезно узнать, кому именно придётся ждать.",
+                "kk": "Бір жобаға ақша бөлу екіншісін кейінге қалдыруы мүмкін. Салыстыру үшін нақты кімге күту керегін білген жөн."
+              },
+              "traits": [
+                "analysis",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "cost",
+              "text": {
+                "en": "The garage agreement is still loading on your phone. At page seventeen the little wheel stops turning. Serik offers you his paper copy.",
+                "ru": "Договор на гараж всё ещё грузится в телефоне. На странице семнадцать колёсико замирает. Серик предлагает свой бумажный экземпляр.",
+                "kk": "Гараж шарты телефоныңа әлі жүктеліп жатыр. Он жетінші бетте дөңгелек тоқтады. Серік қағаз нұсқасын ұсынды."
+              }
+            },
+            {
+              "unless": "cost",
+              "text": {
+                "en": "You unfold your map. The bench without a roof is at one of the three stops with no other bus. Serik taps it with his pencil.",
+                "ru": "Ты разворачиваешь карту. Лавка без крыши на одной из тех трёх остановок, куда больше ничего не ходит. Серик стучит по ней карандашом.",
+                "kk": "Картаңды аштың. Шатырсыз орындық басқа автобус бармайтын үш аялдаманың бірінде екен. Серік оны қарындашпен тықылдатты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:03",
+          "title": {
+            "en": "A minute at the end",
+            "ru": "Минута на конечной",
+            "kk": "Соңғы аялдамадағы минут"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "The yellow bus lets out a long sigh. Gulnar turns a little paper clock on the dash to show her next departure. An apple drops behind the fence with a soft thump.",
+            "ru": "Жёлтый автобус протяжно вздыхает. Гульнар поворачивает стрелку бумажных часов за стеклом, показывая время отправления. За забором глухо шлёпается яблоко.",
+            "kk": "Сары автобус ұзақ күрсінді. Гүлнар әйнек артындағы қағаз сағаттың тілін келесі жүретін уақытына қойды. Қоршау сыртында алма топ ете қалды."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Gulnar, bus driver",
+              "ru": "Гульнар, водитель автобуса",
+              "kk": "Гүлнар, автобус жүргізушісі"
+            },
+            "line": {
+              "en": "People ask when I leave more often than where I go.",
+              "ru": "Меня чаще спрашивают, когда я еду, чем куда.",
+              "kk": "Жұрт қайда баратынымнан гөрі қашан жүретінімді жиі сұрайды."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Copy her actual departures beside the timetable",
+                "ru": "Записать рядом с расписанием фактические отправления",
+                "kk": "Кесте жанына нақты шыққан уақытын жазу"
+              },
+              "reply": {
+                "en": "The folded corner means the market held us up. This corner was for a very big market day.",
+                "ru": "Загнутый уголок значит, застряли у рынка. Вот тут особенно бойко торговали.",
+                "kk": "Бұрышы қайырылса, базар тұсында кідірдік деген сөз. Мына күні сауда ерекше қызды."
+              },
+              "feedback": {
+                "en": "Three corners are folded. You have times you can check, but miss the chance to count people getting off.",
+                "ru": "Три уголка загнуты. Есть время, которое можно проверить, зато пересчитать выходящих уже не успеваешь.",
+                "kk": "Үш бұрыш қайырылған. Тексеретін уақытың бар, бірақ түсіп жатқандарды санап үлгермедің."
+              },
+              "fact": {
+                "en": "Delays can change the value of a connection. An extra minute can mean missing the only bus for an hour.",
+                "ru": "Опоздание может изменить ценность всей пересадки. Одна минута может обернуться целым часом до следующего автобуса.",
+                "kk": "Кешігу басқа автобусқа ауысып мінудің пайдасын өзгертуі мүмкін. Бір минут келесі автобусты бір сағат күтуге ұласуы мүмкін."
+              },
+              "traits": [
+                "attention",
+                "communication"
+              ],
+              "sets": "clock"
+            },
+            {
+              "text": {
+                "en": "Count shopping bags, school bags and empty hands separately",
+                "ru": "Отдельно посчитать сумки с рынка, рюкзаки и свободные руки",
+                "kk": "Базар сөмкесін, арқа сөмкесін және қолы бос адамдарды бөлек санау"
+              },
+              "reply": {
+                "en": "My lunch is in a school bag. Just so you know.",
+                "ru": "У меня в школьном рюкзаке обед. Это я так, к слову.",
+                "kk": "Менің түскі асым мектеп сөмкесінде. Айта салғаным ғой."
+              },
+              "feedback": {
+                "en": "You count eleven heavy loads. You cross out the word pupils before it can turn into a statistic.",
+                "ru": "Ты насчитываешь одиннадцать тяжёлых сумок. Слово «школьники» вычёркиваешь, пока оно не превратилось в статистику.",
+                "kk": "Он бір ауыр сөмке санадың. «Оқушылар» деген сөзді статистикаға айналмай тұрғанда сызып тастайсың."
+              },
+              "fact": {
+                "en": "You can observe what people carry more easily than why they travel.",
+                "ru": "Что в руках у пассажира, заметить проще, чем цель его поездки.",
+                "kk": "Жолаушының не ұстағанын көру оңай, не үшін жүргенін білу қиын."
+              },
+              "traits": [
+                "attention",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "cost",
+              "text": {
+                "en": "The garage invoice refers to an entire fleet. Out here the figure suddenly has a shape, a colour and two enormous mirrors.",
+                "ru": "В счёте за гараж написано «парк машин». Здесь у этой строчки вдруг появляются форма, цвет и два огромных зеркала.",
+                "kk": "Гараж шотында «көлік паркі» деп тұр. Мұнда сол жолдың пішіні, түсі мен екі үлкен айнасы пайда болды."
+              }
+            },
+            {
+              "unless": "cost",
+              "text": {
+                "en": "This is the last of your three dots. Beyond the shelter your map is pale green all the way to its folded edge.",
+                "ru": "Это последняя из трёх твоих точек. За остановкой на карте до самого сгиба светло-зелёная пустота.",
+                "kk": "Бұл сенің үш нүктеңнің соңғысы. Аялдамадан әрі картаның бүктелген жеріне дейін ашық жасыл бос кеңістік."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:24",
+          "title": {
+            "en": "Eleven or twenty-two?",
+            "ru": "Одиннадцать или двадцать два?",
+            "kk": "Он бір ме, жиырма екі ме?"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "Eleven people take the Seven to the market and the same eleven come back on it. Everyone pays both ways. What goes in the paid trips column?",
+            "ru": "Одиннадцать человек едут на семёрке на рынок и те же одиннадцать возвращаются на ней. Все платят оба раза. Что попадёт в графу оплаченных поездок?",
+            "kk": "Он бір адам жетінші автобуспен базарға барып, сол он бірі қайта мінді. Бәрі екі рет те төледі. Ақылы сапар бағанына не жазасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Enter 11",
+                "ru": "Внести 11",
+                "kk": "11 деп жазу"
+              },
+              "feedback": {
+                "en": "You have counted people. How many times did each pay?",
+                "ru": "Людей столько и есть. Сколько раз платит каждый?",
+                "kk": "Адам саны дұрыс. Әрқайсысы неше рет төледі?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Enter 22",
+                "ru": "Внести 22",
+                "kk": "22 деп жазу"
+              },
+              "feedback": {
+                "en": "Two payments per person. You give people and trips separate columns before the numbers get any bigger. This time the heading is as important as the number.",
+                "ru": "По две оплаты на человека. Пока числа маленькие, ты разводишь людей и поездки по разным столбцам. На этот раз заголовок столбца не менее важен, чем число.",
+                "kk": "Әр адам екі рет төледі. Сандар үлкеймей тұрғанда адам мен сапарды екі бөлек бағанға жазасың. Бұл жолы баған атауы да сан сияқты маңызды."
+              },
+              "fact": {
+                "en": "Ticket totals alone rarely tell you how many different people travelled.",
+                "ru": "По количеству билетов трудно узнать число разных пассажиров.",
+                "kk": "Билет санына қарап неше бөлек адам жүргенін білу қиын."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Enter 44",
+                "ru": "Внести 44",
+                "kk": "44 деп жазу"
+              },
+              "feedback": {
+                "en": "Draw one person's day. Count each paid ride only once.",
+                "ru": "Нарисуй день одного человека. Каждую поездку с оплатой учти один раз.",
+                "kk": "Бір адамның күнін сызып көр. Әр ақылы сапарды бір-ақ рет сана."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "clock",
+              "text": {
+                "en": "You add a time column because of Gulnar's folded corners. You can now follow an outward trip and its return on the same line.",
+                "ru": "Из-за загнутых уголков Гульнар у тебя появилась графа времени. Теперь путь туда и обратно можно проследить на одной строке.",
+                "kk": "Гүлнардың қайырған бұрыштарынан кейін уақыт бағанын қостың. Енді барып қайтқан жолды бір жолдан көресің."
+              }
+            },
+            {
+              "unless": "clock",
+              "text": {
+                "en": "Seeing familiar bags on the return bus helps you picture a whole day. One red bag has a patch in the shape of a fish.",
+                "ru": "На обратном рейсе знакомые сумки помогают представить целый день. У одной красной на боку заплатка в виде рыбы.",
+                "kk": "Кері рейстегі таныс сөмкелер тұтас күнді елестетуге көмектесті. Бір қызыл сөмкенің бүйірінде балық пішінді жамау бар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "09:45",
+          "title": {
+            "en": "The last box",
+            "ru": "Последний ящик",
+            "kk": "Соңғы жәшік"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Nurlan tilts a box so the apples roll into a neat red hill. Under the box is a bus timetable in a clear bag. The last trip is circled in thick blue ink.",
+            "ru": "Нурлан наклоняет ящик, и яблоки скатываются в аккуратную красную горку. Под ящиком расписание в прозрачном пакете. Последний рейс жирно обведён синим.",
+            "kk": "Нұрлан жәшікті қисайтып еді, қызыл алмалар төбешік болып үйілді. Астында мөлдір қалтаға салынған кесте бар. Соңғы рейсті көк сиямен қалың етіп қоршапты."
+          },
+          "visitor": {
+            "id": "farmer",
+            "name": {
+              "en": "Nurlan, farmer",
+              "ru": "Нурлан, фермер",
+              "kk": "Нұрлан, шаруа"
+            },
+            "line": {
+              "en": "If you take that one away, my day ends an hour earlier.",
+              "ru": "Уберёте этот кружок, и мой день на час короче.",
+              "kk": "Мына дөңгелекті алып тастасаңыздар, күнім бір сағатқа қысқарады."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask to see sales in his last hour",
+                "ru": "Попросить показать продажи за последний час",
+                "kk": "Соңғы сағаттағы саудасын көрсетуді сұрау"
+              },
+              "reply": {
+                "en": "Only the totals. My handwriting is a family secret.",
+                "ru": "Только суммы. Почерк у меня семейная тайна.",
+                "kk": "Тек сомасын көрсетем. Қолжазбам отбасылық құпия."
+              },
+              "feedback": {
+                "en": "He copies three evenings onto a label. You get real figures from just one stall. The label smells of pears.",
+                "ru": "Он переписывает три вечера на ценник. Настоящие цифры, но с одного прилавка. Ценник пахнет грушами.",
+                "kk": "Үш кештің сомасын баға қағазына көшірді. Нақты сан, бірақ бір сөренікі ғана. Қағаздан алмұрт иісі шығады."
+              },
+              "fact": {
+                "en": "One shop's records are useful for a case study, not a market total.",
+                "ru": "Записи одной точки помогают разобрать пример, но не дают итог по всему рынку.",
+                "kk": "Бір сөренің есебі жеке мысалға жарайды, бүкіл базардың қорытындысын бермейді."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ],
+              "sets": "hour"
+            },
+            {
+              "text": {
+                "en": "Draw his way home without the last trip",
+                "ru": "Нарисовать его дорогу домой без последнего рейса",
+                "kk": "Соңғы рейс болмаса, үйіне қайтар жолын сызу"
+              },
+              "reply": {
+                "en": "Leave room for the box. It comes home too.",
+                "ru": "Для ящика место оставьте. Он тоже домой едет.",
+                "kk": "Жәшікке де орын қалдырыңыз. Ол да үйге қайтады."
+              },
+              "feedback": {
+                "en": "The only later bus stops across the hill. You learn where the long walk starts, but not what he earns in that hour.",
+                "ru": "Единственный поздний автобус останавливается за холмом. Теперь ясно, где начинается долгая прогулка. Заработок за час пока загадка.",
+                "kk": "Кеш жүретін жалғыз автобус төбенің арғы жағында тоқтайды. Ұзақ жаяу жол қайдан басталатынын білдің. Бір сағаттық табыс әзірге белгісіз."
+              },
+              "fact": {
+                "en": "A route on a map may be a poor substitute for someone carrying goods. A fair comparison can include the walk at both ends.",
+                "ru": "Линия на карте может оказаться неудобной заменой для человека с грузом. Для сравнения учитывают и пешую часть на обоих концах пути.",
+                "kk": "Картадағы басқа бағыт жүк көтерген адамға қолайсыз болуы мүмкін. Салыстыруға жолдың екі шетіндегі жаяу жүрісті де қосады."
+              },
+              "traits": [
+                "creativity",
+                "empathy"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:06",
+          "title": {
+            "en": "Who is missing?",
+            "ru": "Кого не хватает?",
+            "kk": "Кім жетіспейді?"
+          },
+          "place": "market",
+          "situation": {
+            "en": "You want to hear from people who leave the market after six. It's just after ten. Which plan reaches that group most directly?",
+            "ru": "Тебе нужны мнения тех, кто уезжает с рынка после шести вечера. Сейчас чуть больше десяти утра. Как точнее попасть в нужную группу?",
+            "kk": "Саған базардан кешкі алтыдан кейін қайтатындардың пікірі керек. Қазір таңғы оннан сәл асты. Сол топқа қалай тікелей шығасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask the queue",
+                "ru": "Опросить очередь",
+                "kk": "Кезекте тұрғандардан сұрау"
+              },
+              "feedback": {
+                "en": "They are here now. How do you know when they will leave?",
+                "ru": "Сейчас они тут. А в какое время уйдут?",
+                "kk": "Қазір осында. Ал қай уақытта кетеді?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Come back this evening",
+                "ru": "Вернуться вечером",
+                "kk": "Кешке оралу"
+              },
+              "feedback": {
+                "en": "You put a second trip in your calendar. The report will need a blank space right up to the meeting.",
+                "ru": "В календаре появляется вторая поездка. Придётся оставить в отчёте пустое место почти до самого совещания.",
+                "kk": "Күнтізбеге екінші сапар қосылды. Жиналысқа дейін есептің бір жерін бос қалдыруға тура келеді."
+              },
+              "fact": {
+                "en": "Survey time affects whose answers you get. A morning survey can miss people who work late shifts.",
+                "ru": "Время опроса влияет на то, чьи ответы ты получишь. Утром легко пропустить тех, кто работает во вторую смену.",
+                "kk": "Сауалнама уақыты кімнің жауабын алатыныңа әсер етеді. Таңертең екінші ауысымда істейтіндерді кездестірмей қалуың мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ],
+              "right": true,
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask the office",
+                "ru": "Спросить в бюро",
+                "kk": "Бюродан сұрау"
+              },
+              "feedback": {
+                "en": "Easy to reach, yes. But do they use this market at that hour?",
+                "ru": "До коллег легко достучаться. Бывают ли они на рынке в этот час?",
+                "kk": "Әріптестеріңе хабарласу оңай. Олар сол кезде базарда бола ма?"
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "hour",
+              "text": {
+                "en": "Nurlan's three figures are in your pocket. Now you want to know whether people on the other side of the counter also count on that last hour.",
+                "ru": "В кармане три суммы Нурлана. Теперь интересно, так же ли важен последний час тем, кто по другую сторону прилавка.",
+                "kk": "Қалтаңда Нұрланның үш сомасы бар. Соңғы сағат сөренің арғы жағындағыларға да сонша маңызды ма екен?"
+              }
+            },
+            {
+              "unless": "hour",
+              "text": {
+                "en": "The hill looks tiny on your map. You add a question about carrying heavy bags home to your notes for the evening.",
+                "ru": "Холм на карте крохотный. В вечерние заметки ты добавляешь вопрос о том, как люди несут домой тяжёлые сумки.",
+                "kk": "Картада төбе кіп-кішкентай. Кешкі жазбаға жұрт ауыр сөмкесін үйіне қалай апаратыны туралы сұрақ қостың."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Queue: ask ten people waiting now",
+                  "ru": "Очередь: опросить десятерых сейчас",
+                  "kk": "Кезек: қазір он адамнан сұрау"
+                },
+                "icon": "🧺"
+              },
+              {
+                "text": {
+                  "en": "Evening: return after six and ask people leaving",
+                  "ru": "Вечер: вернуться после шести и спросить уходящих",
+                  "kk": "Кеш: алтыдан кейін қайтып келіп, кетіп жатқандардан сұрау"
+                },
+                "icon": "🌇"
+              },
+              {
+                "text": {
+                  "en": "Online: ask your office chat",
+                  "ru": "Сеть: спросить в чате бюро",
+                  "kk": "Желі: бюро чатынан сұрау"
+                },
+                "icon": "💬"
+              }
+            ]
+          }
+        },
+        {
+          "time": "10:27",
+          "if": "cost",
+          "title": {
+            "en": "Page thirty-eight",
+            "ru": "Страница тридцать восемь",
+            "kk": "Отыз сегізінші бет"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Your morning request has paid off. On page 38 the garage rent is fixed for another month. Even if the Seven stops tomorrow the city still pays its share of 8,000 a day this week.",
+            "ru": "Утренний запрос дал плоды. На странице 38 аренда гаража закреплена ещё на месяц. Даже если семёрка завтра встанет, на этой неделе город всё равно заплатит её долю по 8000 в день.",
+            "kk": "Таңғы сұрауыңа жауап келді. 38-бетте гараж ақысы тағы бір айға бекітілген. Жетінші автобус ертең тоқтаса да, қала осы аптада оның үлесіне күніне 8000 төлейді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Attach the page with the date underlined",
+                "ru": "Приложить страницу и подчеркнуть дату",
+                "kk": "Бетті тіркеп, күнінің астын сызу"
+              },
+              "feedback": {
+                "en": "The limit on your claim is clear. The appendix is now longer than the report. You borrow a second clip to keep the pages together.",
+                "ru": "Видно, до какого дня верен вывод. Приложение уже длиннее самого отчёта. Для бумаг приходится раздобыть второй зажим.",
+                "kk": "Қорытындының қай күнге дейін дұрыс екені көрінеді. Қосымша есептің өзінен ұзын болды. Парақтарға екінші қысқыш іздеп таптың."
+              },
+              "fact": {
+                "en": "A cost may be fixed only for a limited period. At the end of a contract the options may change again.",
+                "ru": "Расход может быть постоянным только до определённого срока. Когда договор кончится, набор вариантов может снова измениться.",
+                "kk": "Шығын белгілі бір мерзімге дейін ғана тұрақты болуы мүмкін. Шарт мерзімі біткен соң мүмкіндік қайта өзгеруі ықтимал."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw separate bars for this week and next month",
+                "ru": "Нарисовать отдельные столбики для недели и следующего месяца",
+                "kk": "Осы апта мен келесі айға бөлек баған салу"
+              },
+              "feedback": {
+                "en": "The first bar is solid. The second needs a question mark and an explanation about the next agreement.",
+                "ru": "Первый столбик закрашен. Для второго нужны вопросительный знак и пояснение о новом договоре.",
+                "kk": "Бірінші баған боялды. Екіншісіне сұрақ белгісі мен жаңа шарт туралы түсінік керек."
+              },
+              "fact": {
+                "en": "A chart can show where your knowledge ends. A question mark can be useful if you explain what is missing.",
+                "ru": "График может показать и границу того, что известно. Если объяснить, чего не хватает, знак вопроса тоже полезен.",
+                "kk": "Диаграмма белгілі деректің шегін де көрсете алады. Не жетпейтінін түсіндірсең, сұрақ белгісі де пайдалы."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:27",
+          "unless": "cost",
+          "title": {
+            "en": "Three lonely dots",
+            "ru": "Три одинокие точки",
+            "kk": "Үш жалғыз нүкте"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You put the big map beside the garage bill. Three stops would lose all service. A note on the bill says the city will keep paying 8,000 a day for the garage this month even if service ends.",
+            "ru": "Ты кладёшь большую карту рядом со счётом за гараж. Три остановки совсем останутся без автобуса. В счёте пометка, что в этом месяце город платит за гараж 8000 в день даже при закрытии.",
+            "kk": "Үлкен картаны гараж шотының жанына қоясың. Үш аялдама автобуссыз қалады. Шотта осы айда бағыт жабылса да, қала гаражға күніне 8000 төлейтіні жазылыпты."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Put the three stops beside the cost of closure",
+                "ru": "Показать три остановки рядом с расходами при закрытии",
+                "kk": "Үш аялдаманы жабылғанда қалатын шығынмен қатар көрсету"
+              },
+              "feedback": {
+                "en": "The slide makes sense at once, but street names are too small. You start a second sheet. The slide needs a page for each scale.",
+                "ru": "Слайд понятен сразу, только улицы не прочесть. Ты заводишь второй лист. Для каждого масштаба теперь свой лист.",
+                "kk": "Слайд бірден түсінікті, көше аттары ғана оқылмайды. Екінші парақ ашасың. Енді әр масштабқа жеке парақ бар."
+              },
+              "fact": {
+                "en": "A map gives a cost a location. A saving for one neighbourhood can mean a longer trip for another.",
+                "ru": "Карта показывает, где именно почувствуют перемены. Экономия для одного района иногда означает более долгий путь для другого.",
+                "kk": "Карта өзгеріс қай жерде сезілетінін көрсетеді. Бір ауданның үнемі екінші ауданның жолын ұзартуы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Check the dates on both the bill and the map",
+                "ru": "Сверить даты счёта и карты",
+                "kk": "Шот пен карта күндерін тексеру"
+              },
+              "feedback": {
+                "en": "The bill is current. You wait for a fresh map. The same three dots are still on their own.",
+                "ru": "Счёт свежий. Новую карту приходится подождать. Те же три точки по-прежнему стоят отдельно.",
+                "kk": "Шот жаңа. Жаңа картаны біраз күттің. Сол үш нүкте әлі де бөлек тұр."
+              },
+              "fact": {
+                "en": "Even official maps can go out of date. A stop may move long before the printed sheet changes.",
+                "ru": "Даже официальные карты устаревают. Остановка может переехать задолго до выхода нового тиража.",
+                "kk": "Ресми карталар да ескіреді. Жаңа карта шыққанша аялдама көшіп кетуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "10:48",
+          "title": {
+            "en": "What would we save?",
+            "ru": "Что сэкономим?",
+            "kk": "Қанша үнемдейміз?"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Saule Askarovna folds a sheet in half. On the left you write the present gap of 20,000 a day. On the right you write 8,000 for the empty garage. All other route costs and fares stop in this scenario.",
+            "ru": "Сауле Аскаровна складывает лист пополам. Слева ты пишешь нынешний минус 20 тысяч в день. Справа 8000 за пустой гараж. Остальные затраты и выручка по этому сценарию исчезают.",
+            "kk": "Сәуле Асқарқызы парақты екі бүктеді. Сол жаққа күндік 20 мың тапшылықты жазасың. Оң жақта бос гаражға 8000 тұр. Бұл нұсқада өзге шығын мен түсім тоқтайды."
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "Give me one sentence I can say without looking at the paper.",
+              "ru": "Дайте мне одну фразу, которую я повторю без бумажки.",
+              "kk": "Қағазға қарамай айта алатын бір сөйлем беріңізші."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say the city saves 12,000 a day this week",
+                "ru": "Сказать, что на этой неделе город сэкономит по 12 тысяч в день",
+                "kk": "Осы аптада қала күніне 12 мың үнемдейтінін айту"
+              },
+              "reply": {
+                "en": "Twelve. Now I know what we're choosing between. Keep the paper here too.",
+                "ru": "Двенадцать. Теперь ясно, за что спорим. И листок оставьте на всякий случай.",
+                "kk": "Он екі. Енді не үшін таласатынымыз түсінікті. Қағазды да қалдыра салыңыз."
+              },
+              "feedback": {
+                "en": "She writes 12 on her hand. You'll need a footnote about all the assumptions behind it.",
+                "ru": "Она пишет 12 на ладони. Тебе предстоит сноска обо всех допущениях за этой цифрой.",
+                "kk": "Ол алақанына 12 деп жазды. Енді осы санға негіз болған болжамдарды ескертпеге түсіресің."
+              },
+              "fact": {
+                "en": "A short answer often rests on a long list of conditions. Another analyst may need them to repeat your calculation.",
+                "ru": "За коротким ответом часто стоит длинный список условий. По этим условиям другой специалист сможет повторить твой расчёт.",
+                "kk": "Қысқа жауаптың артында ұзақ шарттар тізімі жиі тұрады. Сол шарттармен басқа маман да есебіңді қайталай алады."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Say keeping the bus costs 12,000 extra per day this week",
+                "ru": "Сказать, что на этой неделе автобус обойдётся на 12 тысяч в день дороже закрытия",
+                "kk": "Осы аптада автобусты қалдыру жабудан күніне 12 мыңға қымбат екенін айту"
+              },
+              "reply": {
+                "en": "Same money. That sounds like a price for a service.",
+                "ru": "Те же деньги. Звучит уже как цена услуги.",
+                "kk": "Сол ақша. Енді қызметтің бағасы сияқты естіледі."
+              },
+              "feedback": {
+                "en": "She adds a question about what the city gets for the money. One more page for you. She gives the new page a title in pencil, For whom?",
+                "ru": "Она добавляет вопрос о том, что город за это получит. У тебя прибавляется страница. Карандашом она выводит заголовок «Для кого?»",
+                "kk": "Қала сол ақшаға не алатынын сұрады. Есебіңе тағы бір бет қосылды. Қарындашпен «Кім үшін?» деп тақырып қойды."
+              },
+              "fact": {
+                "en": "Wording can change how people hear the same comparison.",
+                "ru": "Формулировка влияет на восприятие одних и тех же чисел.",
+                "kk": "Бірдей сандарды жұрттың қалай қабылдайтыны сөзге де байланысты."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Use the fold to show what disappears when the bus goes and what stays",
+                "ru": "Показать на сгибе, что исчезнет вместе с автобусом и что останется",
+                "kk": "Қағазды бүктеп, автобуспен бірге не кетіп, не қалатынын көрсету"
+              },
+              "reply": {
+                "en": "I like the fold. I still want the sentence.",
+                "ru": "Сгиб мне нравится. Но фразу я всё равно жду.",
+                "kk": "Бүктегеніңіз ұнады. Сөйлемді әлі күтіп отырмын."
+              },
+              "feedback": {
+                "en": "You slide the page towards her. This week the garage stays, so the city saves twelve thousand a day. It takes two tries to get that into one breath.",
+                "ru": "Ты подвигаешь лист. На этой неделе гараж остаётся, поэтому город экономит двенадцать тысяч в день. На одном дыхании выходит со второго раза.",
+                "kk": "Парақты жылжыттың. Осы аптада гараж қалады, сондықтан қала күніне он екі мың үнемдейді. Бір деммен екінші ретте айтып шықтың."
+              },
+              "fact": {
+                "en": "An economist may need to explain the same result to someone who loves charts and someone who only has time to listen.",
+                "ru": "Один расчёт приходится объяснять и любителю графиков, и человеку, которому некогда смотреть на экран.",
+                "kk": "Бір есепті график ұнататын адамға да, экранға қарауға уақыты жоқ адамға да түсіндіресің."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "cost",
+              "text": {
+                "en": "The stack of forty pages fits neatly under one side of the fold. You mark the clause about rent with an orange tab.",
+                "ru": "Под одну половину листа аккуратно ложатся все сорок страниц. Ты ставишь оранжевую закладку на пункте об аренде.",
+                "kk": "Бүктелген парақтың бір жағына қырық бет те сыйды. Жалға алу туралы тармаққа қызғылт сары белгі қойдың."
+              }
+            },
+            {
+              "unless": "cost",
+              "text": {
+                "en": "You add three dots to the right of the fold. The director recognises the outer stops before you can finish writing their names.",
+                "ru": "Справа от сгиба ты рисуешь три точки. Директор узнаёт крайние остановки, прежде чем ты успеваешь дописать их названия.",
+                "kk": "Бүктеменің оң жағына үш нүкте салдың. Атауын жазып бітпей жатып директор шеткі аялдамаларды таныды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:09",
+          "title": {
+            "en": "A smaller pencil",
+            "ru": "Короткий карандаш",
+            "kk": "Қысқа қарындаш"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Serik has worn his pencil down to the metal ring. He puts a third sheet between keep and close. It says change the timetable. There are two quiet round trips at midday.",
+            "ru": "Серик сточил карандаш до металлического колечка. Между «оставить» и «закрыть» он кладёт третий лист. На нём «изменить расписание». Два дневных круга полупустые.",
+            "kk": "Серіктің қарындашы темір құрсауына дейін қысқарыпты. «Қалдыру» мен «жабу» арасына үшінші парақ қойды. Онда «кестені өзгерту» деп жазылған. Түстегі екі айналымда адам аз."
+          },
+          "visitor": {
+            "id": "official",
+            "name": {
+              "en": "Serik, city official",
+              "ru": "Серик, сотрудник акимата",
+              "kk": "Серік, әкімдік қызметкері"
+            },
+            "line": {
+              "en": "Can we leave the first and last trips alone?",
+              "ru": "Можем первый и последний рейсы не трогать?",
+              "kk": "Алғашқы және соңғы рейске тимесек бола ма?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Test removing one midday round trip first",
+                "ru": "Сначала проверить отмену одного дневного круга",
+                "kk": "Алдымен түстегі бір айналымды алып тастауды есептеу"
+              },
+              "reply": {
+                "en": "One gap. I can show that on the little clock.",
+                "ru": "Одна дырка. Я её на часах покажу.",
+                "kk": "Бір үзіліс. Оны сағаттан көрсетем."
+              },
+              "feedback": {
+                "en": "You keep the ends of the day. One long lunch wait appears in the middle. With a ruler you measure the blank stretch on the page.",
+                "ru": "Края дня сохранены. В середине появляется одно длинное обеденное ожидание. Ты меряешь линейкой пустой промежуток на листе.",
+                "kk": "Күннің басы мен соңы сақталды. Түсте бір ұзақ күту пайда болды. Парақтағы бос аралықты сызғышпен өлшедің."
+              },
+              "fact": {
+                "en": "Cutting one trip can create a large gap between the others.",
+                "ru": "Отмена одного рейса может сильно увеличить перерыв между соседними.",
+                "kk": "Бір рейсті алу көрші рейстер арасын қатты ұзарта алады."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ],
+              "sets": "mid"
+            },
+            {
+              "text": {
+                "en": "Test spreading the remaining trips evenly over lunch",
+                "ru": "Проверить равные интервалы в обед после снятия одного круга",
+                "kk": "Бір айналымды алып, қалғанын түсте бірдей аралықпен бөлуді сынау"
+              },
+              "reply": {
+                "en": "Bring me the new times. My pencil won't survive them.",
+                "ru": "Принесите новые часы. Мой карандаш их не переживёт.",
+                "kk": "Жаңа уақытын әкеліңіз. Қарындашым оған шыдамайды."
+              },
+              "feedback": {
+                "en": "The longest wait shrinks. Several familiar departure times move, so more people need warning.",
+                "ru": "Самое длинное ожидание сокращается. Несколько привычных отправлений сдвигаются, предупредить нужно больше людей.",
+                "kk": "Ең ұзақ күту қысқарды. Бірнеше үйреншікті уақыт ауысты, көбірек адамға ескерту керек."
+              },
+              "fact": {
+                "en": "The same number of trips can give very different waiting times. A timetable helps you see what an average can hide.",
+                "ru": "При одном числе рейсов время ожидания бывает очень разным. В расписании видно то, что может спрятаться за средним значением.",
+                "kk": "Рейс саны бірдей болса да, күту уақыты әртүрлі болуы мүмкін. Кестеде орташа мәннен байқалмайтын айырма көрінеді."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "hour",
+              "text": {
+                "en": "You read out the evening sales as one stall's example. Serik writes last trip in the margin and draws a little box round it.",
+                "ru": "Ты приводишь вечернюю выручку как пример с одного прилавка. Серик пишет на полях «последний рейс» и берёт в рамку.",
+                "kk": "Кешкі түсімді бір сөренің мысалы ретінде келтірдің. Серік шетіне «соңғы рейс» деп жазып, қоршап қойды."
+              }
+            },
+            {
+              "unless": "hour",
+              "text": {
+                "en": "You show him the walk home with a box. Serik knows the hill. He used to push a broken bicycle up it after school.",
+                "ru": "Ты показываешь путь с ящиком. Серик знает этот холм. Когда-то после школы он втаскивал на него сломанный велосипед.",
+                "kk": "Жәшікпен қайтатын жолды көрсеттің. Серік ол төбені біледі. Мектептен соң сынған велосипедін сонда сүйреп шығатын екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:30",
+          "title": {
+            "en": "A trip that costs money",
+            "ru": "Цена круга",
+            "kk": "Айналым құны"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Dropping one round trip saves 7,000 in running costs. For now assume all 20 paid rides on it disappear at 100 each. The current daily gap is 20,000. What is the new gap?",
+            "ru": "Отмена круга экономит 7000 на движении. Пока считаем, что все 20 оплат по 100 с него пропадут. Сейчас за день не хватает 20 тысяч. Сколько будет не хватать?",
+            "kk": "Бір айналымды алса, жүріс шығыны 7000-ға кемиді. Әзірге ондағы 100-ден 20 төлемнің бәрі жоғалады дейік. Қазір күндік тапшылық 20 мың. Енді қанша болады?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Enter 13,000",
+                "ru": "Вписать 13 тысяч",
+                "kk": "13 мың жазу"
+              },
+              "feedback": {
+                "en": "You've saved on running the bus. What happened to its fares?",
+                "ru": "На движении сэкономили. А что стало с оплатами?",
+                "kk": "Жүріс шығынын үнемдедің. Жолақыға не болды?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Enter 15,000",
+                "ru": "Вписать 15 тысяч",
+                "kk": "15 мың жазу"
+              },
+              "feedback": {
+                "en": "20,000 minus 7,000 plus 2,000. Right on the limit. A tiny change could tip it over. You write the word if beside the lost fares.",
+                "ru": "20 тысяч минус 7 тысяч плюс 2 тысячи. Точно по границе. Малейшее изменение, и можно выйти за неё. Возле пропавших оплат ты приписываешь «если».",
+                "kk": "20 мыңнан 7 мыңды алып, 2 мыңды қостың. Дәл шекте тұр. Сәл өзгерсе, асып кетуі мүмкін. Жоғалған төлемдердің жанына «егер» деп қостың."
+              },
+              "fact": {
+                "en": "A trip can cost money to run and still bring in income. To test a cut you need to follow both changes.",
+                "ru": "Рейс одновременно требует затрат и приносит выручку. Чтобы оценить отмену, надо проследить за обоими изменениями.",
+                "kk": "Рейске шығын да кетеді, одан түсім де түседі. Рейсті алуды бағалау үшін екі өзгерісті де бақылау керек."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Enter 11,000",
+                "ru": "Вписать 11 тысяч",
+                "kk": "11 мың жазу"
+              },
+              "feedback": {
+                "en": "Lost income makes the gap bigger. Check which way each change goes.",
+                "ru": "Потеря выручки увеличивает нехватку. Проверь знак каждого изменения.",
+                "kk": "Түсімді жоғалту тапшылықты өсіреді. Әр өзгерістің таңбасын тексер."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "mid",
+              "text": {
+                "en": "On the little clock the missing trip leaves a long gap between two hands. You shade that gap before doing the sums.",
+                "ru": "На маленьких часах между двумя стрелками длинный промежуток на месте снятого круга. Ты заштриховываешь его до начала расчёта.",
+                "kk": "Кішкентай сағаттың екі тілі арасында алынған айналымның ұзақ үзілісі бар. Есептемес бұрын сол жерді боядың."
+              }
+            },
+            {
+              "unless": "mid",
+              "text": {
+                "en": "Even if the remaining buses come at even intervals, some people may change their plans. You start by testing the biggest direct loss of fares on this trip.",
+                "ru": "Даже при ровных интервалах кто-то изменит планы. Для начала ты проверяешь случай, когда пропадают все оплаты снятого круга.",
+                "kk": "Аралық бірдей болса да, кейбіреу жоспарын өзгертеді. Әуелі алынған айналымдағы төлем түгел жоғалатын жағдайды тексересің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "11:51",
+          "title": {
+            "en": "Lunch on a wheel",
+            "ru": "Обед на колесе",
+            "kk": "Дөңгелектегі түскі ас"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "Gulnar unwraps a flat bread as round as her steering wheel. On her break she looks at your plan. A finger with a crumb on it stops at the midday gap.",
+            "ru": "Гульнар разворачивает лепёшку размером с руль. На перерыве она смотрит твой план. Палец с крошкой на кончике замирает на обеденном промежутке.",
+            "kk": "Гүлнар рульдей дөңгелек нанын ашты. Үзілісте жоспарыңа көз салды. Ұшына қиқым жабысқан саусағы түскі аралыққа тоқтады."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Gulnar, bus driver",
+              "ru": "Гульнар, водитель автобуса",
+              "kk": "Гүлнар, автобус жүргізушісі"
+            },
+            "line": {
+              "en": "That one brings people to the connection. Have you tried making it?",
+              "ru": "Этим к пересадке приезжают. Вы сами пробовали успеть?",
+              "kk": "Осы рейспен басқа автобусқа ауысып мінеді. Өзіңіз үлгеріп көрдіңіз бе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Time the walk between the two signs",
+                "ru": "Засечь переход между двумя знаками",
+                "kk": "Екі белгі арасын жүріп өтіп, уақытын өлшеу"
+              },
+              "reply": {
+                "en": "Start here, where the back door opens.",
+                "ru": "Начните тут, где задняя дверь открывается.",
+                "kk": "Артқы есік ашылатын мына тұстан бастаңыз."
+              },
+              "feedback": {
+                "en": "Four minutes at your pace. You are warm and slightly out of breath. A slower walker may need more.",
+                "ru": "Твоим шагом четыре минуты. Жарко, дыхание чуть сбилось. Кому-то понадобится больше.",
+                "kk": "Өз қадамыңмен төрт минут. Ыстықтап, сәл ентіктің. Біреуге көбірек уақыт керек болар."
+              },
+              "fact": {
+                "en": "A single timed walk gives one example, not a rule for everyone.",
+                "ru": "Один замер пешком даёт пример, а не норму для всех.",
+                "kk": "Бір адамның жүріс уақыты бәріне ортақ өлшем болмайды."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask what she sees from the driver's seat",
+                "ru": "Расспросить, что видно с места водителя",
+                "kk": "Жүргізуші орнынан не көрінетінін сұрау"
+              },
+              "reply": {
+                "en": "They start looking at their watches two stops early.",
+                "ru": "За две остановки уже на часы смотрят.",
+                "kk": "Екі аялдама қалғанда-ақ сағатқа қарай бастайды."
+              },
+              "feedback": {
+                "en": "She draws the crossing in crumbs. You have a route to check and a very hungry stomach.",
+                "ru": "Она выкладывает переход крошками. Есть путь для проверки, а в животе предательски урчит.",
+                "kk": "Өтетін жолды нан қиқымымен көрсетті. Тексеретін бағыт бар, ішің де шұрылдай бастады."
+              },
+              "fact": {
+                "en": "Frontline staff notice habits that ticket machines miss. Their observations can suggest what to measure next.",
+                "ru": "Водитель замечает привычки, которых не видно по оплатам. Из разговора с ним может родиться идея для следующего замера.",
+                "kk": "Жүргізуші төлем дерегінен көрінбейтін әдеттерді байқайды. Онымен әңгімеден келесі өлшемге ой тууы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "clock",
+              "text": {
+                "en": "Her three folded corners now line up with the market rush.",
+                "ru": "Три загнутых уголка совпали с давкой у рынка.",
+                "kk": "Қайырылған үш бұрыш базардағы қарбаласқа сәйкес келді."
+              }
+            },
+            {
+              "unless": "clock",
+              "text": {
+                "en": "Eleven heavy bags take on new meaning when you imagine an extra wait.",
+                "ru": "Одиннадцать тяжёлых сумок иначе видятся, если добавить время ожидания.",
+                "kk": "Қосымша күтуді ойласаң, он бір ауыр сөмкенің салмағын сезгендейсің."
+              }
+            },
+            {
+              "if": "mid",
+              "text": {
+                "en": "Gulnar puts her finger in the space left by the missing bus. The whole tip of her finger fits between departures.",
+                "ru": "Гульнар ставит палец на место снятого рейса. Между отправлениями теперь помещается вся подушечка пальца.",
+                "kk": "Гүлнар алынған рейстің орнына саусағын қойды. Екі уақыттың арасына саусағының ұшы түгел сыяды."
+              }
+            },
+            {
+              "unless": "mid",
+              "text": {
+                "en": "With the times spread evenly, the bus she used to meet after lunch now goes by while she's still on her way.",
+                "ru": "С ровными промежутками автобус, с которым она обычно встречалась после обеда, теперь уезжает, пока она ещё в пути.",
+                "kk": "Аралықты тең бөлгенде түстен кейін әдетте кездесетін автобус Гүлнар әлі жолда жүргенде кетеді екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "12:12",
+          "title": {
+            "en": "Two clocks",
+            "ru": "Двое часов",
+            "kk": "Екі сағат"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "The connecting bus leaves at 12:45. For this test allow six full minutes to walk to it and one more minute to board. Which is the latest arrival of the Seven that still works?",
+            "ru": "Следующий автобус уходит в 12:45. В этой задаче отведи шесть полных минут на переход и ещё минуту на посадку. Какое самое позднее прибытие семёрки ещё годится?",
+            "kk": "Келесі автобус 12:45-те жүреді. Бұл есепте жаяу өтуге алты толық минут, мінуге тағы бір минут бер. Жетінші автобус ең кеш қашан келсе үлгересің?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Choose 12:35",
+                "ru": "Выбрать 12:35",
+                "kk": "12:35-ті таңдау"
+              },
+              "feedback": {
+                "en": "There's time to spare. Can you get there later and still make it?",
+                "ru": "Есть запас. Можно ли приехать позже и всё ещё успеть?",
+                "kk": "Уақыт артық. Сәл кеш келсең де үлгеруге бола ма?"
+              },
+              "traits": [],
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Choose 12:39",
+                "ru": "Выбрать 12:39",
+                "kk": "12:39-ды таңдау"
+              },
+              "feedback": {
+                "en": "After the walk, how much time is left for boarding?",
+                "ru": "После перехода сколько останется на посадку?",
+                "kk": "Жаяу өткен соң мінуге қанша уақыт қалады?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Choose 12:38",
+                "ru": "Выбрать 12:38",
+                "kk": "12:38-ді таңдау"
+              },
+              "feedback": {
+                "en": "Six minutes to walk, one to board, no spare time. You circle that last detail twice.",
+                "ru": "Шесть минут на переход, одна на посадку, запаса нет. Последнее ты обводишь дважды.",
+                "kk": "Жүруге алты минут, мінуге бір минут, артық уақыт жоқ. Соңғысын екі рет қоршайсың."
+              },
+              "fact": {
+                "en": "A connection that works on paper can fail after a short delay. A few spare minutes can change how useful a route is.",
+                "ru": "Пересадку, которая получается на бумаге, может сорвать небольшая задержка. Несколько запасных минут могут изменить пользу целого маршрута.",
+                "kk": "Қағазда үйлескен кестені сәл кешігу бұзуы мүмкін. Бірнеше минуттық қор тұтас бағыттың пайдасын өзгерте алады."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true,
+              "items": [
+                2
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "clock",
+              "text": {
+                "en": "You remember the creased corners on the timetable. An arrival time right at the edge will look much less comfortable to Gulnar.",
+                "ru": "Ты вспоминаешь замятые уголки расписания. Прибытие впритык на бумаге будет выглядеть для Гульнар не так уж удобно.",
+                "kk": "Кестенің бүктелген бұрыштары есіңе түсті. Дәл шегіне келетін уақыт Гүлнарға онша қолайлы көрінбес."
+              }
+            },
+            {
+              "unless": "clock",
+              "text": {
+                "en": "A red bag with a fish patch swings past the two signs. You follow it with your eyes to the second stop, beyond the little fence.",
+                "ru": "Мимо знаков проплывает красная сумка с рыбкой. Ты провожаешь её глазами до второй остановки за низким забором.",
+                "kk": "Екі белгінің жанынан балық жамауы бар қызыл сөмке өтті. Аласа қоршаудан арғы екінші аялдамаға дейін көзбен шығарып салдың."
+              }
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "A: arrival at 12:35",
+                  "ru": "А: прибытие в 12:35",
+                  "kk": "А: 12:35-те келеді"
+                },
+                "icon": "🕧"
+              },
+              {
+                "text": {
+                  "en": "B: arrival at 12:39",
+                  "ru": "Б: прибытие в 12:39",
+                  "kk": "Ә: 12:39-да келеді"
+                },
+                "icon": "🚌"
+              },
+              {
+                "text": {
+                  "en": "C: arrival at 12:38",
+                  "ru": "В: прибытие в 12:38",
+                  "kk": "Б: 12:38-де келеді"
+                },
+                "icon": "⌚"
+              }
+            ]
+          }
+        },
+        {
+          "time": "12:33",
+          "if": "hour",
+          "title": {
+            "en": "Three evenings",
+            "ru": "Три вечера",
+            "kk": "Үш кеш"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Nurlan's label says 4,000, 6,000 and 2,000 tenge in sales in the last hour. The ink has run under a drop of apple juice. You hold it up to the light.",
+            "ru": "На ценнике Нурлана выручка за последний час в три вечера. 4000, 6000 и 2000 тенге. Под каплей яблочного сока расплылись чернила. Ты смотришь бумажку на просвет.",
+            "kk": "Нұрланның баға қағазында үш кештің соңғы сағатындағы түсім бар. 4000, 6000 және 2000 теңге. Алма шырыны тамып, сия жайылыпты. Қағазды жарыққа тосасың."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show the range from two to six thousand",
+                "ru": "Показать разброс от двух до шести тысяч",
+                "kk": "Екі мыңнан алты мыңға дейінгі аралықты көрсету"
+              },
+              "feedback": {
+                "en": "The uneven evenings are clear. There is no neat single number for the little summary box. You leave the box empty until you can change its size.",
+                "ru": "Разница между вечерами видна. Для крохотного окошка сводки нет одной аккуратной цифры. Окошко остаётся пустым, пока не удастся его растянуть.",
+                "kk": "Кештердің айырмасы көрініп тұр. Қорытындының шағын ұяшығына жалғыз сан шықпады. Ұяшықты кеңейткенше бос қалдырдың."
+              },
+              "fact": {
+                "en": "A range shows variation that an average hides. The same average can hide both steady and very uneven days.",
+                "ru": "Разброс помогает заметить то, что скрывает среднее. За одним средним могут стоять и ровные, и очень разные дни.",
+                "kk": "Аралық орташа саннан байқалмайтын айырманы көрсетеді. Бір орташа санның артында біркелкі де, әрқилы да күндер тұруы мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Report the average with a note about three evenings",
+                "ru": "Дать среднее с пометкой о трёх вечерах",
+                "kk": "Үш кеш екенін көрсетіп, орташа түсімді беру"
+              },
+              "feedback": {
+                "en": "Four thousand fits the box. You add a line to stop people reading it as profit.",
+                "ru": "Четыре тысячи влезают в окошко. Приходится дописать строку, чтобы их не приняли за прибыль.",
+                "kk": "Төрт мың ұяшыққа сыйды. Таза пайда деп ойламасын деп тағы бір жол қосасың."
+              },
+              "fact": {
+                "en": "Sales tell you little about profit until you know costs. There may be costs for fruit, stall rent or transport.",
+                "ru": "Без расходов по выручке нельзя судить о прибыли. За фрукты, аренду места и дорогу тоже бывает нужно платить.",
+                "kk": "Шығынды білмей, түсімге қарап пайданы анықтай алмайсың. Жеміс, орын жалдау мен тасымалға да ақша кетуі мүмкін."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:33",
+          "unless": "hour",
+          "title": {
+            "en": "The hill in pencil",
+            "ru": "Холм карандашом",
+            "kk": "Қарындашпен салған төбе"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Your map of Nurlan's trip has a short line over a hill. In the market sun the line looks almost flat. Then you lift a full box with his permission.",
+            "ru": "На твоей карте пути Нурлана через холм идёт короткая линия. На солнце она кажется совсем плоской. Потом с разрешения Нурлана ты приподнимаешь полный ящик.",
+            "kk": "Нұрланның үйіне апарар картада төбе үстімен қысқа сызық өтеді. Күнге қарасаң, теп-тегіс сияқты. Сосын рұқсат сұрап, толы жәшікті сәл көтересің."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Describe the walk in Nurlan's own words with his consent",
+                "ru": "С разрешения Нурлана описать подъём его словами",
+                "kk": "Нұрланның рұқсатымен өрді өз сөзімен сипаттау"
+              },
+              "feedback": {
+                "en": "He says the hill grows every evening. That will stay with people, though it gives you no time estimate.",
+                "ru": "Он говорит, что к вечеру холм подрастает. Такое запомнят, хотя минуты из этого не получишь.",
+                "kk": "Кешке қарай төбе биіктей түседі дейді. Есте қалады, бірақ минутын білмейсің."
+              },
+              "fact": {
+                "en": "A short interview can explain why a cheap option is hard to use.",
+                "ru": "Интервью помогает понять, почему дешёвым вариантом трудно воспользоваться.",
+                "kk": "Сұхбат арзан жолды неге қолдану қиын екенін түсіндіреді."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Mark the slope and the flat stretch separately",
+                "ru": "Разделить на карте подъём и ровный участок",
+                "kk": "Картада өр мен тегіс бөлікті бөлек белгілеу"
+              },
+              "feedback": {
+                "en": "Your map now needs a key. The steep part takes up less space than your thumb and most of the conversation.",
+                "ru": "Карте нужны условные знаки. Крутой участок меньше большого пальца, а говорите вы почти всё время о нём.",
+                "kk": "Картаға шартты белгі керек. Өр бас бармақтан қысқа, әңгіменің көбі соған кетті."
+              },
+              "fact": {
+                "en": "Distance alone can be a poor measure of effort. Hills, waiting and luggage can all change the cost in time.",
+                "ru": "Расстояние само по себе плохо передаёт усилия в пути. Подъём, ожидание и багаж влияют на затраты времени.",
+                "kk": "Жол ұзындығының өзі қанша күш кететінін көрсете бермейді. Өр, күту мен жүк жолға кететін уақытты өзгертеді."
+              },
+              "traits": [
+                "attention",
+                "creativity"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "12:54",
+          "title": {
+            "en": "The bag of small change",
+            "ru": "Мешочек мелочи",
+            "kk": "Ұсақ ақша дорбасы"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Nurlan weighs a bag of coins for fun. It weighs as much as two apples. You tell him the latest plan keeps his evening bus. He puts the bag down very carefully.",
+            "ru": "Нурлан ради интереса взвешивает мелочь в мешочке. Ровно два яблока. Ты говоришь, что в новом варианте вечерний автобус остаётся. Он очень осторожно ставит мешочек на стол.",
+            "kk": "Нұрлан қызық көріп, ұсақ ақша салынған дорбаны өлшеді. Дәл екі алманың салмағы. Жаңа нұсқада кешкі автобус қалатынын айтасың. Ол дорбасын абайлап қойды."
+          },
+          "visitor": {
+            "id": "farmer",
+            "name": {
+              "en": "Nurlan, farmer",
+              "ru": "Нурлан, фермер",
+              "kk": "Нұрлан, шаруа"
+            },
+            "line": {
+              "en": "And the people who buy my apples at lunch? How do they get here?",
+              "ru": "А те, кто покупает яблоки в обед? Они как доедут?",
+              "kk": "Ал түсте алма алатындар ше? Олар қалай жетеді?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask about the last quiet lunch hour",
+                "ru": "Расспросить про последний тихий обед",
+                "kk": "Соңғы тыныш түскі уақытты сұрау"
+              },
+              "reply": {
+                "en": "It rained. Even the flies stayed home.",
+                "ru": "Дождь шёл. Даже мухи дома остались.",
+                "kk": "Жаңбыр жауды. Шыбындар да үйде қалды."
+              },
+              "feedback": {
+                "en": "Weather goes in your notes. A slow hour is a shaky guide to what one fewer bus might do.",
+                "ru": "В блокноте появляется погода. По тихому часу трудно предсказать эффект отмены рейса.",
+                "kk": "Дәптерге ауа райын жаздың. Тыныш сағатқа қарап рейс алынғанда не болатынын болжау қиын."
+              },
+              "fact": {
+                "en": "Two things can change together for a third reason. Weather is one reason to be careful with a one-day comparison.",
+                "ru": "Две величины могут меняться вместе из-за третьей причины. Погода даёт повод осторожнее сравнивать данные за один день.",
+                "kk": "Екі көрсеткіш үшінші себептің әсерінен қатар өзгеруі мүмкін. Ауа райына бола бір күндік деректі абайлап салыстырған жөн."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Invite him to help count customers during a trial",
+                "ru": "Предложить ему считать покупателей во время пробы",
+                "kk": "Сынақта сатып алушыларды санап көруін ұсыну"
+              },
+              "reply": {
+                "en": "I'll put one bean in a cup for each sale.",
+                "ru": "За каждую покупку по фасолине в чашку.",
+                "kk": "Әр саудаға кесеге бір бұршақ салам."
+              },
+              "feedback": {
+                "en": "He finds a chipped cup. Now you have a willing observer and a duty to explain how to count a family buying together.",
+                "ru": "Находится щербатая чашка. Есть доброволец, теперь надо договориться, как считать семью с одной покупкой.",
+                "kk": "Кетігі бар кесе табылды. Көмекші бар, енді бір зат алған отбасын қалай санайтыныңды келісу керек."
+              },
+              "fact": {
+                "en": "People collecting figures need the same counting rule. One sale can include several buyers or several items.",
+                "ru": "Тем, кто собирает данные, нужно общее правило подсчёта. В одной покупке бывает несколько товаров или несколько покупателей.",
+                "kk": "Дерек жинайтындарға ортақ санау ережесі керек. Бір саудада бірнеше зат не бірнеше алушы болуы мүмкін."
+              },
+              "traits": [
+                "empathy",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "hour",
+              "text": {
+                "en": "He recognises the old price label sticking out of your notebook. He reminds you that on the best evening he also paid for a new box.",
+                "ru": "Он узнаёт старый ценник, торчащий из блокнота. Напоминает, что в самый удачный вечер ещё пришлось платить за новый ящик.",
+                "kk": "Дәптеріңнен шығып тұрған баға қағазын таныды. Ең табысты кеште жаңа жәшікке де ақша төлегенін еске салды."
+              }
+            },
+            {
+              "unless": "hour",
+              "text": {
+                "en": "Nurlan offers you a chair after seeing you lift the box. You sit down with more feeling than you thought possible.",
+                "ru": "Нурлан после твоего опыта с ящиком предлагает стул. Никогда ещё не удавалось сесть с таким глубоким чувством.",
+                "kk": "Жәшікті көтергеніңді көрген Нұрлан орындық ұсынды. Отырудың өзі осыншама рақат екенін білмепсің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:15",
+          "title": {
+            "en": "A meal in four cells",
+            "ru": "Обед в четырёх клетках",
+            "kk": "Төрт ұяшықтағы ас"
+          },
+          "place": "office",
+          "situation": {
+            "en": "You open your lunch box. Its four little sections look horribly like the spreadsheet. A grain of rice lands on the 8 key. The afternoon file contains seven copies of the same formula.",
+            "ru": "Ты открываешь контейнер с обедом. Четыре отделения до ужаса похожи на таблицу. Рисинка падает на клавишу 8. В дневном файле семь копий одной формулы.",
+            "kk": "Түскі асыңды аштың. Төрт бөлігі кестеден аумайды. Бір күріш дәні 8 пернесіне түсті. Түстен кейінгі файлда бір формуланың жеті көшірмесі бар."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Eat away from the screen before checking the copies",
+                "ru": "Поесть в стороне от экрана и потом сверить копии",
+                "kk": "Экраннан алыста тамақтанып, кейін көшірмелерді тексеру"
+              },
+              "feedback": {
+                "en": "You come back able to see the difference between rows 18 and 81. The phone has filled with questions. One of them is just a photo of a clock from Gulnar.",
+                "ru": "После еды строки 18 и 81 снова различимы. Телефон за это время наполнился вопросами. Один из вопросов - просто фото часов от Гульнар.",
+                "kk": "Астан соң 18 бен 81-жолды қайта ажырата аласың. Телефонға сұрақ толып қалыпты. Бір сұрақ Гүлнар жіберген сағат суреті ғана екен."
+              },
+              "fact": {
+                "en": "Long stretches of checking near-identical figures can be tiring.",
+                "ru": "Долгая сверка почти одинаковых чисел утомляет глаза.",
+                "kk": "Ұқсас сандарды ұзақ тексеру көзді талдырады."
+              },
+              "traits": [
+                "resilience",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Print just the formulas and circle what changes",
+                "ru": "Распечатать одни формулы и обвести различия",
+                "kk": "Формулаларды ғана басып, айырмасын қоршау"
+              },
+              "feedback": {
+                "en": "One circle catches a link to Friday on Sunday. Your rice has cooled to the temperature of the desk.",
+                "ru": "В кружок попадает пятница, затесавшаяся в воскресенье. Рис успевает остыть до температуры стола.",
+                "kk": "Жексенбіге кіріп кеткен жұма көзге түсті. Күрішің үстелдей салқын болып қалды."
+              },
+              "fact": {
+                "en": "A copied formula can quietly point to the wrong day.",
+                "ru": "Скопированная формула может незаметно сослаться на другой день.",
+                "kk": "Көшірілген формула байқатпай басқа күнге сілтеуі мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Pair up with a colleague and read day names against the columns",
+                "ru": "Сверить с коллегой названия дней по столбцам вслух",
+                "kk": "Әріптеспен бағандардағы күн атауларын дауыстап салыстыру"
+              },
+              "feedback": {
+                "en": "Two voices call out Friday at once, two columns apart. The mistake is easy to hear. Lunch will be late for two people.",
+                "ru": "Два голоса одновременно произносят «пятница» с разницей в два столбца. Ошибку слышно сразу. Обед откладывается у двоих.",
+                "kk": "Екі бағанның арасынан екі дауыс бірдей «жұма» деді. Қате бірден естілді. Екі адамның түскі асы кешікті."
+              },
+              "fact": {
+                "en": "Reading figures to another person can help when the rows start to blur.",
+                "ru": "Читать данные друг другу вслух бывает полезно, когда строчки сливаются перед глазами.",
+                "kk": "Жолдар көз алдыңда араласа бастаса, деректі бір-біріңе оқып беру пайдалы."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "hour",
+              "text": {
+                "en": "On Nurlan's label you spot another number in tiny letters. It's the weight of the pears that used to be on sale. You draw a line under the money.",
+                "ru": "На ценнике Нурлана мелким шрифтом ещё одно число. Вес груш, которые тут когда-то продавали. Ты подчёркиваешь денежные суммы.",
+                "kk": "Нұрланның қағазынан ұсақ жазылған тағы бір сан көрдің. Бұрын сатылған алмұрттың салмағы. Ақша сомаларының астын сыздың."
+              }
+            },
+            {
+              "unless": "hour",
+              "text": {
+                "en": "Your pencil drawing of the hill has picked up a round brown mark. You put down the spoon and move the gravy away from your notes.",
+                "ru": "На карандашном холме появилось круглое коричневое пятно. Ты откладываешь ложку и отодвигаешь подливку подальше от записей.",
+                "kk": "Қарындашпен салған төбеңде қоңыр дақ пайда болды. Қасықты қойып, тұздықты дәптерден алыстаттың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "13:36",
+          "title": {
+            "en": "Sunday looks familiar",
+            "ru": "Знакомое воскресенье",
+            "kk": "Таныс жексенбі"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Friday fares have slipped into Sunday in one formula. You fix the link. Now you have to find out how far the error travelled before anyone uses the totals.",
+            "ru": "В одну воскресную формулу попала выручка пятницы. Ты исправляешь ссылку. Теперь нужно выяснить, как далеко успела забраться ошибка, пока никто не взял итог в работу.",
+            "kk": "Жексенбідегі бір формулаға жұма түсімі кіріпті. Сілтемені түзеттің. Енді қорытындыны ешкім қолданбай тұрғанда қатенің қайда тарағанын анықтау керек."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Follow the links from Sunday to every chart",
+                "ru": "Пройти по ссылкам от воскресенья до каждого графика",
+                "kk": "Жексенбіден әр графикке дейінгі сілтемелерді тексеру"
+              },
+              "feedback": {
+                "en": "Three charts move together. One stays still. You find a pasted picture and spend nine minutes replacing it.",
+                "ru": "Три графика двигаются вместе. Четвёртый застыл. Находится вставленная картинка, на замену уходит девять минут.",
+                "kk": "Үш график бірге өзгерді. Төртіншісі қимылсыз. Сурет болып кірген екен, ауыстыруға тоғыз минут кетті."
+              },
+              "fact": {
+                "en": "A picture of a chart stays the same when its source changes. Fixed values can be useful for prices that stay the same.",
+                "ru": "Картинка графика не обновляется при изменении данных. Фиксированные значения удобны для цен, которые не меняются.",
+                "kk": "Дерек өзгергенде графиктің суреті сол күйі қалады. Өзгермейтін бағаларға тұрақты мән қолайлы."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Withdraw the old summary and issue a dated copy",
+                "ru": "Отозвать старую сводку и выпустить новую с датой",
+                "kk": "Ескі қорытындыны қайтарып, күні жазылған жаңасын шығару"
+              },
+              "feedback": {
+                "en": "Everyone gets the corrected total. Two people want to know why Sunday's income has dropped since breakfast.",
+                "ru": "Исправленный итог получают все. Двоих интересует, почему с завтрака упала воскресная выручка.",
+                "kk": "Түзетілген есеп бәріне жетті. Екі адам таңғы астан бері жексенбінің түсімі неге азайғанын сұрайды."
+              },
+              "fact": {
+                "en": "Revisions can mean explaining the same change several times.",
+                "ru": "Иногда одну правку приходится объяснять несколько раз.",
+                "kk": "Кейде бір түзетуді бірнеше рет түсіндіруге тура келеді."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "13:57",
+          "title": {
+            "en": "A little over",
+            "ru": "Чуть выше",
+            "kk": "Сәл жоғары"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "With the corrected week, dropping one round trip daily gives five days at a 15,000 gap and two at 18,000. Saule Askarovna pushes the sugar bowl out of the way to see the bottom line.",
+            "ru": "После исправления при отмене круга каждый день выходит пять дней по 15 тысяч дефицита и два по 18. Сауле Аскаровна отодвигает сахарницу, чтобы увидеть итог.",
+            "kk": "Түзетуден кейін күнде бір айналымды алса, бес күнде 15 мыңнан, екі күнде 18 мыңнан тапшылық шығады. Сәуле Асқарқызы қорытындыны көру үшін қант салғышты жылжытты."
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "So the nice round number from this morning didn't last till lunch?",
+              "ru": "Утреннее красивое число не дожило до обеда?",
+              "kk": "Таңғы әдемі санымыз түске де жетпеді ме?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Tell Serik now that the week is 6,000 over",
+                "ru": "Сразу сообщить Серику о лишних 6000 за неделю",
+                "kk": "Аптада 6000 артық екенін Серікке бірден айту"
+              },
+              "reply": {
+                "en": "I'll listen in. He'll want to know what changed.",
+                "ru": "Я послушаю. Он спросит, что поменялось.",
+                "kk": "Мен де тыңдайын. Не өзгергенін сұрайды."
+              },
+              "feedback": {
+                "en": "Serik thanks you and asks for a new table in ten minutes. Those were going to be your ten minutes to think. You turn the paper over and start with Sunday.",
+                "ru": "Серик благодарит и просит новую таблицу через десять минут. Как раз те десять минут, когда хотелось подумать. Ты переворачиваешь лист и начинаешь с воскресенья.",
+                "kk": "Серік рақмет айтып, он минуттан соң жаңа кесте сұрады. Сол он минутты ойлануға арнамақ едің. Парақты аударып, жексенбіден бастадың."
+              },
+              "fact": {
+                "en": "Early warnings give other people time to change their plans.",
+                "ru": "Раннее предупреждение даёт другим время поменять планы.",
+                "kk": "Ерте ескерту өзгелерге жоспарын өзгертуге уақыт береді."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Verify the two high days before the scheduled call",
+                "ru": "Перепроверить два дорогих дня до назначенного звонка",
+                "kk": "Келісілген қоңырауға дейін екі қымбат күнді қайта тексеру"
+              },
+              "reply": {
+                "en": "I'll keep the line free. Ten minutes.",
+                "ru": "Освобожу линию. Десять минут.",
+                "kk": "Желіні бос ұстаймын. Он минут."
+              },
+              "feedback": {
+                "en": "Both days check out. You can explain every figure, but Serik has already printed the earlier page.",
+                "ru": "Оба дня сходятся. Ты можешь объяснить каждую цифру, а Серик уже распечатал прежнюю страницу.",
+                "kk": "Екі күн де дұрыс. Әр санды түсіндіре аласың, бірақ Серік бұрынғы парақты басып қойыпты."
+              },
+              "fact": {
+                "en": "Checking a result takes time away from acting on it.",
+                "ru": "Пока результат проверяют, на решение остаётся меньше времени.",
+                "kk": "Нәтижені тексерген сайын шешімге қалатын уақыт азаяды."
+              },
+              "traits": [
+                "analysis",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "cost",
+              "text": {
+                "en": "The rent line hasn't changed. Your orange tab saves you from reading the same forty pages for a second time.",
+                "ru": "Строка аренды не менялась. Оранжевая закладка спасает от второго путешествия по сорока страницам договора.",
+                "kk": "Жалдау ақысы өзгермепті. Қызғылт сары белгі қырық бетті екінші рет оқудан құтқарды."
+              }
+            },
+            {
+              "unless": "cost",
+              "text": {
+                "en": "Three dots on the map seem to look straight at you now. You catch yourself hoping the extra cost is just a typing error.",
+                "ru": "Три точки на карте словно смотрят прямо на тебя. Ты ловишь себя на надежде, что лишние расходы просто опечатка.",
+                "kk": "Картадағы үш нүкте саған қарап тұрғандай. Артық шығын жай ғана теру қатесі болса екен деп үміттеніп отырсың."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:18",
+          "title": {
+            "en": "A week in one line",
+            "ru": "Неделя в одну строку",
+            "kk": "Бір жолға сыйған апта"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Five days at 15 thousand and two at 18 thousand give 111 thousand for the week. The city allows an average of 15 thousand per day over seven days. Which comparison uses the same units?",
+            "ru": "Пять дней по 15 тысяч и два по 18 дают за неделю 111 тысяч. Город выделяет в среднем 15 тысяч в день на семь дней. В каком сравнении суммы за одинаковый срок?",
+            "kk": "Бес күн 15 мыңнан, екі күн 18 мыңнан есептесең, аптаға 111 мың. Қала жеті күнге күніне орташа 15 мың бөледі. Қай салыстыруда мерзім бірдей?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Compare 111 thousand with 105 thousand",
+                "ru": "Сравнить 111 тысяч со 105 тысячами",
+                "kk": "111 мыңды 105 мыңмен салыстыру"
+              },
+              "feedback": {
+                "en": "Seven times fifteen makes 105. The spare six thousand you need now looks quite small on paper. It still needs a source.",
+                "ru": "Семь раз по пятнадцать дают 105. Нужные шесть тысяч на бумаге выглядят совсем маленькими. Их всё ещё надо где-то взять.",
+                "kk": "15 мыңды жетіге көбейтсең, 105 мың шығады. Қажет алты мың қағазда аз көрінеді. Оны әлі бір жерден табу керек."
+              },
+              "fact": {
+                "en": "Time periods need to match when comparing budgets. A weekly number can look frightening beside a daily allowance.",
+                "ru": "При сравнении бюджетов важно привести суммы к одному периоду. Недельная сумма рядом с дневным лимитом выглядит пугающе.",
+                "kk": "Бюджеттерді салыстырғанда соманы бірдей мерзімге келтіру керек. Апталық сома күндік шек жанында қорқынышты көрінеді."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Compare 111 thousand with 15 thousand",
+                "ru": "Сравнить 111 тысяч с 15 тысячами",
+                "kk": "111 мыңды 15 мыңмен салыстыру"
+              },
+              "feedback": {
+                "en": "How many days does each amount cover?",
+                "ru": "За сколько дней каждая сумма?",
+                "kk": "Әр сома неше күнге арналған?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Compare 111 thousand with 75 thousand",
+                "ru": "Сравнить 111 тысяч с 75 тысячами",
+                "kk": "111 мыңды 75 мыңмен салыстыру"
+              },
+              "feedback": {
+                "en": "Five days would be a short week for this bus. Count the weekend too.",
+                "ru": "Пять дней для этого автобуса короткая неделя. Учти и выходные.",
+                "kk": "Бұл автобусқа бес күндік апта қысқа. Демалысты да ескер."
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "mid",
+              "text": {
+                "en": "There's space for a second figure beside the total. That's where you plan to show the longest wait under your one-gap timetable.",
+                "ru": "Рядом с итогом место для второго числа. Там ты покажешь самое долгое ожидание в варианте с одним большим перерывом.",
+                "kk": "Қорытынды жанында екінші санға орын бар. Бір ұзақ үзілісі бар нұсқадағы ең көп күту уақытын сонда көрсетесің."
+              }
+            },
+            {
+              "unless": "mid",
+              "text": {
+                "en": "There are six times pencilled in above the total. You cover them with a ruler for a moment. You need money now, not minutes.",
+                "ru": "Над итогом карандашом шесть времён отправления. Ты на минуту закрываешь их линейкой. Сейчас считаем в тенге.",
+                "kk": "Қорытынды үстінде қарындашпен жазылған алты уақыт тұр. Оларды сызғышпен жаба тұрдың. Қазір теңгемен есептейміз."
+              }
+            }
+          ]
+        },
+        {
+          "time": "14:39",
+          "if": "mid",
+          "title": {
+            "en": "A hole in the timetable",
+            "ru": "Дырка в расписании",
+            "kk": "Кестедегі бос аралық"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "Your first plan takes out the 12:10 bus. Departures jump from 11:50 to 12:30. You sit on the hot bench for half that gap and start shifting from side to side.",
+            "ru": "В первом варианте убран автобус в 12:10. После 11:50 сразу 12:30. Ты сидишь на горячей лавке половину этого промежутка и уже ёрзаешь.",
+            "kk": "Алғашқы нұсқада 12:10 автобусы жоқ. 11:50-ден соң бірден 12:30. Ыстық орындықта сол аралықтың жартысын өткізіп, қипақтай бастадың."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Sketch a smaller shift on both sides of the gap",
+                "ru": "Набросать небольшой сдвиг по обе стороны перерыва",
+                "kk": "Үзілістің екі жағындағы уақытты сәл жылжытып көру"
+              },
+              "feedback": {
+                "en": "A thirty-minute gap looks kinder. Now you must check the connection all over again.",
+                "ru": "Полчаса выглядит добрее. Теперь всю пересадку надо проверять заново.",
+                "kk": "Жарты сағат жеңілдеу көрінеді. Енді ауысып мінуді қайта тексеру қажет."
+              },
+              "fact": {
+                "en": "A new timetable can change trips on other routes too.",
+                "ru": "Изменение расписания затрагивает поездки и на других маршрутах.",
+                "kk": "Кесте өзгерісі басқа бағыттағы сапарларға да әсер етеді."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep the times and mark the forty-minute wait clearly",
+                "ru": "Сохранить часы и выделить сорок минут ожидания",
+                "kk": "Уақытты сақтап, қырық минут күтуді айқын белгілеу"
+              },
+              "feedback": {
+                "en": "Familiar departures stay in place. The long wait is now the biggest thing on your poster.",
+                "ru": "Привычные отправления на месте. Длинная пауза стала самым заметным местом на плакате.",
+                "kk": "Үйреншікті уақыт қалды. Ұзақ үзіліс плакаттағы ең көрнекті жазуға айналды."
+              },
+              "fact": {
+                "en": "The longest wait matters to someone who just missed a bus. Averages rarely show exactly how that person feels.",
+                "ru": "Самый длинный интервал важен тому, кто только что опоздал. По средней цифре трудно понять, каково ему сейчас.",
+                "kk": "Ең ұзақ аралық автобустан жаңа ғана қалған адамға маңызды. Орташа саннан оның қазіргі күйін түсіну қиын."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "14:39",
+          "unless": "mid",
+          "title": {
+            "en": "Even spaces",
+            "ru": "Равные промежутки",
+            "kk": "Тең аралықтар"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "Your evenly spaced departures look lovely. Then you put the paper beside the old times on the glass. Only one of the six little lines matches.",
+            "ru": "Равные промежутки выглядят загляденье. Потом ты прикладываешь бумагу к старому расписанию на стекле. Совпадает только одна строчка из шести.",
+            "kk": "Біркелкі аралықтар көзге әдемі. Қағазыңды әйнектегі ескі кестеге қатар қойдың. Алты жолдың біреуі ғана сәйкес келді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Make a before-and-after strip for each old time",
+                "ru": "Сделать для каждого старого времени полоску «было - стало»",
+                "kk": "Әр ескі уақыттың жанына жаңасын жазу"
+              },
+              "feedback": {
+                "en": "People can find their usual bus. The small sign has no room left for the route map.",
+                "ru": "Можно найти свой привычный автобус. Для схемы маршрута на табличке места не осталось.",
+                "kk": "Әркім өз автобусын таба алады. Тақтайшада бағыт картасына орын қалмады."
+              },
+              "fact": {
+                "en": "Changing a service includes explaining the change. People need time to change their own routines too.",
+                "ru": "При изменении услуги приходится продумывать и объяснение. Людям тоже нужно время, чтобы перестроить свой день.",
+                "kk": "Қызметті өзгерткенде оны қалай түсіндіруді де ойластырады. Адамдарға да күн тәртібін өзгертуге уақыт керек."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Check which changes affect the connection",
+                "ru": "Проверить, какие сдвиги влияют на пересадку",
+                "kk": "Қай өзгеріс ауысып мінуге әсер ететінін тексеру"
+              },
+              "feedback": {
+                "en": "You find two risky times and mark them in pencil. The even pattern may need to bend.",
+                "ru": "Находятся два рискованных времени. Ты отмечаешь их карандашом. Ровный ритм, похоже, придётся нарушить.",
+                "kk": "Екі күмәнді уақытты қарындашпен белгіледің. Біркелкі аралықты өзгертуге тура келетін сияқты."
+              },
+              "fact": {
+                "en": "Equal intervals and good connections can pull in different directions.",
+                "ru": "Равные интервалы и удобные пересадки не всегда совместимы.",
+                "kk": "Бірдей аралық пен ыңғайлы ауысу үнемі үйлесе бермейді."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            }
+          ]
+        },
+        {
+          "time": "15:00",
+          "title": {
+            "en": "An empty ride",
+            "ru": "Пустая поездка",
+            "kk": "Бос жүріс"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "Gulnar traces the last return to the garage on your map. On three days a week the bus goes back empty by a longer road to collect a paper envelope. The office now accepts a scan.",
+            "ru": "Гульнар ведёт пальцем последний путь в гараж. Трижды в неделю автобус идёт пустой в объезд за бумажным конвертом. Теперь в бюро принимают скан.",
+            "kk": "Гүлнар картадан гаражға қайтар жолды саусағымен жүргізді. Аптасына үш рет автобус қағаз хатқалта үшін бос күйі айналып барады. Енді бюро скан көшірмені қабылдайды."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Gulnar, bus driver",
+              "ru": "Гульнар, водитель автобуса",
+              "kk": "Гүлнар, автобус жүргізушісі"
+            },
+            "line": {
+              "en": "I like the trees on that road. But do we still need the drive?",
+              "ru": "Деревья мне там нравятся. Только ездить-то ещё надо?",
+              "kk": "Ол жолдың ағаштары ұнайды. Бірақ әлі де бару керек пе?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask for the trip logs and confirmation about scans",
+                "ru": "Запросить путевые листы и подтверждение про сканы",
+                "kk": "Жол парақтары мен скан туралы растауды сұрату"
+              },
+              "reply": {
+                "en": "I'll send the pages with the little leaf on them.",
+                "ru": "Пришлю страницы с листочком на полях.",
+                "kk": "Шетінде жапырақ салынған беттерді жіберем."
+              },
+              "feedback": {
+                "en": "The leaf marks a detour. You wait for the files, watching a real leaf keep sticking to your shoe.",
+                "ru": "Листочек означает объезд. Пока ждёшь файлы, к ботинку упорно липнет настоящий лист.",
+                "kk": "Жапырақ айналма жолды білдіреді. Файл күткенде аяқкиіміңе нағыз жапырақ жабыса береді."
+              },
+              "fact": {
+                "en": "A small change in paperwork can change transport costs.",
+                "ru": "Перемена в работе с бумагами иногда меняет транспортные расходы.",
+                "kk": "Құжат жүргізудегі шағын өзгеріс көлік шығынына әсер етуі мүмкін."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Call the garage together and check why the detour exists",
+                "ru": "Вместе позвонить в гараж и проверить причину объезда",
+                "kk": "Гаражға бірге хабарласып, айналма жолдың себебін тексеру"
+              },
+              "reply": {
+                "en": "Put it on speaker. They know my voice.",
+                "ru": "Включите громкую связь. Мой голос там знают.",
+                "kk": "Дауысын шығарыңыз. Мені дауысымнан таниды."
+              },
+              "feedback": {
+                "en": "Only envelopes. The call settles the question fast, but you still need written costs.",
+                "ru": "Только конверты. Звонок быстро решает вопрос, но расходы нужны ещё и на бумаге.",
+                "kk": "Тек хатқалта екен. Қоңыраумен тез анықталды, бірақ шығынның жазбаша есебі керек."
+              },
+              "fact": {
+                "en": "Asking how work is done can uncover avoidable spending. People who do the job often know where to look first.",
+                "ru": "Разговор о порядке работы помогает найти лишние расходы. Те, кто каждый день в дороге, часто знают, где искать.",
+                "kk": "Жұмыс тәртібі жайлы әңгіме артық шығынды табуға көмектеседі. Күнде жолда жүретіндер неден бастау керегін біледі."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Have dispatch check all three return trips before putting the saving in the report",
+                "ru": "Попросить диспетчера сверить три обратных пути до включения экономии в отчёт",
+                "kk": "Үнемді есепке қоспай тұрып диспетчерден үш қайтар жолды тексеруді сұрау"
+              },
+              "reply": {
+                "en": "All three, please. One has a different street name in the log.",
+                "ru": "Все три, пожалуйста. Там один по другой улице записан.",
+                "kk": "Үшеуін де қараңызшы. Біреуі басқа көшемен жазылған."
+              },
+              "feedback": {
+                "en": "The second street is the old name for the same road. The check takes an extra quarter of an hour, but all the entries line up.",
+                "ru": "Вторая улица оказывается старым названием той же дороги. Сверка занимает лишнюю четверть часа, зато теперь все записи сходятся.",
+                "kk": "Екінші көше сол жолдың бұрынғы атауы екен. Тексеруге қосымша он бес минут кетті, есесіне жазбалар түгел сәйкес."
+              },
+              "fact": {
+                "en": "The same place can appear under different names in records from different years. A computer may count it twice.",
+                "ru": "В записях разных лет одно место может встречаться под разными названиями. Компьютер порой считает его дважды.",
+                "kk": "Әр жылғы жазбада бір жер түрлі атаумен жүруі мүмкін. Компьютер оны екі рет санап қоюы ықтимал."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "clock",
+              "text": {
+                "en": "A folded corner and a little leaf can appear on the same day. Gulnar shows you one page with both. You had been counting them as one delay.",
+                "ru": "Загнутый угол и листик бывают в один день. Гульнар показывает такую страницу. В твоих записях эти две задержки пока идут как одна.",
+                "kk": "Қайырылған бұрыш пен жапырақ бір күнде кездеседі екен. Гүлнар сондай бетті көрсетті. Сенің жазбаңда екеуі бір кідіріс болып тұр."
+              }
+            },
+            {
+              "unless": "clock",
+              "text": {
+                "en": "The empty bus has none of the bags from your count. Gulnar says even the patch in the shape of a fish has gone home by then.",
+                "ru": "В пустом автобусе нет ни одной сумки из твоего подсчёта. По словам Гульнар, даже рыбка к этому часу уже дома.",
+                "kk": "Бос автобуста сен санаған сөмкенің бірі де жоқ. Гүлнардың айтуынша, бұл кезде балық та үйіне жетіп қояды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "15:21",
+          "title": {
+            "en": "Three leaves",
+            "ru": "Три листочка",
+            "kk": "Үш жапырақ"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The garage confirms three detours can go. Each saves 2,000 tenge in fuel already included in the 111,000 weekly gap. No paid trips change. Which row should you add to the calculation?",
+            "ru": "Гараж подтверждает отмену трёх объездов. Каждый сбережёт 2000 тенге на топливе, уже учтённом в недельном дефиците 111 тысяч. Платные поездки не меняются. Какую строку добавить в расчёт?",
+            "kk": "Гараж үш айналма жолды алып тастауға болатынын растады. Әрқайсысы 111 мың апталық тапшылыққа кірген жанармайдан 2000 теңге үнемдейді. Ақылы сапарлар өзгермейді. Есепке қай жолды қосасың?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Reduce weekly fuel costs",
+                "ru": "Уменьшить недельные расходы на топливо",
+                "kk": "Апталық отын шығынын азайту"
+              },
+              "feedback": {
+                "en": "Three times two thousand brings the week to 105,000. You underline the zero room for surprises.",
+                "ru": "Трижды две тысячи, и неделя обходится в 105 тысяч. Ты подчёркиваешь нулевой запас на неожиданности.",
+                "kk": "Үш рет екі мыңды алсаң, аптаға 105 мың қалды. Күтпеген шығынға қор жоқ екенін сыздың."
+              },
+              "fact": {
+                "en": "One saving should enter the calculation only once. It is easy to count it twice when two lists cover the same trip.",
+                "ru": "Одну экономию важно учесть только один раз. Когда поездка есть в двух списках, легко посчитать её дважды.",
+                "kk": "Бір үнемді есепке бір-ақ рет енгізу керек. Сапар екі тізімде тұрса, үнемін екі рет санап қою оңай."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ],
+              "right": true,
+              "items": [
+                0
+              ]
+            },
+            {
+              "text": {
+                "en": "Increase ticket revenue",
+                "ru": "Увеличить выручку от билетов",
+                "kk": "Билет түсімін көбейту"
+              },
+              "feedback": {
+                "en": "The result may look right. Did anyone buy another ticket?",
+                "ru": "Итог может выглядеть верным. Кто-нибудь купил ещё билет?",
+                "kk": "Нәтиже дұрыс көрінуі мүмкін. Біреу артық билет алды ма?"
+              },
+              "traits": [],
+              "items": [
+                1
+              ]
+            },
+            {
+              "text": {
+                "en": "Reduce every day's costs by 6,000",
+                "ru": "Снять по 6000 с каждого дня",
+                "kk": "Әр күннен 6000 алу"
+              },
+              "feedback": {
+                "en": "Count how many leaves you saw in one whole week.",
+                "ru": "Вспомни, сколько листочков было за целую неделю.",
+                "kk": "Толық аптада неше жапырақ болғанын есіңе түсір."
+              },
+              "traits": [],
+              "items": [
+                2
+              ]
+            }
+          ],
+          "card": {
+            "look": "cards",
+            "items": [
+              {
+                "text": {
+                  "en": "Fuel: subtract 6,000 once a week",
+                  "ru": "Топливо: вычесть 6000 один раз за неделю",
+                  "kk": "Отын: аптасына бір рет 6000 алу"
+                },
+                "icon": "⛽"
+              },
+              {
+                "text": {
+                  "en": "Tickets: add 6,000 in fares",
+                  "ru": "Билеты: добавить 6000 выручки",
+                  "kk": "Билет: түсімге 6000 қосу"
+                },
+                "icon": "🎫"
+              },
+              {
+                "text": {
+                  "en": "Fuel daily: subtract 6,000 each day",
+                  "ru": "За сутки: вычитать 6000 каждый день",
+                  "kk": "Күн сайын: күнде 6000 алу"
+                },
+                "icon": "📅"
+              }
+            ]
+          }
+        },
+        {
+          "time": "15:42",
+          "title": {
+            "en": "No loose change",
+            "ru": "Без сдачи",
+            "kk": "Артық ақша жоқ"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Serik turns the page over looking for a reserve. The back is white. He shows you a second plan from the garage. A simpler change to the lunch times could bring ten lost fares back per day, but nobody knows yet.",
+            "ru": "Серик переворачивает лист в поисках резерва. Сзади бело. Он показывает второй план из парка. Небольшой сдвиг обеденных часов может вернуть десять оплат в день, но это пока догадка.",
+            "kk": "Серік қор іздеп парақты аударса, арты аппақ. Парктен келген екінші жоспарды көрсетті. Түскі уақытты сәл жылжытса, күніне он төлем қайтуы мүмкін. Бұл әзірге жорамал."
+          },
+          "visitor": {
+            "id": "official",
+            "name": {
+              "en": "Serik, city official",
+              "ru": "Серик, сотрудник акимата",
+              "kk": "Серік, әкімдік қызметкері"
+            },
+            "line": {
+              "en": "Can I put that money towards a roof?",
+              "ru": "Я могу эти деньги на крышу пустить?",
+              "kk": "Осы ақшаны шатырға жұмсай аламын ба?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Show the possible saving separately from the budget",
+                "ru": "Показать возможную экономию отдельно от бюджета",
+                "kk": "Ықтимал үнемді бюджеттен бөлек көрсету"
+              },
+              "reply": {
+                "en": "A dotted line, then. I won't spend a dotted line. Even a very nice one.",
+                "ru": "Пунктиром, значит. Пунктир я тратить не буду. Даже самый красивый.",
+                "kk": "Онда үзік сызықпен. Үзік сызықты жұмсамаймын. Тіпті ең әдемісін де."
+              },
+              "feedback": {
+                "en": "He draws a dotted roof. The upside is visible, but the repairs stay on hold until you have counts.",
+                "ru": "Он рисует пунктирную крышу. Выгода видна, с ремонтом придётся подождать до подсчёта.",
+                "kk": "Үзік сызықпен шатыр салды. Пайдасы көрінеді, жөндеу санаққа дейін күте тұрады."
+              },
+              "fact": {
+                "en": "Possible income needs a different label from money already received.",
+                "ru": "Возможную выручку важно отличать от уже полученной.",
+                "kk": "Болжамды түсімді түскен ақшадан ажырату керек."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ],
+              "sets": "range"
+            },
+            {
+              "text": {
+                "en": "Leave the guess out and set a date to count actual fares",
+                "ru": "Убрать догадку и назначить дату подсчёта реальных оплат",
+                "kk": "Жорамалды алып тастап, нақты төлем санайтын күнді белгілеу"
+              },
+              "reply": {
+                "en": "Monday after the trial. I'll bring the folder.",
+                "ru": "В понедельник после пробы. Папку принесу.",
+                "kk": "Сынақтан кейінгі дүйсенбіде. Папканы әкелем."
+              },
+              "feedback": {
+                "en": "The page stays clean. A possible benefit gets less attention, but now someone will check it.",
+                "ru": "Лист остаётся чистым. Возможная выгода менее заметна, зато у проверки есть день.",
+                "kk": "Парақ таза қалды. Ықтимал пайда көзге түспейді, есесіне тексеретін күн белгілі."
+              },
+              "fact": {
+                "en": "A follow-up date makes a forecast easier to test.",
+                "ru": "Назначенная дата помогает вернуться к проверке прогноза.",
+                "kk": "Күнін белгілеу болжамды кейін тексеруге көмектеседі."
+              },
+              "traits": [
+                "analysis",
+                "decisiveness"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "mid",
+              "text": {
+                "en": "Serik puts a long blue line through lunch on his paper clock. He asks whether people with just one bus can wait that long.",
+                "ru": "На бумажных часах Серика обед перечёркнут длинной синей линией. Он спрашивает, могут ли столько ждать те, у кого автобус один.",
+                "kk": "Серіктің қағаз сағатында түскі уақытты ұзын көк сызық кесіп тұр. Жалғыз автобусы бар жұрт сонша күте ала ма деп сұрады."
+              }
+            },
+            {
+              "unless": "mid",
+              "text": {
+                "en": "Serik turns the paper hand to each of the new times. Even he forgets the fourth one and has to start over.",
+                "ru": "Серик переводит стрелку на каждое из новых отправлений. На четвёртом даже он сбивается и начинает сначала.",
+                "kk": "Серік қағаз тілді әр жаңа уақытқа бұрды. Төртіншісінде өзі де жаңылып, басынан бастады."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:03",
+          "title": {
+            "en": "Rain on Wednesday",
+            "ru": "Дождь в среду",
+            "kk": "Сәрсенбідегі жаңбыр"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The weekly plan is exactly 105,000. Try one bad day with 30 fewer paid trips than planned at 100 tenge each. All costs stay the same. How big is the weekly gap now?",
+            "ru": "Недельный план ровно 105 тысяч. Проверь один плохой день, когда оплат на 30 меньше плана при цене 100 тенге. Все расходы те же. Сколько теперь не хватает за неделю?",
+            "kk": "Апталық жоспар тура 105 мың. Бір күні жоспардан 30 төлем кем түссе ше? Әр төлем 100 теңге, шығын өзгермейді. Енді апталық тапшылық қанша?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Keep 105,000",
+                "ru": "Оставить 105 тысяч",
+                "kk": "105 мың қалдыру"
+              },
+              "feedback": {
+                "en": "Costs stay put. Does the money coming in stay put too?",
+                "ru": "Затраты на месте. А деньги на входе?",
+                "kk": "Шығын өзгермеді. Ал кіріс ше?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Write 102,000",
+                "ru": "Написать 102 тысячи",
+                "kk": "102 мың жазу"
+              },
+              "feedback": {
+                "en": "If fewer people pay, does the city need to add more or less?",
+                "ru": "Если платят меньше людей, городу добавлять больше или меньше?",
+                "kk": "Төлеуші азайса, қала көбірек қоса ма, азырақ па?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Write 108,000",
+                "ru": "Написать 108 тысяч",
+                "kk": "108 мың жазу"
+              },
+              "feedback": {
+                "en": "Three thousand over. You put a little rain cloud beside the number. It's a test, not a weather forecast. In a corner you add the number of fares that made the difference.",
+                "ru": "Превышение на три тысячи. Рядом с числом ты рисуешь тучку. Так ты помечаешь проверку на случай непогоды. В углу ты дописываешь, сколько оплат изменили картину.",
+                "kk": "Үш мыңға артық. Сан жанына кішкене бұлт салдың. Бұл ауа райы болжамы емес, есепті сынау. Бұрышқа жағдайды өзгерткен төлем санын қостың."
+              },
+              "fact": {
+                "en": "Changing one assumption can show how fragile a plan is. This is one way of testing how sensitive a result is.",
+                "ru": "Меняя одно допущение, можно увидеть, насколько хрупок план. Так можно проверить чувствительность результата к исходным данным.",
+                "kk": "Бір болжамды өзгертіп, жоспардың қаншалықты осал екенін көруге болады. Бұл нәтиженің бастапқы дерекке тәуелділігін тексерудің бір жолы."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ],
+              "right": true
+            }
+          ]
+        },
+        {
+          "time": "16:24",
+          "title": {
+            "en": "An expensive silence",
+            "ru": "Дорогая тишина",
+            "kk": "Қымбат тыныштық"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Saule Askarovna reads the page about rain twice. The clock ticks through a whole minute. She slides a blank card towards you and writes two words on it. What if?",
+            "ru": "Сауле Аскаровна дважды читает страницу про дождь. Часы отстукивают целую минуту. Она пододвигает тебе пустую карточку и пишет на ней два слова. А если?",
+            "kk": "Сәуле Асқарқызы жаңбыр туралы бетті екі рет оқыды. Сағат тұтас бір минут тықылдады. Ол бос карточканы саған жылжытып, екі сөз жазды. Ал егер?"
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "We can't leave Serik alone with a cloud. What do we do if income falls?",
+              "ru": "Не оставим же Серика один на один с тучей. Что делаем, если выручка упадёт?",
+              "kk": "Серікті бұлтпен жалғыз қалдырмайық. Түсім азайса не істейміз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Propose a daily check and a call if the week looks over budget",
+                "ru": "Предложить ежедневную сверку и звонок при риске перерасхода",
+                "kk": "Күнде тексеріп, артық шығын қаупі туса хабарласуды ұсыну"
+              },
+              "reply": {
+                "en": "Put my number there too.",
+                "ru": "Мой номер тоже туда впишите.",
+                "kk": "Менің нөмірімді де жазыңыз."
+              },
+              "feedback": {
+                "en": "The risk gets a name and a phone number. Someone now has to open the file every evening, including Sunday.",
+                "ru": "У риска появляются имя и телефон. Теперь кому-то открывать файл каждый вечер, включая воскресенье.",
+                "kk": "Тәуекелге жауапты адам мен телефон белгілі. Енді біреу әр кеш сайын, тіпті жексенбіде де файлды ашады."
+              },
+              "fact": {
+                "en": "Monitoring can cost staff time even when no extra money is spent.",
+                "ru": "Даже без новых расходов наблюдение занимает рабочее время.",
+                "kk": "Қосымша ақша кетпесе де, бақылауға жұмыс уақыты жұмсалады."
+              },
+              "traits": [
+                "responsibility",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw a second plan for a shorter trial if funds are tight",
+                "ru": "Набросать вариант короткой пробы при нехватке средств",
+                "kk": "Қаржы жетпесе, қысқа сынақ нұсқасын сызу"
+              },
+              "reply": {
+                "en": "Shorter means we might miss market Sunday.",
+                "ru": "Тогда можем не захватить рыночное воскресенье.",
+                "kk": "Онда жексенбілік базарды көрмей қалуымыз мүмкін."
+              },
+              "feedback": {
+                "en": "A shorter commitment is easier to approve. The weekend gets a large question mark.",
+                "ru": "Короткий срок легче согласовать. У выходных появляется большой вопросительный знак.",
+                "kk": "Қысқа мерзімге келісу жеңіл. Демалыс күндерінің жанына үлкен сұрақ белгісі қойылды."
+              },
+              "fact": {
+                "en": "A short trial can miss part of a weekly cycle. A market day may look different from the day after it.",
+                "ru": "Короткая проба может не охватить весь недельный цикл. День большой торговли и день после неё могут сильно отличаться.",
+                "kk": "Қысқа сынақ аптаның барлық ерекшелігін қамтымауы мүмкін. Базар қызған күн мен ертеңі мүлдем бөлек болуы мүмкін."
+              },
+              "traits": [
+                "creativity",
+                "analysis"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "range",
+              "text": {
+                "en": "You put the possible extra fares beside the possible shortfall. Nobody has counted either yet, so they both get dotted lines.",
+                "ru": "Возможные новые оплаты ты ставишь рядом с возможной нехваткой. Их ещё никто не считал вживую, так что обе линии пунктирные.",
+                "kk": "Ықтимал қосымша төлем мен ықтимал тапшылықты қатар қойдың. Екеуі де әлі іс жүзінде саналмаған, сызықтары үзік."
+              }
+            },
+            {
+              "unless": "range",
+              "text": {
+                "en": "Monday's follow-up is in the diary. Saule Askarovna asks who will open the file if something goes wrong on Tuesday of the trial itself.",
+                "ru": "Понедельник после пробы записан. Сауле Аскаровна спрашивает, кто откроет файл, если что-то пойдёт не так уже во вторник самой пробы.",
+                "kk": "Сынақтан кейінгі дүйсенбі белгіленді. Сәуле Асқарқызы сынақ аптасының сейсенбісінде қиындық туса, файлды кім ашатынын сұрады."
+              }
+            }
+          ]
+        },
+        {
+          "time": "16:45",
+          "title": {
+            "en": "A sheet on glass",
+            "ru": "Бумага на стекле",
+            "kk": "Әйнектегі қағаз"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "You hold a sample timetable against the shelter glass without sticking it up. Sunlight shines right through the thin paper. The word proposal disappears into an apple tree.",
+            "ru": "Ты примеряешь образец расписания к стеклу остановки, пока не приклеивая. Солнце светит сквозь тонкую бумагу. Слово «проект» растворяется в яблоне.",
+            "kk": "Кесте үлгісін аялдама әйнегіне жапсырмай ұстап көресің. Күн жұқа қағаздан өтіп тұр. «Жоба» сөзі алма ағашының арасында жоғалып кетті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Fold a dark cover behind it and check from the bench",
+                "ru": "Подложить тёмную обложку и проверить со скамьи",
+                "kk": "Артына қара мұқаба қойып, орындықтан қарап көру"
+              },
+              "feedback": {
+                "en": "You can read proposal now. Departure times still need bigger figures, which means another print. You take a picture to explain the problem back at the office.",
+                "ru": "Теперь «проект» читается. Часы всё ещё мелкие, так что впереди ещё одна печать. Ты фотографируешь лист, чтобы показать проблему в бюро.",
+                "kk": "«Жоба» енді оқылады. Уақыт әлі ұсақ, тағы басып шығару керек. Мәселені кеңседе көрсетуге парақты суретке түсірдің."
+              },
+              "fact": {
+                "en": "Information about a service affects whether people can use it.",
+                "ru": "От того, как подана информация об услуге, зависит, смогут ли ей воспользоваться.",
+                "kk": "Қызметті пайдалану мүмкіндігі ақпараттың қалай берілгеніне де байланысты."
+              },
+              "traits": [
+                "creativity",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read the two versions aloud and time them",
+                "ru": "Прочесть обе версии вслух на время",
+                "kk": "Екі нұсқаны дауыстап оқып, уақытын өлшеу"
+              },
+              "feedback": {
+                "en": "The short one takes twelve seconds. The long one explains the transfer better, and you can't quite let it go.",
+                "ru": "Короткая занимает двенадцать секунд. Длинная лучше объясняет пересадку, и рука не поднимается её выкинуть.",
+                "kk": "Қысқасы он екі секунд алды. Ұзыны ауысып мінуді жақсырақ түсіндіреді, қиюға қимайсың."
+              },
+              "fact": {
+                "en": "Clear public explanations can take several drafts.",
+                "ru": "Понятное объявление порой получается после нескольких черновиков.",
+                "kk": "Түсінікті хабарландыру жазу үшін кейде бірнеше нұсқа керек."
+              },
+              "traits": [
+                "communication",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "mid",
+              "text": {
+                "en": "You leave a blank line for the missing departure. From the far end of the shelter it looks exactly like a printing mistake.",
+                "ru": "Ты оставляешь пустую строку на месте снятого рейса. С другого конца остановки это выглядит точь-в-точь как ошибка печати.",
+                "kk": "Алынған рейстің орнын бос қалдырдың. Аялдаманың арғы шетінен баспа қатесі сияқты көрінеді."
+              }
+            },
+            {
+              "unless": "mid",
+              "text": {
+                "en": "You add little arrows from the old times to the new ones. In the sun two arrows join into one and point to the wrong bus.",
+                "ru": "Ты проводишь стрелочки от старых часов к новым. На свету две стрелки сливаются в одну и указывают не на тот автобус.",
+                "kk": "Ескі уақыттан жаңа уақытқа жебе сыздың. Жарықта екі жебе бірігіп, басқа автобусты көрсетіп тұр."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:06",
+          "title": {
+            "en": "The paper clock again",
+            "ru": "Снова бумажные часы",
+            "kk": "Тағы да қағаз сағат"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "Gulnar turns the paper hand. You notice the drawing of a tiny red apple at six. That's when the market crowd starts coming back. She has tried both lunch plans on a spare clock.",
+            "ru": "Гульнар крутит бумажную стрелку. На цифре шесть крошечное красное яблоко. Тогда с рынка начинает возвращаться народ. На запасных часах она попробовала оба обеденных варианта.",
+            "kk": "Гүлнар қағаз тілді бұрады. Алтының тұсында кішкентай қызыл алма бар. Сол кезде жұрт базардан қайта бастайды. Ол қосалқы сағатпен екі түскі нұсқаны да сынапты."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Gulnar, bus driver",
+              "ru": "Гульнар, водитель автобуса",
+              "kk": "Гүлнар, автобус жүргізушісі"
+            },
+            "line": {
+              "en": "Keep the transfer and I can run either. Please don't move my break.",
+              "ru": "Сохраните пересадку, и я оба смогу. Только перерыв мне не двигайте.",
+              "kk": "Ауысып мінуге үлгерсе, екеуіне де келісем. Тек үзілісімді жылжытпаңыз."
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Fix the break and connection on the working sheet",
+                "ru": "Закрепить перерыв и пересадку в рабочей таблице",
+                "kk": "Жұмыс кестесінде үзіліс пен ауысу уақытын бекіту"
+              },
+              "reply": {
+                "en": "Now turn the hand. See? It fits.",
+                "ru": "Крутите стрелку. Видите? Влезает.",
+                "kk": "Тілді бұрыңыз. Көрдіңіз бе? Сыйды."
+              },
+              "feedback": {
+                "en": "The plan fits the shift. Your sheet has fewer times you can move to shorten waits. Gulnar saves you the paper clock for the meeting.",
+                "ru": "В смену укладываетесь. В таблице становится меньше часов, которые можно двигать ради сокращения ожидания. Гульнар оставляет тебе бумажные часы для совещания.",
+                "kk": "Ауысымға сыйды. Күтуді қысқарту үшін өзгерте алатын уақыт азайды. Гүлнар қағаз сағатын саған жиынға берді."
+              },
+              "fact": {
+                "en": "A plan has to work for the people providing the service too.",
+                "ru": "Расписание должно подходить и тем, кто по нему работает.",
+                "kk": "Кесте сол бойынша жұмыс істейтіндерге де қолайлы болуы керек."
+              },
+              "traits": [
+                "responsibility",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask her to talk through the whole shift with those two times fixed",
+                "ru": "Попросить пройти всю смену вслух с этими двумя условиями",
+                "kk": "Осы екі шартпен бүкіл ауысымын айтып шығуын сұрау"
+              },
+              "reply": {
+                "en": "At six I turn into an apple. I mean, I pick them up.",
+                "ru": "В шесть я превращаюсь в яблоко. В смысле, забираю их.",
+                "kk": "Алтыда алмаға айналам. Яғни алмаларды алып кетем."
+              },
+              "feedback": {
+                "en": "You both laugh. Her shift works, but hearing a whole day takes longer than the ride to the market.",
+                "ru": "Вы смеётесь. Смена сходится, только рассказ о целом дне длится дольше, чем поездка до рынка.",
+                "kk": "Екеуің күлесіңдер. Ауысым үйлесті, бірақ бір күнді айтып шығу базарға барғаннан ұзақ болды."
+              },
+              "fact": {
+                "en": "Talking through a routine can uncover hidden limits.",
+                "ru": "Разбор обычного дня помогает найти незаметные ограничения.",
+                "kk": "Күнделікті жұмысты талдасаң, байқалмаған шектеулер табылады."
+              },
+              "traits": [
+                "empathy",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "clock",
+              "text": {
+                "en": "She has straightened the folded corners for you to copy. Even flat they leave three little white scars across the blue ink.",
+                "ru": "Она расправила загнутые уголки, чтобы тебе было легче списывать. Поперёк синих чернил всё равно видны три белые полоски.",
+                "kk": "Көшіріп алуың үшін қайырылған бұрыштарды жазып қойыпты. Көк сия үстінен үш ақ жолақ әлі көрінеді."
+              }
+            },
+            {
+              "unless": "clock",
+              "text": {
+                "en": "Gulnar lifts her school bag to show you the lunch box inside. Your decision to cross out pupils suddenly feels very wise.",
+                "ru": "Гульнар поднимает школьный рюкзак и показывает коробку для обеда внутри. Как хорошо, что слово «школьники» вычеркнуто утром.",
+                "kk": "Гүлнар мектеп сөмкесін көтеріп, ішіндегі ас қорабын көрсетті. Таңертең «оқушылар» сөзін сызып тастағаның жақсы болған екен."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:27",
+          "title": {
+            "en": "An empty box",
+            "ru": "Пустой ящик",
+            "kk": "Бос жәшік"
+          },
+          "place": "market",
+          "situation": {
+            "en": "It's still before six. You need one neutral question to learn how people would get home without the last bus. You test three on an empty apple box. It gives nothing away.",
+            "ru": "До шести ещё есть время. Нужен один нейтральный вопрос, как люди поедут домой без последнего автобуса. Ты пробуешь три на пустом ящике из-под яблок. Ящик невозмутим.",
+            "kk": "Алтыға әлі уақыт бар. Соңғы автобус болмаса, жұрт үйіне қалай қайтарын білу үшін бейтарап сұрақ керек. Үшеуін бос алма жәшігіне қойып көресің. Жәшік сыр бермейді."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask if they agree it would be a disaster",
+                "ru": "Спросить, согласны ли они, что это будет катастрофа",
+                "kk": "Мұның апат болатынына келісе ме деп сұрау"
+              },
+              "feedback": {
+                "en": "Which word tells people how to feel before they answer?",
+                "ru": "Какое слово заранее подсказывает человеку, что чувствовать?",
+                "kk": "Қай сөз жауап бермей тұрып не сезіну керегін меңзейді?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Ask how they would get home if the last trip ended",
+                "ru": "Спросить, как они доберутся домой без последнего рейса",
+                "kk": "Соңғы рейс болмаса, үйге қалай жететінін сұрау"
+              },
+              "feedback": {
+                "en": "There is room for a short answer, a long one or an honest I don't know. You leave three lines free.",
+                "ru": "Есть место короткому ответу, длинному и честному «не знаю». Ты оставляешь три свободные строчки.",
+                "kk": "Қысқа да, ұзақ та жауапқа, тіпті «білмеймін» деуге орын бар. Үш жолды бос қалдырасың."
+              },
+              "fact": {
+                "en": "The wording of a question can influence survey answers. Even a single adjective can point towards a preferred answer.",
+                "ru": "Формулировка вопроса может повлиять на ответы в опросе. Даже одно прилагательное может намекнуть на желаемый ответ.",
+                "kk": "Сұрақтың қойылуы жауапқа әсер етуі мүмкін. Бір сын есімнің өзі қалаулы жауапты меңзеуі мүмкін."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ],
+              "right": true
+            },
+            {
+              "text": {
+                "en": "Ask whether they like yellow buses",
+                "ru": "Спросить, нравятся ли им жёлтые автобусы",
+                "kk": "Сары автобусты ұнататынын сұрау"
+              },
+              "feedback": {
+                "en": "A colour is easy to discuss. What do you need to know about the journey?",
+                "ru": "Цвет обсуждать легко. Что нужно узнать именно о дороге?",
+                "kk": "Түсті талқылау оңай. Жол туралы нені білуің керек?"
+              },
+              "traits": []
+            }
+          ],
+          "echoes": [
+            {
+              "if": "hour",
+              "text": {
+                "en": "You could ask about lost sales right away. The figures on Nurlan's label are still fresh in your mind. But the next person may be a buyer.",
+                "ru": "Хочется сразу спросить о потерянной выручке. В голове ещё суммы с ценника Нурлана. Но следующим может подойти покупатель.",
+                "kk": "Бірден жоғалған түсімді сұрағың келеді. Нұрланның сомалары әлі ойыңда. Ал келесі адам сатып алушы болуы мүмкін."
+              }
+            },
+            {
+              "unless": "hour",
+              "text": {
+                "en": "You almost ask about the hill by name. Then you look at the map. From this exit people go in three different directions.",
+                "ru": "Ты чуть не называешь в вопросе тот самый холм. Потом смотришь на карту. От этого выхода люди расходятся в три стороны.",
+                "kk": "Сұрағыңда әлгі төбені атай жаздадың. Картаға қарасаң, осы шығаберістен жұрт үш жаққа кетеді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:48",
+          "if": "hour",
+          "title": {
+            "en": "One more bean",
+            "ru": "Ещё фасолина",
+            "kk": "Тағы бір бұршақ"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Nurlan drops a bean into a cup. It makes a sharp ping. He has tried counting sales and customers separately. A single family has just bought four different bags of apples.",
+            "ru": "Нурлан бросает в чашку фасолину. Звонкое «динь». Он попробовал считать покупки и покупателей отдельно. Одна семья только что купила четыре разных пакета яблок.",
+            "kk": "Нұрлан кесеге бұршақ тастады. Сыңғыр ете қалды. Ол сауда мен сатып алушыны бөлек санап көріпті. Бір отбасы жаңа ғана төрт түрлі алма алды."
+          },
+          "visitor": {
+            "id": "farmer",
+            "name": {
+              "en": "Nurlan, farmer",
+              "ru": "Нурлан, фермер",
+              "kk": "Нұрлан, шаруа"
+            },
+            "line": {
+              "en": "I had a good day. Will that make your bus look good too?",
+              "ru": "У меня день удачный. Вашему автобусу тоже зачтётся?",
+              "kk": "Бүгін саудам жақсы. Автобусыңызға да пайдасы тие ме?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Explain why you need to ask how buyers came",
+                "ru": "Объяснить, зачем уточнять, на чём приехали покупатели",
+                "kk": "Алушылар немен келгенін неге сұрау керегін түсіндіру"
+              },
+              "reply": {
+                "en": "Those four bags went off on a bicycle.",
+                "ru": "Четыре пакета уехали на велосипеде.",
+                "kk": "Төрт пакет велосипедпен кетті."
+              },
+              "feedback": {
+                "en": "The bicycle settles the point. You lose a lovely sales figure for the slide and gain a careful ally.",
+                "ru": "Велосипед ставит точку. Красивое число продаж для слайда потеряно, зато теперь у тебя дотошный союзник.",
+                "kk": "Велосипед бәрін түсіндірді. Слайдқа әдемі сан бұйырмады, есесіне ұқыпты серік таптың."
+              },
+              "fact": {
+                "en": "Knowing that sales grew does not tell you what caused it. An economist looks for what else changed that day.",
+                "ru": "Рост продаж сам по себе не объясняет его причину. Экономист ищет, что ещё изменилось в тот день.",
+                "kk": "Сауда өскенінің өзі себебін түсіндірмейді. Экономист сол күні тағы не өзгергенін іздейді."
+              },
+              "traits": [
+                "analysis",
+                "communication"
+              ]
+            },
+            {
+              "text": {
+                "en": "Thank him and keep the count as a separate market note",
+                "ru": "Поблагодарить и оставить подсчёт в отдельной заметке о рынке",
+                "kk": "Алғыс айтып, санағын базар туралы бөлек жазбада қалдыру"
+              },
+              "reply": {
+                "en": "Title it Music for Cup and Bean.",
+                "ru": "Назовите «Музыка для чашки с фасолью».",
+                "kk": "«Кесе мен бұршақ әуені» деп атаңыз."
+              },
+              "feedback": {
+                "en": "The cup gets a place in the appendix. You spend time explaining why the numbers never enter the bus budget.",
+                "ru": "Чашке достаётся место в приложении. Нужно ещё объяснить, почему эти числа не входят в бюджет автобуса.",
+                "kk": "Кесе қосымшаға енді. Бұл сандардың автобус бюджетіне неге кірмейтінін түсіндіруге уақыт кетеді."
+              },
+              "fact": {
+                "en": "Local business effects and fare income are different things.",
+                "ru": "Эффект для местной торговли и билетная выручка считаются отдельно.",
+                "kk": "Жергілікті саудаға әсер мен жолақы түсімі бөлек есептеледі."
+              },
+              "traits": [
+                "responsibility",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "hour",
+              "text": {
+                "en": "The last of the three sums on the label was small. Now you see how even one late customer with a large order could change it.",
+                "ru": "Последняя из трёх сумм на ценнике была маленькой. Теперь видно, как её мог изменить один поздний покупатель с большой покупкой.",
+                "kk": "Қағаздағы үш соманың соңғысы аз еді. Кеш келген бір адам көп алса, сол соманың қалай өзгеретінін енді көрдің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "17:48",
+          "unless": "hour",
+          "title": {
+            "en": "A downhill apple",
+            "ru": "Яблоко под горку",
+            "kk": "Төмен домалаған алма"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Nurlan lays your drawing of the hill on an upside-down box. He places one apple at each end of the pencil line. A third apple rolls straight off the page. He catches it with the edge of his hat.",
+            "ru": "Нурлан кладёт твою схему холма на перевёрнутый ящик. Ставит по яблоку на концах карандашной линии. Третье тут же укатывается за край листа. Он ловит его полями шляпы.",
+            "kk": "Нұрлан төбенің сызбасын төңкерілген жәшікке қойды. Қарындаш сызығының екі басына бір-бір алмадан қойды. Үшіншісі қағаз шетінен домалап кетті. Оны қалпағының етегімен қағып алды."
+          },
+          "visitor": {
+            "id": "farmer",
+            "name": {
+              "en": "Nurlan, farmer",
+              "ru": "Нурлан, фермер",
+              "kk": "Нұрлан, шаруа"
+            },
+            "line": {
+              "en": "The apple gets downhill for free. What about my box on the way up?",
+              "ru": "Вниз у яблока бесплатный проезд. А моему ящику в гору как?",
+              "kk": "Алма төмен қарай тегін барады. Жәшігім өрге қалай шығады?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Ask how often he actually has to carry a full box home",
+                "ru": "Уточнить, как часто ему приходится уносить домой полный ящик",
+                "kk": "Толы жәшікті үйіне қаншалықты жиі апаратынын сұрау"
+              },
+              "reply": {
+                "en": "Only on the days I'd most like to forget.",
+                "ru": "Как раз в те дни, которые хочется поскорее забыть.",
+                "kk": "Тезірек ұмытқым келетін күндері ғой."
+              },
+              "feedback": {
+                "en": "A good day means a light box and a bad one means a heavy walk. A single average weight would leave out the hardest evenings.",
+                "ru": "В хороший день ящик лёгкий, в плохой с ним тяжело идти. Если взять средний вес, самые трудные вечера растворятся в остальных.",
+                "kk": "Жақсы күні жәшік жеңіл, нашар күні онымен жүру қиын. Орташа салмақ алсаң, ең ауыр кештер басқалардың арасында жоғалады."
+              },
+              "fact": {
+                "en": "The largest cost can fall on someone at the very time they have the least money to spare.",
+                "ru": "Большие расходы могут прийтись на тот момент, когда у человека меньше всего свободных денег.",
+                "kk": "Ең көп шығын адамның қолында бос ақша ең аз кезге түсуі мүмкін."
+              },
+              "traits": [
+                "analysis",
+                "attention"
+              ]
+            },
+            {
+              "text": {
+                "en": "Ask to use his hill drawing as an example at the evening meeting",
+                "ru": "Попросить разрешения показать его путь на вечернем совещании",
+                "kk": "Кешкі жиында оның жолын мысалға көрсетуге рұқсат сұрау"
+              },
+              "reply": {
+                "en": "Leave the apples in the picture. They did all the work.",
+                "ru": "Яблоки в кадре оставьте. Они всю работу сделали.",
+                "kk": "Суретте алмалар қалсын. Бар жұмысты солар істеді."
+              },
+              "feedback": {
+                "en": "He lines up the apples again for the photo. Your slide will explain the climb, but you still need to say how little you know about other sellers.",
+                "ru": "Он заново выстраивает яблоки для снимка. Слайд объяснит, что за подъём, но надо будет оговориться, как мало известно о других продавцах.",
+                "kk": "Суретке алмаларды қайта тізді. Слайд өрді түсіндіреді, бірақ басқа сатушылар туралы дерек аз екенін ескертуге тура келеді."
+              },
+              "fact": {
+                "en": "A vivid example can help people understand a cost that is hard to put in tenge.",
+                "ru": "Живой пример помогает объяснить издержки, которые сложно выразить в тенге.",
+                "kk": "Нақты мысал теңгемен жеткізу қиын шығынды түсіндіруге көмектеседі."
+              },
+              "traits": [
+                "communication",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "unless": "hour",
+              "text": {
+                "en": "The box that felt so heavy is nearly empty. Nurlan points out that the hill feels much smaller on a good day for sales.",
+                "ru": "От тяжёлого ящика почти ничего не осталось. Нурлан замечает, что в удачный для торговли день холм становится гораздо ниже.",
+                "kk": "Ауыр жәшік босап қалыпты. Нұрлан сауда жақсы жүрген күні төбенің де аласаратынын айтты."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:09",
+          "title": {
+            "en": "Six o'clock",
+            "ru": "Шесть ровно",
+            "kk": "Тура алты"
+          },
+          "place": "market",
+          "situation": {
+            "en": "Since six you have been standing at the market exit, asking everyone who leaves the same question. It is nine minutes past now. Eight people have agreed to answer.",
+            "ru": "С шести часов ты стоишь у выхода с рынка и задаёшь всем, кто уходит, один и тот же вопрос. Прошло девять минут. Ответить согласились восемь человек.",
+            "kk": "Кешкі алтыдан бері базардың шыға берісінде тұрып, кетіп бара жатқандардың бәріне бір сұрақ қойып жатырсың. Тоғыз минут өтті. Сегіз адам жауап беруге келісті."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Write down the exact words without names",
+                "ru": "Записать точные слова без имён",
+                "kk": "Аты-жөнсіз сөздерін дәл жазу"
+              },
+              "feedback": {
+                "en": "Your hand aches. One answer starts with walk and ends with stay at work until someone comes for me.",
+                "ru": "Кисть ноет. Один ответ начинается с «пешком», а заканчивается «подожду на работе, пока заберут».",
+                "kk": "Қолың талды. Бір жауап «жаяудан» басталып, «алып кеткенше жұмыста күтемін» деп аяқталды."
+              },
+              "fact": {
+                "en": "Open answers can be hard to put into neat groups. It can help to keep the original wording close at hand.",
+                "ru": "Свободные ответы бывает трудно разнести по категориям. Для сверки полезно сохранить исходную формулировку.",
+                "kk": "Еркін жауаптарды топқа бөлу кейде қиын. Салыстыруға бастапқы сөзді сақтап қойған пайдалы."
+              },
+              "traits": [
+                "attention",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw travel choices and let people point to more than one",
+                "ru": "Нарисовать способы поездки и разрешить отмечать несколько",
+                "kk": "Жол түрлерін суретпен көрсетіп, бірнешеуін белгілеуге мүмкіндік беру"
+              },
+              "feedback": {
+                "en": "Quick and easy. You get eleven marks from eight people and need a note so nobody adds them up as people.",
+                "ru": "Получается быстро. От восьми человек одиннадцать отметок. Нужна подпись, чтобы никто не сложил их как людей.",
+                "kk": "Тез болды. Сегіз адамнан он бір белгі шықты. Оларды адам деп санамас үшін түсінік керек."
+              },
+              "fact": {
+                "en": "With several answers per person the answers can outnumber the people.",
+                "ru": "При множественном выборе ответов может быть больше, чем участников.",
+                "kk": "Бірнеше нұсқа таңдағанда жауап саны адам санынан көп болуы мүмкін."
+              },
+              "traits": [
+                "communication",
+                "creativity"
+              ]
+            },
+            {
+              "text": {
+                "en": "Keep one anonymous tally for each answer about leaving early",
+                "ru": "Вести отдельный анонимный подсчёт ответов про ранний уход",
+                "kk": "Ерте қайту жайлы жауаптарды аты-жөнсіз бөлек санау"
+              },
+              "feedback": {
+                "en": "Three pencil marks are easy to check. The reason behind each mark has to stay outside your table.",
+                "ru": "Три карандашные чёрточки легко проверить. Причины, стоящие за каждой из них, за рамками таблицы.",
+                "kk": "Үш сызықты тексеру оңай. Әр белгінің себебі кестеге сыймай қалды."
+              },
+              "fact": {
+                "en": "A count can tell you how often you heard an answer without explaining why.",
+                "ru": "Подсчёт показывает, как часто встречался ответ, но не всегда объясняет причину.",
+                "kk": "Санақ жауаптың қанша рет кездескенін көрсетеді, себебін үнемі түсіндіре бермейді."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "mid",
+              "text": {
+                "en": "One person asks if the forty-minute lunch gap is already in place. You explain that the paper they saw was a proposal.",
+                "ru": "Тебя спрашивают, действует ли уже сорокаминутный перерыв. Ты объясняешь, что на листе у остановки был один из вариантов.",
+                "kk": "Бір адам түстегі қырық минут үзіліс күшіне енді ме деп сұрады. Аялдамада көргені тек ұсыныс екенін түсіндірдің."
+              }
+            },
+            {
+              "unless": "mid",
+              "text": {
+                "en": "Someone has already memorised the evenly spaced trial times. You explain they may still change and show the timetable in use today.",
+                "ru": "Кто-то уже запомнил ровные интервалы из пробного варианта. Ты объясняешь, что они могут измениться, и показываешь действующее расписание.",
+                "kk": "Біреу сынақтағы бірдей аралықтарды жаттап алыпты. Олар әлі өзгеруі мүмкін екенін айтып, бүгінгі кестені көрсеттің."
+              }
+            }
+          ]
+        },
+        {
+          "time": "18:30",
+          "title": {
+            "en": "Three of eight",
+            "ru": "Трое из восьми",
+            "kk": "Сегіздің үшеуі"
+          },
+          "place": "office",
+          "situation": {
+            "en": "Three of those eight said they might leave work early. You asked at one market exit for a few minutes. Choose a caption that stays within the evidence.",
+            "ru": "Трое из восьми упомянули, что, возможно, будут уходить с работы раньше. Опрос шёл несколько минут у одного выхода с рынка. Какая подпись не выходит за рамки данных?",
+            "kk": "Сегіздің үшеуі жұмыстан ерте қайтуы мүмкін екенін айтты. Бірнеше минут базардың бір шыға берісінде сұрадың. Қай жазу деректен аспайды?"
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Say three people in the whole city would leave early",
+                "ru": "Написать, что во всём городе раньше уйдут трое",
+                "kk": "Бүкіл қалада үш адам ерте қайтады деп жазу"
+              },
+              "feedback": {
+                "en": "What do you know about the other exits?",
+                "ru": "Что известно о других выходах?",
+                "kk": "Басқа шыға берістер жайлы не білесің?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Predict the same share for all passengers",
+                "ru": "Предсказать ту же долю среди всех пассажиров",
+                "kk": "Барлық жолаушыға осы үлесті болжау"
+              },
+              "feedback": {
+                "en": "Would a morning crowd necessarily answer the same way?",
+                "ru": "А утром люди обязательно ответили бы так же?",
+                "kk": "Таңертеңгі жұрт дәл осылай жауап бере ме?"
+              },
+              "traits": []
+            },
+            {
+              "text": {
+                "en": "Report that three of eight at this exit mentioned leaving early",
+                "ru": "Указать, что у этого выхода трое из восьми упомянули ранний уход",
+                "kk": "Осы тұста сегіздің үшеуі ерте қайтуды атағанын жазу"
+              },
+              "feedback": {
+                "en": "The caption fits on two lines. You keep the word might even though it pushes the last word over the edge.",
+                "ru": "Подпись занимает две строки. Ты сохраняешь «возможно», хоть из-за него последнее слово и переносится.",
+                "kk": "Жазу екі жолға сыйды. Соңғы сөз төменге түссе де, «мүмкін» дегенді қалдырдың."
+              },
+              "fact": {
+                "en": "A small group at one place may differ from the whole population. It's worth saying how many people you asked and where.",
+                "ru": "Небольшая группа в одном месте может отличаться от всех жителей. Полезно назвать место опроса и число участников.",
+                "kk": "Бір жердегі шағын топ бүкіл халықтан өзгеше болуы мүмкін. Сұрау орны мен адам санын көрсеткен жөн."
+              },
+              "traits": [
+                "attention",
+                "responsibility"
+              ],
+              "right": true
+            }
+          ]
+        },
+        {
+          "time": "18:51",
+          "title": {
+            "en": "Two minutes of advice",
+            "ru": "Две минуты на совет",
+            "kk": "Кеңеске екі минут"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Saule Askarovna switches the screen off. Your own reflection looks surprised. She wants to hear your recommendation before anyone can hide behind the charts.",
+            "ru": "Сауле Аскаровна выключает экран. Собственное отражение смотрит на тебя с удивлением. Она хочет услышать рекомендацию, пока никто не успел спрятаться за графиками.",
+            "kk": "Сәуле Асқарқызы экранды өшірді. Өз бейнең саған таңырқап қарайды. Ол ешкім график тасасына тығылмай тұрғанда ұсынысыңды естігісі келеді."
+          },
+          "visitor": {
+            "id": "director",
+            "name": {
+              "en": "Saule Askarovna, director",
+              "ru": "Сауле Аскаровна, директор",
+              "kk": "Сәуле Асқарқызы, директор"
+            },
+            "line": {
+              "en": "What would you sign your name to tonight?",
+              "ru": "Под чем вы поставите подпись сегодня вечером?",
+              "kk": "Бүгін кешке қай ұсынысқа қол қоясыз?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Recommend a full trial week with a check before each new day",
+                "ru": "Рекомендовать неделю пробы со сверкой перед каждым новым днём",
+                "kk": "Әр жаңа күн алдында тексеріп, бір апта сынауды ұсыну"
+              },
+              "reply": {
+                "en": "Including Sunday. Good. Keep the risk on the first page.",
+                "ru": "С воскресеньем. Хорошо. Риск оставьте на первой странице.",
+                "kk": "Жексенбі де кіреді. Жақсы. Тәуекелді бірінші бетте қалдырыңыз."
+              },
+              "feedback": {
+                "en": "You can learn from a full cycle if the money holds. There is no room for a quiet drop in fares.",
+                "ru": "Если денег хватит, удастся увидеть полный цикл. Даже тихую просадку оплат пропускать нельзя.",
+                "kk": "Ақша жетсе, толық аптаны көресің. Төлемнің аздап түсуін де өткізіп алмау керек."
+              },
+              "fact": {
+                "en": "A pilot can be designed with checks along the way. These checks need a time and someone to do them.",
+                "ru": "В пробный запуск можно заложить промежуточные проверки. Для них нужны и время, и тот, кто за них возьмётся.",
+                "kk": "Сынаққа аралық тексерулерді қосуға болады. Оған уақыт та, тексеретін адам да керек."
+              },
+              "traits": [
+                "decisiveness",
+                "responsibility"
+              ],
+              "sets": "week"
+            },
+            {
+              "text": {
+                "en": "Recommend committing to three days first and reviewing before day four",
+                "ru": "Предложить сначала три дня и пересмотр перед четвёртым",
+                "kk": "Алдымен үш күн сынап, төртінші күн алдында қайта қарауды ұсыну"
+              },
+              "reply": {
+                "en": "Then show me exactly what we won't know about Sunday.",
+                "ru": "Тогда укажите, чего мы ещё не узнаем о воскресенье.",
+                "kk": "Онда жексенбі туралы нені білмейтінімізді көрсетіңіз."
+              },
+              "feedback": {
+                "en": "The city can change course sooner. You may have to explain two timetable changes in one week.",
+                "ru": "Город сможет раньше сменить решение. Возможно, за неделю придётся объяснять две смены расписания.",
+                "kk": "Қала шешімін ертерек өзгерте алады. Бір аптада кестенің екі өзгерісін түсіндіруге тура келуі мүмкін."
+              },
+              "fact": {
+                "en": "Short commitments can make planning harder for users.",
+                "ru": "Короткий срок решения осложняет планы тех, кто зависит от услуги.",
+                "kk": "Қысқа мерзім қызметке тәуелді адамның жоспарын қиындатады."
+              },
+              "traits": [
+                "analysis",
+                "responsibility"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "range",
+              "text": {
+                "en": "She taps the dotted line with a fingernail. If the extra fares never appear, will your recommendation still stand? You check the base case again.",
+                "ru": "Она стучит ногтем по пунктиру. Если добавочных оплат так и не будет, останется ли совет тем же? Ты снова сверяешь основной расчёт.",
+                "kk": "Ол үзік сызықты тырнағымен тықылдатты. Қосымша төлем түспесе де, ұсынысың сол күйі қала ма? Негізгі есепті қайта тексердің."
+              }
+            },
+            {
+              "unless": "range",
+              "text": {
+                "en": "She puts a tab on the Monday review page. In the silence you can hear the glue coming away from the paper.",
+                "ru": "Она клеит закладку на страницу проверки в понедельник. В тишине слышно, как липкий край отходит от бумаги.",
+                "kk": "Дүйсенбідегі тексеру бетіне белгі жапсырды. Тыныштықта жабысқақ шетінің қағаздан ажырағаны естіледі."
+              }
+            },
+            {
+              "if": "cost",
+              "text": {
+                "en": "For all its forty pages the garage agreement has left you with just one word on the card you can see in the dark. Month.",
+                "ru": "От всех сорока страниц договора о гараже на карточке в темноте различимо одно крупное слово. «Месяц».",
+                "kk": "Гараж шартының қырық бетінен қараңғыда карточкадағы бір үлкен сөз ғана көрінеді. «Ай»."
+              }
+            },
+            {
+              "unless": "cost",
+              "text": {
+                "en": "You can still see the three dots at the edge of the map in the dark. One is a pencil mark you made on your very first visit to the stop.",
+                "ru": "Даже в полумраке видны три точки у края карты. На одной твоя карандашная отметка с первой поездки на остановку.",
+                "kk": "Күңгіртте де карта шетіндегі үш нүкте көрінеді. Біреуінде аялдамаға алғаш барғанда қарындашпен қойған белгің бар."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:12",
+          "title": {
+            "en": "The roof in blue ink",
+            "ru": "Крыша синими чернилами",
+            "kk": "Көк сиялы шатыр"
+          },
+          "place": "meeting",
+          "situation": {
+            "en": "Serik draws a roof over the photo of the open bench. He agrees to take the trial proposal forward if the city keeps its weekly limit and reviews any likely overrun before committing more money.",
+            "ru": "Серик рисует крышу поверх фотографии открытой лавки. Он согласен вынести пробу на обсуждение с недельным лимитом и проверкой любого риска перерасхода до новых трат.",
+            "kk": "Серік ашық орындықтың суретіне шатыр салды. Апталық шек сақталып, артық шығын қаупі жаңа қаржы бөлінбей тұрып қаралса, сынақты талқылауға ұсынуға келісті."
+          },
+          "visitor": {
+            "id": "official",
+            "name": {
+              "en": "Serik, city official",
+              "ru": "Серик, сотрудник акимата",
+              "kk": "Серік, әкімдік қызметкері"
+            },
+            "line": {
+              "en": "What do I say to the people under that missing roof?",
+              "ru": "Что мне сказать тем, кто сидит без крыши?",
+              "kk": "Шатырсыз отырған жұртқа не айтамын?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Explain that the repair money stays separate in this proposal",
+                "ru": "Объяснить, что в предложении деньги на ремонт остаются отдельно",
+                "kk": "Ұсыныста жөндеу ақшасы бөлек қалатынын түсіндіру"
+              },
+              "reply": {
+                "en": "I'll say that. No dates until we have them.",
+                "ru": "Так и скажу. Даты назову, когда они будут.",
+                "kk": "Солай айтам. Күні белгілі болғанда хабарлаймын."
+              },
+              "feedback": {
+                "en": "The repair request stays in the folder. You have to separate the two budgets on the last slide too.",
+                "ru": "Заявка на ремонт остаётся в папке. Теперь и на последнем слайде нужно развести два бюджета.",
+                "kk": "Жөндеу өтінімі папкада қалды. Соңғы слайдта да екі бюджетті бөлу керек."
+              },
+              "fact": {
+                "en": "A funding proposal is different from a promise to deliver.",
+                "ru": "Заявка на финансирование ещё не гарантирует выполнения работ.",
+                "kk": "Қаржыға өтінім беру жұмыстың орындалуына кепіл болмайды."
+              },
+              "traits": [
+                "communication",
+                "responsibility"
+              ]
+            },
+            {
+              "text": {
+                "en": "Show what closure would free up and who would lose the bus",
+                "ru": "Показать экономию при закрытии и тех, кто лишится автобуса",
+                "kk": "Жабудан түсетін үнем мен автобуссыз қалатындарды көрсету"
+              },
+              "reply": {
+                "en": "Both pictures on one page, please.",
+                "ru": "Обе картинки на одном листе, пожалуйста.",
+                "kk": "Екі суретті бір бетке сыйғызыңызшы."
+              },
+              "feedback": {
+                "en": "He studies the three outer stops in silence. The comparison is fair and the decision feels heavier.",
+                "ru": "Он молча изучает три крайние остановки. Сравнение честное, решать от этого тяжелее.",
+                "kk": "Ол шеттегі үш аялдамаға үнсіз қарады. Салыстыру әділ, шешім қабылдау одан ауырлай түсті."
+              },
+              "fact": {
+                "en": "Different groups can gain and lose from one decision. This is one reason to keep more than a single total.",
+                "ru": "Одно решение может принести выгоду одним и неудобства другим. Поэтому при обсуждении бывает полезно видеть несколько итогов.",
+                "kk": "Бір шешім біреуге пайда, өзгеге қолайсыздық әкелуі мүмкін. Сол себепті талқылауда бірнеше қорытындыны көрген пайдалы."
+              },
+              "traits": [
+                "analysis",
+                "empathy"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "week",
+              "text": {
+                "en": "Seven boxes appear in his red folder, each with a space for fares.",
+                "ru": "В красной папке семь клеток, у каждой место для выручки.",
+                "kk": "Қызыл папкада жеті ұяшық бар, әрқайсысында түсімге орын қалды."
+              }
+            },
+            {
+              "unless": "week",
+              "text": {
+                "en": "He puts a thick line after day three. The rest waits for a decision.",
+                "ru": "После третьего дня жирная черта. Остальные ждут решения.",
+                "kk": "Үшінші күннен кейін қалың сызық тұр. Қалғаны шешімді күтеді."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:33",
+          "title": {
+            "en": "The hand stays put",
+            "ru": "Стрелка на месте",
+            "kk": "Тіл орнында"
+          },
+          "place": "stop",
+          "situation": {
+            "en": "On your way back to the office you see Gulnar on her last break. She has a fresh paper clock ready for a new timetable. The pencil hand has no pin yet.",
+            "ru": "По дороге в бюро ты видишь Гульнар на последнем перерыве. У неё наготове новые бумажные часы под новое расписание. Карандашная стрелка пока без кнопки.",
+            "kk": "Бюроға қайтарда соңғы үзіліске шыққан Гүлнарды көрдің. Жаңа кестеге арнап қағаз сағат жасап қойыпты. Қарындашпен салған тілінің түймесі әлі жоқ."
+          },
+          "visitor": {
+            "id": "driver",
+            "name": {
+              "en": "Gulnar, bus driver",
+              "ru": "Гульнар, водитель автобуса",
+              "kk": "Гүлнар, автобус жүргізушісі"
+            },
+            "line": {
+              "en": "What time shall I put on it tomorrow?",
+              "ru": "Мне на завтра какое время ставить?",
+              "kk": "Ертеңге қай уақытты қояйын?"
+            }
+          },
+          "options": [
+            {
+              "text": {
+                "en": "Confirm tomorrow's regular times and explain the review",
+                "ru": "Подтвердить обычные часы на завтра и объяснить порядок обсуждения",
+                "kk": "Ертең әдеттегі уақыт қалатынын айтып, талқылау ретін түсіндіру"
+              },
+              "reply": {
+                "en": "Good. I can set my own alarm now.",
+                "ru": "Отлично. Хоть свой будильник заведу.",
+                "kk": "Жақсы. Енді оятқышымды қояйын."
+              },
+              "feedback": {
+                "en": "She sets the alarm. You stay to answer questions and the next bus home pulls away without you.",
+                "ru": "Она ставит будильник. Ты остаёшься ответить на вопросы, и ближайший автобус домой уходит без тебя.",
+                "kk": "Ол оятқышын қойды. Сұрақтарына жауап беріп тұрғанда үйге баратын автобус кетіп қалды."
+              },
+              "fact": {
+                "en": "People often need a clear date more than they need the whole calculation.",
+                "ru": "Людям иногда важнее знать дату, чем видеть весь расчёт.",
+                "kk": "Кейде адамға бүкіл есептен гөрі нақты күн маңызды."
+              },
+              "traits": [
+                "communication",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Write a short note with her saying the old times still apply",
+                "ru": "Вместе составить короткую записку, что старые часы пока в силе",
+                "kk": "Бұрынғы кесте күшінде екенін бірге қысқаша жазу"
+              },
+              "reply": {
+                "en": "I'll put the apple back at six.",
+                "ru": "Яблоко верну на шестёрку.",
+                "kk": "Алманы алтыға қайта қоямын."
+              },
+              "feedback": {
+                "en": "The note fits behind the glass. You have to leave out the story of the three little leaves. The ink dries while the bus rests at the stop.",
+                "ru": "Записка помещается за стеклом. Историю трёх листочков пришлось опустить. Пока автобус отдыхает на конечной, чернила высыхают.",
+                "kk": "Жазба әйнектің артына сыйды. Үш жапырақтың оқиғасы сыймай қалды. Автобус соңғы аялдамада демалғанша сия кепті."
+              },
+              "fact": {
+                "en": "A public notice has less room for detail than an internal report.",
+                "ru": "В объявлении места для подробностей меньше, чем в рабочем отчёте.",
+                "kk": "Хабарландыруда жұмыс есебіне қарағанда егжей-тегжейге орын аз."
+              },
+              "traits": [
+                "creativity",
+                "communication"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "week",
+              "text": {
+                "en": "Gulnar counts seven mornings on her fingers. She has a question about Sunday and immediately answers it herself by looking at the trial sheet.",
+                "ru": "Гульнар отсчитывает семь дней на пальцах. Про воскресенье у неё вопрос, на который она тут же сама отвечает, заглянув в лист пробы.",
+                "kk": "Гүлнар жеті таңды саусақпен санады. Жексенбі туралы сұрағына сынақ парағын ашып, бірден өзі жауап тапты."
+              }
+            },
+            {
+              "unless": "week",
+              "text": {
+                "en": "Three days fit on the back of her little clock. For day four Gulnar draws a question mark bigger than the apple.",
+                "ru": "Три дня помещаются на обороте её часиков. Для четвёртого Гульнар рисует знак вопроса размером больше яблока.",
+                "kk": "Үш күн сағатының артына сыйды. Төртінші күнге Гүлнар алмадан да үлкен сұрақ белгісін салды."
+              }
+            }
+          ]
+        },
+        {
+          "time": "19:54",
+          "title": {
+            "en": "The last sheet",
+            "ru": "Последний лист",
+            "kk": "Соңғы парақ"
+          },
+          "place": "office",
+          "situation": {
+            "en": "The report leaves your desk for the city review. The old timetable is still in force. In your notebook you see a round stain from the cup at the market, nearly the size of Gulnar's paper clock.",
+            "ru": "Отчёт уходит на рассмотрение в город. Пока действует старое расписание. В блокноте круглый след от чашки с рынка, размером почти с бумажные часы Гульнар.",
+            "kk": "Есеп қалаға қарауға кетті. Әзірге ескі кесте күшінде. Дәптерде базардағы кесенің дөңгелек ізі бар, Гүлнардың қағаз сағатындай."
+          },
+          "options": [
+            {
+              "text": {
+                "en": "File the old timetable with today's date",
+                "ru": "Подшить старое расписание с сегодняшней датой",
+                "kk": "Ескі кестеге бүгінгі күнді жазып, тігу"
+              },
+              "feedback": {
+                "en": "Finding the right folder takes ten minutes. At last you have a clear starting point for comparison.",
+                "ru": "Поиски папки занимают десять минут. Зато есть с чем сравнивать, если пробу одобрят.",
+                "kk": "Папканы іздеуге он минут кетті. Сынақ бекітілсе, салыстыратын кесте бар."
+              },
+              "fact": {
+                "en": "A record from before a change helps measure its effect. Without it even an improvement can be hard to prove.",
+                "ru": "Запись до перемен помогает позже оценить их эффект. Без неё даже явное улучшение бывает трудно доказать.",
+                "kk": "Өзгеріске дейінгі жазба кейін оның әсерін бағалауға көмектеседі. Онсыз анық жақсарғанын да дәлелдеу қиын."
+              },
+              "traits": [
+                "attention",
+                "decisiveness"
+              ]
+            },
+            {
+              "text": {
+                "en": "Draw a tiny bus inside the cup ring",
+                "ru": "Нарисовать крошечный автобус в круге от чашки",
+                "kk": "Кесе ізінің ішіне кішкентай автобус салу"
+              },
+              "feedback": {
+                "en": "The wheels come out uneven. For once you leave them that way. The bus looks ready for the hill.",
+                "ru": "Колёса выходят разного размера. Хоть раз можно не исправлять. Автобус словно собрался на тот самый холм.",
+                "kk": "Дөңгелектер екі түрлі шықты. Бір жолға түземей қоясың. Автобус әлгі төбеге шыққалы тұрғандай."
+              },
+              "fact": {
+                "en": "Some economists remember a day in the field better than a month of tables.",
+                "ru": "Иногда день на выезде запоминается экономисту лучше месяца за таблицами.",
+                "kk": "Кейде экономистің есінде кестемен өткен айдан гөрі бір күнгі сапар жақсы қалады."
+              },
+              "traits": [
+                "creativity",
+                "resilience"
+              ]
+            },
+            {
+              "text": {
+                "en": "Close the file and wait outside for the Seven",
+                "ru": "Закрыть файл и выйти ждать семёрку",
+                "kk": "Файлды жауып, жетінші автобусты күтуге шығу"
+              },
+              "feedback": {
+                "en": "It would be quicker to walk tonight. You sit down anyway. A little red apple moves behind the glass.",
+                "ru": "Сегодня пешком быстрее. Ты всё равно садишься. За стеклом движется маленькое красное яблоко.",
+                "kk": "Бүгін жаяу тезірек жетесің. Сонда да отырасың. Әйнек артынан кішкентай қызыл алма жылжып келеді."
+              },
+              "fact": {
+                "en": "Waiting is a real cost in time even without a price tag. It can be especially important to someone with a fixed start at work.",
+                "ru": "У ожидания есть цена во времени, даже когда её нет на билете. Это особенно заметно, когда на работу нужно попасть к точному часу.",
+                "kk": "Билетте жазылмаса да, күтуге уақыт кетеді. Әсіресе жұмысқа белгілі уақытта жету керек болса, бұл анық сезіледі."
+              },
+              "traits": [
+                "empathy",
+                "resilience"
+              ]
+            }
+          ],
+          "echoes": [
+            {
+              "if": "range",
+              "text": {
+                "en": "The dotted roof is in the appendix, clearly marked as a possibility.",
+                "ru": "Пунктирная крыша в приложении с пометкой «возможно».",
+                "kk": "Үзік сызықты шатыр қосымшада «мүмкін» деген белгімен тұр."
+              }
+            },
+            {
+              "unless": "range",
+              "text": {
+                "en": "A reminder to count actual fares sits beside the cup mark.",
+                "ru": "Рядом со следом чашки напоминание сверить реальные оплаты.",
+                "kk": "Кесе ізінің жанында нақты төлемді тексеру туралы ескерту бар."
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }
