@@ -25,12 +25,16 @@
     },
     "visitors": {
       "teamlead": "a Kazakh woman in her thirties, a team lead with a black bob haircut, a coral blazer over a white top, navy trousers and white shoes",
-      "client": "a Kazakh man in his forties, a shop owner with short greying hair and a small moustache, a light blue shirt, a brown vest and grey trousers"
+      "client": "a Kazakh man in his forties, a shop owner with short greying hair and a small moustache, a light blue shirt, a brown vest and grey trousers",
+      "tester": "a young Kazakh woman of 24, a software tester with long straight black hair and a straight fringe, big sky blue headphones around her neck, an oversized sand-coloured sweater, dark blue jeans and white sneakers, a phone in one hand",
+      "designer": "a young Kazakh man of 27, a designer with curly dark brown hair tied in a small bun, a thin moustache, a bright teal shirt with rolled up sleeves over a white t-shirt, beige trousers and coral sneakers",
+      "courier": "a Kazakh man of 30, a food delivery courier with a white bicycle helmet, a bright yellow jacket, black gloves, navy trousers, grey sneakers and a square yellow delivery bag on his back, not wider than his head"
     },
     "places": {
       "office": "a modern IT office. In the middle of the wall a wide window with a blue sky and city towers. A shelf with books, a robot toy and a plant near the left door, a cork board with blank colourful sticky notes near the right door",
       "meeting": "a meeting room in an IT company. In the middle of the wall a big whiteboard with simple coloured boxes connected by arrows. A coffee machine on a low cabinet on the left side, a tall potted plant on the right side. Soft yellow walls",
-      "server": "a server room. Four tall navy server racks with small blinking coloured lights along the wall, neat coloured cables between them, one wall screen with a simple line graph in the middle. Deep blue walls, cool light"
+      "server": "a server room. Four tall navy server racks with small blinking coloured lights along the wall, neat coloured cables between them, one wall screen with a simple line graph in the middle. Deep blue walls, cool light",
+      "cafe": "a small cosy cafe. In the middle by the wall a long wooden counter with a cash register, a coffee machine and a glass case with pies, above it a blank dark menu board without any writing. A shelf with coloured cups near the left door, a tall potted plant and a pile of white pizza boxes near the right door. Cream walls with a coral stripe"
     }
   },
   "teacher": {
