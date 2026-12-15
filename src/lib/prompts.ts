@@ -1,6 +1,7 @@
 import type { Lang } from "@/i18n";
 import type { Career } from "./data";
-import { DAY_TIMES, type Choice, type Level, type Outline } from "./simulator";
+import { DAY_TIMES, NO_VISITOR, type Choice, type Level, type Outline } from "./simulator";
+import type { Stage } from "./stages";
 
 const LANGUAGE_RULES: Record<Lang, string> = {
   en: "Write in simple English (B1 level).",
@@ -19,7 +20,16 @@ export function systemPrompt(lang: Lang): string {
   ].join("\n");
 }
 
-export function outlinePrompt(career: Career): string {
+const list = (items: { id: string; hint: string }[]) => items.map(({ id, hint }) => `"${id}" (${hint})`).join(", ");
+
+function stageRules({ places, visitors }: Stage): string {
+  return `
+  The day is shown as an animated game with ready pictures, so the plot must match them:
+  - "place": where the whole scene happens: ${list(places)}. Use every place at least once and never place a scene anywhere else.
+  - "visitor": the one person who comes to the reader and talks to them in this scene: ${list(visitors)}, or "${NO_VISITOR}" if the reader works alone or only with people who are not in this list. Each id is always the same person: keep their name, age, gender and role through the day. Use both visitors, and "${NO_VISITOR}" in 1 or 2 scenes.`;
+}
+
+export function outlinePrompt(career: Career, stage?: Stage): string {
   return `Plan one realistic working day of this professional in Kazakhstan: ${career.title.en}.
 Typical tasks: ${career.tasks.map((task) => task.en).join("; ")}.
 
@@ -27,10 +37,14 @@ Typical tasks: ${career.tasks.map((task) => task.en).join("; ")}.
 - "scenes": exactly ${DAY_TIMES.length} scenes, at ${DAY_TIMES.join(", ")}. Together they tell one connected story with a small problem that grows during the day.
   Cover different sides of the job: the main skill, a routine task, people, a hard decision, and the end of the day.
   - "title": 2-5 words, without the time.
-  - "event": one sentence on what happens and why a decision is needed. Do not say what the professional decides.`;
+  - "event": one sentence on what happens and why a decision is needed. Do not say what the professional decides.${stage ? stageRules(stage) : ""}`;
 }
 
-export function scenePrompt(career: Career, outline: Outline, index: number): string {
+const VISITOR_RULES = `
+- "visitorName": how the interface labels the visitor of this scene: first name and a short role, up to 4 words.
+- "visitorLine": what the visitor says to the reader right after the situation text: one natural spoken sentence, up to 18 words, that adds a feeling or a detail and does not repeat the situation. No quotation marks. They address the reader in a polite form that fits the workplace.`;
+
+export function scenePrompt(career: Career, outline: Outline, index: number, hasVisitor: boolean): string {
   return `The reader works as: ${career.title.en}. This is the plan of their day:
 ${JSON.stringify(outline)}
 
@@ -39,7 +53,7 @@ Other scenes are written separately, so do not assume which decisions the reader
 - "situation": 2-3 short sentences in the second person with one vivid, concrete detail and something at stake. Say who a character is when you mention them. Do not mention the clock time and do not end with a question: the interface already shows both.
 - "options": exactly 3 actions, up to 12 words each, similar in length and tone. Each one must tempt a smart person and have a real advantage (speed, kindness, caution, saving money). Never reveal the weak option with words like "only", "without checking", "ignore" or "just".
 - "feedback": 2 short sentences. First, what concretely happens next, including a cost even for good choices. Second, a surprising or honest detail about real life in this job. No moralising such as "it is important to" or "this is part of the job".
-- "fit": 2 if an experienced professional would probably do this, 1 if it is acceptable, 0 if it usually causes problems. Include at least one 2 and at least one lower value.`;
+- "fit": 2 if an experienced professional would probably do this, 1 if it is acceptable, 0 if it usually causes problems. Include at least one 2 and at least one lower value.${hasVisitor ? VISITOR_RULES : ""}`;
 }
 
 const LEVEL_MEANING: Record<Level, string> = {

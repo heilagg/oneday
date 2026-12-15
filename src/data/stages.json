@@ -1,0 +1,57 @@
+{
+  "doctor": {
+    "places": [
+      { "id": "office", "desk": true, "hint": "the doctor's own office: patients come in, records on the laptop", "name": { "en": "Doctor's office", "ru": "Кабинет врача", "kk": "Дәрігер кабинеті" } },
+      { "id": "xray", "hint": "X-ray and examination room", "name": { "en": "X-ray room", "ru": "Рентген-кабинет", "kk": "Рентген кабинеті" } },
+      { "id": "ward", "hint": "hospital ward with beds", "name": { "en": "Hospital ward", "ru": "Палата", "kk": "Палата" } }
+    ],
+    "visitors": [
+      { "id": "grandmother", "hint": "an elderly woman, a patient or a patient's relative" },
+      { "id": "nurse", "hint": "a young man, a nurse" }
+    ]
+  },
+  "programmer": {
+    "places": [
+      { "id": "office", "desk": true, "hint": "the programmer's desk with a laptop: coding and bug hunting", "name": { "en": "Office", "ru": "Офис", "kk": "Кеңсе" } },
+      { "id": "meeting", "desk": true, "hint": "meeting room with a whiteboard", "name": { "en": "Meeting room", "ru": "Переговорная", "kk": "Жиналыс бөлмесі" } },
+      { "id": "server", "hint": "server room with racks and a monitoring screen", "name": { "en": "Server room", "ru": "Серверная", "kk": "Сервер бөлмесі" } }
+    ],
+    "visitors": [
+      { "id": "teamlead", "hint": "a woman in her thirties, a team lead or another colleague" },
+      { "id": "client", "hint": "a man in his forties, a client or a user of the product" }
+    ]
+  },
+  "teacher": {
+    "places": [
+      { "id": "classroom", "desk": true, "hint": "maths classroom with a chalkboard", "name": { "en": "Classroom", "ru": "Класс", "kk": "Сынып" } },
+      { "id": "staffroom", "desk": true, "hint": "teachers' room: checking notebooks, lesson plans, talks with colleagues and parents", "name": { "en": "Teachers' room", "ru": "Учительская", "kk": "Мұғалімдер бөлмесі" } },
+      { "id": "corridor", "hint": "school corridor with lockers during a break", "name": { "en": "School corridor", "ru": "Школьный коридор", "kk": "Мектеп дәлізі" } }
+    ],
+    "visitors": [
+      { "id": "student", "hint": "a 13-year-old boy, a student" },
+      { "id": "mother", "hint": "a woman about forty, a student's mother" }
+    ]
+  },
+  "architect": {
+    "places": [
+      { "id": "studio", "desk": true, "hint": "architecture studio: drawing and 3D modelling on the laptop", "name": { "en": "Architecture studio", "ru": "Архитектурное бюро", "kk": "Сәулет бюросы" } },
+      { "id": "site", "outdoors": true, "hint": "outdoor building site with a crane", "name": { "en": "Building site", "ru": "Стройка", "kk": "Құрылыс алаңы" } },
+      { "id": "hall", "hint": "presentation hall with a big scale model of a district", "name": { "en": "Presentation hall", "ru": "Зал презентаций", "kk": "Таныстырылым залы" } }
+    ],
+    "visitors": [
+      { "id": "foreman", "hint": "a man in his fifties, a building foreman in a helmet" },
+      { "id": "client", "hint": "a woman in her forties, a client" }
+    ]
+  },
+  "journalist": {
+    "places": [
+      { "id": "newsroom", "desk": true, "hint": "newsroom: writing and checking facts on the laptop", "name": { "en": "Newsroom", "ru": "Редакция", "kk": "Редакция" } },
+      { "id": "studio", "desk": true, "hint": "recording studio for interviews", "name": { "en": "Recording studio", "ru": "Студия", "kk": "Студия" } },
+      { "id": "square", "outdoors": true, "hint": "city square in Almaty: reports and street interviews", "name": { "en": "City square", "ru": "Городская площадь", "kk": "Қала алаңы" } }
+    ],
+    "visitors": [
+      { "id": "editor", "hint": "a man in his forties, a news editor" },
+      { "id": "elder", "hint": "a cheerful elderly man, a city resident or an interview guest" }
+    ]
+  }
+}

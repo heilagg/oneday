@@ -14,6 +14,7 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 ## Features
 
 - **One day in a career (AI simulator).** Pick a career and live through 5 work situations from morning to evening. Make decisions, get instant feedback, say how each moment felt and find out whether the job suits you, with an explanation.
+- **Animated working day.** For 5 careers (doctor, programmer, maths teacher, architect, journalist) the day is a small pixel-art game: the hero walks between places, works on a laptop and meets visitors while the clock moves from 8:00 to 18:00. The other careers play the same day as text.
 - **Personal admission roadmap.** Pick your grade (9, 10 or 11) and goal (state grant, paid study or study abroad) and get a month-by-month timeline from today to enrolment: subjects to improve, olympiads, exams, applications, scholarships and a document checklist. Missed tasks move to "catch up now", and missed deadlines get a warning. The plan is shareable by link.
 - **Career catalog.** 10 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
 - **University cards.** 8 universities in Kazakhstan and 5 abroad (Turkey, South Korea, Czechia, China, Hungary). Foreign universities include a step-by-step admission plan for citizens of Kazakhstan: language exam, documents, scholarships, timing and visa.
@@ -61,6 +62,13 @@ Dates that change every year are marked as approximate and link to the official 
 3. The match level is calculated in code from the student's choices and feelings. Enjoying the work counts twice as much as choosing like a professional, because skills can be learned.
 4. The LLM explains the result using the student's own choices.
 
+### The animated stage
+
+- The pictures are static files in `public/stage`: for each career one hero, two visitors and three places. They were drawn once with `scripts/generate-stage.mjs` from the descriptions in `scripts/stage-prompts.json`, so playing the game never waits for an image.
+- `src/data/stages.json` lists the places and visitors. The LLM picks their ids for every scene and cannot return an unknown one, because the JSON schema contains only existing ids.
+- `src/lib/stage-engine.ts` draws the scene on a canvas: walking, sitting, talking, camera and evening light. It is decoration only: if pictures fail to load, the day continues as text.
+- With "reduce motion" enabled, characters do not move and the text appears at once. Screen readers get the full text without waiting for typing.
+
 To use another LLM, implement the `LLMProvider` interface and register it in `src/lib/llm/index.ts`.
 
 ## Project structure
@@ -70,7 +78,9 @@ src/
   app/[lang]/          pages: home, careers, roadmap, universities, simulator
   app/api/simulator/   server-only LLM endpoint
   components/          UI components
-  data/                careers, subjects, universities, roadmap tasks and the example day (JSON)
+  data/                careers, subjects, universities, roadmap tasks, stages and the example day (JSON)
   i18n/                interface texts in three languages
-  lib/                 data access, roadmap rules, simulator logic, prompts, LLM providers
+  lib/                 data access, roadmap rules, simulator logic, stage engine, prompts, LLM providers
+public/stage/          pixel-art characters and places
+scripts/               one-time drawing of the pictures
 ```

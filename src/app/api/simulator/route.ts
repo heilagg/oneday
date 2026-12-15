@@ -1,3 +1,4 @@
+import type { z } from "zod";
 import { getCareer, type Career } from "@/lib/data";
 import { getLLM } from "@/lib/llm";
 import type { LLMProvider } from "@/lib/llm/types";
@@ -5,13 +6,18 @@ import { outlinePrompt, scenePrompt, systemPrompt, verdictPrompt } from "@/lib/p
 import { isRateLimited } from "@/lib/rate-limit";
 import {
   getLevel,
+  NO_VISITOR,
   outlineSchema,
   requestSchema,
   sceneDetailsSchema,
+  stagedOutlineSchema,
   verdictSchema,
+  visitorSceneSchema,
   type Day,
+  type Outline,
   type SimulatorError,
 } from "@/lib/simulator";
+import { getStage } from "@/lib/stages";
 
 export const maxDuration = 60;
 
@@ -27,24 +33,35 @@ function shuffle<T>(items: T[]): T[] {
 
 /** Writes a short plot first, then all scenes in parallel: much faster than one long answer. */
 async function createDay(llm: LLMProvider, system: string, career: Career): Promise<Day> {
-  const outline = await llm.generateJson({
+  const stage = getStage(career.id);
+  const outline: Outline = await llm.generateJson<Outline>({
     system,
-    prompt: outlinePrompt(career),
+    prompt: outlinePrompt(career, stage),
     schemaName: "day_outline",
-    schema: outlineSchema,
+    schema: stage ? stagedOutlineSchema(stage) : outlineSchema,
   });
 
   const scenes = await Promise.all(
-    outline.scenes.map(async ({ title }, index) => {
-      const scene = await llm.generateJson({
+    outline.scenes.map(async ({ title, place, visitor }, index) => {
+      const visitorId = visitor === NO_VISITOR ? undefined : visitor;
+      const { visitorName, visitorLine, ...scene } = await llm.generateJson<
+        z.infer<typeof sceneDetailsSchema> & Partial<z.infer<typeof visitorSceneSchema>>
+      >({
         system,
-        prompt: scenePrompt(career, outline, index),
+        prompt: scenePrompt(career, outline, index, Boolean(visitorId)),
         schemaName: "scene",
-        schema: sceneDetailsSchema,
+        schema: visitorId ? visitorSceneSchema : sceneDetailsSchema,
       });
       // The interface shows the time itself, so drop it if the model adds it anyway.
-      const cleanTitle = title.replace(/^\d{1,2}:\d{2}[\s.,:–-]*/, "");
-      return { title: cleanTitle, situation: scene.situation, options: shuffle(scene.options) };
+      const cleanTitle = title.replace(/^\d{1,2}:\d{2}[\s.,:—–-]*/, "");
+      return {
+        title: cleanTitle,
+        situation: scene.situation,
+        options: shuffle(scene.options),
+        place,
+        visitor:
+          visitorId && visitorName && visitorLine ? { id: visitorId, name: visitorName, line: visitorLine } : undefined,
+      };
     }),
   );
   return { scenes };

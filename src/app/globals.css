@@ -48,6 +48,8 @@ h3 {
 .sky-3 { background: linear-gradient(160deg, #ffdca3, #ffb79a); }
 .sky-4 { background: linear-gradient(160deg, #c9c3ff, #f3b5d6); }
 
+.pixelated { image-rendering: pixelated; }
+
 @keyframes rise {
   from { opacity: 0; transform: translateY(8px); }
 }

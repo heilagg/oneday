@@ -22,6 +22,12 @@ export function getSample(lang: Lang): Sample {
       scenes: sample.scenes.map((scene) => ({
         title: pick(scene.title),
         situation: pick(scene.situation),
+        place: scene.place,
+        visitor: scene.visitor && {
+          id: scene.visitor.id,
+          name: pick(scene.visitor.name),
+          line: pick(scene.visitor.line),
+        },
         options: scene.options.map((option) => ({
           text: pick(option.text),
           feedback: pick(option.feedback),

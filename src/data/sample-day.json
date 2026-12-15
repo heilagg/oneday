@@ -2,6 +2,12 @@
   "scenes": [
     {
       "title": { "en": "The app is down", "ru": "Приложение не работает", "kk": "Қосымша істемей тұр" },
+      "place": "server",
+      "visitor": {
+        "id": "teamlead",
+        "name": { "en": "Aigerim, manager", "ru": "Айгерим, менеджер", "kk": "Айгерім, менеджер" },
+        "line": { "en": "People write to us every five minutes. What should I tell them?", "ru": "Нам пишут каждые пять минут. Что мне им ответить?", "kk": "Бізге бес минут сайын жазып жатыр. Оларға не деп жауап берейін?" }
+      },
       "situation": {
         "en": "You work on a food delivery app in Almaty. In the morning, support writes that some users cannot pay for their orders. The last update went out yesterday evening.",
         "ru": "Ты работаешь над приложением доставки еды в Алматы. Утром поддержка пишет, что часть пользователей не может оплатить заказ. Последнее обновление вышло вчера вечером.",
@@ -39,6 +45,7 @@
     },
     {
       "title": { "en": "Three hours of quiet code", "ru": "Три часа тишины и кода", "kk": "Үш сағат тыныштық пен код" },
+      "place": "office",
       "situation": {
         "en": "Now you build a new feature: splitting the bill between friends. You have three hours without meetings. The task turns out to be trickier than it looked.",
         "ru": "Теперь ты делаешь новую функцию: разделить счёт между друзьями. Впереди три часа без созвонов. Задача оказывается сложнее, чем выглядела.",
@@ -76,6 +83,12 @@
     },
     {
       "title": { "en": "Comments on your code", "ru": "Замечания к твоему коду", "kk": "Кодыңа ескертулер" },
+      "place": "meeting",
+      "visitor": {
+        "id": "client",
+        "name": { "en": "Arman, teammate", "ru": "Арман, коллега", "kk": "Арман, әріптес" },
+        "line": { "en": "Don't worry about the number. The idea is good, let's make it stronger.", "ru": "Не пугайся количества. Идея хорошая, давай сделаем её надёжнее.", "kk": "Санынан қорықпа. Идея жақсы, оны бірге мықтырақ қылайық." }
+      },
       "situation": {
         "en": "After lunch your teammate Arman reviews your code and leaves 14 comments. Some are useful, but with one of them you strongly disagree.",
         "ru": "После обеда коллега Арман проверяет твой код и оставляет 14 замечаний. Есть полезные, но с одним ты совсем не соглашаешься.",
@@ -113,6 +126,12 @@
     },
     {
       "title": { "en": "Not enough time", "ru": "Времени не хватает", "kk": "Уақыт жетпейді" },
+      "place": "meeting",
+      "visitor": {
+        "id": "teamlead",
+        "name": { "en": "Aigerim, manager", "ru": "Айгерим, менеджер", "kk": "Айгерім, менеджер" },
+        "line": { "en": "I already promised the partners Friday. Is it possible?", "ru": "Партнёрам уже обещана пятница. Это реально?", "kk": "Серіктестерге жұма деп уәде беріп қойдық. Үлгереміз бе?" }
+      },
       "situation": {
         "en": "The manager, Aigerim, asks to release bill splitting on Friday. You can finish it, but there will be almost no time to test it.",
         "ru": "Менеджер Айгерим просит выпустить разделение счёта в пятницу. Закончить можно, но на проверку почти не останется времени.",
@@ -150,6 +169,7 @@
     },
     {
       "title": { "en": "End of the day", "ru": "Конец дня", "kk": "Күннің соңы" },
+      "place": "office",
       "situation": {
         "en": "The work is done and there is a free half hour. Your team lead mentions a new technology that the project may need in a month.",
         "ru": "Работа сделана, остаётся свободные полчаса. Тимлид упоминает новую технологию, которая может понадобиться проекту через месяц.",

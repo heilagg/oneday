@@ -1,8 +1,9 @@
 import { z } from "zod";
 import { LANGS } from "@/i18n/langs";
+import type { Stage } from "./stages";
 
 /** One scene per moment of the day. */
-export const DAY_TIMES = ["08:30", "11:00", "13:30", "16:00", "18:30"] as const;
+export const DAY_TIMES = ["08:00", "10:30", "13:00", "15:30", "18:00"] as const;
 
 // Keep these schemas simple: strict JSON mode rejects some keywords, e.g. minLength.
 const optionSchema = z.object({
@@ -12,19 +13,39 @@ const optionSchema = z.object({
   fit: z.literal([0, 1, 2]),
 });
 
-const sceneSchema = z.object({
-  title: z.string(),
+export const sceneDetailsSchema = z.object({
   situation: z.string(),
   options: z.array(optionSchema).min(2).max(3),
 });
 
-export const sceneDetailsSchema = sceneSchema.omit({ title: true });
+/** A scene where a visitor comes to the player and speaks. */
+export const visitorSceneSchema = sceneDetailsSchema.extend({
+  visitorName: z.string(),
+  visitorLine: z.string(),
+});
 
 /** The short plot of the day. It keeps scenes connected while they are written in parallel. */
 export const outlineSchema = z.object({
   setting: z.string(),
   scenes: z.array(z.object({ title: z.string(), event: z.string() })).length(DAY_TIMES.length),
 });
+
+export const NO_VISITOR = "none";
+
+/** The same plot, but the LLM also picks the place and the visitor from the pictures we have. */
+export const stagedOutlineSchema = ({ places, visitors }: Stage) =>
+  outlineSchema.extend({
+    scenes: z
+      .array(
+        z.object({
+          title: z.string(),
+          place: z.enum(places.map(({ id }) => id)),
+          visitor: z.enum([...visitors.map(({ id }) => id), NO_VISITOR]),
+          event: z.string(),
+        }),
+      )
+      .length(DAY_TIMES.length),
+  });
 
 export const verdictSchema = z.object({
   explanation: z.string(),
@@ -53,9 +74,15 @@ export const requestSchema = z.discriminatedUnion("action", [
   }),
 ]);
 
-export type Scene = z.infer<typeof sceneSchema>;
+export type Scene = z.infer<typeof sceneDetailsSchema> & {
+  title: string;
+  /** Picture ids from stages.json. Missing for careers without pictures. */
+  place?: string;
+  visitor?: { id: string; name: string; line: string };
+};
 export type Day = { scenes: Scene[] };
-export type Outline = z.infer<typeof outlineSchema>;
+type OutlineScene = { title: string; event: string; place?: string; visitor?: string };
+export type Outline = { setting: string; scenes: OutlineScene[] };
 export type Verdict = z.infer<typeof verdictSchema>;
 export type Feeling = (typeof FEELINGS)[number];
 export type Level = (typeof LEVELS)[number];

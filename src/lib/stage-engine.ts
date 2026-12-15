@@ -1,0 +1,366 @@
+/**
+ * A tiny side-view engine for the animated day: pixel-art characters walk into a place,
+ * sit down, work and talk. It only draws; the game itself never waits for it.
+ *
+ * Every sheet has 2 rows of 4 sprites of the same size (see scripts/generate-stage.mjs).
+ */
+const CELL = { width: 448, height: 480, foot: 476 };
+const WORLD = { width: 1536, height: 1024 };
+/** The line where feet stand, and the lowest visible line. */
+const FLOOR = 890;
+const BOTTOM = 950;
+
+const DOOR = { left: 95, right: 1440 };
+const SPOT = { hero: 545, visitor: 1030 };
+const DESK_TOP = FLOOR - 140;
+
+const INK = "#17203d";
+
+const HERO = { wave: 4, type: 5, sitTalk: 6, standTalk: 7 };
+const VISITOR = { standTalk: 4, sit: 5, sitTalk: 6, sitHappy: 7 };
+
+type Actor = { sheet: HTMLImageElement | null; x: number; pose: number; flip: boolean; walking: boolean; alpha: number };
+type Who = "hero" | "visitor";
+
+export type StageScene = {
+  career: string;
+  place: { id: string; desk?: boolean; outdoors?: boolean };
+  visitor: string | null;
+  /** Minutes since midnight. */
+  time: number;
+};
+
+export type StageView = { onTime: (minutes: number) => void; onFail: () => void };
+
+const images = new Map<string, Promise<HTMLImageElement>>();
+
+function loadImage(career: string, id: string): Promise<HTMLImageElement> {
+  const src = `/stage/${career}/${id}.webp`;
+  let image = images.get(src);
+  if (!image) {
+    image = new Promise((resolve, reject) => {
+      const element = new Image();
+      element.onload = () => resolve(element);
+      element.onerror = () => {
+        images.delete(src);
+        reject(new Error(`Cannot load ${src}`));
+      };
+      element.src = src;
+    });
+    images.set(src, image);
+  }
+  return image;
+}
+
+const newActor = (): Actor => ({ sheet: null, x: 0, pose: 0, flip: false, walking: false, alpha: 0 });
+
+export class StageEngine {
+  private readonly context: CanvasRenderingContext2D;
+  private frameId = 0;
+  private now = 0;
+  private tweens = new Set<(now: number) => void>();
+
+  private background: HTMLImageElement | null = null;
+  private scene: StageScene | null = null;
+  private hero = newActor();
+  private visitor = newActor();
+  private talking: Who | null = null;
+  private working = false;
+  private curtain = 1;
+  private time = 0;
+  private camera = WORLD.width / 2;
+  private focus = WORLD.width / 2;
+
+  constructor(
+    private readonly canvas: HTMLCanvasElement,
+    private readonly reducedMotion: boolean,
+    private readonly view: StageView,
+  ) {
+    this.context = canvas.getContext("2d")!;
+    const loop = (now: number) => {
+      this.now = now;
+      for (const tween of [...this.tweens]) tween(now);
+      this.draw();
+      this.frameId = requestAnimationFrame(loop);
+    };
+    this.frameId = requestAnimationFrame(loop);
+  }
+
+  destroy() {
+    cancelAnimationFrame(this.frameId);
+    this.tweens.clear();
+  }
+
+  /** The hero greets the player before the day starts. */
+  async greet(scene: StageScene) {
+    if (!(await this.open(scene))) return;
+    this.placeHero(WORLD.width / 2, HERO.wave);
+    await this.tween(400, (p) => (this.curtain = 1 - p));
+  }
+
+  /** Walks around while the AI is writing. */
+  async stroll() {
+    this.reset();
+    if (this.reducedMotion) return;
+    this.hero.alpha = 1;
+    for (;;) {
+      await this.walk(this.hero, 1080);
+      this.hero.pose = HERO.wave;
+      await this.wait(900);
+      await this.walk(this.hero, 450);
+      this.hero.pose = HERO.wave;
+      await this.wait(900);
+    }
+  }
+
+  async play(scene: StageScene) {
+    const firstScene = this.scene?.time === scene.time;
+    if (!(await this.open(scene))) return;
+    const { desk, outdoors } = scene.place;
+    const edge = outdoors ? { left: -220, right: WORLD.width + 220 } : DOOR;
+
+    this.hero.x = edge.left;
+    this.hero.pose = HERO.wave;
+    this.camera = this.focus = this.hero.x;
+    this.visitor.x = edge.right;
+    this.visitor.alpha = 0;
+
+    await this.tween(firstScene ? 250 : 400, (p) => (this.curtain = 1 - p));
+    await this.tween(250, (p) => (this.hero.alpha = p));
+    await this.walk(this.hero, scene.visitor || desk ? SPOT.hero : WORLD.width / 2);
+    this.hero.pose = desk ? HERO.type : HERO.wave;
+    this.working = Boolean(desk);
+    if (!scene.visitor) {
+      this.focus = this.hero.x + (desk ? 120 : 0);
+      return;
+    }
+
+    await this.wait(desk ? 1200 : 200);
+    this.focus = (SPOT.hero + SPOT.visitor) / 2;
+    this.visitor.pose = VISITOR.standTalk;
+    await this.tween(250, (p) => (this.visitor.alpha = p));
+    await this.walk(this.visitor, SPOT.visitor);
+    this.visitor.pose = desk ? VISITOR.sit : VISITOR.standTalk;
+    this.working = false;
+  }
+
+  /** Shows who is speaking right now. */
+  talk(who: Who | null) {
+    this.talking = who;
+    if (who === "hero") this.working = false;
+  }
+
+  /** The visitor likes what the player decided. */
+  cheer() {
+    if (this.visitor.pose === VISITOR.sit) this.visitor.pose = VISITOR.sitHappy;
+  }
+
+  private reset() {
+    this.tweens.clear(); // stops the previous script: its promises never resolve
+    this.talking = null;
+    this.working = false;
+    this.hero.walking = this.visitor.walking = false;
+    this.visitor.alpha = 0;
+  }
+
+  private async open(scene: StageScene): Promise<boolean> {
+    const previousTime = this.scene?.time ?? scene.time;
+    const previousCurtain = this.curtain;
+    this.tweens.clear();
+    this.scene = scene;
+    this.tween(900, (p) => {
+      this.time = previousTime + (scene.time - previousTime) * p;
+      this.view.onTime(Math.round(this.time));
+    });
+    try {
+      const [background, hero, visitor] = await Promise.all([
+        loadImage(scene.career, scene.place.id),
+        loadImage(scene.career, "hero"),
+        scene.visitor ? loadImage(scene.career, scene.visitor) : null,
+        previousCurtain < 1 ? this.tween(450, (p) => (this.curtain = Math.max(previousCurtain, p))) : null,
+      ]);
+      if (this.scene !== scene) return false; // a newer scene has started meanwhile
+      const clock = [...this.tweens];
+      this.reset();
+      clock.forEach((tween) => this.tweens.add(tween));
+      this.background = background;
+      this.hero.sheet = hero;
+      this.hero.alpha = 0;
+      this.visitor.sheet = visitor;
+      return true;
+    } catch {
+      this.view.onFail();
+      return false;
+    }
+  }
+
+  private placeHero(x: number, pose: number) {
+    Object.assign(this.hero, { x, pose, alpha: 1, flip: false });
+    this.camera = this.focus = x;
+  }
+
+  private tween(duration: number, update: (progress: number) => void): Promise<void> {
+    if (this.reducedMotion) {
+      update(1);
+      return Promise.resolve();
+    }
+    return new Promise((resolve) => {
+      let start: number | null = null;
+      const step = (now: number) => {
+        start ??= now;
+        const progress = Math.min(1, (now - start) / duration);
+        update(progress);
+        if (progress === 1) {
+          this.tweens.delete(step);
+          resolve();
+        }
+      };
+      this.tweens.add(step);
+    });
+  }
+
+  private wait(duration: number) {
+    return this.tween(duration, () => {});
+  }
+
+  private async walk(actor: Actor, to: number) {
+    const from = actor.x;
+    // Heroes are drawn facing right, visitors facing left.
+    actor.flip = actor === this.hero ? to < from : to > from;
+    actor.walking = true;
+    await this.tween(Math.abs(to - from) * 3, (p) => {
+      actor.x = from + (to - from) * p;
+      if (actor === this.hero) this.focus = actor.x;
+    });
+    actor.walking = false;
+    actor.flip = false;
+  }
+
+  // --- Drawing ---
+
+  private draw() {
+    const { canvas, context } = this;
+    const { clientWidth, clientHeight } = canvas;
+    if (!clientWidth || !this.background || !this.scene) return;
+
+    const ratio = clientWidth / clientHeight;
+    const viewHeight = Math.min(WORLD.width / ratio, 780);
+    const viewWidth = viewHeight * ratio;
+    // Sharp on any screen, but never bigger than the art itself.
+    const scale = Math.min((clientWidth * devicePixelRatio) / viewWidth, 1);
+    const [width, height] = [Math.round(viewWidth * scale), Math.round(viewHeight * scale)];
+    if (canvas.width !== width || canvas.height !== height) {
+      canvas.width = width;
+      canvas.height = height;
+    }
+
+    this.camera += (this.focus - this.camera) * (this.reducedMotion ? 1 : 0.06);
+    const left = Math.max(0, Math.min(WORLD.width - viewWidth, this.camera - viewWidth / 2));
+
+    context.setTransform(scale, 0, 0, scale, -Math.round(left * scale), -Math.round((BOTTOM - viewHeight) * scale));
+    context.drawImage(this.background, 0, 0, WORLD.width, WORLD.height);
+    if (this.scene.place.desk) this.drawFurniture(this.scene);
+    this.drawActor(this.visitor, this.visitorPose());
+    this.drawActor(this.hero, this.heroPose());
+    if (this.talking) this.drawBubble(this.talking === "hero" ? this.hero : this.visitor);
+
+    const evening = Math.max(0, (this.time - 14 * 60) / (4 * 60)) * 0.2;
+    if (evening) this.fill(`rgba(255, 140, 70, ${evening})`, 0, 0, WORLD.width, WORLD.height);
+    if (this.curtain) this.fill(`rgba(23, 32, 61, ${this.curtain})`, 0, 0, WORLD.width, WORLD.height);
+  }
+
+  private heroPose(): number {
+    const { hero } = this;
+    if (hero.walking) return this.blink(140, 4);
+    if (this.talking !== "hero") return hero.pose;
+    if (hero.pose === HERO.type) return this.blink(220) ? HERO.sitTalk : HERO.type;
+    return HERO.standTalk;
+  }
+
+  private visitorPose(): number {
+    const { visitor } = this;
+    if (visitor.walking) return this.blink(140, 4);
+    if (this.talking === "visitor" && visitor.pose === VISITOR.sit) {
+      return this.blink(220) ? VISITOR.sitTalk : VISITOR.sit;
+    }
+    return visitor.pose;
+  }
+
+  /** Switches between `steps` frames, changing every `duration` ms. */
+  private blink(duration: number, steps = 2): number {
+    return this.reducedMotion ? 0 : Math.floor(this.now / duration) % steps;
+  }
+
+  private drawActor(actor: Actor, pose: number) {
+    if (!actor.sheet || !actor.alpha) return;
+    const { context } = this;
+    let lift = 0;
+    if (actor.walking) lift = pose % 2 ? 0 : 5;
+    else if (actor === this.hero && this.working) lift = this.blink(200) * 3;
+    else if (pose === HERO.wave || pose === HERO.standTalk) lift = this.blink(520) * 4;
+
+    context.globalAlpha = actor.alpha;
+    this.fill("rgba(23, 32, 61, 0.18)", actor.x - 90, FLOOR - 8, 180, 16);
+    context.save();
+    context.translate(Math.round(actor.x), FLOOR - CELL.foot - lift);
+    if (actor.flip) context.scale(-1, 1);
+    context.drawImage(
+      actor.sheet,
+      (pose % 4) * CELL.width,
+      Math.floor(pose / 4) * CELL.height,
+      CELL.width,
+      CELL.height,
+      -CELL.width / 2,
+      0,
+      CELL.width,
+      CELL.height,
+    );
+    context.restore();
+    context.globalAlpha = 1;
+  }
+
+  private drawFurniture({ visitor }: StageScene) {
+    const sitting = this.hero.pose === HERO.type && !this.hero.walking;
+    if (!sitting) {
+      this.block("#22355f", 478, FLOOR - 200, 26, 90);
+      this.block("#22355f", 492, FLOOR - 92, 104, 18);
+      this.fill(INK, 538, FLOOR - 70, 12, 54);
+      this.fill(INK, 500, FLOOR - 20, 88, 12);
+      this.block("#2f4a7c", 652, DESK_TOP - 12, 86, 6);
+    }
+    const guestSits = this.visitor.alpha > 0 && !this.visitor.walking && this.visitor.x === SPOT.visitor;
+    if (visitor && !guestSits) {
+      this.block("#a8683c", 1112, FLOOR - 170, 20, 88);
+      this.block("#a8683c", 1022, FLOOR - 78, 110, 14);
+      this.block("#a8683c", 1028, FLOOR - 58, 12, 52);
+      this.block("#a8683c", 1112, FLOOR - 58, 12, 52);
+    }
+    this.block("#c8753f", 668, DESK_TOP + 22, 16, FLOOR - DESK_TOP - 28);
+    this.block("#c8753f", 872, DESK_TOP + 22, 16, FLOOR - DESK_TOP - 28);
+    this.block("#e79a55", 645, DESK_TOP, 265, 18);
+    this.fill("#f6b777", 645, DESK_TOP, 265, 6);
+    this.block("#ffffff", 832, DESK_TOP - 34, 28, 28);
+    this.fill("#e8604c", 832, DESK_TOP - 22, 28, 7);
+  }
+
+  private drawBubble(actor: Actor) {
+    if (actor.walking || !actor.alpha) return;
+    const x = Math.round(actor.x) + (actor === this.hero ? 60 : -60);
+    const y = FLOOR - 548;
+    this.block("#ffffff", x - 48, y, 96, 46);
+    this.fill("#ffffff", x - 8, y + 44, 16, 14);
+    const active = this.blink(260, 3);
+    for (let i = 0; i < 3; i++) this.fill(i === active ? "#2857e0" : "#b9c6e8", x - 31 + i * 25, y + 17, 12, 12);
+  }
+
+  private fill(color: string, x: number, y: number, width: number, height: number) {
+    this.context.fillStyle = color;
+    this.context.fillRect(x, y, width, height);
+  }
+
+  /** A rectangle with the same dark outline as the pixel art. */
+  private block(color: string, x: number, y: number, width: number, height: number) {
+    this.fill(INK, x - 5, y - 5, width + 10, height + 10);
+    this.fill(color, x, y, width, height);
+  }
+}
