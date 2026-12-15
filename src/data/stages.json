@@ -364,11 +364,43 @@
             }
           }
         ]
+      },
+      {
+        "id": "yard",
+        "outdoors": true,
+        "name": {
+          "en": "School yard",
+          "ru": "Школьный двор",
+          "kk": "Мектеп ауласы"
+        },
+        "details": [
+          {
+            "x": 1250,
+            "y": 450,
+            "text": {
+              "en": "The basketball hoop. The PE teacher says it has heard more secrets than the staff room.",
+              "ru": "Баскетбольное кольцо. Физрук уверяет, что оно слышало больше тайн, чем учительская.",
+              "kk": "Баскетбол сақинасы. Дене шынықтыру мұғалімі ол мұғалімдер бөлмесінен де көп құпия естіген дейді."
+            }
+          },
+          {
+            "x": 300,
+            "y": 480,
+            "text": {
+              "en": "The apple tree. Pupils planted it many years ago, and now their children eat the apples.",
+              "ru": "Яблоня. Её много лет назад посадили ученики, а яблоки теперь едят их дети.",
+              "kk": "Алма ағашы. Оны көп жыл бұрын оқушылар отырғызған, алмасын қазір солардың балалары жейді."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "student",
-      "mother"
+      "mother",
+      "girl",
+      "principal",
+      "coach"
     ]
   },
   "architect": {
@@ -458,11 +490,42 @@
             }
           }
         ]
+      },
+      {
+        "id": "yard",
+        "outdoors": true,
+        "name": {
+          "en": "Old courtyard",
+          "ru": "Старый двор",
+          "kk": "Ескі аула"
+        },
+        "details": [
+          {
+            "x": 290,
+            "y": 560,
+            "text": {
+              "en": "An old swing. Its squeak can be heard on the fifth floor, and everybody is used to it.",
+              "ru": "Старые качели. Их скрип слышно на пятом этаже, и все к нему привыкли.",
+              "kk": "Ескі әткеншек. Сықыры бесінші қабатқа естіледі, бәрі оған үйреніп кеткен."
+            }
+          },
+          {
+            "x": 1240,
+            "y": 520,
+            "text": {
+              "en": "A round bench under a tree. Before drawing, an architect looks where people already sit.",
+              "ru": "Круглая скамейка под деревом. Прежде чем рисовать, архитектор смотрит, где люди уже сидят.",
+              "kk": "Ағаш түбіндегі дөңгелек орындық. Сызбас бұрын сәулетші адамдардың қай жерде отыратынына қарайды."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "foreman",
-      "client"
+      "client",
+      "grandmother",
+      "skater"
     ]
   },
   "journalist": {
@@ -553,11 +616,43 @@
             }
           }
         ]
+      },
+      {
+        "id": "snow",
+        "outdoors": true,
+        "name": {
+          "en": "Snowy street",
+          "ru": "Заснеженная улица",
+          "kk": "Қарлы көше"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 560,
+            "text": {
+              "en": "The bus is stuck in the snow. A journalist first asks whether there is anyone inside, and only then films.",
+              "ru": "Автобус застрял в снегу. Журналист сначала спрашивает, есть ли кто внутри, и только потом снимает.",
+              "kk": "Автобус қарда қалып қойған. Журналист алдымен ішінде біреу бар ма деп сұрайды, содан кейін ғана түсіреді."
+            }
+          },
+          {
+            "x": 1230,
+            "y": 480,
+            "text": {
+              "en": "A street lamp. In a storm it gets dark early, and the picture needs light.",
+              "ru": "Уличный фонарь. В метель темнеет рано, а для съёмки нужен свет.",
+              "kk": "Көше шамы. Боранда ерте қараңғыланады, ал түсірілімге жарық керек."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "editor",
-      "elder"
+      "elder",
+      "cameraman",
+      "rescuer",
+      "blogger"
     ]
   },
   "civil-engineer": {
@@ -647,11 +742,42 @@
             }
           }
         ]
+      },
+      {
+        "id": "trailer",
+        "desk": true,
+        "name": {
+          "en": "Site office",
+          "ru": "Вагончик на стройке",
+          "kk": "Құрылыс вагоны"
+        },
+        "details": [
+          {
+            "x": 320,
+            "y": 400,
+            "text": {
+              "en": "Helmets. There is always a spare one for a guest: without it nobody goes onto the site.",
+              "ru": "Каски. Для гостя всегда есть запасная: без неё на площадку не пускают.",
+              "kk": "Дулығалар. Қонаққа арналған артығы әрқашан бар: онсыз алаңға ешкімді кіргізбейді."
+            }
+          },
+          {
+            "x": 1240,
+            "y": 540,
+            "text": {
+              "en": "A kettle and drawings. Half of the disputes on a building site are settled here.",
+              "ru": "Чайник и чертежи. Половина споров на стройке решается здесь.",
+              "kk": "Шәйнек пен сызбалар. Құрылыстағы даулардың жартысы осы жерде шешіледі."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "worker",
-      "chief"
+      "chief",
+      "driver",
+      "inspector"
     ]
   },
   "lawyer": {
@@ -740,11 +866,42 @@
             }
           }
         ]
+      },
+      {
+        "id": "workshop",
+        "name": {
+          "en": "Sewing workshop",
+          "ru": "Швейная мастерская",
+          "kk": "Тігін шеберханасы"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 570,
+            "text": {
+              "en": "Sewing machines. In a labour dispute a lawyer needs to know how a working day really goes.",
+              "ru": "Швейные машинки. В трудовом споре юристу нужно знать, как на самом деле проходит рабочий день.",
+              "kk": "Тігін машиналары. Еңбек дауында заңгер жұмыс күнінің шын мәнінде қалай өтетінін білуі керек."
+            }
+          },
+          {
+            "x": 300,
+            "y": 520,
+            "text": {
+              "en": "An unfinished dress. Every seam was made by somebody's hands.",
+              "ru": "Незаконченное платье. Каждый шов здесь сделан чьими-то руками.",
+              "kk": "Аяқталмаған көйлек. Мұндағы әр тігісті біреудің қолы жасаған."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "client",
-      "partner"
+      "partner",
+      "seamstress",
+      "opponent",
+      "judge"
     ]
   },
   "economist": {
@@ -835,11 +992,42 @@
             }
           }
         ]
+      },
+      {
+        "id": "stop",
+        "outdoors": true,
+        "name": {
+          "en": "Bus stop",
+          "ru": "Остановка",
+          "kk": "Аялдама"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 520,
+            "text": {
+              "en": "The bus stop. An economist can count people here for an hour, and it will also be work.",
+              "ru": "Остановка. Экономист может час считать здесь людей, и это тоже будет работа.",
+              "kk": "Аялдама. Экономист мұнда бір сағат адам санай алады, бұл да жұмыс."
+            }
+          },
+          {
+            "x": 1220,
+            "y": 520,
+            "text": {
+              "en": "A city bus. Fuel, repairs, the driver's pay: the ticket has to cover a lot.",
+              "ru": "Городской автобус. Топливо, ремонт, зарплата водителя: билет должен покрыть многое.",
+              "kk": "Қала автобусы. Жанармай, жөндеу, жүргізушінің жалақысы: билет көп нәрсені өтеуі керек."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "director",
-      "farmer"
+      "farmer",
+      "driver",
+      "official"
     ]
   },
   "nurse": {
@@ -928,11 +1116,42 @@
             }
           }
         ]
+      },
+      {
+        "id": "corridor",
+        "name": {
+          "en": "Hospital corridor",
+          "ru": "Коридор больницы",
+          "kk": "Аурухана дәлізі"
+        },
+        "details": [
+          {
+            "x": 1230,
+            "y": 560,
+            "text": {
+              "en": "The fish tank. Children come to say good morning to the fish before the injections.",
+              "ru": "Аквариум. Перед уколами дети приходят пожелать рыбкам доброго утра.",
+              "kk": "Аквариум. Екпе алдында балалар балықтарға қайырлы таң айтуға келеді."
+            }
+          },
+          {
+            "x": 290,
+            "y": 620,
+            "text": {
+              "en": "A wheelchair. On the day of discharge even those who can walk ask for a ride in it.",
+              "ru": "Кресло-каталка. В день выписки прокатиться на нём просят даже те, кто ходит сам.",
+              "kk": "Кресло-арба. Шығатын күні өзі жүре алатындар да соған мініп көргісі келеді."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "boy",
-      "doctor"
+      "doctor",
+      "mother",
+      "teen",
+      "senior"
     ]
   },
   "psychologist": {
@@ -1022,11 +1241,42 @@
             }
           }
         ]
+      },
+      {
+        "id": "line",
+        "desk": true,
+        "name": {
+          "en": "Helpline room",
+          "ru": "Телефон доверия",
+          "kk": "Сенім телефоны"
+        },
+        "details": [
+          {
+            "x": 770,
+            "y": 600,
+            "text": {
+              "en": "Two telephones. Here people are listened to, and nobody asks for their full name.",
+              "ru": "Два телефона. Здесь слушают и не спрашивают фамилию.",
+              "kk": "Екі телефон. Мұнда тыңдайды, ал тегін сұрамайды."
+            }
+          },
+          {
+            "x": 1230,
+            "y": 420,
+            "text": {
+              "en": "Paper notes with useful phrases. The most popular one is: \"I am listening\".",
+              "ru": "Листочки с полезными фразами. Самая популярная: «Я слушаю».",
+              "kk": "Пайдалы сөйлемдер жазылған қағаздар. Ең көп қолданылатыны: «Мен тыңдап тұрмын»."
+            }
+          }
+        ]
       }
     ],
     "visitors": [
       "teen",
-      "father"
+      "father",
+      "boy",
+      "mentor"
     ]
   }
 }

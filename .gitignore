@@ -46,3 +46,6 @@ CLAUDE.md
 
 # drawings on their way to public/stage, see scripts/art-inbox.mjs
 /art-inbox/
+
+# drafts of stories on their way to src/data/stories
+/story-inbox/
