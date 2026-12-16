@@ -7,10 +7,6 @@
       "en": "A technical university in the centre of Almaty, known for IT, the energy sector and business. Many courses are taught in English.",
       "ru": "Технический университет в центре Алматы, известный программами в IT, энергетике и бизнесе. Многие курсы идут на английском.",
       "kk": "Алматының орталығындағы техникалық университет, IT, энергетика және бизнес бағдарламаларымен танымал. Көп курс ағылшын тілінде өтеді."
-    },
-    "demo": {
-      "tuition": { "en": "2,500,000 KZT", "ru": "2 500 000 ₸", "kk": "2 500 000 ₸" },
-      "score": { "en": "UNT: 90 of 140", "ru": "ЕНТ: 90 из 140", "kk": "ҰБТ: 140-тан 90" }
     }
   },
   {
@@ -21,10 +17,6 @@
       "en": "One of the oldest and largest universities in the country, with its own campus town, KazGUgrad. You can study almost anything here, from law to medicine.",
       "ru": "Один из старейших и крупнейших вузов страны со своим студенческим городком, КазГУградом. Здесь можно изучать почти всё, от права до медицины.",
       "kk": "Елдегі ең көне әрі ірі университеттердің бірі, өзінің студенттік қалашығы бар - ҚазҰУ қалашығы. Мұнда құқықтан медицинаға дейін дерлік бәрін оқуға болады."
-    },
-    "demo": {
-      "tuition": { "en": "1,800,000 KZT", "ru": "1 800 000 ₸", "kk": "1 800 000 ₸" },
-      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" }
     }
   },
   {
@@ -37,6 +29,20 @@
       "kk": "Барлық сабақ ағылшын тілінде өтетін зерттеу университеті. Қабылдау ережесі өзгеше: ағылшын тілі сертификаты және NUET немесе SAT сияқты емтихан керек, сондықтан дайындықты ерте баста."
     },
     "deadlines": [
+      {
+        "label": {"ru": "Английский для поддержки по NUET", "kk": "NUET бойынша қолдауға ағылшын тілі", "en": "English scores for NUET support"},
+        "certainty": "confirmed",
+        "date": {"ru": "до 11 декабря 2026 года, 14:00 по Астане", "kk": "2026 жылғы 11 желтоқсан, 14:00 Астана уақыты", "en": "11 December 2026, 14:00 Astana time"},
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": {"ru": "NUET по городам", "kk": "Қалалар бойынша NUET", "en": "NUET by city"},
+        "certainty": "confirmed",
+        "date": {"ru": "7, 14, 21 или 28 февраля 2027 года", "kk": "2027 жылғы 7, 14, 21 немесе 28 ақпан", "en": "7, 14, 21 or 28 February 2027"},
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16"
+      },
       {
         "label": { "en": "Main application", "ru": "Основная заявка", "kk": "Негізгі өтініш" },
         "certainty": "confirmed",
@@ -72,11 +78,7 @@
         "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/standartnoe-postuplenie/",
         "checked": "2026-12-16"
       }
-    ],
-    "demo": {
-      "tuition": { "en": "6,000,000 KZT, many students have a grant", "ru": "6 000 000 ₸, многие учатся по гранту", "kk": "6 000 000 ₸, көп студент грантпен оқиды" },
-      "score": { "en": "IELTS 6.0 and SAT 1240", "ru": "IELTS 6.0 и SAT 1240", "kk": "IELTS 6.0 және SAT 1240" }
-    }
+    ]
   },
   {
     "id": "aitu", "country": "KZ", "website": "https://astanait.edu.kz",
@@ -86,10 +88,6 @@
       "en": "A young university focused on IT: software, cybersecurity, data and digital media. Teaching is in English, with lots of projects and hackathons.",
       "ru": "Молодой университет, посвящённый IT: разработка, кибербезопасность, данные и цифровые медиа. Обучение на английском, много проектов и хакатонов.",
       "kk": "IT саласына бағытталған жас университет: бағдарламалық жасақтама, киберқауіпсіздік, деректер және цифрлық медиа. Оқу ағылшын тілінде, жобалар мен хакатондар көп."
-    },
-    "demo": {
-      "tuition": { "en": "2,200,000 KZT", "ru": "2 200 000 ₸", "kk": "2 200 000 ₸" },
-      "score": { "en": "UNT: 85 of 140", "ru": "ЕНТ: 85 из 140", "kk": "ҰБТ: 140-тан 85" }
     }
   },
   {
@@ -100,10 +98,6 @@
       "en": "A classic engineering school named after the geologist Kanysh Satbayev. Strong in construction, geology, mining and IT.",
       "ru": "Классический инженерный вуз, названный в честь геолога Каныша Сатпаева. Сильные направления: строительство, геология, горное дело и IT.",
       "kk": "Геолог Қаныш Сәтбаевтың есімімен аталған классикалық инженерлік университет. Мықты бағыттары: құрылыс, геология, тау-кен ісі және IT."
-    },
-    "demo": {
-      "tuition": { "en": "1,600,000 KZT", "ru": "1 600 000 ₸", "kk": "1 600 000 ₸" },
-      "score": { "en": "UNT: 70 of 140", "ru": "ЕНТ: 70 из 140", "kk": "ҰБТ: 140-тан 70" }
     }
   },
   {
@@ -132,10 +126,6 @@
         "checked": "2026-12-16"
       }
     ],
-    "demo": {
-      "tuition": { "en": "1,500 USD", "ru": "1 500 $", "kk": "1 500 $" },
-      "score": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" }
-    },
     "admissionSteps": [
       {
         "type": "language",
@@ -143,8 +133,7 @@
           "en": "Prepare for TOEFL iBT or PTE Academic. The university no longer accepts IELTS taken since 24 December 2022. If your level is not enough when you enrol, you first study in its English preparatory school.",
           "ru": "Готовься к TOEFL iBT или PTE Academic. IELTS, сданный с 24 декабря 2022 года, вуз больше не принимает. Если при зачислении уровня не хватит, сначала учатся на подготовительном отделении английского.",
           "kk": "TOEFL iBT немесе PTE Academic емтиханына дайындал. 2022 жылғы 24 желтоқсаннан бастап тапсырылған IELTS-ті университет қабылдамайды. Оқуға қабылданғанда деңгейің жетпесе, алдымен ағылшын тілі дайындық мектебінде оқисың."
-        },
-        "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
+        }
       },
       {
         "type": "documents",
@@ -152,8 +141,7 @@
           "en": "Take an entrance exam the university accepts, such as SAT. Collect your passport, school certificate and grades, and have them translated into English or Turkish.",
           "ru": "Сдай экзамен, который принимает университет, например SAT. Собери паспорт, аттестат и оценки и сделай перевод на английский или турецкий.",
           "kk": "Университет қабылдайтын емтихан тапсыр, мысалы SAT. Паспортыңды, аттестатыңды және бағаларыңды жинап, ағылшын немесе түрік тіліне аударт."
-        },
-        "demoTiming": { "en": "December to March", "ru": "Декабрь - март", "kk": "Желтоқсан - наурыз" }
+        }
       },
       {
         "type": "funding",
@@ -177,8 +165,7 @@
           "en": "With the acceptance letter, ask the Turkish consulate about a student visa. After arrival, get health insurance and apply for a student residence permit.",
           "ru": "С письмом о зачислении обратись в консульство Турции за студенческой визой. После приезда оформи медстраховку и подай на студенческий вид на жительство.",
           "kk": "Қабылдау хатымен Түркия консулдығына студенттік виза алуға жүгін. Келген соң медициналық сақтандыру жасатып, студенттік тұруға рұқсат алуға өтініш бер."
-        },
-        "demoTiming": { "en": "July to September", "ru": "Июль - сентябрь", "kk": "Шілде - қыркүйек" }
+        }
       }
     ]
   },
@@ -195,6 +182,7 @@
     "deadlines": [
       {
         "label": { "en": "Underwood International College (UIC), autumn 2027", "ru": "Underwood International College (UIC), осень 2027", "kk": "Underwood International College (UIC), 2027 жылдың күзі" },
+        "programmeIds": ["underwood-international-college"],
         "certainty": "confirmed",
         "date": { "en": "March 2027, the exact day is not announced yet", "ru": "март 2027 года, точный день пока не объявлен", "kk": "2027 жылғы наурыз, нақты күні әлі жарияланған жоқ" },
         "step": "apply",
@@ -203,6 +191,7 @@
       },
       {
         "label": { "en": "Other programmes for foreigners", "ru": "Остальные программы для иностранцев", "kk": "Шетелдіктерге арналған басқа бағдарламалар" },
+        "programmeIds": ["global-basic-education-division", "school-of-computing", "college-of-engineering", "college-of-commerce-and-economics", "college-of-social-sciences"],
         "certainty": "unknown",
         "step": "apply",
         "source": "https://admission.yonsei.ac.kr/seoul/admission/html/international/notice.asp"
@@ -214,10 +203,6 @@
         "source": "https://www.studyinkorea.go.kr"
       }
     ],
-    "demo": {
-      "tuition": { "en": "8,000 USD", "ru": "8 000 $", "kk": "8 000 $" },
-      "score": { "en": "TOPIK level 4 or IELTS 6.5", "ru": "TOPIK 4 уровня или IELTS 6.5", "kk": "TOPIK 4-деңгей немесе IELTS 6.5" }
-    },
     "admissionSteps": [
       {
         "type": "language",
@@ -225,8 +210,7 @@
           "en": "Decide on the language of study. For Korean programmes prepare for TOPIK, for English ones take IELTS or TOEFL iBT.",
           "ru": "Определись с языком обучения. Для программ на корейском готовься к TOPIK, для программ на английском сдавай IELTS или TOEFL iBT.",
           "kk": "Қай тілде оқитыныңды шеш. Корей тіліндегі бағдарламалар үшін TOPIK-ке дайындал, ағылшын тіліндегілер үшін IELTS немесе TOEFL iBT тапсыр."
-        },
-        "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
+        }
       },
       {
         "type": "funding",
@@ -242,8 +226,7 @@
           "en": "Collect your school certificate, grades, passport, documents about your parents, a personal statement and recommendations. Translate them and ask the university which ones need an apostille.",
           "ru": "Собери аттестат, оценки, паспорт, документы о родителях, мотивационное письмо и рекомендации. Сделай переводы и уточни у вуза, на какие документы нужен апостиль.",
           "kk": "Аттестатты, бағаларды, паспортты, ата-анаң туралы құжаттарды, мотивациялық хат пен ұсыныс хаттарды жина. Оларды аудартып, қай құжатқа апостиль керегін университеттен сұра."
-        },
-        "demoTiming": { "en": "January to April", "ru": "Январь - апрель", "kk": "Қаңтар - сәуір" }
+        }
       },
       {
         "type": "apply",
@@ -259,8 +242,7 @@
           "en": "With the certificate of admission, apply for a D-2 student visa. You will need proof that you can pay for your stay. After arrival, register for a residence card.",
           "ru": "С сертификатом о зачислении подай на студенческую визу D-2. Понадобится подтверждение, что есть деньги на учёбу и жизнь. После приезда оформи карту резидента.",
           "kk": "Қабылдау туралы сертификатпен D-2 студенттік визасына өтініш бер. Оқу мен тұруға қаражатың бар екенін растау керек. Келген соң резидент картасын рәсімде."
-        },
-        "demoTiming": { "en": "July to August", "ru": "Июль - август", "kk": "Шілде - тамыз" }
+        }
       }
     ]
   },
@@ -277,6 +259,7 @@
     "deadlines": [
       {
         "label": { "en": "Economics and Finance, in English", "ru": "Economics and Finance, на английском", "kk": "Economics and Finance, ағылшын тілінде" },
+        "programmeIds": ["economics-and-finance-fsv"],
         "certainty": "confirmed",
         "date": { "en": "early: by 28 February 2027, regular: by 30 April 2027", "ru": "ранний срок: до 28 февраля 2027 года, обычный: до 30 апреля 2027 года", "kk": "ерте мерзім: 2027 жылғы 28 ақпан, қалыпты мерзім: 2027 жылғы 30 сәуір" },
         "step": "apply",
@@ -285,14 +268,25 @@
       },
       {
         "label": { "en": "Computer Science, in English", "ru": "Computer Science, на английском", "kk": "Computer Science, ағылшын тілінде" },
+        "programmeIds": ["computer-science-mff-non-eu"],
         "certainty": "confirmed",
-        "date": { "en": "by 30 April 2027", "ru": "до 30 апреля 2027 года", "kk": "соңғы күні: 2027 жылғы 30 сәуір" },
+        "date": { "en": "December 2026 – 30 April 2027", "ru": "декабрь 2026 года – 30 апреля 2027 года", "kk": "2026 жылғы желтоқсан – 2027 жылғы 30 сәуір" },
         "step": "apply",
         "source": "https://www.mff.cuni.cz/en/admissions/costs-and-dates",
         "checked": "2026-12-16"
       },
       {
+        "label": { "en": "Computer Science tuition scholarship", "ru": "Стипендия на обучение по Computer Science", "kk": "Computer Science оқу ақысына стипендия" },
+        "programmeIds": ["computer-science-mff-non-eu"],
+        "certainty": "confirmed",
+        "date": { "en": "by 30 April 2027", "ru": "до 30 апреля 2027 года", "kk": "2027 жылғы 30 сәуірге дейін" },
+        "step": "funding",
+        "source": "https://www.mff.cuni.cz/en/admissions/scholarships/cstf-scholarships-2027",
+        "checked": "2026-12-16"
+      },
+      {
         "label": { "en": "General Medicine, First Faculty of Medicine, in English", "ru": "General Medicine, Первый медицинский факультет, на английском", "kk": "General Medicine, Бірінші медицина факультеті, ағылшын тілінде" },
+        "programmeIds": ["general-medicine-1-lf"],
         "certainty": "confirmed",
         "date": { "en": "1 November 2026 - 30 April 2027", "ru": "1 ноября 2026 года - 30 апреля 2027 года", "kk": "2026 жылғы 1 қараша - 2027 жылғы 30 сәуір" },
         "step": "apply",
@@ -300,16 +294,22 @@
         "checked": "2026-12-16"
       },
       {
+        "label": {"ru": "Первый медицинский факультет · легализованные документы об образовании", "kk": "Бірінші медицина факультеті · заңдастырылған білім құжаттары", "en": "First Faculty of Medicine · legalised education documents"},
+        "programmeIds": ["general-medicine-1-lf", "dentistry-1-lf"],
+        "certainty": "confirmed",
+        "date": {"ru": "до 31 августа 2027 года", "kk": "2027 жылғы 31 тамызға дейін", "en": "by 31 August 2027"},
+        "source": "https://en.lf1.cuni.cz/for-admitted-students",
+        "checked": "2026-12-16",
+        "step": "documents"
+      },
+      {
         "label": { "en": "Programmes in Czech and other faculties", "ru": "Программы на чешском и другие факультеты", "kk": "Чех тіліндегі бағдарламалар және басқа факультеттер" },
+        "programmeIds": [],
         "certainty": "unknown",
         "step": "apply",
         "source": "https://cuni.cz/UKEN-1.html"
       }
     ],
-    "demo": {
-      "tuition": { "en": "Czech: free. English: 6,000 EUR", "ru": "На чешском: бесплатно. На английском: 6 000 €", "kk": "Чех тілінде: тегін. Ағылшын тілінде: 6 000 €" },
-      "score": { "en": "Czech B2 and an entrance exam", "ru": "Чешский B2 и вступительный экзамен", "kk": "Чех тілі B2 және түсу емтиханы" }
-    },
     "admissionSteps": [
       {
         "type": "language",
@@ -317,8 +317,7 @@
           "en": "Choose the language. To study for free you need Czech, usually level B2 or higher. Many students from Kazakhstan first take a one-year preparatory course in Czechia.",
           "ru": "Выбери язык. Для бесплатной учёбы нужен чешский, обычно уровня B2 или выше. Многие ребята из Казахстана сначала проходят годовые подготовительные курсы в Чехии.",
           "kk": "Оқу тілін таңда. Тегін оқу үшін чех тілі керек, әдетте B2 немесе одан жоғары деңгей. Қазақстандық студенттердің көбі алдымен Чехияда бір жылдық дайындық курсынан өтеді."
-        },
-        "demoTiming": { "en": "12 to 18 months before you start", "ru": "За 12-18 месяцев до начала учёбы", "kk": "Оқу басталғанға дейін 12-18 ай бұрын" }
+        }
       },
       {
         "type": "apply",
@@ -334,8 +333,7 @@
           "en": "Have your school certificate officially recognised in Czechia. This is called nostrification, and it can require a certified translation and extra exams. Start early.",
           "ru": "Пройди официальное признание аттестата в Чехии. Это называется нострификация, для неё могут понадобиться заверенный перевод и дополнительные экзамены. Начинай заранее.",
           "kk": "Аттестатыңды Чехияда ресми танытып ал. Бұл нострификация деп аталады, оған куәландырылған аударма мен қосымша емтихандар керек болуы мүмкін. Ерте баста."
-        },
-        "demoTiming": { "en": "March to June", "ru": "Март - июнь", "kk": "Наурыз - маусым" }
+        }
       },
       {
         "type": "funding",
@@ -343,8 +341,7 @@
           "en": "Plan your living costs, because free tuition does not cover housing and food. After the first year, good students can ask the faculty about a merit scholarship.",
           "ru": "Рассчитай расходы на жизнь: бесплатная учёба не включает жильё и еду. После первого курса можно узнать на факультете о стипендии за успехи.",
           "kk": "Күнделікті шығыныңды есепте: тегін оқу тұрғын үй мен тамақты қамтымайды. Бірінші курстан кейін факультеттен үздік оқығандарға арналған шәкіртақы туралы сұрауға болады."
-        },
-        "demoTiming": { "en": "Any time before the visa", "ru": "В любое время до визы", "kk": "Визаға дейін кез келген уақытта" }
+        }
       },
       {
         "type": "visa",
@@ -352,8 +349,7 @@
           "en": "Apply for a long-term study visa or residence permit at the Czech embassy. You will need the admission letter, proof of funds, housing and insurance. Processing can take a couple of months.",
           "ru": "Подай в посольство Чехии на долгосрочную учебную визу или вид на жительство. Нужны письмо о зачислении, подтверждение денег, жильё и страховка. Рассмотрение может занять пару месяцев.",
           "kk": "Чехия елшілігіне ұзақ мерзімді оқу визасына немесе тұруға рұқсатқа өтініш бер. Қабылдау хаты, қаражат туралы растама, тұрғын үй және сақтандыру керек. Қарау бірнеше айға созылуы мүмкін."
-        },
-        "demoTiming": { "en": "May to July", "ru": "Май - июль", "kk": "Мамыр - шілде" }
+        }
       }
     ]
   },
@@ -363,11 +359,7 @@
     "website": "https://enu.kz",
     "name": { "en": "L.N. Gumilyov Eurasian National University (ENU)", "ru": "Евразийский национальный университет им. Л.Н. Гумилёва (ЕНУ)", "kk": "Л.Н. Гумилев атындағы Еуразия ұлттық университеті (ЕҰУ)" },
     "city": { "en": "Astana", "ru": "Астана", "kk": "Астана" },
-    "about": { "en": "A large national university in the capital, with everything from journalism and architecture to IT and law. Future architects and journalists take creative exams here.", "ru": "Большой национальный университет в столице, где есть почти всё: от журналистики и архитектуры до IT и права. Будущие архитекторы и журналисты сдают здесь творческие экзамены.", "kk": "Елордадағы ірі ұлттық университет, мұнда журналистика мен сәулеттен бастап IT мен құқыққа дейін дерлік бәрі бар. Болашақ сәулетшілер мен журналистер осында шығармашылық емтихан тапсырады." },
-    "demo": {
-      "tuition": { "en": "1,700,000 KZT", "ru": "1 700 000 ₸", "kk": "1 700 000 ₸" },
-      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" }
-    }
+    "about": { "en": "A large national university in the capital, with everything from journalism and architecture to IT and law. Future architects and journalists take creative exams here.", "ru": "Большой национальный университет в столице, где есть почти всё: от журналистики и архитектуры до IT и права. Будущие архитекторы и журналисты сдают здесь творческие экзамены.", "kk": "Елордадағы ірі ұлттық университет, мұнда журналистика мен сәулеттен бастап IT мен құқыққа дейін дерлік бәрі бар. Болашақ сәулетшілер мен журналистер осында шығармашылық емтихан тапсырады." }
   },
   {
     "id": "kaznmu",
@@ -375,11 +367,7 @@
     "website": "https://kaznmu.edu.kz",
     "name": { "en": "Asfendiyarov Kazakh National Medical University (KazNMU)", "ru": "Казахский национальный медицинский университет им. С.Д. Асфендиярова (КазНМУ)", "kk": "С.Ж. Асфендияров атындағы Қазақ ұлттық медицина университеті (ҚазҰМУ)" },
     "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
-    "about": { "en": "The oldest medical university in Kazakhstan. It trains doctors, nurses, pharmacists and other health workers. Besides the UNT, applicants take a special exam.", "ru": "Старейший медицинский вуз Казахстана. Готовит врачей, медсестёр, фармацевтов и других медиков. Кроме ЕНТ, поступающие сдают специальный экзамен.", "kk": "Қазақстандағы ең көне медицина университеті. Дәрігерлерді, мейіргерлерді, фармацевтерді және басқа да медицина мамандарын даярлайды. ҰБТ-дан бөлек, талапкерлер арнайы емтихан тапсырады." },
-    "demo": {
-      "tuition": { "en": "2,000,000 KZT", "ru": "2 000 000 ₸", "kk": "2 000 000 ₸" },
-      "score": { "en": "UNT: 80 of 140", "ru": "ЕНТ: 80 из 140", "kk": "ҰБТ: 140-тан 80" }
-    }
+    "about": { "en": "The oldest medical university in Kazakhstan. It trains doctors, nurses, pharmacists and other health workers. Besides the UNT, applicants take a special exam.", "ru": "Старейший медицинский вуз Казахстана. Готовит врачей, медсестёр, фармацевтов и других медиков. Кроме ЕНТ, поступающие сдают специальный экзамен.", "kk": "Қазақстандағы ең көне медицина университеті. Дәрігерлерді, мейіргерлерді, фармацевтерді және басқа да медицина мамандарын даярлайды. ҰБТ-дан бөлек, талапкерлер арнайы емтихан тапсырады." }
   },
   {
     "id": "kaznpu",
@@ -387,11 +375,7 @@
     "website": "https://abaiuniversity.edu.kz",
     "name": { "en": "Abai Kazakh National Pedagogical University (KazNPU)", "ru": "Казахский национальный педагогический университет им. Абая (КазНПУ)", "kk": "Абай атындағы Қазақ ұлттық педагогикалық университеті (ҚазҰПУ)" },
     "city": { "en": "Almaty", "ru": "Алматы", "kk": "Алматы" },
-    "about": { "en": "The country's main university for future teachers, founded in 1928. It also trains psychologists. Future teachers take a special exam besides the UNT.", "ru": "Главный вуз страны для будущих учителей, основан в 1928 году. Здесь готовят и психологов. Будущие учителя, кроме ЕНТ, сдают специальный экзамен.", "kk": "Болашақ мұғалімдерге арналған елдегі басты университет, 1928 жылы құрылған. Мұнда психологтар да даярланады. Болашақ мұғалімдер ҰБТ-дан бөлек арнайы емтихан тапсырады." },
-    "demo": {
-      "tuition": { "en": "1,300,000 KZT", "ru": "1 300 000 ₸", "kk": "1 300 000 ₸" },
-      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" }
-    }
+    "about": { "en": "The country's main university for future teachers, founded in 1928. It also trains psychologists. Future teachers take a special exam besides the UNT.", "ru": "Главный вуз страны для будущих учителей, основан в 1928 году. Здесь готовят и психологов. Будущие учителя, кроме ЕНТ, сдают специальный экзамен.", "kk": "Болашақ мұғалімдерге арналған елдегі басты университет, 1928 жылы құрылған. Мұнда психологтар да даярланады. Болашақ мұғалімдер ҰБТ-дан бөлек арнайы емтихан тапсырады." }
   },
   {
     "id": "tsinghua",
@@ -403,9 +387,18 @@
     "about": { "en": "One of the two most famous universities in China, especially strong in engineering and architecture. Most bachelor's programmes are in Chinese and the competition is very high.", "ru": "Один из двух самых известных вузов Китая, особенно сильный в инженерии и архитектуре. Большинство программ бакалавриата на китайском, конкурс очень высокий.", "kk": "Қытайдағы ең танымал екі университеттің бірі, әсіресе инженерия мен сәулетте мықты. Бакалавриат бағдарламаларының көбі қытай тілінде, бәсеке өте жоғары." },
     "deadlines": [
       {
+        "label": {"ru": "Первый раунд, осень 2027", "kk": "Бірінші кезең, 2027 жылдың күзі", "en": "First round, autumn 2027"},
+        "programmeIds": ["computer-science", "architecture", "electronic-information", "economics-finance-and-management", "law", "global-talents-in-science-and-engineering"],
+        "certainty": "confirmed",
+        "date": {"ru": "30 сентября – 20 ноября 2026 года", "kk": "2026 жылғы 30 қыркүйек – 20 қараша", "en": "30 September – 20 November 2026"},
+        "source": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+        "checked": "2026-12-16",
+        "step": "apply"
+      },
+      {
         "label": { "en": "Second round, autumn 2027", "ru": "Второй раунд, осень 2027", "kk": "Екінші кезең, 2027 жылдың күзі" },
         "certainty": "confirmed",
-        "date": { "en": "by 28 February 2027, 14:00 Astana time", "ru": "до 28 февраля 2027 года, 14:00 по Астане", "kk": "соңғы күні: 2027 жылғы 28 ақпан, Астана уақытымен 14:00" },
+        "date": { "en": "21 November 2026 – 28 February 2027, 14:00 Astana time", "ru": "21 ноября 2026 года – 28 февраля 2027 года, 14:00 по Астане", "kk": "2026 жылғы 21 қараша – 2027 жылғы 28 ақпан, Астана уақытымен 14:00" },
         "step": "apply",
         "source": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
         "checked": "2026-12-16"
@@ -417,20 +410,14 @@
         "source": "https://international.join-tsinghua.edu.cn/info/1053/1042.htm"
       }
     ],
-    "demo": {
-      "tuition": { "en": "4,000 USD", "ru": "4 000 $", "kk": "4 000 $" },
-      "score": { "en": "HSK 5 and strong exam results", "ru": "HSK 5 и высокие результаты экзаменов", "kk": "HSK 5 және жоғары емтихан нәтижелері" }
-    },
     "admissionSteps": [
       {
         "type": "language",
-        "text": { "en": "Choose the language of study. Programmes only in English do not require Chinese. Programmes in Chinese and English require HSK 5 with more than 60 in every part, which takes years. An English certificate is needed for both.", "ru": "Выбери язык обучения. Для программ только на английском китайский не нужен. Для программ на китайском и английском нужен HSK 5, больше 60 баллов в каждой части, и на это уходят годы. Сертификат по английскому нужен в обоих случаях.", "kk": "Оқу тілін таңда. Тек ағылшын тіліндегі бағдарламаларға қытай тілі керек емес. Қытай және ағылшын тілдеріндегі бағдарламаларға HSK 5 керек, әр бөлімнен 60-тан жоғары балл, бұған жылдар кетеді. Ағылшын тілі сертификаты екеуіне де қажет." },
-        "demoTiming": { "en": "Start in grade 8 or 9", "ru": "Начать в 8-9 классе", "kk": "8-9-сыныпта бастау" }
+        "text": {"en": "Check the programme language and accepted certificates. UIC allows several ways to prove English proficiency.", "ru": "Выбери язык и проверь перечень сертификатов программы. Для UIC есть несколько способов подтвердить английский.", "kk": "Бағдарлама тілі мен сертификаттарын тексер. UIC ағылшын тілін растаудың бірнеше жолын ұсынады."}
       },
       {
         "type": "documents",
-        "text": { "en": "Check the age rule: you should be 18 by 1 September, and younger applicants need a guardian in China. Collect your passport, grades with a translation, olympiad diplomas and the results of exams such as SAT.", "ru": "Проверь правило о возрасте: к 1 сентября должно быть 18 лет, а тем, кто младше, нужен опекун в Китае. Собери загранпаспорт, оценки с переводом, дипломы олимпиад и результаты экзаменов, например SAT.", "kk": "Жас талабын тексер: 1 қыркүйекке дейін 18-ге толуың керек, ал одан кішілерге Қытайда қамқоршы қажет. Шетелдік паспортты, аудармасы бар бағаларды, олимпиада дипломдарын және SAT сияқты емтихан нәтижелерін жина." },
-        "demoTiming": { "en": "September to November", "ru": "Сентябрь - ноябрь", "kk": "Қыркүйек - қараша" }
+        "text": { "en": "Check the age rule: you should be 18 by 1 September, and younger applicants need a guardian in China. Collect your passport, grades with a translation, olympiad diplomas and the results of exams such as SAT.", "ru": "Проверь правило о возрасте: к 1 сентября должно быть 18 лет, а тем, кто младше, нужен опекун в Китае. Собери загранпаспорт, оценки с переводом, дипломы олимпиад и результаты экзаменов, например SAT.", "kk": "Жас талабын тексер: 1 қыркүйекке дейін 18-ге толуың керек, ал одан кішілерге Қытайда қамқоршы қажет. Шетелдік паспортты, аудармасы бар бағаларды, олимпиада дипломдарын және SAT сияқты емтихан нәтижелерін жина." }
       },
       {
         "type": "apply",
@@ -442,8 +429,7 @@
       },
       {
         "type": "visa",
-        "text": { "en": "With the admission notice, apply for a student visa at the Chinese embassy or visa centre. After arrival, register and get a residence permit.", "ru": "С уведомлением о зачислении подай на учебную визу в посольство или визовый центр Китая. После приезда пройди регистрацию и оформи вид на жительство.", "kk": "Қабылдау туралы хабарламамен Қытай елшілігіне немесе виза орталығына оқу визасына өтініш бер. Келген соң тіркеліп, тұруға рұқсат ал." },
-        "demoTiming": { "en": "June to August", "ru": "Июнь - август", "kk": "Маусым - тамыз" }
+        "text": { "en": "With the admission notice, apply for a student visa at the Chinese embassy or visa centre. After arrival, register and get a residence permit.", "ru": "С уведомлением о зачислении подай на учебную визу в посольство или визовый центр Китая. После приезда пройди регистрацию и оформи вид на жительство.", "kk": "Қабылдау туралы хабарламамен Қытай елшілігіне немесе виза орталығына оқу визасына өтініш бер. Келген соң тіркеліп, тұруға рұқсат ал." }
       }
     ]
   },
@@ -479,15 +465,10 @@
         "source": "https://bolashak.gov.kz"
       }
     ],
-    "demo": {
-      "tuition": { "en": "6,000 USD, medicine costs more", "ru": "6 000 $, медицина дороже", "kk": "6 000 $, медицина қымбатырақ" },
-      "score": { "en": "IELTS 5.5 and an entrance exam", "ru": "IELTS 5.5 и вступительный экзамен", "kk": "IELTS 5.5 және түсу емтиханы" }
-    },
     "admissionSteps": [
       {
         "type": "language",
-        "text": { "en": "Bring your English to level B2 and take IELTS or TOEFL iBT. Teaching in English means you do not need Hungarian to start.", "ru": "Доведи английский до уровня B2 и сдай IELTS или TOEFL iBT. Обучение на английском, поэтому венгерский для начала не нужен.", "kk": "Ағылшын тілін B2 деңгейіне жеткізіп, IELTS немесе TOEFL iBT тапсыр. Оқу ағылшын тілінде, сондықтан бастау үшін венгр тілі қажет емес." },
-        "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
+        "text": {"en": "Check programme-specific English requirements. Computer Science requires B2 and accepts different forms of proof.", "ru": "Проверь требования к английскому по программе. Для Computer Science нужен B2, возможны разные способы подтверждения.", "kk": "Ағылшын тілі талабын тексер. Computer Science үшін B2 қажет, оны әртүрлі жолмен растауға болады."}
       },
       {
         "type": "funding",
@@ -499,13 +480,11 @@
       },
       {
         "type": "documents",
-        "text": { "en": "Prepare your passport, grades and school certificate with a translation, a motivation letter and a medical certificate.", "ru": "Подготовь загранпаспорт, оценки и аттестат с переводом, мотивационное письмо и медицинскую справку.", "kk": "Шетелдік паспортты, аудармасы бар бағалар мен аттестатты, мотивациялық хатты және медициналық анықтаманы дайында." },
-        "demoTiming": { "en": "October to June", "ru": "Октябрь - июнь", "kk": "Қазан - маусым" }
+        "text": { "en": "Prepare your passport, grades and school certificate with a translation, a motivation letter and a medical certificate.", "ru": "Подготовь загранпаспорт, оценки и аттестат с переводом, мотивационное письмо и медицинскую справку.", "kk": "Шетелдік паспортты, аудармасы бар бағалар мен аттестатты, мотивациялық хатты және медициналық анықтаманы дайында." }
       },
       {
         "type": "visa",
-        "text": { "en": "With the admission letter, apply for a student residence permit at the Hungarian consulate. Do it as soon as you get the letter, because it can take weeks.", "ru": "С письмом о зачислении подай в консульство Венгрии на студенческий вид на жительство. Сделай это сразу после письма: оформление может занять несколько недель.", "kk": "Қабылдау хатымен Венгрия консулдығына студенттік тұруға рұқсатқа өтініш бер. Мұны хат келген бойда жаса: рәсімдеу бірнеше аптаға созылуы мүмкін." },
-        "demoTiming": { "en": "July to August", "ru": "Июль - август", "kk": "Шілде - тамыз" }
+        "text": { "en": "With the admission letter, apply for a student residence permit at the Hungarian consulate. Do it as soon as you get the letter, because it can take weeks.", "ru": "С письмом о зачислении подай в консульство Венгрии на студенческий вид на жительство. Сделай это сразу после письма: оформление может занять несколько недель.", "kk": "Қабылдау хатымен Венгрия консулдығына студенттік тұруға рұқсатқа өтініш бер. Мұны хат келген бойда жаса: рәсімдеу бірнеше аптаға созылуы мүмкін." }
       }
     ]
   }

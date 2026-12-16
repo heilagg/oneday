@@ -50,3 +50,6 @@ CLAUDE.md
 
 # drafts of stories on their way to src/data/stories
 /story-inbox/
+
+# Private local PostgreSQL cluster and development mail
+/.oneday/

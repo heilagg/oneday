@@ -117,7 +117,7 @@
       { "en": "Represent clients in talks or in court", "ru": "Представлять клиентов на переговорах или в суде", "kk": "Келіссөзде немесе сотта клиенттің мүддесін қорғау" }
     ],
     "entSubjects": ["world-history", "law-basics"],
-    "universityIds": ["kaznu", "enu", "charles"]
+    "universityIds": ["kaznu", "enu", "aitu", "charles"]
   },
   {
     "id": "economist",
@@ -156,7 +156,7 @@
     ],
     "entSubjects": [],
     "entNote": { "en": "Creative exams are taken at the university. For architecture they usually test drawing and spatial thinking, so check the programme of the university you choose.", "ru": "Творческие экзамены сдают в самом вузе. На архитектуре обычно проверяют рисунок и пространственное мышление, поэтому посмотри программу экзамена своего вуза.", "kk": "Шығармашылық емтихандар университеттің өзінде тапсырылады. Сәулетке түсерде әдетте сурет салу мен кеңістікті ойлау тексеріледі, сондықтан таңдаған университетіңнің емтихан бағдарламасын қара." },
-    "universityIds": ["enu", "satbayev", "metu", "yonsei", "tsinghua", "debrecen"]
+    "universityIds": ["enu", "satbayev", "metu", "yonsei", "tsinghua"]
   },
   {
     "id": "psychologist",
@@ -202,6 +202,6 @@
     ],
     "entSubjects": [],
     "entNote": { "en": "Creative exams are taken at the university. For journalism this is usually a written work and an interview, so check the programme of the university you choose.", "ru": "Творческие экзамены сдают в самом вузе. На журналистике это обычно письменная работа и собеседование, поэтому посмотри программу экзамена своего вуза.", "kk": "Шығармашылық емтихандар университеттің өзінде тапсырылады. Журналистикада бұл әдетте жазба жұмысы мен сұхбат, сондықтан таңдаған университетіңнің емтихан бағдарламасын қара." },
-    "universityIds": ["kaznu", "enu", "yonsei", "tsinghua", "charles"]
+    "universityIds": ["kaznu", "enu", "aitu", "yonsei", "tsinghua", "charles"]
   }
 ]

@@ -30,14 +30,11 @@ type RoadmapData = {
     text: Localized;
     dates?: Dates<Localized>;
     link?: string;
-    show?: "subjects" | "contests" | "minScore";
-    /** Example value only. Always shown with an "example" label. */
-    demo?: Localized;
+    show?: "subjects" | "contests";
   })[];
   checklist: { id: string; for?: Conditions; text: Localized }[];
   subjects: Record<SubjectId, { tip: Localized }>;
   contests: { for?: Conditions; text: Localized }[];
-  minScores: { careers: string[]; demo: Localized }[];
   bolashak: { link: string; title: Localized; text: Localized };
 };
 
@@ -50,12 +47,12 @@ export type RoadmapTask = Task & {
   list?: string[];
   dates?: Dates<string>;
   link?: string;
-  demo?: string;
-  minScore?: string;
 };
 export type ChecklistItem = Pick<Task, "id" | "goals" | "countries"> & { text: string };
 
-function fitsCareer(career: Career, conditions: Conditions = {}) {
+type Focus = Pick<Career, "id" | "entSubjects" | "universityIds">;
+
+function fitsCareer(career: Focus, conditions: Conditions = {}) {
   const { careers, subjects: needed, universities, creative } = conditions;
   return (
     (!careers || careers.includes(career.id)) &&
@@ -67,12 +64,19 @@ function fitsCareer(career: Career, conditions: Conditions = {}) {
 
 /** Everything the roadmap page needs for one career. Goal, grade and country are applied in the browser. */
 export function getRoadmap(career: Career, lang: Lang) {
+  return {
+    ...getMaterials(career, lang),
+    universities: universitiesFor(career).map((u) => ({
+      href: `/${lang}/universities/${u.id}`, name: u.name[lang], country: u.country,
+    })),
+  };
+}
+
+export function getMaterials(career: Focus, lang: Lang) {
   const lists = {
     subjects: career.entSubjects.map((id) => `${subjects[id][lang]}: ${data.subjects[id].tip[lang]}`),
     contests: data.contests.filter((c) => fitsCareer(career, c.for)).map((c) => c.text[lang]),
-    minScore: undefined,
   };
-  const minScore = data.minScores.find((s) => s.careers.includes(career.id))?.demo[lang];
 
   const tasks: RoadmapTask[] = data.tasks
     .filter((task) => fitsCareer(career, task.for))
@@ -88,9 +92,7 @@ export function getRoadmap(career: Career, lang: Lang) {
       dated: task.dated,
       dates: task.dates && { ...task.dates, details: task.dates.details?.[lang] },
       link: task.link,
-      demo: task.demo?.[lang],
       list: task.show && lists[task.show],
-      minScore: task.show === "minScore" ? minScore : undefined,
     }));
 
   const checklist: ChecklistItem[] = data.checklist
@@ -107,10 +109,5 @@ export function getRoadmap(career: Career, lang: Lang) {
     tasks,
     checklist,
     bolashak: { link, title: title[lang], text: text[lang] },
-    universities: universitiesFor(career).map((u) => ({
-      href: `/${lang}/universities/${u.id}`,
-      name: u.name[lang],
-      country: u.country,
-    })),
   };
 }

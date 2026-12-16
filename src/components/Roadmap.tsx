@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useSyncExternalStore } from "react";
+import { useSyncExternalStore, type ReactNode } from "react";
 import type { Dictionary } from "@/i18n";
 import type { getRoadmap, RoadmapTask } from "@/lib/roadmap";
 import {
@@ -16,6 +16,9 @@ import {
   type TaskType,
 } from "@/lib/timeline";
 import { CertaintyTag } from "./CertaintyTag";
+import { studentText } from "@/i18n/student";
+import { savePlan, progress, toggle, type SavedPlan, type Score } from "@/lib/student";
+import { primary, useStudent } from "./Student";
 import { Checklist } from "./Checklist";
 import { DateSource } from "./DateSource";
 
@@ -24,6 +27,8 @@ type Props = {
   t: Labels;
   countryNames: Record<string, string>;
   careerId: string;
+  targetProgramme?: { school: string; programme: string; snapshot: () => Score };
+  programmeIntro?: (choice: Choice, today: Date) => ReactNode;
 } & ReturnType<typeof getRoadmap>;
 
 const TYPE_STYLE: Record<TaskType, { icon: string; card: string; tag: string }> = {
@@ -85,11 +90,11 @@ function choose(name: string, value: string) {
   window.history.replaceState(null, "", `?${params}`);
 }
 
-export function Roadmap({ t, countryNames, careerId, tasks, checklist, bolashak, universities }: Props) {
+export function Roadmap({ t, countryNames, careerId, targetProgramme, programmeIntro, tasks, checklist, bolashak, universities }: Props) {
   const today = useSyncExternalStore(subscribe, getToday, () => null);
   const countries = [...new Set(universities.map((u) => u.country))].filter((code) => code !== "KZ");
   const { grade, goal, country } = useChoice(countries);
-  const ready = grade && goal && (goal !== "abroad" || country);
+  const ready = grade && goal && (!programmeIntro || goal !== "abroad") && (goal !== "abroad" || country);
 
   return (
     <>
@@ -104,9 +109,9 @@ export function Roadmap({ t, countryNames, careerId, tasks, checklist, bolashak,
           label={t.goal}
           name="goal"
           value={goal}
-          options={GOALS.map((value) => ({ value, label: t.goals[value] }))}
+          options={GOALS.filter(value => !programmeIntro || value !== "abroad").map((value) => ({ value, label: t.goals[value] }))}
         />
-        {goal === "abroad" && (
+        {!programmeIntro && goal === "abroad" && (
           <Question
             label={t.country}
             name="country"
@@ -123,7 +128,7 @@ export function Roadmap({ t, countryNames, careerId, tasks, checklist, bolashak,
           key={`${grade}-${goal}-${country}`}
           choice={{ grade, goal, country }}
           today={new Date(today)}
-          {...{ t, careerId, tasks, checklist, bolashak, universities }}
+          {...{ t, careerId, targetProgramme, programmeIntro, tasks, checklist, bolashak, universities }}
         />
       )}
     </>
@@ -162,17 +167,40 @@ function Question({ label, name, value, options }: QuestionProps) {
 
 type PlanProps = Omit<Props, "countryNames"> & { choice: Choice; today: Date };
 
-function Plan({ t, careerId, choice, today, tasks, checklist, bolashak, universities }: PlanProps) {
+function Plan({ t, careerId, targetProgramme, programmeIntro, choice, today, tasks, checklist, bolashak, universities }: PlanProps) {
   const months = buildTimeline(tasks, choice, {
     year: today.getFullYear(),
     month: today.getMonth() + 1,
     day: today.getDate(),
   });
+  const { account, lang, data, save, busy, loading } = useStudent();
+  const copy = studentText[lang];
+  const year = today.getFullYear() + Number(today.getMonth() >= 8) + 11 - choice.grade;
+  const id = [careerId, year, choice.goal, choice.country ?? "KZ"].join(":");
+  const saved = data.plans.find(p => p.id === id);
+  const docs = checklist.filter(item => matchesChoice(item, choice));
+  const step = (entry: Entry<RoadmapTask>) => entry.task.id + ":" + entry.period.grade;
+  const steps = [...new Set([...months.flatMap(m => m.entries.map(step)), ...docs.map(d => "doc:" + d.id)])];
+  const score = targetProgramme?.snapshot();
+  const current: SavedPlan = {
+    id, year, ...choice, steps, done: saved?.done ?? [],
+    ...(targetProgramme ? { school: targetProgramme.school, programme: targetProgramme.programme, score } : { career: careerId }),
+  };
+  const changed = saved && (saved.grade !== choice.grade || saved.score?.detailed !== score?.detailed ||
+    Object.entries(score?.values ?? {}).some(([k,v]) => saved.score?.values[k] !== v));
+  const stats = progress(current);
+  function persist(plan: SavedPlan) {
+    save(savePlan(data, plan));
+  }
+  function mark(key: string) {
+    if (!saved) return;
+    persist({ ...saved, steps, done: toggle(saved.done, key) });
+  }
   const target = choice.goal === "abroad" ? choice.country : "KZ";
 
   return (
     <div className="rise">
-      <section id="where" className="mt-8">
+      {programmeIntro ? programmeIntro(choice, today) : <section id="where" className="mt-8">
         <h2 className="font-bold">{t.where}</h2>
         <ul className="mt-2 flex flex-wrap gap-x-5">
           {universities
@@ -185,8 +213,17 @@ function Plan({ t, careerId, choice, today, tasks, checklist, bolashak, universi
               </li>
             ))}
         </ul>
-      </section>
+      </section>}
 
+      <div className="mt-5 rounded-2xl border border-line p-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <strong>{copy.progress} · {stats.done} / {stats.total} · {stats.percent}%</strong>
+          <button className={primary} disabled={busy || loading || (!!saved && !changed)}
+            onClick={() => persist(current)}>{!saved ? copy.savePlan : changed ? copy.update : "✓ " + copy.saved}</button>
+          <Link href={`/${lang}/account`} className="font-bold text-brand-dark">{copy.title} →</Link>
+        </div>
+        <progress className="mt-3 block h-3 w-full accent-brand" max={100} value={stats.percent} />
+      </div>
       <ul className="mt-6 flex flex-wrap gap-2">
         {(Object.keys(TYPE_STYLE) as TaskType[]).map((type) => (
           <li key={type}>
@@ -217,7 +254,12 @@ function Plan({ t, careerId, choice, today, tasks, checklist, bolashak, universi
               {entries.length === 0 && <p className="mt-3 text-muted">{t.empty}</p>}
               <ul className="mt-4 space-y-3">
                 {entries.map((entry) => (
-                  <TaskCard key={entry.task.id} entry={entry} isPaid={choice.goal === "paid"} t={t} />
+                  <TaskCard key={step(entry)} entry={entry} t={t}
+                    control={saved && <label className="mt-3 flex min-h-10 cursor-pointer items-center gap-2 text-sm font-bold text-documents">
+                      <input type="checkbox" disabled={busy} checked={saved.done.includes(step(entry))}
+                        onChange={() => mark(step(entry))} className="size-5 accent-documents" />
+                      {copy.done}
+                    </label>} />
                 ))}
               </ul>
             </div>
@@ -229,21 +271,30 @@ function Plan({ t, careerId, choice, today, tasks, checklist, bolashak, universi
 
       <section className="mt-12">
         <h2 className="text-2xl font-bold">{t.checklist}</h2>
-        <p className="mt-2 text-muted">{t.checklistText}</p>
-        <Checklist
+        {!account && <p className="mt-2 text-muted">{t.checklistText}</p>}
+        {account ? <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+          {docs.map(d => <li key={d.id}>
+            <label className="flex min-h-11 items-center gap-3">
+              <input type="checkbox" disabled={busy} className="size-5 shrink-0 accent-brand"
+                checked={!!saved?.done.includes("doc:" + d.id)}
+                onChange={() => saved ? mark("doc:" + d.id) : persist({ ...current, done: ["doc:" + d.id] })} />
+              {d.text}
+            </label>
+          </li>)}
+        </ul> : <Checklist
           storageKey={`checklist-${careerId}`}
           items={checklist.filter((item) => matchesChoice(item, choice))}
           readyLabel={t.ready}
-        />
+        />}
       </section>
 
-      <section className="sky-dusk mt-12 rounded-3xl p-6 sm:p-8">
+      {!programmeIntro && <section className="sky-dusk mt-12 rounded-3xl p-6 sm:p-8">
         <h2 className="text-2xl font-bold">{bolashak.title}</h2>
         <p className="mt-3 max-w-3xl text-lg leading-relaxed">{bolashak.text}</p>
         <a href={bolashak.link} target="_blank" rel="noreferrer" className="mt-2 inline-block py-2 font-bold underline">
           {t.source} ↗
         </a>
-      </section>
+      </section>}
     </div>
   );
 }
@@ -257,15 +308,13 @@ function TypeTag({ type, t }: { type: TaskType; t: Labels }) {
   );
 }
 
-type TaskCardProps = { entry: Entry<RoadmapTask>; isPaid: boolean; t: Labels };
+type TaskCardProps = { control?: ReactNode; entry: Entry<RoadmapTask>; t: Labels };
 
-function TaskCard({ entry, isPaid, t }: TaskCardProps) {
+function TaskCard({ entry, t, control }: TaskCardProps) {
   const { task, certainty, status, repeated } = entry;
   const known = certainty === "confirmed" || certainty === "annual";
   const when = periodText(entry, t, task.dates?.time);
-  const exampleTag = (
-    <span className="rounded bg-sun-soft px-1.5 py-0.5 text-xs font-semibold whitespace-nowrap">{t.example}</span>
-  );
+
 
   return (
     <li className={`rounded-2xl border border-l-8 border-line p-4 sm:p-5 ${TYPE_STYLE[task.type].card}`}>
@@ -297,16 +346,6 @@ function TaskCard({ entry, isPaid, t }: TaskCardProps) {
               ))}
             </ul>
           )}
-          {task.demo && (
-            <p className="mt-2 font-semibold">
-              {task.demo} {exampleTag}
-            </p>
-          )}
-          {task.minScore && (
-            <p className="mt-2">
-              {isPaid ? t.minScorePaid : t.minScore}: <strong>{task.minScore}</strong> {exampleTag}
-            </p>
-          )}
           {known && task.dates && (
             <DateSource href={task.dates.source} checked={task.dates.checked} labels={t.dates} />
           )}
@@ -322,6 +361,7 @@ function TaskCard({ entry, isPaid, t }: TaskCardProps) {
           )}
         </>
       )}
+      {control}
     </li>
   );
 }

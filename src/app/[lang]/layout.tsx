@@ -1,3 +1,4 @@
+import { StudentProvider } from "@/components/Student";
 import type { Metadata } from "next";
 import { Onest, Unbounded } from "next/font/google";
 import { Header } from "@/components/Header";
@@ -28,9 +29,11 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   return (
     <html lang={lang} className={`${onest.variable} ${unbounded.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col">
+        <StudentProvider lang={lang}>
         <Header lang={lang} t={t} />
         <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-6 sm:py-12">{children}</main>
         <footer className="border-t border-line px-4 py-6 text-center text-sm text-muted">{t.footer}</footer>
+        </StudentProvider>
       </body>
     </html>
   );

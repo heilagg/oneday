@@ -334,8 +334,7 @@
         "checked": "2026-12-16",
         "details": { "en": "Choose days that do not clash with your school exams in June.", "ru": "Выбирай дни, которые не совпадают со школьными экзаменами в июне.", "kk": "Маусымдағы мектеп емтихандарымен сәйкес келмейтін күндерді таңда." }
       },
-      "link": "https://testcenter.kz",
-      "show": "minScore"
+      "link": "https://testcenter.kz"
     },
     {
       "id": "ent-august-register",
@@ -726,8 +725,7 @@
       "for": { "countries": ["HU"], "goals": ["abroad"] },
       "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
       "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
-      "link": "https://ielts.org",
-      "demo": { "en": "IELTS 5.5", "ru": "IELTS 5.5", "kk": "IELTS 5.5" }
+      "link": "https://ielts.org"
     },
     {
       "id": "language-start-kr",
@@ -752,8 +750,7 @@
       "for": { "countries": ["KR"], "goals": ["abroad"] },
       "title": { "en": "Take TOPIK", "ru": "Сдай TOPIK", "kk": "TOPIK тапсыр" },
       "text": { "en": "The exam is held only a few times a year, and registration closes early. For programmes in English take IELTS or TOEFL.", "ru": "Экзамен проводят всего несколько раз в год, а регистрация закрывается рано. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Емтихан жылына бірнеше рет қана өтеді, ал тіркеу ерте жабылады. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
-      "link": "https://www.topik.go.kr",
-      "demo": { "en": "TOPIK level 4", "ru": "TOPIK 4 уровня", "kk": "TOPIK 4-деңгей" }
+      "link": "https://www.topik.go.kr"
     },
     {
       "id": "language-start-cz",
@@ -778,8 +775,7 @@
       "for": { "countries": ["CZ"], "goals": ["abroad"] },
       "title": { "en": "Take a Czech language exam", "ru": "Сдай экзамен по чешскому", "kk": "Чех тілінен емтихан тапсыр" },
       "text": { "en": "Each faculty decides which certificate it accepts, so check first. If your level is below B2, plan a preparatory year. For programmes in English take IELTS or TOEFL.", "ru": "Каждый факультет сам решает, какой сертификат принимает, поэтому сначала проверь. Если уровень ниже B2, запланируй подготовительный год. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Қай сертификатты қабылдайтынын әр факультет өзі шешеді, сондықтан алдымен тексер. Деңгейің B2-ден төмен болса, дайындық жылын жоспарла. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
-      "link": "https://ujop.cuni.cz/UJOPEN-1.html",
-      "demo": { "en": "Czech B2", "ru": "Чешский B2", "kk": "Чех тілі B2" }
+      "link": "https://ujop.cuni.cz/UJOPEN-1.html"
     },
     {
       "id": "language-start-cn",
@@ -817,8 +813,7 @@
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Take the SAT", "ru": "Сдай SAT", "kk": "SAT тапсыр" },
       "text": { "en": "It tests reading and maths in English. Practise for free in the official Bluebook app. Register early: there are few places in Kazakhstan.", "ru": "Он проверяет чтение и математику на английском. Тренируйся бесплатно в официальном приложении Bluebook. Записывайся рано: мест в Казахстане мало.", "kk": "Ол ағылшын тіліндегі оқу мен математиканы тексереді. Ресми Bluebook қосымшасында тегін жаттық. Ерте тіркел: Қазақстанда орын аз." },
-      "link": "https://satsuite.collegeboard.org/sat",
-      "demo": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" }
+      "link": "https://satsuite.collegeboard.org/sat"
     },
     {
       "id": "sat-china",
@@ -947,6 +942,18 @@
       "link": "https://cuni.cz/UKEN-1.html"
     },
     {
+      "id": "fund-cz-computer-science",
+      "type": "documents",
+      "when": [{ "grade": 11, "from": 12, "to": 4, "days": [null, 30], "year": 2027 }],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"], "careers": ["programmer"] },
+      "title": { "en": "Apply for the Charles University Computer Science scholarship", "ru": "Подай на стипендию Computer Science Карлова университета", "kk": "Карл университетінің Computer Science стипендиясына өтінім бер" },
+      "text": { "en": "Request references early. Send a separate application with proof of eligibility. If you are still at school, include a final-year letter and submit the diploma later.", "ru": "Заранее попроси рекомендации. Подай отдельную заявку с подтверждением требований. Если аттестата ещё нет, приложи справку об учёбе в выпускном классе и дошли аттестат после выпуска.", "kk": "Ұсыным хаттарды алдын ала сұра. Талаптарға сай екеніңді растап, бөлек өтінім бер. Аттестат әлі жоқ болса, бітіруші сыныпта оқитының туралы анықтама беріп, аттестатты кейін жібер." },
+      "dated": true,
+      "dates": { "source": "https://www.mff.cuni.cz/en/admissions/scholarships/cstf-scholarships-2027", "checked": "2026-12-16" },
+      "link": "https://www.mff.cuni.cz/en/admissions/scholarships/cstf-scholarships-2027"
+    },
+    {
       "id": "apply-cz-economics",
       "type": "documents",
       "when": [
@@ -992,8 +999,7 @@
       "for": { "goals": ["abroad"], "countries": ["CZ"] },
       "title": { "en": "Plan your living costs in Czechia", "ru": "Рассчитай расходы на жизнь в Чехии", "kk": "Чехиядағы күнделікті шығынды есепте" },
       "text": { "en": "Free study in Czech does not include housing and food. Count the monthly budget, apply for a dormitory and prepare proof of money for the visa.", "ru": "Бесплатная учёба на чешском не включает жильё и еду. Посчитай месячный бюджет, подай на общежитие и подготовь подтверждение денег для визы.", "kk": "Чех тіліндегі тегін оқу тұрғын үй мен тамақты қамтымайды. Айлық бюджетті есептеп, жатақханаға өтініш бер және визаға қаражат туралы растама дайында." },
-      "link": "https://cuni.cz/UKEN-1.html",
-      "demo": { "en": "About 600-800 EUR a month", "ru": "Около 600-800 € в месяц", "kk": "Айына шамамен 600-800 €" }
+      "link": "https://cuni.cz/UKEN-1.html"
     },
     {
       "id": "exam-cz",
@@ -1291,24 +1297,6 @@
     },
     {
       "text": { "en": "Republican contest of research projects", "ru": "Республиканский конкурс научных проектов", "kk": "Республикалық ғылыми жобалар байқауы" }
-    }
-  ],
-  "minScores": [
-    {
-      "careers": ["teacher", "lawyer"],
-      "demo": { "en": "75 of 140", "ru": "75 из 140", "kk": "140-тан 75" }
-    },
-    {
-      "careers": ["doctor", "nurse"],
-      "demo": { "en": "70 of 140", "ru": "70 из 140", "kk": "140-тан 70" }
-    },
-    {
-      "careers": ["programmer", "civil-engineer", "economist", "psychologist"],
-      "demo": { "en": "50 of 140; national universities 65", "ru": "50 из 140; национальные вузы 65", "kk": "140-тан 50; ұлттық университеттер 65" }
-    },
-    {
-      "careers": ["architect", "journalist"],
-      "demo": { "en": "50 together with the creative exams; national universities 65", "ru": "50 вместе с творческими экзаменами; национальные вузы 65", "kk": "шығармашылық емтихандармен бірге 50; ұлттық университеттер 65" }
     }
   ],
   "bolashak": {

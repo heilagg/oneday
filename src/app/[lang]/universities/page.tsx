@@ -1,3 +1,4 @@
+import { getPairs, getSchools } from "@/lib/programmes";
 import type { Metadata } from "next";
 import { PageTitle } from "@/components/PageTitle";
 import { UniversityList } from "@/components/UniversityList";
@@ -20,14 +21,13 @@ export default async function UniversitiesPage({ params }: Props) {
       <PageTitle title={t.universities.title} lead={t.universities.lead} />
       <UniversityList
         labels={{ all, kz, abroad }}
-        items={universities.map((u) => ({
-          id: u.id,
-          href: `/${lang}/universities/${u.id}`,
-          name: u.name[lang],
+        lang={lang}
+        schools={getSchools(lang)}
+        pairs={getPairs(lang)}
+        descriptions={Object.fromEntries(universities.map(u => [u.id, {
           place: `${u.city[lang]}, ${countries[u.country]}`,
           about: u.about[lang],
-          abroad: u.country !== "KZ",
-        }))}
+        }]))}
       />
     </>
   );

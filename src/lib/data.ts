@@ -25,11 +25,10 @@ export type Career = {
 export type AdmissionStep = {
   type: StepType;
   text: Localized;
-  /** Example value. Missing when the step has an entry in the deadlines. */
-  demoTiming?: Localized;
 };
 
 export type Deadline = {
+  programmeIds?: string[];
   label: Localized;
   certainty: Certainty;
   /** Missing when the date is unknown. */
@@ -49,8 +48,6 @@ export type University = {
   name: Localized;
   city: Localized;
   about: Localized;
-  /** Example values only. Always shown with a "demo" label. */
-  demo: { tuition: Localized; score: Localized };
   /** Missing for universities that only follow the general rules of Kazakhstan. */
   deadlines?: Deadline[];
   admissionSteps?: AdmissionStep[];

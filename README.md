@@ -3,7 +3,7 @@
 A career and university guide for students in grades 9-11 in Kazakhstan, in English, Russian and Kazakh.
 Built for **Ryze Hacks 2026**, Accessible Education track.
 
-> **Tuition fees and scores are examples for the prototype.** Values with the "example" label are samples. Do not use them to plan a real application.
+> **2027/28 admissions.** University cards show selected programmes and groups for school leavers from Kazakhstan. Each fee or score links to its source. Earlier intakes and undated figures are for reference only. Grant eligibility and historical cutoffs are separate fields.
 > **Dates are real only when they have a source link.** They were compared with official pages on 16 December 2026 for students who finish school in 2027. Where nothing is announced, the site says "No date yet".
 > University names, career descriptions, UNT profile subject pairs and the general admission steps are based on real information, but rules change every year: always check official websites.
 
@@ -12,6 +12,8 @@ Built for **Ryze Hacks 2026**, Accessible Education track.
 Students in Kazakhstan choose a major at 15-17, often without knowing what the job looks like. Information about careers, UNT (the national entrance test) subjects and admission, especially abroad, is scattered across many websites and often exists in only one language.
 
 ## Features
+
+- **Student account.** Register with a nickname and email, verify the address and sign in. Save universities, programmes, the last 100 distinct consecutive UNT results and up to 60 career or programme roadmaps. Check off preparation tasks and documents. A saved programme plan keeps its own score snapshot until explicitly updated. The separate comparison list and guest document checklists remain browser-local.
 
 - **One day in a career.** Pick one of 10 careers and live through a working day. Short stories have 5-6 situations and take about 5 minutes. Every career also has a long day: 35 situations, small tasks and decisions that come back later, about 30 minutes, with progress saved in the browser. The day is a small pixel-art game on one screen, with no scrolling: people talk in speech bubbles and answer your choices, patient cards and documents can be picked up and read, and objects in the room can be examined. Every choice shows what happened next and an honest detail about the job. At the end you see your strengths, whether the career suits you, and what to read or improve.
 - **Personal admission roadmap.** Pick your grade (9, 10 or 11) and goal (state grant, paid study or study abroad) and get a month-by-month timeline from today to enrolment: subjects to improve, olympiads, exams, applications, scholarships and a document checklist. Every date says how certain it is and links to its source. Missed tasks move to "catch up now", and missed deadlines get a warning. The plan is shareable by link.
@@ -22,18 +24,28 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 
 ## Tech stack
 
-Next.js (App Router), TypeScript, Tailwind CSS and Canvas. All content is stored in local JSON files, there is no database.
+Next.js (App Router), TypeScript, Tailwind CSS and Canvas. Catalogue content lives in JSON and TypeScript. Better Auth and PostgreSQL store accounts, sessions and student records.
 
 ## Run locally
 
-You need Node.js 20.9 or newer.
+Use Node.js 22.18+ and PostgreSQL tools (initdb and pg_ctl on PATH). On first setup with no existing .env.local, run the following in a private working directory.
 
 ```bash
 npm install
+npm run db:init
 npm run dev
 ```
 
-Open http://localhost:3000. The site needs no API keys or environment variables, so it can be deployed on Vercel as is.
+Open http://localhost:3000/ru/account. Local registration and password reset write a private test message to `.oneday/mail/`. Open the link from the latest matching text file in your browser. Verification links expire in an hour and reset links after 15 minutes. Keep that directory, logs and .env.local private. Do not use real student data in development.
+
+The database runs independently of Next.js. Use `npm run db:stop` to shut it down and `npm run db:start` after a reboot. The private cluster uses a Unix socket in .oneday, SCRAM and a separate database operator role. For updates run `npm run db:migrate`. Run `node --test tests/*.test.mjs` for unit tests. With the local server running, `node --env-file=.env.local tests/account.mjs` checks signup, verification, account isolation, conflicts, recovery and sign-out with temporary records. Repeated runs share local rate limits.
+
+## Production setup
+
+1. Provision a dedicated PostgreSQL database, encrypted backups and a non-owner login named `oneday_app` without administrative privileges. Run `npm run db:migrate` in a migration job with `MIGRATION_DATABASE_URL` set to the schema owner connection with TLS certificate validation. Keep the migration credentials out of the app environment.
+2. Set `DATABASE_URL` for oneday_app with a trusted TLS certificate, `BETTER_AUTH_URL` to the HTTPS origin without a trailing slash, and `BETTER_AUTH_SECRET` to a fresh cryptographically random secret (at least 32 random bytes). Configure `RESEND_API_KEY` and `MAIL_FROM` using a verified sender. Keep all variables server-side. Never upload .oneday or .env.local. Build and run with `npm run build` and `npm start`.
+3. Terminate HTTPS at a trusted proxy, restrict direct access to the app, and have the proxy overwrite X-Real-IP with the connecting client IP for rate limiting. Exclude auth URLs, tokens, credentials, cookies and request bodies from logs and analytics. Enable HSTS at the proxy. Prevent CDN caching of /api/* and reset callbacks.
+4. Verify delivery, session revocation, backups and restore in staging. Before collecting real student information, have the operator review hosting location, email processing, applicable consent and retention requirements, account deletion procedures and security controls. This repository does not certify compliance.
 
 ## How the roadmap works
 
@@ -42,6 +54,14 @@ The roadmap is rule-based: the same answers on the same day always give the same
 1. `src/data/roadmap.json` holds about 80 tasks. Each has a type (study, exam, documents), the grades, months and, if known, days when it is relevant, and conditions: goal, country, career, subject or creative programme.
 2. `src/lib/roadmap.ts` picks the tasks for a career when the page is built.
 3. `src/lib/timeline.ts` applies the grade, goal and country in the browser and places tasks on the timeline from today.
+
+### Choosing and comparing programmes
+
+Filter the university catalogue by a UNT subject pair, creative exams or separate admission. Each university also has a programme selector. The URL retains the profile and selected programme across language changes. Up to four comparison choices are saved locally using university and programme IDs, independent of language.
+
+### Updating university cards
+
+Edit `src/data/admissions.ts` to update programme fees and thresholds. Keep programme IDs stable within each university. The profile field determines the subject filter. Set programmeIds on dates or notes that apply only to certain programmes. An empty list keeps a general notice out of individual selections. Each reference uses the first calendar year of the intake or null when the source provides no year. Override feeRef per programme where necessary. Preserve the original billing period, currency and applicant category. Leave missing values undefined. Use result and rural only for completed grant competitions. Update individual deadlines in `universities.json`, related tasks in `roadmap.json` and annual national rules in `admission-rules.json`.
 
 ### How dates work
 
