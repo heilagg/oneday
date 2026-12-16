@@ -501,8 +501,8 @@
         },
         "details": [
           {
-            "x": 290,
-            "y": 560,
+            "x": 176,
+            "y": 660,
             "text": {
               "en": "An old swing. Its squeak can be heard on the fifth floor, and everybody is used to it.",
               "ru": "Старые качели. Их скрип слышно на пятом этаже, и все к нему привыкли.",
@@ -510,8 +510,8 @@
             }
           },
           {
-            "x": 1240,
-            "y": 520,
+            "x": 1388,
+            "y": 700,
             "text": {
               "en": "A round bench under a tree. Before drawing, an architect looks where people already sit.",
               "ru": "Круглая скамейка под деревом. Прежде чем рисовать, архитектор смотрит, где люди уже сидят.",
@@ -753,8 +753,8 @@
         },
         "details": [
           {
-            "x": 320,
-            "y": 400,
+            "x": 267,
+            "y": 565,
             "text": {
               "en": "Helmets. There is always a spare one for a guest: without it nobody goes onto the site.",
               "ru": "Каски. Для гостя всегда есть запасная: без неё на площадку не пускают.",
@@ -762,7 +762,7 @@
             }
           },
           {
-            "x": 1240,
+            "x": 1215,
             "y": 540,
             "text": {
               "en": "A kettle and drawings. Half of the disputes on a building site are settled here.",
@@ -877,7 +877,7 @@
         "details": [
           {
             "x": 770,
-            "y": 570,
+            "y": 585,
             "text": {
               "en": "Sewing machines. In a labour dispute a lawyer needs to know how a working day really goes.",
               "ru": "Швейные машинки. В трудовом споре юристу нужно знать, как на самом деле проходит рабочий день.",
@@ -885,8 +885,8 @@
             }
           },
           {
-            "x": 300,
-            "y": 520,
+            "x": 320,
+            "y": 560,
             "text": {
               "en": "An unfinished dress. Every seam was made by somebody's hands.",
               "ru": "Незаконченное платье. Каждый шов здесь сделан чьими-то руками.",
@@ -1003,8 +1003,8 @@
         },
         "details": [
           {
-            "x": 770,
-            "y": 520,
+            "x": 701,
+            "y": 650,
             "text": {
               "en": "The bus stop. An economist can count people here for an hour, and it will also be work.",
               "ru": "Остановка. Экономист может час считать здесь людей, и это тоже будет работа.",
@@ -1012,8 +1012,8 @@
             }
           },
           {
-            "x": 1220,
-            "y": 520,
+            "x": 1223,
+            "y": 620,
             "text": {
               "en": "A city bus. Fuel, repairs, the driver's pay: the ticket has to cover a lot.",
               "ru": "Городской автобус. Топливо, ремонт, зарплата водителя: билет должен покрыть многое.",
@@ -1126,8 +1126,8 @@
         },
         "details": [
           {
-            "x": 1230,
-            "y": 560,
+            "x": 1219,
+            "y": 575,
             "text": {
               "en": "The fish tank. Children come to say good morning to the fish before the injections.",
               "ru": "Аквариум. Перед уколами дети приходят пожелать рыбкам доброго утра.",
@@ -1135,8 +1135,8 @@
             }
           },
           {
-            "x": 290,
-            "y": 620,
+            "x": 333,
+            "y": 670,
             "text": {
               "en": "A wheelchair. On the day of discharge even those who can walk ask for a ride in it.",
               "ru": "Кресло-каталка. В день выписки прокатиться на нём просят даже те, кто ходит сам.",
@@ -1253,7 +1253,7 @@
         "details": [
           {
             "x": 770,
-            "y": 600,
+            "y": 590,
             "text": {
               "en": "Two telephones. Here people are listened to, and nobody asks for their full name.",
               "ru": "Два телефона. Здесь слушают и не спрашивают фамилию.",
@@ -1261,8 +1261,8 @@
             }
           },
           {
-            "x": 1230,
-            "y": 420,
+            "x": 1221,
+            "y": 450,
             "text": {
               "en": "Paper notes with useful phrases. The most popular one is: \"I am listening\".",
               "ru": "Листочки с полезными фразами. Самая популярная: «Я слушаю».",
