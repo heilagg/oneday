@@ -13,7 +13,14 @@
     "careersTitle": "Compare 10 careers",
     "careersText": "What people really do at work and which UNT subjects you need.",
     "universitiesTitle": "Find a university",
-    "universitiesText": "8 universities in Kazakhstan and 5 abroad, with step-by-step admission plans."
+    "universitiesText": "8 universities in Kazakhstan and 5 abroad, with step-by-step admission plans.",
+    "start": "Where to start",
+    "testTitle": "Not sure what to become?",
+    "testText": "A 15-minute test: interests, real successes, short tasks, values and conditions.",
+    "trainerTitle": "Prepare for the UNT",
+    "trainerText": "Mathematical literacy, reading literacy and history of Kazakhstan with explanations and mock tests.",
+    "calcTitle": "Check your score",
+    "calcText": "See which programmes your UNT score is enough for and build an admission plan."
   },
   "careers": {
     "title": "Careers",

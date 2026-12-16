@@ -53,3 +53,4 @@ CLAUDE.md
 
 # Private local PostgreSQL cluster and development mail
 /.oneday/
+!.env.example
