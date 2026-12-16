@@ -627,8 +627,8 @@
         },
         "details": [
           {
-            "x": 770,
-            "y": 560,
+            "x": 780,
+            "y": 625,
             "text": {
               "en": "The bus is stuck in the snow. A journalist first asks whether there is anyone inside, and only then films.",
               "ru": "Автобус застрял в снегу. Журналист сначала спрашивает, есть ли кто внутри, и только потом снимает.",
@@ -636,8 +636,8 @@
             }
           },
           {
-            "x": 1230,
-            "y": 480,
+            "x": 1185,
+            "y": 475,
             "text": {
               "en": "A street lamp. In a storm it gets dark early, and the picture needs light.",
               "ru": "Уличный фонарь. В метель темнеет рано, а для съёмки нужен свет.",
