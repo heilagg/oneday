@@ -13,13 +13,22 @@ type Conditions = {
   creative?: boolean;
 };
 
+/** Where the days in "when" come from. Shown only when the days are confirmed or set by rules. */
+type Dates<Text> = {
+  source: string;
+  /** The day we compared the dates with the source, YYYY-MM-DD. */
+  checked: string;
+  /** Closing time in Astana. */
+  time?: string;
+  details?: Text;
+};
+
 type RoadmapData = {
-  tasks: (Pick<Task, "id" | "type" | "when" | "ifMissed"> & {
+  tasks: (Pick<Task, "id" | "type" | "when" | "ifMissed" | "dated"> & {
     for?: Conditions;
     title: Localized;
     text: Localized;
-    /** The dates change every year, so the page asks to check them. */
-    approx?: boolean;
+    dates?: Dates<Localized>;
     link?: string;
     show?: "subjects" | "contests" | "minScore";
     /** Example value only. Always shown with an "example" label. */
@@ -39,7 +48,7 @@ export type RoadmapTask = Task & {
   title: string;
   text: string;
   list?: string[];
-  approx?: boolean;
+  dates?: Dates<string>;
   link?: string;
   demo?: string;
   minScore?: string;
@@ -76,7 +85,8 @@ export function getRoadmap(career: Career, lang: Lang) {
       countries: task.for?.countries,
       title: task.title[lang],
       text: task.text[lang],
-      approx: task.approx,
+      dated: task.dated,
+      dates: task.dates && { ...task.dates, details: task.dates.details?.[lang] },
       link: task.link,
       demo: task.demo?.[lang],
       list: task.show && lists[task.show],

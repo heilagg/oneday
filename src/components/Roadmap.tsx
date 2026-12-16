@@ -10,12 +10,14 @@ import {
   GOALS,
   GRADES,
   matchesChoice,
+  type Certainty,
   type Choice,
   type Entry,
   type Period,
   type TaskType,
 } from "@/lib/timeline";
 import { Checklist } from "./Checklist";
+import { DateSource } from "./DateSource";
 
 type Labels = Dictionary["roadmap"];
 type Props = {
@@ -34,16 +36,36 @@ const externalLink = "inline-block py-2 font-semibold text-brand hover:underline
 
 // The server does not know the visitor's date, so the plan is drawn only in the browser.
 const subscribe = () => () => {};
-const getMonth = () => {
-  const now = new Date();
-  return now.getFullYear() * 12 + now.getMonth();
-};
+const getToday = () => new Date().toDateString();
 
 const capitalize = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 
+const fill = (template: string, values: Record<string, string | number>) =>
+  template.replace(/\{(\w+)\}/g, (_, name) => String(values[name]));
+
 // Month names come from our dictionary: some browsers have none for Kazakh.
-const periodText = ({ from, to }: Period, { months }: Labels) =>
+const monthsText = ({ from, to }: Period, { months }: Labels) =>
   from === to ? months[from - 1] : `${months[from - 1]} - ${months[to - 1]}`;
+
+/** "13 - 20 July", "by 15 May 2027", "from 12 October 2026" or just the months when no day is known. */
+function periodText({ period, year, certainty }: Entry<RoadmapTask>, t: Labels, time?: string) {
+  const { from, to, days } = period;
+  const { dates } = t;
+  // Dates set by rules are the same every year, so a year is shown only for announced ones.
+  const withYear = (text: string, y = year) =>
+    certainty === "confirmed" ? fill(dates.withYear, { date: text, year: y }) : text;
+  const day = (d: number, month: number) => `${d} ${dates.monthsOf[month - 1]}`;
+
+  if (!days) {
+    return certainty === "unknown" ? fill(dates.guide, { months: monthsText(period, t) }) : withYear(monthsText(period, t));
+  }
+  const [first, last] = days;
+  if (last === null) return fill(dates.from, { date: withYear(day(first ?? 1, from), from > to ? year - 1 : year) });
+  const end = withYear(first === null || from !== to ? day(last, to) : `${first} - ${day(last, to)}`);
+  const text =
+    first === null ? fill(dates.until, { date: end }) : from === to ? end : `${day(first, from)} - ${end}`;
+  return time ? `${text}, ${fill(dates.time, { time })}` : text;
+}
 
 /** Reads the answers from the URL, so a plan can be shared and survives a language change. */
 function useChoice(countries: string[]): Partial<Choice> {
@@ -64,7 +86,7 @@ function choose(name: string, value: string) {
 }
 
 export function Roadmap({ t, countryNames, careerId, tasks, checklist, bolashak, universities }: Props) {
-  const month = useSyncExternalStore(subscribe, getMonth, () => null);
+  const today = useSyncExternalStore(subscribe, getToday, () => null);
   const countries = [...new Set(universities.map((u) => u.country))].filter((code) => code !== "KZ");
   const { grade, goal, country } = useChoice(countries);
   const ready = grade && goal && (goal !== "abroad" || country);
@@ -94,13 +116,13 @@ export function Roadmap({ t, countryNames, careerId, tasks, checklist, bolashak,
         )}
       </div>
 
-      {month === null || !ready ? (
+      {today === null || !ready ? (
         <p className="mt-10 text-center text-lg text-muted">{t.choose}</p>
       ) : (
         <Plan
           key={`${grade}-${goal}-${country}`}
           choice={{ grade, goal, country }}
-          today={{ year: Math.floor(month / 12), month: (month % 12) + 1 }}
+          today={new Date(today)}
           {...{ t, careerId, tasks, checklist, bolashak, universities }}
         />
       )}
@@ -138,15 +160,19 @@ function Question({ label, name, value, options }: QuestionProps) {
   );
 }
 
-type PlanProps = Omit<Props, "countryNames"> & { choice: Choice; today: { year: number; month: number } };
+type PlanProps = Omit<Props, "countryNames"> & { choice: Choice; today: Date };
 
 function Plan({ t, careerId, choice, today, tasks, checklist, bolashak, universities }: PlanProps) {
-  const months = buildTimeline(tasks, choice, today);
+  const months = buildTimeline(tasks, choice, {
+    year: today.getFullYear(),
+    month: today.getMonth() + 1,
+    day: today.getDate(),
+  });
   const target = choice.goal === "abroad" ? choice.country : "KZ";
 
   return (
     <div className="rise">
-      <section className="mt-8">
+      <section id="where" className="mt-8">
         <h2 className="font-bold">{t.where}</h2>
         <ul className="mt-2 flex flex-wrap gap-x-5">
           {universities
@@ -233,7 +259,16 @@ function TypeTag({ type, t }: { type: TaskType; t: Labels }) {
 
 type TaskCardProps = { entry: Entry<RoadmapTask>; isPaid: boolean; t: Labels };
 
-function TaskCard({ entry: { task, period, status, repeated }, isPaid, t }: TaskCardProps) {
+const CERTAINTY_STYLE: Record<Certainty, string> = {
+  confirmed: "bg-brand text-white",
+  annual: "bg-mist text-ink",
+  unknown: "bg-sun-soft text-ink",
+};
+
+function TaskCard({ entry, isPaid, t }: TaskCardProps) {
+  const { task, certainty, status, repeated } = entry;
+  const known = certainty === "confirmed" || certainty === "annual";
+  const when = periodText(entry, t, task.dates?.time);
   const exampleTag = (
     <span className="rounded bg-sun-soft px-1.5 py-0.5 text-xs font-semibold whitespace-nowrap">{t.example}</span>
   );
@@ -245,9 +280,13 @@ function TaskCard({ entry: { task, period, status, repeated }, isPaid, t }: Task
         {status === "catch-up" ? (
           <span className="font-bold text-ink">{t.catchUp}</span>
         ) : (
-          <span>
-            {repeated ? `${t.again}: ${periodText(period, t)}` : capitalize(periodText(period, t))}
-            {task.approx && ` (${t.approx})`}
+          <span className={known ? "font-bold text-ink" : undefined}>
+            {repeated ? `${t.again}: ${when}` : capitalize(when)}
+          </span>
+        )}
+        {certainty && (
+          <span className={`rounded px-1.5 py-0.5 text-xs font-semibold ${CERTAINTY_STYLE[certainty]}`}>
+            {t.dates.certainty[certainty]}
           </span>
         )}
       </div>
@@ -256,8 +295,11 @@ function TaskCard({ entry: { task, period, status, repeated }, isPaid, t }: Task
       {/* A task that continues in the next grade was already explained above. */}
       {!repeated && (
         <>
-          {status === "late" && <p className="mt-2 rounded-xl bg-sun-soft p-3 font-semibold">{t.late}</p>}
+          {status === "late" && certainty && (
+            <p className="mt-2 rounded-xl bg-sun-soft p-3 font-semibold">{t.dates.over[certainty]}</p>
+          )}
           <p className="mt-1 leading-relaxed">{task.text}</p>
+          {known && task.dates?.details && <p className="mt-2 rounded-xl bg-mist p-3">{task.dates.details}</p>}
           {task.list && (
             <ul className="mt-2 list-disc space-y-1 pl-5 marker:text-brand">
               {task.list.map((item) => (
@@ -275,9 +317,17 @@ function TaskCard({ entry: { task, period, status, repeated }, isPaid, t }: Task
               {isPaid ? t.minScorePaid : t.minScore}: <strong>{task.minScore}</strong> {exampleTag}
             </p>
           )}
-          {task.link && (
+          {known && task.dates && (
+            <DateSource href={task.dates.source} checked={task.dates.checked} labels={t.dates} />
+          )}
+          {task.link && task.link !== (known && task.dates?.source) && (
             <a href={task.link} target="_blank" rel="noreferrer" className={externalLink}>
-              {task.approx ? t.checkDates : t.source} ↗
+              {certainty === "unknown" ? t.checkDates : t.source} ↗
+            </a>
+          )}
+          {certainty === "unknown" && !task.link && (
+            <a href="#where" className={externalLink}>
+              {t.dates.seeUniversities} ↑
             </a>
           )}
         </>

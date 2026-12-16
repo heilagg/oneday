@@ -35,7 +35,7 @@
       "for": { "creative": false },
       "title": { "en": "Take part in the school and district olympiads", "ru": "Участвуй в школьном и районном этапах олимпиад", "kk": "Олимпиаданың мектеп және аудан кезеңдеріне қатыс" },
       "text": { "en": "Ask your subject teacher to sign you up. Winners of the republican olympiad get an advantage for a grant when scores are equal, and prize-winners of listed international olympiads can get a grant without the competition. The olympiad subject must match the specialty. For a university abroad it makes your application stronger.", "ru": "Попроси учителя-предметника записать тебя. Победители республиканской олимпиады получают преимущество на грант при равных баллах, а призёры международных олимпиад из официального списка могут получить грант без конкурса. Предмет олимпиады должен подходить к специальности. Для вуза за границей это усилит заявку.", "kk": "Пән мұғалімінен сені тіркеуін сұра. Республикалық олимпиада жеңімпаздары балл тең болғанда грантқа басымдық алады, ал ресми тізімдегі халықаралық олимпиада жүлдегерлері грантты конкурссыз ала алады. Олимпиада пәні мамандыққа сай болуы керек. Шетелдік университет үшін бұл өтінішіңді күшейтеді." },
-      "approx": true,
+      "dated": true,
       "link": "https://daryn.kz",
       "show": "contests"
     },
@@ -51,7 +51,7 @@
       "for": { "creative": false },
       "title": { "en": "Regional and final olympiad stages", "ru": "Областной и заключительный этапы олимпиад", "kk": "Олимпиаданың облыстық және қорытынды кезеңдері" },
       "text": { "en": "If you passed the district stage, agree with your teacher on extra training. If not, take part in a project contest: it trains the same skills.", "ru": "Если районный этап пройден, договорись с учителем о дополнительной подготовке. Если нет, попробуй конкурс научных проектов: он развивает те же навыки.", "kk": "Аудандық кезеңнен өтсең, мұғаліммен қосымша дайындық туралы келіс. Өтпесең, ғылыми жобалар байқауына қатыс: ол да сол дағдыларды дамытады." },
-      "approx": true,
+      "dated": true,
       "link": "https://daryn.kz"
     },
     {
@@ -66,7 +66,7 @@
       "for": { "creative": true },
       "title": { "en": "Join a creative contest", "ru": "Участвуй в творческом конкурсе", "kk": "Шығармашылық байқауға қатыс" },
       "text": { "en": "A diploma is good, but a finished work for your portfolio is even better. Where to look:", "ru": "Диплом - это хорошо, но готовая работа для портфолио ещё лучше. Где искать:", "kk": "Диплом - жақсы, ал портфолиоға дайын жұмыс одан да жақсы. Қайдан іздеуге болады:" },
-      "approx": true,
+      "dated": true,
       "link": "https://daryn.kz",
       "show": "contests"
     },
@@ -79,7 +79,7 @@
       "ifMissed": "skip",
       "title": { "en": "Pass the final school exams and get your certificate", "ru": "Сдай выпускные экзамены и получи аттестат", "kk": "Мектептің қорытынды емтихандарын тапсырып, аттестат ал" },
       "text": { "en": "Good grades matter: if two people have the same score, the average mark in the certificate can decide who gets the grant. Universities abroad look at grades too.", "ru": "Оценки важны: при равных баллах грант может достаться тому, у кого выше средний балл аттестата. Зарубежные вузы тоже смотрят на оценки.", "kk": "Баға маңызды: балл тең болса, грант аттестатының орташа балы жоғары адамға берілуі мүмкін. Шетелдік университеттер де бағаларға қарайды." },
-      "approx": true
+      "dated": true
     },
     {
       "id": "creative-prep-architect",
@@ -117,7 +117,7 @@
       "for": { "goals": ["grant", "paid"], "creative": true },
       "title": { "en": "Register for the creative exam", "ru": "Подай заявление на творческий экзамен", "kk": "Шығармашылық емтиханға өтініш бер" },
       "text": { "en": "You apply at the university itself. The grant competition has an earlier deadline than paid study. For a grant, you take part with the results of the university where you took the exam.", "ru": "Заявление подают в сам вуз. Для конкурса на грант срок раньше, чем для платного. На грант ты идёшь с результатом того вуза, где сдаёшь экзамен.", "kk": "Өтініш университеттің өзіне беріледі. Грант конкурсы үшін мерзім ақылы оқуға қарағанда ертерек. Грантқа емтихан тапсырған университетіңнің нәтижесімен қатысасың." },
-      "approx": true,
+      "dated": true,
       "demo": { "en": "Grant: 20 June - 7 July. Paid: until 10 August", "ru": "Грант: 20 июня - 7 июля. Платное: до 10 августа", "kk": "Грант: 20 маусым - 7 шілде. Ақылы: 10 тамызға дейін" }
     },
     {
@@ -130,7 +130,7 @@
       "for": { "goals": ["grant", "paid"], "creative": true },
       "title": { "en": "Take two creative exams", "ru": "Сдай два творческих экзамена", "kk": "Екі шығармашылық емтихан тапсыр" },
       "text": { "en": "Bring your ID and the materials from the university's list. If you want a grant, take the exams in July, before the competition closes.", "ru": "Возьми удостоверение и материалы из списка вуза. Если хочешь на грант, сдавай в июле, до конца приёма на конкурс.", "kk": "Жеке куәлігіңді және университет тізіміндегі құралдарды ал. Грант алғың келсе, конкурсқа қабылдау біткенше, шілдеде тапсыр." },
-      "approx": true,
+      "dated": true,
       "demo": { "en": "Grant: 7-20 July. Paid: until 15 August", "ru": "Грант: 7-20 июля. Платное: до 15 августа", "kk": "Грант: 7-20 шілде. Ақылы: 15 тамызға дейін" }
     },
     {
@@ -215,7 +215,7 @@
       "for": { "goals": ["grant", "paid"] },
       "title": { "en": "Register for the January UNT as a rehearsal", "ru": "Запишись на январское ЕНТ как на репетицию", "kk": "Қаңтардағы ҰБТ-ға жаттығу ретінде тіркел" },
       "text": { "en": "It is the same test in real conditions. The result works for paid study, but not for the state grant: the grant needs the main UNT in May-July.", "ru": "Это тот же тест в настоящих условиях. Результат подходит для платного, но не для гранта: для гранта нужно основное ЕНТ в мае-июле.", "kk": "Бұл - нағыз жағдайдағы сол тест. Нәтижесі ақылы оқуға жарайды, бірақ грантқа жарамайды: грант үшін мамыр-шілдедегі негізгі ҰБТ керек." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "demo": { "en": "Registration 20-30 December, test from 10 January", "ru": "Регистрация 20-30 декабря, тест с 10 января", "kk": "Тіркеу 20-30 желтоқсан, тест 10 қаңтардан" }
     },
@@ -229,7 +229,7 @@
       "for": { "goals": ["paid"] },
       "title": { "en": "Try the March UNT", "ru": "Попробуй мартовское ЕНТ", "kk": "Наурыздағы ҰБТ-ны тапсырып көр" },
       "text": { "en": "If the score is enough for your university, half the work for paid study is done. If not, you still have the main UNT.", "ru": "Если балла хватит для твоего вуза, половина дела для платного сделана. Если нет, впереди ещё основное ЕНТ.", "kk": "Балың таңдаған университетіңе жетсе, ақылы оқуға қажет істің жартысы бітті. Жетпесе, алда әлі негізгі ҰБТ бар." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "demo": { "en": "Registration 15-25 February, test in March", "ru": "Регистрация 15-25 февраля, тест в марте", "kk": "Тіркеу 15-25 ақпан, тест наурызда" }
     },
@@ -243,7 +243,7 @@
       "for": { "goals": ["grant", "paid"], "creative": false },
       "title": { "en": "Register for the main UNT", "ru": "Зарегистрируйся на основное ЕНТ", "kk": "Негізгі ҰБТ-ға тіркел" },
       "text": { "en": "Register in your account on testcenter.kz. Check the subject pair twice: it has to match your specialty. Do not leave it to the last day.", "ru": "Регистрация в личном кабинете на testcenter.kz. Дважды проверь пару предметов: она должна подходить к специальности. Не оставляй на последний день.", "kk": "Тіркеу testcenter.kz сайтындағы жеке кабинетте. Пәндер жұбын екі рет тексер: ол мамандығыңа сай болуы керек. Соңғы күнге қалдырма." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
     },
@@ -257,7 +257,7 @@
       "for": { "goals": ["grant", "paid"], "creative": true },
       "title": { "en": "Register for the main UNT", "ru": "Зарегистрируйся на основное ЕНТ", "kk": "Негізгі ҰБТ-ға тіркел" },
       "text": { "en": "Register in your account on testcenter.kz and choose the creative track: History of Kazakhstan and Reading literacy. Do not leave it to the last day.", "ru": "Регистрация в личном кабинете на testcenter.kz. Выбери творческое направление: история Казахстана и грамотность чтения. Не оставляй на последний день.", "kk": "Тіркеу testcenter.kz сайтындағы жеке кабинетте. Шығармашылық бағытты таңда: Қазақстан тарихы мен оқу сауаттылығы. Соңғы күнге қалдырма." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
     },
@@ -271,7 +271,7 @@
       "for": { "goals": ["grant", "paid"] },
       "title": { "en": "Take the main UNT", "ru": "Сдай основное ЕНТ", "kk": "Негізгі ҰБТ тапсыр" },
       "text": { "en": "This is the result that counts for the grant. Bring your ID, and sleep well the night before. Besides the total, there is a minimum for every subject.", "ru": "Именно этот результат идёт на грант. Возьми удостоверение и выспись накануне. Кроме общего балла, есть минимум по каждому предмету.", "kk": "Грантқа дәл осы нәтиже есептеледі. Жеке куәлігіңді ал және алдын ала жақсы ұйықта. Жалпы балдан бөлек, әр пәннің өз минимумы бар." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "show": "minScore",
       "demo": { "en": "10 May - 10 July", "ru": "10 мая - 10 июля", "kk": "10 мамыр - 10 шілде" }
@@ -286,7 +286,7 @@
       "for": { "goals": ["paid"] },
       "title": { "en": "August UNT: a spare chance for paid study", "ru": "Августовское ЕНТ: запасной шанс на платное", "kk": "Тамыздағы ҰБТ: ақылы оқуға қосымша мүмкіндік" },
       "text": { "en": "Use it if your main result was not enough. It does not work for the state grant.", "ru": "Пригодится, если основного результата не хватило. Для государственного гранта не подходит.", "kk": "Негізгі нәтижең жетпесе, осыны пайдалан. Мемлекеттік грантқа жарамайды." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "demo": { "en": "10-20 August", "ru": "10-20 августа", "kk": "10-20 тамыз" }
     },
@@ -311,7 +311,7 @@
       "for": { "goals": ["grant", "paid"], "careers": ["teacher", "doctor", "nurse"] },
       "title": { "en": "Pass the special exam", "ru": "Пройди специальный экзамен", "kk": "Арнайы емтиханнан өт" },
       "text": { "en": "Register at the university. To take part in the grant competition, you need to pass before it closes in July.", "ru": "Запишись в вузе. Чтобы участвовать в конкурсе на грант, экзамен нужно пройти до конца приёма заявлений в июле.", "kk": "Университетте тіркел. Грант конкурсына қатысу үшін емтиханнан шілдеде өтініш қабылдау біткенше өту керек." },
-      "approx": true,
+      "dated": true,
       "demo": { "en": "From 20 June. Grant: until 20 July", "ru": "С 20 июня. Грант: до 20 июля", "kk": "20 маусымнан. Грант: 20 шілдеге дейін" }
     },
     {
@@ -360,7 +360,7 @@
       "for": { "goals": ["grant"] },
       "title": { "en": "Apply for the state grant", "ru": "Подай заявление на грант", "kk": "Мемлекеттік грантқа өтініш бер" },
       "text": { "en": "Apply on eGov or at the university admissions office. There is only about a week, so prepare everything before July. Keep the confirmation.", "ru": "Подай на eGov или в приёмной комиссии вуза. На это всего около недели, поэтому подготовь всё до июля. Сохрани подтверждение.", "kk": "eGov арқылы немесе университеттің қабылдау комиссиясында өтініш бер. Бұған бір аптадай ғана уақыт бар, сондықтан бәрін шілдеге дейін дайында. Растаманы сақта." },
-      "approx": true,
+      "dated": true,
       "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon",
       "demo": { "en": "13-20 July", "ru": "13-20 июля", "kk": "13-20 шілде" }
     },
@@ -374,7 +374,7 @@
       "for": { "goals": ["grant"] },
       "title": { "en": "Check the grant results", "ru": "Узнай результаты конкурса", "kk": "Конкурс нәтижесін біл" },
       "text": { "en": "If you got the grant, download the certificate. If not, do not panic: ask about university grants, local government (akimat) grants, discounts and paid study.", "ru": "Если грант твой, скачай свидетельство. Если нет, без паники: узнай о грантах самого вуза и акимата, скидках и платном обучении.", "kk": "Грант бұйырса, куәлігін жүктеп ал. Бұйырмаса, үрейленбе: университеттің және әкімдіктің гранттары, жеңілдіктер мен ақылы оқу туралы біл." },
-      "approx": true,
+      "dated": true,
       "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon",
       "demo": { "en": "Until 10 August", "ru": "До 10 августа", "kk": "10 тамызға дейін" }
     },
@@ -399,7 +399,7 @@
       "for": { "goals": ["paid"] },
       "title": { "en": "Submit documents to the university", "ru": "Подай документы в вуз", "kk": "Құжаттарыңды университетке тапсыр" },
       "text": { "en": "You can apply to several universities at once. Read the contract before signing: the price, whether it can grow and how refunds work.", "ru": "Можно подать сразу в несколько вузов. Прочитай договор до подписания: цена, может ли она расти и как возвращают деньги.", "kk": "Бірден бірнеше университетке тапсыруға болады. Шартты қол қойғанға дейін оқы: бағасы, оның өсуі мүмкін бе және ақша қалай қайтарылады." },
-      "approx": true,
+      "dated": true,
       "demo": { "en": "20 June - 25 August", "ru": "20 июня - 25 августа", "kk": "20 маусым - 25 тамыз" }
     },
     {
@@ -412,7 +412,7 @@
       "for": { "goals": ["grant", "paid"] },
       "title": { "en": "Enrolment: become a student", "ru": "Зачисление: теперь ты студент", "kk": "Қабылдау: енді сен студентсің" },
       "text": { "en": "Bring the originals to the university, sign the contract and ask about the dormitory. Without this step you are not enrolled, even with a grant.", "ru": "Отнеси оригиналы в вуз, подпиши договор и спроси об общежитии. Без этого шага тебя не зачислят, даже с грантом.", "kk": "Түпнұсқаларды университетке апарып, шартқа қол қой және жатақхана туралы сұра. Бұл қадамсыз грантың болса да, оқуға қабылданбайсың." },
-      "approx": true,
+      "dated": true,
       "demo": { "en": "Until 25 August", "ru": "До 25 августа", "kk": "25 тамызға дейін" }
     },
     {
@@ -470,7 +470,7 @@
       "for": { "goals": ["abroad"] },
       "title": { "en": "Plan B: register for the main UNT", "ru": "План Б: зарегистрируйся на основное ЕНТ", "kk": "Б жоспары: негізгі ҰБТ-ға тіркел" },
       "text": { "en": "Even if your heart is abroad, the UNT keeps the door to a Kazakh university and a grant open. It is a spare option, not a failure.", "ru": "Даже если сердце за границей, ЕНТ оставит открытой дверь в казахстанский вуз и к гранту. Это запасной вариант, а не провал.", "kk": "Жүрегің шетелде болса да, ҰБТ Қазақстандағы университет пен грантқа есікті ашық қалдырады. Бұл - сәтсіздік емес, қосалқы нұсқа." },
-      "approx": true,
+      "dated": true,
       "link": "https://testcenter.kz",
       "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
     },
@@ -484,7 +484,7 @@
       "for": { "goals": ["abroad"] },
       "title": { "en": "Apply for a student visa", "ru": "Подай на студенческую визу", "kk": "Студенттік визаға өтініш бер" },
       "text": { "en": "Do it as soon as the admission letter arrives. You usually need proof of money, housing and insurance. The steps for each university are on its card.", "ru": "Делай это сразу, как придёт письмо о зачислении. Обычно нужны подтверждение денег, жильё и страховка. Шаги для каждого вуза есть в его карточке.", "kk": "Қабылдау хаты келген бойда жаса. Әдетте қаражат туралы растама, тұрғын үй және сақтандыру керек. Әр университеттің қадамдары оның бетінде бар." },
-      "approx": true
+      "dated": true
     },
     {
       "id": "abroad-start",
@@ -496,7 +496,7 @@
       "for": { "goals": ["abroad"] },
       "title": { "en": "Arrival and enrolment: become a student", "ru": "Приезд и зачисление: теперь ты студент", "kk": "Келу және қабылдану: енді сен студентсің" },
       "text": { "en": "Take the originals of all documents in your hand luggage. In the first weeks register with the university and apply for a residence permit. Find the Kazakh students' community: they will help.", "ru": "Оригиналы всех документов вези в ручной клади. В первые недели зарегистрируйся в вузе и оформи вид на жительство. Найди сообщество казахстанских студентов: они помогут.", "kk": "Барлық құжаттың түпнұсқасын қол жүгіңде алып жүр. Алғашқы апталарда университетте тіркеліп, тұруға рұқсат рәсімде. Қазақстандық студенттер қауымын тап: олар көмектеседі." },
-      "approx": true
+      "dated": true
     },
     {
       "id": "language-start-tr",
@@ -521,7 +521,7 @@
       "for": { "countries": ["TR"], "goals": ["abroad"] },
       "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
       "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
-      "approx": true,
+      "dated": true,
       "link": "https://ielts.org",
       "demo": { "en": "IELTS 6.0", "ru": "IELTS 6.0", "kk": "IELTS 6.0" }
     },
@@ -548,7 +548,7 @@
       "for": { "countries": ["HU"], "goals": ["abroad"] },
       "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
       "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
-      "approx": true,
+      "dated": true,
       "link": "https://ielts.org",
       "demo": { "en": "IELTS 5.5", "ru": "IELTS 5.5", "kk": "IELTS 5.5" }
     },
@@ -575,7 +575,7 @@
       "for": { "countries": ["KR"], "goals": ["abroad"] },
       "title": { "en": "Take TOPIK", "ru": "Сдай TOPIK", "kk": "TOPIK тапсыр" },
       "text": { "en": "The exam is held only a few times a year, and registration closes early. For programmes in English take IELTS or TOEFL.", "ru": "Экзамен проводят всего несколько раз в год, а регистрация закрывается рано. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Емтихан жылына бірнеше рет қана өтеді, ал тіркеу ерте жабылады. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
-      "approx": true,
+      "dated": true,
       "link": "https://www.topik.go.kr",
       "demo": { "en": "TOPIK level 4", "ru": "TOPIK 4 уровня", "kk": "TOPIK 4-деңгей" }
     },
@@ -602,7 +602,7 @@
       "for": { "countries": ["CZ"], "goals": ["abroad"] },
       "title": { "en": "Take a Czech language exam", "ru": "Сдай экзамен по чешскому", "kk": "Чех тілінен емтихан тапсыр" },
       "text": { "en": "Each faculty decides which certificate it accepts, so check first. If your level is below B2, plan a preparatory year. For programmes in English take IELTS or TOEFL.", "ru": "Каждый факультет сам решает, какой сертификат принимает, поэтому сначала проверь. Если уровень ниже B2, запланируй подготовительный год. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Қай сертификатты қабылдайтынын әр факультет өзі шешеді, сондықтан алдымен тексер. Деңгейің B2-ден төмен болса, дайындық жылын жоспарла. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
-      "approx": true,
+      "dated": true,
       "link": "https://ujop.cuni.cz/UJOPEN-1.html",
       "demo": { "en": "Czech B2", "ru": "Чешский B2", "kk": "Чех тілі B2" }
     },
@@ -629,7 +629,7 @@
       "for": { "countries": ["CN"], "goals": ["abroad"] },
       "title": { "en": "Take HSK and an English exam", "ru": "Сдай HSK и экзамен по английскому", "kk": "HSK және ағылшын тілі емтиханын тапсыр" },
       "text": { "en": "Register in advance and pass HSK 4 first, then HSK 5. Add IELTS or TOEFL: the university asks for an English certificate even for programmes in Chinese.", "ru": "Записывайся заранее: сначала HSK 4, потом HSK 5. Добавь IELTS или TOEFL: вуз просит сертификат по английскому даже для программ на китайском.", "kk": "Алдын ала тіркел: алдымен HSK 4, кейін HSK 5. IELTS немесе TOEFL қос: қытай тіліндегі бағдарламаларға да университет ағылшын тілі сертификатын сұрайды." },
-      "approx": true,
+      "dated": true,
       "link": "https://www.chinesetest.cn",
       "demo": { "en": "HSK 5", "ru": "HSK 5", "kk": "HSK 5" }
     },
@@ -644,7 +644,7 @@
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Take the SAT", "ru": "Сдай SAT", "kk": "SAT тапсыр" },
       "text": { "en": "It tests reading and maths in English. Practise for free in the official Bluebook app. Register early: there are few places in Kazakhstan.", "ru": "Он проверяет чтение и математику на английском. Тренируйся бесплатно в официальном приложении Bluebook. Записывайся рано: мест в Казахстане мало.", "kk": "Ол ағылшын тіліндегі оқу мен математиканы тексереді. Ресми Bluebook қосымшасында тегін жаттық. Ерте тіркел: Қазақстанда орын аз." },
-      "approx": true,
+      "dated": true,
       "link": "https://satsuite.collegeboard.org/sat",
       "demo": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" }
     },
@@ -659,7 +659,7 @@
       "for": { "goals": ["abroad"], "countries": ["CN"] },
       "title": { "en": "Get a strong exam result, for example SAT", "ru": "Получи сильный результат экзамена, например SAT", "kk": "Мықты емтихан нәтижесін ал, мысалы SAT" },
       "text": { "en": "The university compares applicants by exams such as SAT, A-Level or CSCA and by olympiad diplomas. Check which results it accepts this year.", "ru": "Вуз сравнивает поступающих по экзаменам, например SAT, A-Level или CSCA, и по дипломам олимпиад. Проверь, какие результаты принимают в этом году.", "kk": "Университет талапкерлерді SAT, A-Level немесе CSCA сияқты емтихандар және олимпиада дипломдары бойынша салыстырады. Биыл қай нәтижелер қабылданатынын тексер." },
-      "approx": true,
+      "dated": true,
       "link": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm"
     },
     {
@@ -683,7 +683,7 @@
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Apply for Türkiye Bursları", "ru": "Подай на стипендию Türkiye Bursları", "kk": "Türkiye Bursları шәкіртақысына өтініш бер" },
       "text": { "en": "The Turkish government scholarship can cover tuition, a dormitory and a monthly stipend. You choose programmes and write essays in the online form. There may be an interview.", "ru": "Стипендия правительства Турции может покрыть учёбу, общежитие и ежемесячную выплату. В онлайн-анкете выбирают программы и пишут эссе. Может быть интервью.", "kk": "Түркия үкіметінің шәкіртақысы оқу ақысын, жатақхананы және ай сайынғы төлемді жабуы мүмкін. Онлайн анкетада бағдарлама таңдап, эссе жазасың. Сұхбат болуы мүмкін." },
-      "approx": true,
+      "dated": true,
       "link": "https://www.turkiyeburslari.gov.tr",
       "demo": { "en": "10 January - 20 February", "ru": "10 января - 20 февраля", "kk": "10 қаңтар - 20 ақпан" }
     },
@@ -697,7 +697,7 @@
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Apply to universities in Turkey", "ru": "Подай заявки в вузы Турции", "kk": "Түркия университеттеріне өтініш бер" },
       "text": { "en": "Fill in the form for international students on each university's website and upload your exam results. Apply to 3-5 universities, not one.", "ru": "Заполни анкету для иностранных студентов на сайте каждого вуза и загрузи результаты экзаменов. Подавай в 3-5 вузов, а не в один.", "kk": "Әр университет сайтында шетелдік студенттерге арналған анкетаны толтырып, емтихан нәтижелерін жүкте. Бір емес, 3-5 университетке өтініш бер." },
-      "approx": true,
+      "dated": true,
       "link": "https://iso.metu.edu.tr",
       "demo": { "en": "15 May - 15 June", "ru": "15 мая - 15 июня", "kk": "15 мамыр - 15 маусым" }
     },
@@ -711,7 +711,7 @@
       "for": { "goals": ["abroad"], "countries": ["KR"] },
       "title": { "en": "Apply for the Global Korea Scholarship (GKS)", "ru": "Подай на стипендию Global Korea Scholarship (GKS)", "kk": "Global Korea Scholarship (GKS) шәкіртақысына өтініш бер" },
       "text": { "en": "The Korean government grant usually covers flights, tuition, a language year and a stipend. You apply through the embassy or directly through a university, but not both.", "ru": "Грант правительства Кореи обычно покрывает перелёт, учёбу, языковой год и стипендию. Подают через посольство или напрямую через вуз, но не обоими способами.", "kk": "Корея үкіметінің гранты әдетте жол ақысын, оқуды, тіл жылын және шәкіртақыны жабады. Елшілік арқылы немесе тікелей университет арқылы беріледі, бірақ екеуі қатар емес." },
-      "approx": true,
+      "dated": true,
       "link": "https://www.studyinkorea.go.kr",
       "demo": { "en": "September - October", "ru": "Сентябрь - октябрь", "kk": "Қыркүйек - қазан" }
     },
@@ -725,7 +725,7 @@
       "for": { "goals": ["abroad"], "countries": ["KR"] },
       "title": { "en": "Apply to universities in Korea", "ru": "Подай заявки в вузы Кореи", "kk": "Корея университеттеріне өтініш бер" },
       "text": { "en": "Apply on the universities' admission pages for foreigners and pay the fee. If you did not get GKS, ask about university discounts for TOPIK and good grades.", "ru": "Подай на страницах приёма для иностранцев и оплати сбор. Если GKS не досталась, спроси о скидках вуза за TOPIK и хорошие оценки.", "kk": "Университеттердің шетелдіктерге арналған қабылдау бетінде өтініш беріп, алымын төле. GKS бұйырмаса, TOPIK пен жақсы бағаға берілетін жеңілдіктер туралы сұра." },
-      "approx": true,
+      "dated": true,
       "link": "https://www.yonsei.ac.kr",
       "demo": { "en": "1 April - 15 May", "ru": "1 апреля - 15 мая", "kk": "1 сәуір - 15 мамыр" }
     },
@@ -739,7 +739,7 @@
       "for": { "goals": ["abroad"], "countries": ["CZ"] },
       "title": { "en": "Apply to faculties in Czechia", "ru": "Подай заявки на факультеты в Чехии", "kk": "Чехия факультеттеріне өтініш бер" },
       "text": { "en": "In Czechia you apply to a faculty, not to the whole university. Each one has its own form, fee and requirements. You can apply to several.", "ru": "В Чехии подают на факультет, а не в вуз целиком. У каждого своя анкета, сбор и требования. Можно подать на несколько.", "kk": "Чехияда бүкіл университетке емес, факультетке өтініш береді. Әрқайсысының өз анкетасы, алымы және талаптары бар. Бірнешеуіне беруге болады." },
-      "approx": true,
+      "dated": true,
       "link": "https://cuni.cz/UKEN-1.html",
       "demo": { "en": "Until 28 February", "ru": "До 28 февраля", "kk": "28 ақпанға дейін" }
     },
@@ -753,7 +753,7 @@
       "for": { "goals": ["abroad"], "countries": ["CZ"] },
       "title": { "en": "Plan your living costs in Czechia", "ru": "Рассчитай расходы на жизнь в Чехии", "kk": "Чехиядағы күнделікті шығынды есепте" },
       "text": { "en": "Free study in Czech does not include housing and food. Count the monthly budget, apply for a dormitory and prepare proof of money for the visa.", "ru": "Бесплатная учёба на чешском не включает жильё и еду. Посчитай месячный бюджет, подай на общежитие и подготовь подтверждение денег для визы.", "kk": "Чех тіліндегі тегін оқу тұрғын үй мен тамақты қамтымайды. Айлық бюджетті есептеп, жатақханаға өтініш бер және визаға қаражат туралы растама дайында." },
-      "approx": true,
+      "dated": true,
       "link": "https://cuni.cz/UKEN-1.html",
       "demo": { "en": "About 600-800 EUR a month", "ru": "Около 600-800 € в месяц", "kk": "Айына шамамен 600-800 €" }
     },
@@ -767,7 +767,7 @@
       "for": { "goals": ["abroad"], "countries": ["CZ"] },
       "title": { "en": "Pass the faculty entrance exams", "ru": "Сдай вступительные экзамены факультета", "kk": "Факультеттің түсу емтихандарын тапсыр" },
       "text": { "en": "The exam depends on the faculty: a test in subjects, an interview or both. Last years' samples are often on the faculty website.", "ru": "Экзамен зависит от факультета: тест по предметам, собеседование или и то и другое. Примеры прошлых лет часто есть на сайте факультета.", "kk": "Емтихан факультетке байланысты: пәндер бойынша тест, сұхбат немесе екеуі де. Өткен жылдардың үлгілері көбіне факультет сайтында болады." },
-      "approx": true,
+      "dated": true,
       "link": "https://cuni.cz/UKEN-1.html",
       "demo": { "en": "June", "ru": "Июнь", "kk": "Маусым" }
     },
@@ -781,7 +781,7 @@
       "for": { "goals": ["abroad"], "countries": ["CZ"] },
       "title": { "en": "Get your school certificate recognised (nostrification)", "ru": "Пройди признание аттестата (нострификацию)", "kk": "Аттестатты таныту рәсімінен өт (нострификация)" },
       "text": { "en": "Submit the certificate with a translation as soon as you get it. You may have to take extra exams in Czech, so ask the faculty which way of recognition it accepts.", "ru": "Подай аттестат с переводом сразу, как получишь. Могут назначить дополнительные экзамены на чешском, поэтому узнай у факультета, какой способ признания он принимает.", "kk": "Аттестатты алған бойда аудармасымен бірге тапсыр. Чех тілінде қосымша емтихан тағайындалуы мүмкін, сондықтан факультеттен қандай тану тәсілін қабылдайтынын біл." },
-      "approx": true,
+      "dated": true,
       "link": "https://cuni.cz/UKEN-1.html",
       "demo": { "en": "June - July", "ru": "Июнь - июль", "kk": "Маусым - шілде" }
     },
@@ -795,7 +795,7 @@
       "for": { "goals": ["abroad"], "countries": ["CN"] },
       "title": { "en": "Apply to universities in China", "ru": "Подай заявки в вузы Китая", "kk": "Қытай университеттеріне өтініш бер" },
       "text": { "en": "Tsinghua has two rounds, in autumn and in winter. Add one or two universities with lower competition. After the form there is an assessment, for example an interview.", "ru": "У Цинхуа два раунда, осенью и зимой. Добавь один-два вуза с конкурсом поменьше. После анкеты бывает отбор, например собеседование.", "kk": "Цинхуада екі кезең бар: күзде және қыста. Бәсекесі төмендеу бір-екі университет қос. Анкетадан кейін іріктеу болады, мысалы сұхбат." },
-      "approx": true,
+      "dated": true,
       "link": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
       "demo": { "en": "30 September - 28 February", "ru": "30 сентября - 28 февраля", "kk": "30 қыркүйек - 28 ақпан" }
     },
@@ -809,7 +809,7 @@
       "for": { "goals": ["abroad"], "countries": ["CN"] },
       "title": { "en": "Apply for the Chinese Government Scholarship", "ru": "Подай на стипендию правительства Китая", "kk": "Қытай үкіметінің шәкіртақысына өтініш бер" },
       "text": { "en": "Apply through the Embassy of China in Kazakhstan. It can cover tuition, a dormitory and a monthly stipend. The embassy sets its own dates, so check them in autumn.", "ru": "Подай через посольство КНР в Казахстане. Стипендия может покрыть учёбу, общежитие и ежемесячную выплату. Сроки назначает посольство, поэтому проверь их осенью.", "kk": "Қазақстандағы ҚХР елшілігі арқылы өтініш бер. Шәкіртақы оқу ақысын, жатақхананы және ай сайынғы төлемді жабуы мүмкін. Мерзімді елшілік белгілейді, сондықтан оны күзде тексер." },
-      "approx": true,
+      "dated": true,
       "link": "https://www.campuschina.org",
       "demo": { "en": "November - April", "ru": "Ноябрь - апрель", "kk": "Қараша - сәуір" }
     },
@@ -823,7 +823,7 @@
       "for": { "goals": ["abroad"], "countries": ["HU"] },
       "title": { "en": "Apply for Stipendium Hungaricum", "ru": "Подай на Stipendium Hungaricum", "kk": "Stipendium Hungaricum шәкіртақысына өтініш бер" },
       "text": { "en": "The Hungarian scholarship covers tuition and adds a monthly stipend. You choose up to two programmes. You also need to be nominated by the Kazakh side, so follow its announcement too.", "ru": "Стипендия правительства Венгрии покрывает учёбу и даёт ежемесячную выплату. Можно выбрать до двух программ. Нужна и номинация от казахстанской стороны, поэтому следи и за её объявлением.", "kk": "Венгрия үкіметінің шәкіртақысы оқу ақысын жабады және ай сайын төлем береді. Екі бағдарламаға дейін таңдауға болады. Қазақстан тарапының ұсынуы да керек, сондықтан оның хабарландыруын да қадағала." },
-      "approx": true,
+      "dated": true,
       "link": "https://stipendiumhungaricum.hu",
       "demo": { "en": "November - 15 January", "ru": "Ноябрь - 15 января", "kk": "Қараша - 15 қаңтар" }
     },
@@ -837,7 +837,7 @@
       "for": { "goals": ["abroad"], "countries": ["HU"] },
       "title": { "en": "Pass the university entrance exam", "ru": "Сдай вступительный экзамен вуза", "kk": "Университеттің түсу емтиханын тапсыр" },
       "text": { "en": "It is usually online: a test or an interview in English on your profile subjects. Ask the university for a list of topics.", "ru": "Обычно он проходит онлайн: тест или собеседование на английском по профильным предметам. Попроси у вуза список тем.", "kk": "Әдетте онлайн өтеді: бейіндік пәндер бойынша ағылшын тіліндегі тест немесе сұхбат. Университеттен тақырыптар тізімін сұра." },
-      "approx": true,
+      "dated": true,
       "link": "https://edu.unideb.hu",
       "demo": { "en": "March - May", "ru": "Март - май", "kk": "Наурыз - мамыр" }
     },
@@ -851,7 +851,7 @@
       "for": { "goals": ["abroad"], "countries": ["HU"] },
       "title": { "en": "Apply directly as a spare option", "ru": "Подай заявку напрямую как запасной вариант", "kk": "Қосалқы нұсқа ретінде тікелей өтініш бер" },
       "text": { "en": "If the scholarship does not work out, you can study for a fee. Apply on the university website: the deadline is later.", "ru": "Если со стипендией не получится, можно учиться платно. Подай заявку на сайте вуза: срок там позже.", "kk": "Шәкіртақы бұйырмаса, ақылы оқуға болады. Университет сайтында өтініш бер: оның мерзімі кешірек." },
-      "approx": true,
+      "dated": true,
       "link": "https://edu.unideb.hu",
       "demo": { "en": "Until 15 June", "ru": "До 15 июня", "kk": "15 маусымға дейін" }
     }

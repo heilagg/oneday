@@ -67,8 +67,23 @@
     "after": "After school",
     "again": "Continues",
     "catchUp": "Catch up now",
-    "late": "This year's deadline has probably passed. Check the official website or plan it for next year.",
-    "approx": "approximate",
+    "dates": {
+      "monthsOf": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+      "guide": "usually {months}",
+      "withYear": "{date} {year}",
+      "until": "by {date}",
+      "from": "from {date}, no closing date yet",
+      "time": "{time} Astana time",
+      "certainty": { "confirmed": "confirmed", "annual": "annual dates by the rules", "unknown": "No date yet" },
+      "over": {
+        "confirmed": "This deadline has passed. Ask the admissions office what you can still do, or plan it for next year.",
+        "annual": "By the rules this period is over. Check the official website in case the dates were changed.",
+        "unknown": "There is no date yet. In the plan this step usually comes earlier, so check the official website now."
+      },
+      "source": "Source of the date",
+      "checked": "checked on",
+      "seeUniversities": "See the websites on the university cards"
+    },
     "checkDates": "Check exact dates",
     "source": "Official website",
     "example": "example",
