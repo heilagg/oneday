@@ -24,7 +24,7 @@ export type Item = { id: string; topic: string; level: "A" | "B" | "C"; context?
 const q = (id: string, topic: HistoryTopic, level: Item["level"], prompt: T, options: T[], why: T, context?: string): Item =>
   ({ id, topic, level, context, prompt: L(prompt), options: options.map(L), why: L(why) });
 
-const N = "NCT list of key dates", NR = "Список важнейших дат НЦТ", NK = "ҰТО маңызды даталар тізімі";
+const N = "From the NCT list of key dates", NR = "По списку важнейших дат НЦТ", NK = "ҰТО маңызды даталар тізімі бойынша";
 const list = (n: number): T => [`${N}, item ${n}.`, `${NR}, пункт ${n}.`, `${NK}, ${n}-тармақ.`];
 
 export const historyQuestions: Item[] = [
