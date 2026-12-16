@@ -3,7 +3,7 @@
     "title": "OneDay: try a career for a day",
     "description": "Career and university guide for students in grades 9-11 in Kazakhstan, in English, Russian and Kazakh."
   },
-  "demo": "Demo data: values are examples for the prototype",
+  "demo": "Sample tuition and scores are marked \"example\". Real dates have a source link.",
   "nav": { "careers": "Careers", "universities": "Universities", "language": "Language" },
   "footer": "OneDay is a student project for Ryze Hacks 2026. Always check admission rules on official university websites.",
   "home": {
@@ -38,11 +38,11 @@
     "programs": "Careers you can study for",
     "tuition": "Tuition per year",
     "score": "Minimum score",
-    "deadline": "Application deadline",
+    "deadline": "Application dates",
     "example": "example",
     "website": "Official website",
     "plan": "Admission plan for citizens of Kazakhstan",
-    "planText": "The steps are real, the timing is an example. Rules change every year, so confirm them on the official website.",
+    "planText": "The steps are real. Timing marked \"example\" is approximate, the other dates have a source above. Rules change every year, so confirm them on the official website.",
     "timing": "When",
     "scholarship": "Scholarship website",
     "back": "All universities",

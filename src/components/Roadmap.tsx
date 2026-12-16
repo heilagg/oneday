@@ -10,12 +10,12 @@ import {
   GOALS,
   GRADES,
   matchesChoice,
-  type Certainty,
   type Choice,
   type Entry,
   type Period,
   type TaskType,
 } from "@/lib/timeline";
+import { CertaintyTag } from "./CertaintyTag";
 import { Checklist } from "./Checklist";
 import { DateSource } from "./DateSource";
 
@@ -259,12 +259,6 @@ function TypeTag({ type, t }: { type: TaskType; t: Labels }) {
 
 type TaskCardProps = { entry: Entry<RoadmapTask>; isPaid: boolean; t: Labels };
 
-const CERTAINTY_STYLE: Record<Certainty, string> = {
-  confirmed: "bg-brand text-white",
-  annual: "bg-mist text-ink",
-  unknown: "bg-sun-soft text-ink",
-};
-
 function TaskCard({ entry, isPaid, t }: TaskCardProps) {
   const { task, certainty, status, repeated } = entry;
   const known = certainty === "confirmed" || certainty === "annual";
@@ -284,11 +278,7 @@ function TaskCard({ entry, isPaid, t }: TaskCardProps) {
             {repeated ? `${t.again}: ${when}` : capitalize(when)}
           </span>
         )}
-        {certainty && (
-          <span className={`rounded px-1.5 py-0.5 text-xs font-semibold ${CERTAINTY_STYLE[certainty]}`}>
-            {t.dates.certainty[certainty]}
-          </span>
-        )}
+        {certainty && <CertaintyTag value={certainty} labels={t.dates.certainty} />}
       </div>
       <h4 className={repeated ? "mt-2 font-bold" : "mt-2 text-lg font-bold"}>{task.title}</h4>
 

@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getI18n } from "@/i18n";
-import { careersAt, getUniversity, universities } from "@/lib/data";
+import { CertaintyTag } from "@/components/CertaintyTag";
+import { DateSource } from "@/components/DateSource";
+import { careersAt, deadlinesOf, getUniversity, universities } from "@/lib/data";
 
 type Props = PageProps<"/[lang]/universities/[id]">;
 
@@ -29,8 +31,9 @@ export default async function UniversityPage({ params }: Props) {
   const facts = [
     { label: labels.tuition, value: university.demo.tuition[lang] },
     { label: labels.score, value: university.demo.score[lang] },
-    { label: labels.deadline, value: university.demo.deadline[lang] },
   ];
+  const deadlines = deadlinesOf(university);
+  const { dates } = t.roadmap;
   const demoTag = (
     <span className="rounded bg-sun-soft px-1.5 py-0.5 text-xs font-semibold text-ink">{labels.example}</span>
   );
@@ -55,7 +58,7 @@ export default async function UniversityPage({ params }: Props) {
         {labels.website} ↗
       </a>
 
-      <dl className="mt-6 grid divide-y divide-line rounded-2xl border border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+      <dl className="mt-6 grid divide-y divide-line rounded-2xl border border-line sm:grid-cols-2 sm:divide-x sm:divide-y-0">
         {facts.map(({ label, value }) => (
           <div key={label} className="p-5">
             <dt className="flex flex-wrap items-center gap-2 text-sm text-muted">
@@ -65,6 +68,21 @@ export default async function UniversityPage({ params }: Props) {
           </div>
         ))}
       </dl>
+
+      <section className="mt-10">
+        <h2 className="text-2xl font-bold">{labels.deadline}</h2>
+        <ul className="mt-4 divide-y divide-line rounded-2xl border border-line">
+          {deadlines.map(({ label, certainty, date, source, checked }) => (
+            <li key={label.en} className="p-5">
+              <p className="text-muted">{label[lang]}</p>
+              <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-lg font-bold">
+                {date?.[lang]} <CertaintyTag value={certainty} labels={dates.certainty} />
+              </p>
+              <DateSource href={source} checked={checked} labels={checked ? dates : { ...dates, source: labels.website }} />
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section className="mt-10">
         <h2 className="text-2xl font-bold">{labels.programs}</h2>
@@ -108,9 +126,19 @@ export default async function UniversityPage({ params }: Props) {
                       {labels.scholarship} ↗
                     </a>
                   )}
-                  <p className="mt-1 text-muted">
-                    {labels.timing}: {step.demoTiming[lang]} {demoTag}
-                  </p>
+                  {step.demoTiming && (
+                    <p className="mt-1 text-muted">
+                      {labels.timing}: {step.demoTiming[lang]} {demoTag}
+                    </p>
+                  )}
+                  {deadlines
+                    .filter((deadline) => deadline.step === step.type)
+                    .map(({ label, certainty, date }) => (
+                      <p key={label.en} className="mt-1 text-muted">
+                        {label[lang]}: {date && <strong className="text-ink">{date[lang]}</strong>}{" "}
+                        <CertaintyTag value={certainty} labels={dates.certainty} />
+                      </p>
+                    ))}
                 </div>
               </li>
             ))}

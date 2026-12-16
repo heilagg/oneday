@@ -10,8 +10,7 @@
     },
     "demo": {
       "tuition": { "en": "2,500,000 KZT", "ru": "2 500 000 ₸", "kk": "2 500 000 ₸" },
-      "score": { "en": "UNT: 90 of 140", "ru": "ЕНТ: 90 из 140", "kk": "ҰБТ: 140-тан 90" },
-      "deadline": { "en": "20 August", "ru": "20 августа", "kk": "20 тамыз" }
+      "score": { "en": "UNT: 90 of 140", "ru": "ЕНТ: 90 из 140", "kk": "ҰБТ: 140-тан 90" }
     }
   },
   {
@@ -25,8 +24,7 @@
     },
     "demo": {
       "tuition": { "en": "1,800,000 KZT", "ru": "1 800 000 ₸", "kk": "1 800 000 ₸" },
-      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" },
-      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" }
     }
   },
   {
@@ -38,10 +36,46 @@
       "ru": "Исследовательский университет, где всё обучение идёт на английском. Правила приёма свои: нужен сертификат по английскому и экзамен, например NUET или SAT, поэтому готовиться стоит заранее.",
       "kk": "Барлық сабақ ағылшын тілінде өтетін зерттеу университеті. Қабылдау ережесі өзгеше: ағылшын тілі сертификаты және NUET немесе SAT сияқты емтихан керек, сондықтан дайындықты ерте баста."
     },
+    "deadlines": [
+      {
+        "label": { "en": "Main application", "ru": "Основная заявка", "kk": "Негізгі өтініш" },
+        "certainty": "confirmed",
+        "date": { "en": "from 12 October 2026, no closing date yet", "ru": "с 12 октября 2026 года, дата окончания пока не объявлена", "kk": "2026 жылғы 12 қазаннан, аяқталу күні әлі жарияланған жоқ" },
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/standartnoe-postuplenie/",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Financial support with NUET", "ru": "Финансовая поддержка с тестом NUET", "kk": "NUET тестімен қаржылық қолдау" },
+        "certainty": "confirmed",
+        "date": { "en": "by 15 December 2026, 14:00 Astana time", "ru": "до 15 декабря 2026 года, 14:00 по Астане", "kk": "соңғы күні: 2026 жылғы 15 желтоқсан, Астана уақытымен 14:00" },
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "IELTS or TOEFL for financial support, except NUET", "ru": "IELTS или TOEFL для финансовой поддержки, кроме NUET", "kk": "Қаржылық қолдауға арналған IELTS немесе TOEFL, NUET-тен басқа" },
+        "certainty": "confirmed",
+        "date": { "en": "by 28 January 2027, 14:00 Astana time", "ru": "до 28 января 2027 года, 14:00 по Астане", "kk": "соңғы күні: 2027 жылғы 28 қаңтар, Астана уақытымен 14:00" },
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Financial support form, except NUET", "ru": "Форма на финансовую поддержку, кроме NUET", "kk": "Қаржылық қолдау формасы, NUET-тен басқа" },
+        "certainty": "confirmed",
+        "date": { "en": "by 2 February 2027, 14:00 Astana time", "ru": "до 2 февраля 2027 года, 14:00 по Астане", "kk": "соңғы күні: 2027 жылғы 2 ақпан, Астана уақытымен 14:00" },
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Extra IELTS or TOEFL results for standard admission", "ru": "Дополнительные результаты IELTS или TOEFL для обычного поступления", "kk": "Қалыпты түсуге арналған қосымша IELTS немесе TOEFL нәтижелері" },
+        "certainty": "confirmed",
+        "date": { "en": "by 1 June 2027, 14:00 Astana time", "ru": "до 1 июня 2027 года, 14:00 по Астане", "kk": "соңғы күні: 2027 жылғы 1 маусым, Астана уақытымен 14:00" },
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/standartnoe-postuplenie/",
+        "checked": "2026-12-16"
+      }
+    ],
     "demo": {
       "tuition": { "en": "6,000,000 KZT, many students have a grant", "ru": "6 000 000 ₸, многие учатся по гранту", "kk": "6 000 000 ₸, көп студент грантпен оқиды" },
-      "score": { "en": "IELTS 6.0 and SAT 1240", "ru": "IELTS 6.0 и SAT 1240", "kk": "IELTS 6.0 және SAT 1240" },
-      "deadline": { "en": "1 April", "ru": "1 апреля", "kk": "1 сәуір" }
+      "score": { "en": "IELTS 6.0 and SAT 1240", "ru": "IELTS 6.0 и SAT 1240", "kk": "IELTS 6.0 және SAT 1240" }
     }
   },
   {
@@ -55,8 +89,7 @@
     },
     "demo": {
       "tuition": { "en": "2,200,000 KZT", "ru": "2 200 000 ₸", "kk": "2 200 000 ₸" },
-      "score": { "en": "UNT: 85 of 140", "ru": "ЕНТ: 85 из 140", "kk": "ҰБТ: 140-тан 85" },
-      "deadline": { "en": "20 August", "ru": "20 августа", "kk": "20 тамыз" }
+      "score": { "en": "UNT: 85 of 140", "ru": "ЕНТ: 85 из 140", "kk": "ҰБТ: 140-тан 85" }
     }
   },
   {
@@ -70,8 +103,7 @@
     },
     "demo": {
       "tuition": { "en": "1,600,000 KZT", "ru": "1 600 000 ₸", "kk": "1 600 000 ₸" },
-      "score": { "en": "UNT: 70 of 140", "ru": "ЕНТ: 70 из 140", "kk": "ҰБТ: 140-тан 70" },
-      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+      "score": { "en": "UNT: 70 of 140", "ru": "ЕНТ: 70 из 140", "kk": "ҰБТ: 140-тан 70" }
     }
   },
   {
@@ -84,18 +116,33 @@
       "ru": "Один из самых известных государственных вузов Турции с обучением на английском и большим зелёным кампусом. Сильные направления: инженерия, экономика и педагогика.",
       "kk": "Түркияның ең танымал мемлекеттік университеттерінің бірі, оқу ағылшын тілінде, кампусы үлкен әрі жасыл. Мықты бағыттары: инженерия, экономика және педагогика."
     },
+    "deadlines": [
+      {
+        "label": { "en": "Application to the university for 2027", "ru": "Заявка в вуз на 2027 год", "kk": "2027 жылға университетке өтініш" },
+        "certainty": "unknown",
+        "step": "apply",
+        "source": "https://iso.metu.edu.tr/en/announcement/application-dates-2026-2027"
+      },
+      {
+        "label": { "en": "Türkiye Bursları scholarship", "ru": "Стипендия Türkiye Bursları", "kk": "Türkiye Bursları шәкіртақысы" },
+        "certainty": "annual",
+        "date": { "en": "10 January - 20 February", "ru": "10 января - 20 февраля", "kk": "10 қаңтар - 20 ақпан" },
+        "step": "funding",
+        "source": "https://www.turkiyeburslari.gov.tr/calendar/",
+        "checked": "2026-12-16"
+      }
+    ],
     "demo": {
       "tuition": { "en": "1,500 USD", "ru": "1 500 $", "kk": "1 500 $" },
-      "score": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" },
-      "deadline": { "en": "15 June", "ru": "15 июня", "kk": "15 маусым" }
+      "score": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" }
     },
     "admissionSteps": [
       {
         "type": "language",
         "text": {
-          "en": "Prepare for an English exam such as TOEFL iBT or IELTS. If your level is not enough when you enrol, you first study in the university's English preparatory school.",
-          "ru": "Готовься к экзамену по английскому, например TOEFL iBT или IELTS. Если при зачислении уровня не хватит, сначала учатся на подготовительном отделении английского при университете.",
-          "kk": "TOEFL iBT немесе IELTS сияқты ағылшын тілі емтиханына дайындал. Оқуға қабылданғанда деңгейің жетпесе, алдымен университеттің ағылшын тілі дайындық мектебінде оқисың."
+          "en": "Prepare for TOEFL iBT or PTE Academic. The university no longer accepts IELTS taken since 24 December 2022. If your level is not enough when you enrol, you first study in its English preparatory school.",
+          "ru": "Готовься к TOEFL iBT или PTE Academic. IELTS, сданный с 24 декабря 2022 года, вуз больше не принимает. Если при зачислении уровня не хватит, сначала учатся на подготовительном отделении английского.",
+          "kk": "TOEFL iBT немесе PTE Academic емтиханына дайындал. 2022 жылғы 24 желтоқсаннан бастап тапсырылған IELTS-ті университет қабылдамайды. Оқуға қабылданғанда деңгейің жетпесе, алдымен ағылшын тілі дайындық мектебінде оқисың."
         },
         "demoTiming": { "en": "Grade 10 to autumn of grade 11", "ru": "10 класс - осень 11 класса", "kk": "10-сынып - 11-сыныптың күзі" }
       },
@@ -114,8 +161,7 @@
           "en": "Apply for Türkiye Bursları, the Turkish government scholarship. It can cover tuition, a dormitory, a monthly stipend and a year of Turkish language. It has its own online application.",
           "ru": "Подай заявку на Türkiye Bursları, стипендию правительства Турции. Она может покрыть обучение, общежитие, ежемесячную стипендию и год изучения турецкого. Заявка подаётся отдельно, онлайн.",
           "kk": "Түркия үкіметінің Türkiye Bursları шәкіртақысына өтініш бер. Ол оқу ақысын, жатақхананы, ай сайынғы шәкіртақыны және бір жылдық түрік тілі курсын қамтуы мүмкін. Өтініш бөлек, онлайн беріледі."
-        },
-        "demoTiming": { "en": "January to February", "ru": "Январь - февраль", "kk": "Қаңтар - ақпан" }
+        }
       },
       {
         "type": "apply",
@@ -123,8 +169,7 @@
           "en": "Fill in the international student application on the university website and upload your exam results. Applications open once a year, for the autumn semester.",
           "ru": "Заполни заявку для иностранных студентов на сайте университета и загрузи результаты экзаменов. Приём идёт раз в год, на осенний семестр.",
           "kk": "Университет сайтында шетелдік студенттерге арналған өтінішті толтырып, емтихан нәтижелерін жүкте. Қабылдау жылына бір рет, күзгі семестрге жүреді."
-        },
-        "demoTiming": { "en": "May to June", "ru": "Май - июнь", "kk": "Мамыр - маусым" }
+        }
       },
       {
         "type": "visa",
@@ -147,10 +192,31 @@
       "ru": "Один из трёх самых престижных вузов Южной Кореи, в студенческом районе Сеула. Большинство программ на корейском, часть на английском.",
       "kk": "Оңтүстік Кореядағы ең беделді үш университеттің бірі, Сеулдің студенттік ауданында орналасқан. Бағдарламалардың көбі корей тілінде, кейбірі ағылшын тілінде."
     },
+    "deadlines": [
+      {
+        "label": { "en": "Underwood International College (UIC), autumn 2027", "ru": "Underwood International College (UIC), осень 2027", "kk": "Underwood International College (UIC), 2027 жылдың күзі" },
+        "certainty": "confirmed",
+        "date": { "en": "March 2027, the exact day is not announced yet", "ru": "март 2027 года, точный день пока не объявлен", "kk": "2027 жылғы наурыз, нақты күні әлі жарияланған жоқ" },
+        "step": "apply",
+        "source": "https://uic.yonsei.ac.kr/main/admission.php?mid=m04_02_02",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Other programmes for foreigners", "ru": "Остальные программы для иностранцев", "kk": "Шетелдіктерге арналған басқа бағдарламалар" },
+        "certainty": "unknown",
+        "step": "apply",
+        "source": "https://admission.yonsei.ac.kr/seoul/admission/html/international/notice.asp"
+      },
+      {
+        "label": { "en": "Next GKS scholarship", "ru": "Следующая стипендия GKS", "kk": "Келесі GKS шәкіртақысы" },
+        "certainty": "unknown",
+        "step": "funding",
+        "source": "https://www.studyinkorea.go.kr"
+      }
+    ],
     "demo": {
       "tuition": { "en": "8,000 USD", "ru": "8 000 $", "kk": "8 000 $" },
-      "score": { "en": "TOPIK level 4 or IELTS 6.5", "ru": "TOPIK 4 уровня или IELTS 6.5", "kk": "TOPIK 4-деңгей немесе IELTS 6.5" },
-      "deadline": { "en": "15 May", "ru": "15 мая", "kk": "15 мамыр" }
+      "score": { "en": "TOPIK level 4 or IELTS 6.5", "ru": "TOPIK 4 уровня или IELTS 6.5", "kk": "TOPIK 4-деңгей немесе IELTS 6.5" }
     },
     "admissionSteps": [
       {
@@ -168,8 +234,7 @@
           "en": "Look at the Global Korea Scholarship (GKS), a Korean government grant for undergraduates under 25. You can apply through the Korean embassy or a partner university. Universities also have their own discounts for good grades.",
           "ru": "Изучи Global Korea Scholarship (GKS), грант правительства Кореи для бакалавров младше 25 лет. Подать можно через посольство Кореи или вуз-партнёр. У университетов есть и свои скидки за хорошую учёбу.",
           "kk": "Global Korea Scholarship (GKS) туралы біл: бұл 25 жасқа дейінгі бакалавр студенттеріне арналған Корея үкіметінің гранты. Корея елшілігі немесе серіктес университет арқылы өтініш беруге болады. Университеттердің жақсы оқығандарға арналған өз жеңілдіктері де бар."
-        },
-        "demoTiming": { "en": "September to October", "ru": "Сентябрь - октябрь", "kk": "Қыркүйек - қазан" }
+        }
       },
       {
         "type": "documents",
@@ -183,11 +248,10 @@
       {
         "type": "apply",
         "text": {
-          "en": "Apply online on the university's admissions page and pay the application fee. Some programmes invite you to an interview.",
-          "ru": "Подай онлайн-заявку на странице приёма университета и оплати сбор. На некоторые программы приглашают на собеседование.",
-          "kk": "Университеттің қабылдау бетінде онлайн өтініш беріп, алымын төле. Кейбір бағдарламалар сұхбатқа шақырады."
-        },
-        "demoTiming": { "en": "April to May", "ru": "Апрель - май", "kk": "Сәуір - мамыр" }
+          "en": "Apply online on the admissions page and pay the fee. For UIC the paper documents must also arrive in March. UIC and some other programmes hold an interview.",
+          "ru": "Подай онлайн-заявку на странице приёма и оплати сбор. Для UIC бумажные документы тоже должны дойти в марте. В UIC и на некоторых других программах проводят собеседование.",
+          "kk": "Қабылдау бетінде онлайн өтініш беріп, алымын төле. UIC үшін қағаз құжаттар да наурызда жетуі керек. UIC пен кейбір басқа бағдарламалар сұхбат өткізеді."
+        }
       },
       {
         "type": "visa",
@@ -210,10 +274,41 @@
       "ru": "Основан в 1348 году, один из старейших университетов Европы. Программы на чешском бесплатны для всех, включая иностранцев. Программы на английском платные.",
       "kk": "1348 жылы негізі қаланған, Еуропадағы ең көне университеттердің бірі. Чех тіліндегі бағдарламалар шетелдіктерді қоса барлығына тегін. Ағылшын тіліндегілер ақылы."
     },
+    "deadlines": [
+      {
+        "label": { "en": "Economics and Finance, in English", "ru": "Economics and Finance, на английском", "kk": "Economics and Finance, ағылшын тілінде" },
+        "certainty": "confirmed",
+        "date": { "en": "early: by 28 February 2027, regular: by 30 April 2027", "ru": "ранний срок: до 28 февраля 2027 года, обычный: до 30 апреля 2027 года", "kk": "ерте мерзім: 2027 жылғы 28 ақпан, қалыпты мерзім: 2027 жылғы 30 сәуір" },
+        "step": "apply",
+        "source": "https://study.fsv.cuni.cz/study-programs/bachelor-programs/bef",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Computer Science, in English", "ru": "Computer Science, на английском", "kk": "Computer Science, ағылшын тілінде" },
+        "certainty": "confirmed",
+        "date": { "en": "by 30 April 2027", "ru": "до 30 апреля 2027 года", "kk": "соңғы күні: 2027 жылғы 30 сәуір" },
+        "step": "apply",
+        "source": "https://www.mff.cuni.cz/en/admissions/costs-and-dates",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "General Medicine, First Faculty of Medicine, in English", "ru": "General Medicine, Первый медицинский факультет, на английском", "kk": "General Medicine, Бірінші медицина факультеті, ағылшын тілінде" },
+        "certainty": "confirmed",
+        "date": { "en": "1 November 2026 - 30 April 2027", "ru": "1 ноября 2026 года - 30 апреля 2027 года", "kk": "2026 жылғы 1 қараша - 2027 жылғы 30 сәуір" },
+        "step": "apply",
+        "source": "https://en.lf1.cuni.cz/new-how-to-apply",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Programmes in Czech and other faculties", "ru": "Программы на чешском и другие факультеты", "kk": "Чех тіліндегі бағдарламалар және басқа факультеттер" },
+        "certainty": "unknown",
+        "step": "apply",
+        "source": "https://cuni.cz/UKEN-1.html"
+      }
+    ],
     "demo": {
       "tuition": { "en": "Czech: free. English: 6,000 EUR", "ru": "На чешском: бесплатно. На английском: 6 000 €", "kk": "Чех тілінде: тегін. Ағылшын тілінде: 6 000 €" },
-      "score": { "en": "Czech B2 and an entrance exam", "ru": "Чешский B2 и вступительный экзамен", "kk": "Чех тілі B2 және түсу емтиханы" },
-      "deadline": { "en": "28 February", "ru": "28 февраля", "kk": "28 ақпан" }
+      "score": { "en": "Czech B2 and an entrance exam", "ru": "Чешский B2 и вступительный экзамен", "kk": "Чех тілі B2 және түсу емтиханы" }
     },
     "admissionSteps": [
       {
@@ -231,8 +326,7 @@
           "en": "Choose a faculty and send an online application. Each faculty has its own deadline, requirements and entrance exam, so read the faculty's own page.",
           "ru": "Выбери факультет и отправь онлайн-заявку. У каждого факультета свои сроки, требования и вступительный экзамен, поэтому читай страницу именно своего факультета.",
           "kk": "Факультет таңдап, онлайн өтініш жібер. Әр факультеттің өз мерзімі, талаптары және түсу емтиханы бар, сондықтан өз факультетіңнің бетін оқы."
-        },
-        "demoTiming": { "en": "November to February", "ru": "Ноябрь - февраль", "kk": "Қараша - ақпан" }
+        }
       },
       {
         "type": "documents",
@@ -272,8 +366,7 @@
     "about": { "en": "A large national university in the capital, with everything from journalism and architecture to IT and law. Future architects and journalists take creative exams here.", "ru": "Большой национальный университет в столице, где есть почти всё: от журналистики и архитектуры до IT и права. Будущие архитекторы и журналисты сдают здесь творческие экзамены.", "kk": "Елордадағы ірі ұлттық университет, мұнда журналистика мен сәулеттен бастап IT мен құқыққа дейін дерлік бәрі бар. Болашақ сәулетшілер мен журналистер осында шығармашылық емтихан тапсырады." },
     "demo": {
       "tuition": { "en": "1,700,000 KZT", "ru": "1 700 000 ₸", "kk": "1 700 000 ₸" },
-      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" },
-      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" }
     }
   },
   {
@@ -285,8 +378,7 @@
     "about": { "en": "The oldest medical university in Kazakhstan. It trains doctors, nurses, pharmacists and other health workers. Besides the UNT, applicants take a special exam.", "ru": "Старейший медицинский вуз Казахстана. Готовит врачей, медсестёр, фармацевтов и других медиков. Кроме ЕНТ, поступающие сдают специальный экзамен.", "kk": "Қазақстандағы ең көне медицина университеті. Дәрігерлерді, мейіргерлерді, фармацевтерді және басқа да медицина мамандарын даярлайды. ҰБТ-дан бөлек, талапкерлер арнайы емтихан тапсырады." },
     "demo": {
       "tuition": { "en": "2,000,000 KZT", "ru": "2 000 000 ₸", "kk": "2 000 000 ₸" },
-      "score": { "en": "UNT: 80 of 140", "ru": "ЕНТ: 80 из 140", "kk": "ҰБТ: 140-тан 80" },
-      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+      "score": { "en": "UNT: 80 of 140", "ru": "ЕНТ: 80 из 140", "kk": "ҰБТ: 140-тан 80" }
     }
   },
   {
@@ -298,8 +390,7 @@
     "about": { "en": "The country's main university for future teachers, founded in 1928. It also trains psychologists. Future teachers take a special exam besides the UNT.", "ru": "Главный вуз страны для будущих учителей, основан в 1928 году. Здесь готовят и психологов. Будущие учителя, кроме ЕНТ, сдают специальный экзамен.", "kk": "Болашақ мұғалімдерге арналған елдегі басты университет, 1928 жылы құрылған. Мұнда психологтар да даярланады. Болашақ мұғалімдер ҰБТ-дан бөлек арнайы емтихан тапсырады." },
     "demo": {
       "tuition": { "en": "1,300,000 KZT", "ru": "1 300 000 ₸", "kk": "1 300 000 ₸" },
-      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" },
-      "deadline": { "en": "25 August", "ru": "25 августа", "kk": "25 тамыз" }
+      "score": { "en": "UNT: 75 of 140", "ru": "ЕНТ: 75 из 140", "kk": "ҰБТ: 140-тан 75" }
     }
   },
   {
@@ -310,31 +401,44 @@
     "name": { "en": "Tsinghua University", "ru": "Университет Цинхуа", "kk": "Цинхуа университеті" },
     "city": { "en": "Beijing", "ru": "Пекин", "kk": "Бейжің" },
     "about": { "en": "One of the two most famous universities in China, especially strong in engineering and architecture. Most bachelor's programmes are in Chinese and the competition is very high.", "ru": "Один из двух самых известных вузов Китая, особенно сильный в инженерии и архитектуре. Большинство программ бакалавриата на китайском, конкурс очень высокий.", "kk": "Қытайдағы ең танымал екі университеттің бірі, әсіресе инженерия мен сәулетте мықты. Бакалавриат бағдарламаларының көбі қытай тілінде, бәсеке өте жоғары." },
+    "deadlines": [
+      {
+        "label": { "en": "Second round, autumn 2027", "ru": "Второй раунд, осень 2027", "kk": "Екінші кезең, 2027 жылдың күзі" },
+        "certainty": "confirmed",
+        "date": { "en": "by 28 February 2027, 14:00 Astana time", "ru": "до 28 февраля 2027 года, 14:00 по Астане", "kk": "соңғы күні: 2027 жылғы 28 ақпан, Астана уақытымен 14:00" },
+        "step": "apply",
+        "source": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Chinese Government Scholarship through the embassy", "ru": "Стипендия правительства Китая через посольство", "kk": "Елшілік арқылы Қытай үкіметінің шәкіртақысы" },
+        "certainty": "unknown",
+        "step": "funding",
+        "source": "https://international.join-tsinghua.edu.cn/info/1053/1042.htm"
+      }
+    ],
     "demo": {
       "tuition": { "en": "4,000 USD", "ru": "4 000 $", "kk": "4 000 $" },
-      "score": { "en": "HSK 5 and strong exam results", "ru": "HSK 5 и высокие результаты экзаменов", "kk": "HSK 5 және жоғары емтихан нәтижелері" },
-      "deadline": { "en": "28 February", "ru": "28 февраля", "kk": "28 ақпан" }
+      "score": { "en": "HSK 5 and strong exam results", "ru": "HSK 5 и высокие результаты экзаменов", "kk": "HSK 5 және жоғары емтихан нәтижелері" }
     },
     "admissionSteps": [
       {
         "type": "language",
-        "text": { "en": "Learn Chinese and take the HSK exam. The university asks for at least HSK 5 for programmes in Chinese, plus an English certificate. This takes years, so start early.", "ru": "Учи китайский и сдай экзамен HSK. Для программ на китайском вуз просит не ниже HSK 5 и ещё сертификат по английскому. На это уходят годы, поэтому начинай рано.", "kk": "Қытай тілін үйреніп, HSK емтиханын тапсыр. Қытай тіліндегі бағдарламаларға университет кемінде HSK 5 және ағылшын тілі сертификатын сұрайды. Бұған жылдар кетеді, сондықтан ерте баста." },
+        "text": { "en": "Choose the language of study. Programmes only in English do not require Chinese. Programmes in Chinese and English require HSK 5 with more than 60 in every part, which takes years. An English certificate is needed for both.", "ru": "Выбери язык обучения. Для программ только на английском китайский не нужен. Для программ на китайском и английском нужен HSK 5, больше 60 баллов в каждой части, и на это уходят годы. Сертификат по английскому нужен в обоих случаях.", "kk": "Оқу тілін таңда. Тек ағылшын тіліндегі бағдарламаларға қытай тілі керек емес. Қытай және ағылшын тілдеріндегі бағдарламаларға HSK 5 керек, әр бөлімнен 60-тан жоғары балл, бұған жылдар кетеді. Ағылшын тілі сертификаты екеуіне де қажет." },
         "demoTiming": { "en": "Start in grade 8 or 9", "ru": "Начать в 8-9 классе", "kk": "8-9-сыныпта бастау" }
       },
       {
         "type": "documents",
-        "text": { "en": "Check the rules about age: the university asks applicants to be 18 by 1 September. Collect your passport, grades with a translation, olympiad diplomas and the results of exams such as SAT.", "ru": "Проверь требование к возрасту: вуз просит, чтобы к 1 сентября тебе было 18 лет. Собери загранпаспорт, оценки с переводом, дипломы олимпиад и результаты экзаменов, например SAT.", "kk": "Жасқа қойылатын талапты тексер: университет 1 қыркүйекке дейін 18 жасқа толуды сұрайды. Шетелдік паспортты, аудармасы бар бағаларды, олимпиада дипломдарын және SAT сияқты емтихан нәтижелерін жина." },
+        "text": { "en": "Check the age rule: you should be 18 by 1 September, and younger applicants need a guardian in China. Collect your passport, grades with a translation, olympiad diplomas and the results of exams such as SAT.", "ru": "Проверь правило о возрасте: к 1 сентября должно быть 18 лет, а тем, кто младше, нужен опекун в Китае. Собери загранпаспорт, оценки с переводом, дипломы олимпиад и результаты экзаменов, например SAT.", "kk": "Жас талабын тексер: 1 қыркүйекке дейін 18-ге толуың керек, ал одан кішілерге Қытайда қамқоршы қажет. Шетелдік паспортты, аудармасы бар бағаларды, олимпиада дипломдарын және SAT сияқты емтихан нәтижелерін жина." },
         "demoTiming": { "en": "September to November", "ru": "Сентябрь - ноябрь", "kk": "Қыркүйек - қараша" }
       },
       {
         "type": "apply",
-        "text": { "en": "Apply on the university's website for international students. There are two rounds, and applicants go through an assessment, for example an interview.", "ru": "Подай заявку на сайте вуза для иностранных студентов. Есть два раунда, и поступающих оценивают дополнительно, например на собеседовании.", "kk": "Университеттің шетелдік студенттерге арналған сайтында өтініш бер. Екі кезең бар, талапкерлер қосымша бағалаудан, мысалы сұхбаттан өтеді." },
-        "demoTiming": { "en": "October to February", "ru": "Октябрь - февраль", "kk": "Қазан - ақпан" }
+        "text": { "en": "Apply on the university's website for international students. There are two rounds, and applicants go through an assessment, for example an interview.", "ru": "Подай заявку на сайте вуза для иностранных студентов. Есть два раунда, и поступающих оценивают дополнительно, например на собеседовании.", "kk": "Университеттің шетелдік студенттерге арналған сайтында өтініш бер. Екі кезең бар, талапкерлер қосымша бағалаудан, мысалы сұхбаттан өтеді." }
       },
       {
         "type": "funding",
-        "text": { "en": "Apply for the Chinese Government Scholarship through the Embassy of China and put Tsinghua as your first choice. The university also has its own scholarship for first-year students.", "ru": "Подай на стипендию правительства Китая через посольство КНР и укажи Цинхуа первым выбором. У вуза есть и своя стипендия для первокурсников.", "kk": "ҚХР елшілігі арқылы Қытай үкіметінің шәкіртақысына өтініш беріп, бірінші таңдау ретінде Цинхуаны көрсет. Университеттің бірінші курс студенттеріне арналған өз шәкіртақысы да бар." },
-        "demoTiming": { "en": "November to April", "ru": "Ноябрь - апрель", "kk": "Қараша - сәуір" }
+        "text": { "en": "Apply for the Chinese Government Scholarship through the Embassy of China and put Tsinghua as your first choice. The university also has its own scholarship for first-year students.", "ru": "Подай на стипендию правительства Китая через посольство КНР и укажи Цинхуа первым выбором. У вуза есть и своя стипендия для первокурсников.", "kk": "ҚХР елшілігі арқылы Қытай үкіметінің шәкіртақысына өтініш беріп, бірінші таңдау ретінде Цинхуаны көрсет. Университеттің бірінші курс студенттеріне арналған өз шәкіртақысы да бар." }
       },
       {
         "type": "visa",
@@ -351,10 +455,33 @@
     "name": { "en": "University of Debrecen", "ru": "Дебреценский университет", "kk": "Дебрецен университеті" },
     "city": { "en": "Debrecen", "ru": "Дебрецен", "kk": "Дебрецен" },
     "about": { "en": "One of the largest universities in Hungary, with many programmes in English: medicine, nursing, engineering, IT and psychology. Students from Kazakhstan can apply for a Hungarian state scholarship.", "ru": "Один из крупнейших вузов Венгрии, где много программ на английском: медицина, сестринское дело, инженерия, IT, психология. Ребята из Казахстана могут подать на стипендию правительства Венгрии.", "kk": "Венгриядағы ең ірі университеттердің бірі, ағылшын тіліндегі бағдарламалары көп: медицина, мейіргер ісі, инженерия, IT, психология. Қазақстандықтар Венгрия үкіметінің шәкіртақысына өтініш бере алады." },
+    "deadlines": [
+      {
+        "label": { "en": "Paid study, all programmes, September 2027", "ru": "Платная учёба, все программы, сентябрь 2027", "kk": "Ақылы оқу, барлық бағдарлама, 2027 жылғы қыркүйек" },
+        "certainty": "confirmed",
+        "date": { "en": "by 15 May 2027", "ru": "до 15 мая 2027 года", "kk": "соңғы күні: 2027 жылғы 15 мамыр" },
+        "step": "apply",
+        "source": "https://edu.unideb.hu/p/application-and-admission",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Stipendium Hungaricum scholarship, online application", "ru": "Стипендия Stipendium Hungaricum, онлайн-заявка", "kk": "Stipendium Hungaricum шәкіртақысы, онлайн өтініш" },
+        "certainty": "confirmed",
+        "date": { "en": "by 15 January 2027, 18:00 Astana time", "ru": "до 15 января 2027 года, 18:00 по Астане", "kk": "соңғы күні: 2027 жылғы 15 қаңтар, Астана уақытымен 18:00" },
+        "step": "funding",
+        "source": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+        "checked": "2026-12-16"
+      },
+      {
+        "label": { "en": "Nomination by the Kazakh side for the scholarship", "ru": "Номинация от Казахстана на стипендию", "kk": "Шәкіртақыға Қазақстан тарапының ұсынуы" },
+        "certainty": "unknown",
+        "step": "funding",
+        "source": "https://bolashak.gov.kz"
+      }
+    ],
     "demo": {
       "tuition": { "en": "6,000 USD, medicine costs more", "ru": "6 000 $, медицина дороже", "kk": "6 000 $, медицина қымбатырақ" },
-      "score": { "en": "IELTS 5.5 and an entrance exam", "ru": "IELTS 5.5 и вступительный экзамен", "kk": "IELTS 5.5 және түсу емтиханы" },
-      "deadline": { "en": "15 June", "ru": "15 июня", "kk": "15 маусым" }
+      "score": { "en": "IELTS 5.5 and an entrance exam", "ru": "IELTS 5.5 и вступительный экзамен", "kk": "IELTS 5.5 және түсу емтиханы" }
     },
     "admissionSteps": [
       {
@@ -364,13 +491,11 @@
       },
       {
         "type": "funding",
-        "text": { "en": "Apply for Stipendium Hungaricum, the Hungarian state scholarship. It covers tuition and adds a monthly stipend. You need to be 18 by the end of August and to be nominated by the Kazakh side too, so read both sets of rules.", "ru": "Подай на Stipendium Hungaricum, стипендию правительства Венгрии. Она покрывает обучение и даёт ежемесячную выплату. К концу августа должно исполниться 18 лет, а ещё нужна номинация от казахстанской стороны, поэтому читай правила обеих сторон.", "kk": "Венгрия үкіметінің Stipendium Hungaricum шәкіртақысына өтініш бер. Ол оқу ақысын жабады және ай сайын төлем береді. Тамыз соңына дейін 18 жасқа толуың керек, әрі Қазақстан тарапынан ұсынылуың қажет, сондықтан екі жақтың да ережесін оқы." },
-        "demoTiming": { "en": "November to 15 January", "ru": "Ноябрь - 15 января", "kk": "Қараша - 15 қаңтар" }
+        "text": { "en": "Apply for Stipendium Hungaricum, the Hungarian state scholarship. It covers tuition and adds a monthly stipend. You need to be 18 by the end of August and to be nominated by the Kazakh side too, so read both sets of rules.", "ru": "Подай на Stipendium Hungaricum, стипендию правительства Венгрии. Она покрывает обучение и даёт ежемесячную выплату. К концу августа должно исполниться 18 лет, а ещё нужна номинация от казахстанской стороны, поэтому читай правила обеих сторон.", "kk": "Венгрия үкіметінің Stipendium Hungaricum шәкіртақысына өтініш бер. Ол оқу ақысын жабады және ай сайын төлем береді. Тамыз соңына дейін 18 жасқа толуың керек, әрі Қазақстан тарапынан ұсынылуың қажет, сондықтан екі жақтың да ережесін оқы." }
       },
       {
         "type": "apply",
-        "text": { "en": "If you pay for your studies yourself, apply directly on the university website. Many programmes, especially medical ones, have an entrance exam or interview.", "ru": "Если учишься платно, подай заявку прямо на сайте вуза. На многих программах, особенно медицинских, есть вступительный экзамен или собеседование.", "kk": "Ақылы оқысаң, өтінішті тікелей университет сайтында бер. Көп бағдарламада, әсіресе медицинада, түсу емтиханы немесе сұхбат бар." },
-        "demoTiming": { "en": "January to June", "ru": "Январь - июнь", "kk": "Қаңтар - маусым" }
+        "text": { "en": "If you pay for your studies yourself, apply directly on the university website. You can do it in parallel with the scholarship, without waiting for its results. Many programmes, especially medical ones, have an entrance exam or interview.", "ru": "Если учишься платно, подай заявку прямо на сайте вуза. Это можно делать параллельно со стипендией, не дожидаясь её результатов. На многих программах, особенно медицинских, есть вступительный экзамен или собеседование.", "kk": "Ақылы оқысаң, өтінішті тікелей университет сайтында бер. Мұны шәкіртақымен қатар, оның нәтижесін күтпей жасауға болады. Көп бағдарламада, әсіресе медицинада, түсу емтиханы немесе сұхбат бар." }
       },
       {
         "type": "documents",

@@ -1,0 +1,23 @@
+[
+  {
+    "label": { "en": "Paid study: application of a grade 11 student", "ru": "Платное: заявление ученика 11 класса", "kk": "Ақылы оқу: 11-сынып оқушысының өтініші" },
+    "certainty": "annual",
+    "date": { "en": "1 February - 25 August", "ru": "1 февраля - 25 августа", "kk": "1 ақпан - 25 тамыз" },
+    "source": "https://adilet.zan.kz/rus/docs/V1800017650",
+    "checked": "2026-12-16"
+  },
+  {
+    "label": { "en": "Grant competition", "ru": "Конкурс на грант", "kk": "Грант конкурсы" },
+    "certainty": "annual",
+    "date": { "en": "13 - 20 July", "ru": "13 - 20 июля", "kk": "13 - 20 шілде" },
+    "source": "https://adilet.zan.kz/rus/docs/V2000020939",
+    "checked": "2026-12-16"
+  },
+  {
+    "label": { "en": "Enrolment", "ru": "Зачисление", "kk": "Оқуға қабылдау" },
+    "certainty": "annual",
+    "date": { "en": "20 June - 25 August", "ru": "20 июня - 25 августа", "kk": "20 маусым - 25 тамыз" },
+    "source": "https://adilet.zan.kz/rus/docs/V1800017650",
+    "checked": "2026-12-16"
+  }
+]
