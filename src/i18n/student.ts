@@ -1,7 +1,10 @@
 export const studentText = {
   ru: {
     title: "Личный кабинет", login: "Войти", signup: "Создать аккаунт", logout: "Выйти", name: "Имя или псевдоним", password: "Пароль",
-    hint: "От 15 до 128 символов. Используй уникальную парольную фразу.", forgot: "Забыли пароль?", send: "Отправить ссылку", reset: "Задать новый пароль",
+    hint: "От 8 до 128 символов. Надёжнее всего фраза из 3–4 слов. Нельзя: 12345678, qwerty, своё имя или почту.",
+    weak: "Этот пароль слишком простой или содержит имя или почту. Придумай фразу из нескольких слов.",
+    gate: "План поступления доступен после входа", gateText: "Так план сохраняется, отметки выполненных шагов не теряются, а продолжить можно с любого устройства. Дни в профессиях, тест, тренажёр ЕНТ, калькулятор и каталог вузов работают без аккаунта.",
+    unavailable: "Вход сейчас недоступен: сервер аккаунтов не настроен или не отвечает. Остальные разделы сайта работают.", forgot: "Забыли пароль?", send: "Отправить ссылку", reset: "Задать новый пароль",
     mail: "Проверь почту. Если адрес подходит, придёт письмо со ссылкой. После подтверждения войди в аккаунт.",
     dev: "Локальный режим. Письма сохраняются в .oneday/mail на компьютере разработчика.",
     error: "Не удалось выполнить запрос. Проверь данные и подтверждение почты.", limited: "Слишком много попыток. Попробуй позже.",
@@ -17,7 +20,10 @@ export const studentText = {
   },
   kk: {
     title: "Жеке кабинет", login: "Кіру", signup: "Тіркелу", logout: "Шығу", name: "Атың немесе лақап атың", password: "Құпиясөз",
-    hint: "15–128 таңба. Бірегей құпия тіркес қолдан.", forgot: "Құпиясөзді ұмыттың ба?", send: "Сілтеме жіберу", reset: "Жаңа құпиясөз орнату",
+    hint: "8–128 таңба. Ең сенімдісі — 3–4 сөзден тұратын тіркес. Болмайды: 12345678, qwerty, өз атың не поштаң.",
+    weak: "Бұл құпиясөз тым қарапайым не онда атың не поштаң бар. Бірнеше сөзден тіркес ойлап тап.",
+    gate: "Түсу жоспары аккаунтқа кіргеннен кейін ашылады", gateText: "Осылай жоспар сақталады, орындалған қадамдар жоғалмайды, кез келген құрылғыдан жалғастыруға болады. Мамандық күндері, тест, ҰБТ тренажері, калькулятор және ЖОО каталогы аккаунтсыз жұмыс істейді.",
+    unavailable: "Қазір кіру мүмкін емес: аккаунт сервері бапталмаған не жауап бермейді. Сайттың басқа бөлімдері жұмыс істейді.", forgot: "Құпиясөзді ұмыттың ба?", send: "Сілтеме жіберу", reset: "Жаңа құпиясөз орнату",
     mail: "Поштаңды тексер. Мекенжай жарамды болса, сілтеме келеді. Растаған соң аккаунтқа кір.",
     dev: "Жергілікті режим. Хаттар әзірлеуші компьютеріндегі .oneday/mail бумасына сақталады.",
     error: "Сұрау орындалмады. Деректер мен пошта растауын тексер.", limited: "Әрекет тым көп. Кейінірек қайтала.",
@@ -33,7 +39,10 @@ export const studentText = {
   },
   en: {
     title: "My account", login: "Sign in", signup: "Create account", logout: "Sign out", name: "Name or nickname", password: "Password",
-    hint: "Use a unique passphrase of 15–128 characters.", forgot: "Forgot password?", send: "Send link", reset: "Set new password",
+    hint: "8–128 characters. A phrase of 3–4 words is safest. Not allowed: 12345678, qwerty, your name or email.",
+    weak: "This password is too common or contains your name or email. Try a phrase of several words.",
+    gate: "Sign in to see your admission plan", gateText: "This keeps your plan and finished steps safe and lets you continue on any device. Career days, the test, the UNT trainer, the calculator and the university catalogue work without an account.",
+    unavailable: "Sign-in is not available right now: the account server is not set up or not responding. The rest of the site works.", forgot: "Forgot password?", send: "Send link", reset: "Set new password",
     mail: "Check your inbox. If the address is eligible, you’ll receive a link. Sign in after verifying your email.",
     dev: "Local mode. Messages are stored in .oneday/mail on the developer’s computer.",
     error: "Request failed. Check your details and email verification.", limited: "Too many attempts. Try again later.",

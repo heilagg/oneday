@@ -7,6 +7,8 @@ import { Roadmap } from "@/components/Roadmap";
 import { getI18n } from "@/i18n";
 import { careers, getCareer } from "@/lib/data";
 import { getRoadmap } from "@/lib/roadmap";
+import { PlanGate } from "@/components/PlanGate";
+import { signedIn } from "@/lib/session";
 
 type Props = PageProps<"/[lang]/careers/[id]/roadmap">;
 
@@ -28,6 +30,8 @@ export default async function RoadmapPage({ params }: Props) {
   const { lang, t } = getI18n(langParam);
   const career = getCareer(id);
   if (!career) notFound();
+  // The plan needs an account: guests get the sign-in form and no plan data.
+  const state = await signedIn();
 
   return (
     <>
@@ -41,7 +45,8 @@ export default async function RoadmapPage({ params }: Props) {
         <span aria-hidden>{career.icon}</span> {career.title[lang]}
       </p>
       <PageTitle title={t.roadmap.title} lead={t.roadmap.lead} />
-      {/* The choice lives in the URL, which is only known in the browser. */}
+      {state !== "yes" ? <PlanGate server={state} /> : (
+      /* The choice lives in the URL, which is only known in the browser. */
       <Suspense fallback={<div className="min-h-96" />}>
         <Roadmap
           t={t.roadmap}
@@ -49,7 +54,7 @@ export default async function RoadmapPage({ params }: Props) {
           careerId={career.id}
           {...getRoadmap(career, lang)}
         />
-      </Suspense>
+      </Suspense>)}
     </>
   );
 }

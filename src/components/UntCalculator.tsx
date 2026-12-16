@@ -2,6 +2,7 @@
 
 import { addScore, type Score } from "@/lib/student";
 import { useStudent, primary } from "./Student";
+import { PlanGate } from "./PlanGate";
 import { studentText } from "@/i18n/student";
 import dynamic from "next/dynamic";
 import type { Dictionary } from "@/i18n";
@@ -53,7 +54,7 @@ function ScoreForm({ catalogue, state, initial }: {
   state: ReturnType<typeof useCatalogue>; initial?: Score;
 }) {
   const { lang, t, plan, profile, visible, options, update } = state;
-  const { data, save, busy, loading } = useStudent();
+  const { data, save, busy, loading, account } = useStudent();
   const student = studentText[lang];
   const copy = calculator[lang];
   const [values, setValues] = useState<Record<string, string>>(initial?.values ?? {});
@@ -177,8 +178,9 @@ function ScoreForm({ catalogue, state, initial }: {
             href={`${plan.school.href}?programme=${plan.p.id}&profile=${profile}#admissions`}>
             {plan.school.name} · {plan.p.code} {nameOf(plan.p, lang)} ↗
           </Link>
-          {ready ? <ProgrammePlan snapshot={snapshot} choice={plan} lang={lang} scores={scores} detailed={detailed}
-            t={catalogue.roadmapLabels} sectionName={sectionName} /> : <p className="my-6 text-muted">{copy.prompt}</p>}
+          {!ready ? <p className="my-6 text-muted">{copy.prompt}</p> : loading ? null : !account ? <PlanGate /> :
+            <ProgrammePlan snapshot={snapshot} choice={plan} lang={lang} scores={scores} detailed={detailed}
+              t={catalogue.roadmapLabels} sectionName={sectionName} />}
         </section>
       ) : !ready ? <p className="my-8 text-center text-muted">{copy.prompt}</p> : (
         <section className="mt-7">

@@ -3,6 +3,7 @@ import { Pool } from "pg";
 import { resolve } from "node:path";
 import { mkdir, writeFile } from "node:fs/promises";
 import { randomUUID } from "node:crypto";
+import { MAX_PASSWORD, MIN_PASSWORD } from "./password";
 
 const local = process.env.NODE_ENV !== "production" && !!process.env.ONEDAY_LOCAL_PASSWORD;
 export const origin = process.env.BETTER_AUTH_URL;
@@ -47,7 +48,7 @@ function createAuth() {
     appName: "OneDay", database: pool, baseURL: origin, trustedOrigins: [origin],
     secret: process.env.BETTER_AUTH_SECRET,
     emailAndPassword: {
-      enabled: true, requireEmailVerification: true, minPasswordLength: 15, maxPasswordLength: 128,
+      enabled: true, requireEmailVerification: true, minPasswordLength: MIN_PASSWORD, maxPasswordLength: MAX_PASSWORD,
       revokeSessionsOnPasswordReset: true, resetPasswordTokenExpiresIn: 900,
       sendResetPassword: async ({ user, url }) => mail(user.email, url, true),
     },

@@ -4,10 +4,11 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState, ty
 import type { Lang } from "@/i18n";
 import { studentText } from "@/i18n/student";
 import { emptyStudent, toggle, type Student } from "@/lib/student";
+import { checkPassword, MAX_PASSWORD, MIN_PASSWORD } from "@/lib/password";
 
 type Account = { id: string; name: string; email: string; revision: number; data: Student };
 type Context = {
-  lang: Lang; account: Account | null; data: Student; loading: boolean; busy: boolean;
+  lang: Lang; account: Account | null; data: Student; loading: boolean; busy: boolean; unavailable: boolean;
   save: (next: Student) => Promise<void>; refresh: () => Promise<void>;
 };
 const tab = typeof window === "undefined" ? "" : window.crypto.randomUUID?.() ?? String(Math.random());
@@ -25,6 +26,7 @@ export function StudentProvider({ children, lang }: { children: ReactNode; lang:
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [unavailable, setUnavailable] = useState(false);
   const generation = useRef(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const t = studentText[lang];
@@ -36,10 +38,13 @@ export function StudentProvider({ children, lang }: { children: ReactNode; lang:
       const next = res.ok ? await res.json() : null;
       if (generation.current !== ticket) return;
       setAccount(next);
-      setError("");
-    } catch { if (generation.current === ticket) { setAccount(null); setError(t.offline); } }
+      setUnavailable(false);
+    } catch {
+      // Pages that need the account say so themselves; the rest of the site stays quiet.
+      if (generation.current === ticket) { setAccount(null); setUnavailable(true); }
+    }
     finally { setLoading(false); }
-  }, [t]);
+  }, []);
   useEffect(() => {
     const channel = typeof BroadcastChannel !== "undefined" ? new BroadcastChannel("oneday-auth") : null;
     if (channel) channel.onmessage = event => { if (event.data !== tab) void refresh(); };
@@ -60,7 +65,7 @@ export function StudentProvider({ children, lang }: { children: ReactNode; lang:
       });
       if (ticket !== generation.current) return;
       if (res.status === 401) { setAccount(null); dialog.current?.showModal(); return; }
-      if (!res.ok) { setError(res.status === 409 ? t.conflict : t.failed); return; }
+      if (!res.ok) { setError(res.status === 409 ? t.conflict : res.status === 503 ? t.offline : t.failed); return; }
       const { revision } = await res.json();
       if (ticket !== generation.current) return;
       setAccount({ ...account, data: next, revision });
@@ -68,7 +73,7 @@ export function StudentProvider({ children, lang }: { children: ReactNode; lang:
     } catch { setError(t.failed); }
     finally { setBusy(false); }
   }
-  return <StudentContext.Provider value={{ lang, account, data: account?.data ?? emptyStudent, loading, busy, save, refresh }}>
+  return <StudentContext.Provider value={{ lang, account, data: account?.data ?? emptyStudent, loading, busy, unavailable, save, refresh }}>
     {children}
     {error && <div role="alert" className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-lg rounded-xl bg-exam-soft px-4 shadow-lg">
       {error} <button className={secondary} onClick={() => location.reload()}>{t.retry}</button>
@@ -89,7 +94,7 @@ export function announceAuth() {
 }
 
 export function AuthForm({ token, message, onLogin }: { token?: string; message?: string; onLogin?: () => void }) {
-  const { lang, refresh } = useStudent();
+  const { lang, refresh, unavailable } = useStudent();
   const t = studentText[lang];
   const [mode, setMode] = useState<"login" | "signup" | "send" | "reset">(token ? "reset" : "login");
   const [notice, setNotice] = useState(message);
@@ -100,13 +105,20 @@ export function AuthForm({ token, message, onLogin }: { token?: string; message?
     const form = event.currentTarget;
     const { name, email, password } = Object.fromEntries(new FormData(form));
     const url = "/" + lang + "/account";
+    if ((mode === "signup" || mode === "reset") && checkPassword(String(password), { email: String(email ?? ""), name: String(name ?? "") })) {
+      setNotice(t.weak); return;
+    }
     setPending(true);
     try {
       const res = await (mode === "login" ? authRequest("sign-in/email", { email, password }) :
         mode === "signup" ? authRequest("sign-up/email", { name, email, password, callbackURL: url + "?verified=1" }) :
         mode === "send" ? authRequest("request-password-reset", { email, redirectTo: url }) :
         authRequest("reset-password", { token, newPassword: password }));
-      if (!res.ok) { setNotice(res.status === 429 ? t.limited : t.error); return; }
+      if (!res.ok) {
+        const code = (await res.json().catch(() => null))?.code;
+        setNotice(res.status === 429 ? t.limited : res.status === 503 ? t.unavailable : code === "WEAK_PASSWORD" ? t.weak : t.error);
+        return;
+      }
       form.reset();
       if (mode === "login") {
         await refresh(); onLogin?.(); announceAuth();
@@ -119,10 +131,11 @@ export function AuthForm({ token, message, onLogin }: { token?: string; message?
     finally { setPending(false); }
   }}>
     <h2 className="text-2xl font-bold">{t[mode]}</h2>
+    {unavailable && <p role="status" className="rounded-xl bg-exam-soft p-3 text-sm">{t.unavailable}</p>}
     {notice && <p role="status" className="rounded-xl bg-sun-soft p-3 text-sm">{notice}</p>}
     {mode === "signup" && <label className="block">{t.name}<input className={field} autoComplete="nickname" name="name" required maxLength={48} pattern=".*\S.*" /></label>}
     {mode !== "reset" && <label className="block">Email<input className={field} type="email" autoComplete="email" name="email" required maxLength={254} /></label>}
-    {mode !== "send" && <label className="block">{t.password}<input className={field} type="password" name="password" required minLength={15} maxLength={128} autoComplete={mode === "login" ? "current-password" : "new-password"} />
+    {mode !== "send" && <label className="block">{t.password}<input className={field} type="password" name="password" required minLength={MIN_PASSWORD} maxLength={MAX_PASSWORD} autoComplete={mode === "login" ? "current-password" : "new-password"} />
       {mode !== "login" && <span className="text-sm text-muted">{t.hint}</span>}</label>}
     <button className={primary + " w-full"} disabled={pending}>{pending ? t.loading : t[mode]}</button>
     <div className="flex flex-wrap justify-between gap-2">

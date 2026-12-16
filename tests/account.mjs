@@ -38,6 +38,11 @@ try {
   await request("student",null,401);
   const form = {email,password,name:"Test",callbackURL:"/ru/account?verified=1"};
   await request("auth/sign-up/email",form,403,"https://example.invalid");
+  for (const weak of ["12345678", "qwerty123", "Test2026!", email.split("@")[0]]) {
+    await request("auth/sign-up/email",{...form,password:weak},400);
+  }
+  const roadmap = await fetch(origin + "/ru/roadmap");
+  assert.match(await roadmap.text(), /План поступления доступен после входа/);
   await request("auth/sign-up/email",form,200);
   const link = await mail();
   assert.equal(link.origin,origin);
@@ -47,6 +52,8 @@ try {
   cookie=login.headers.getSetCookie().map(c=>c.split(";")[0]).join("; ");
   assert.match(login.headers.get("set-cookie"),/HttpOnly/i);
   const {id,revision,data} = await (await request("student",null,200)).json();
+  const plan = await (await fetch(origin + "/ru/careers/doctor/roadmap", { headers: { cookie } })).text();
+  assert.doesNotMatch(plan, /План поступления доступен после входа/);
   data.schools.push("kaznu");
   await request("student",{id:"other",revision,data},409);
   await request("student",{id,revision,data},403,"https://example.invalid");

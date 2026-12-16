@@ -10,7 +10,12 @@ async function current(req: Request) {
   const session = await auth().api.getSession({ headers: req.headers });
   return session?.user.emailVerified ? session.user : null;
 }
+// Without a database or mail configuration the rest of the site keeps working; only the account is off.
+const unavailable = () => reply({ code: "UNAVAILABLE" }, 503);
 export async function GET(req: Request) {
+  try { return await read(req); } catch { return unavailable(); }
+}
+async function read(req: Request) {
   const user = await current(req);
   if (!user) return reply(null, 401);
   const { rows } = await pool.query("SELECT revision, data FROM student_state WHERE student_id=$1", [user.id]);
@@ -19,6 +24,9 @@ export async function GET(req: Request) {
 const body = z.object({ id: z.string(), revision: z.number().int().nonnegative(), data: studentSchema });
 export async function PUT(req: Request) {
   if (!sameOrigin(req)) return reply(null, 403);
+  try { return await write(req); } catch { return unavailable(); }
+}
+async function write(req: Request) {
   const user = await current(req);
   if (!user) return reply(null, 401);
   const request = await boundedRequest(req, 512000);

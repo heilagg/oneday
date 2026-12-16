@@ -4,6 +4,8 @@ import { PageTitle } from "@/components/PageTitle";
 import { RoadmapBuilder } from "@/components/RoadmapBuilder";
 import { getI18n } from "@/i18n";
 import { studentText } from "@/i18n/student";
+import { PlanGate } from "@/components/PlanGate";
+import { signedIn } from "@/lib/session";
 
 type Props = PageProps<"/[lang]/roadmap">;
 
@@ -14,6 +16,9 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function RoadmapPage({ params }: Props) {
   const { lang, t } = getI18n((await params).lang);
+  // The plan needs an account: guests get the sign-in form and no plan data.
+  const state = await signedIn();
+  if (state !== "yes") return <><PageTitle title={t.roadmap.title} lead={t.roadmap.intro} /><PlanGate server={state} /></>;
   return (
     <>
       <PageTitle title={t.roadmap.title} lead={t.roadmap.intro} />
