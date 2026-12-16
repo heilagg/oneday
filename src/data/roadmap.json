@@ -638,21 +638,21 @@
       "ifMissed": "now",
       "for": { "goals": ["abroad"] },
       "title": { "en": "Prepare your passport and translations", "ru": "Подготовь загранпаспорт и переводы", "kk": "Шетелдік паспорт пен аудармаларды дайында" },
-      "text": { "en": "Check that the passport is valid for at least another year. Get your grades for grades 9-11 and have them translated. Ask each university if it needs a notarised translation or an apostille.", "ru": "Проверь, что паспорт действует ещё минимум год. Возьми в школе оценки за 9-11 классы и сделай перевод. Уточни у каждого вуза, нужны ли нотариальный перевод и апостиль.", "kk": "Паспорттың кемінде тағы бір жыл жарамды екенін тексер. Мектептен 9-11-сынып бағаларын алып, аударт. Әр университеттен нотариалды аударма мен апостиль керек пе, сұра." }
+      "text": { "en": "Check how long the passport must stay valid for your country. Get your grades for grades 9-11 and have them translated. If the application closes before your graduation, ask whether a school statement is accepted for now and when to send the certificate.", "ru": "Узнай, сколько ещё должен действовать паспорт для твоей страны. Возьми в школе оценки за 9-11 классы и сделай перевод. Если приём закрывается до выпускного, спроси, примут ли пока справку из школы и когда дослать аттестат.", "kk": "Таңдаған елің үшін паспорт қанша уақыт жарамды болуы керегін біл. Мектептен 9-11-сынып бағаларын алып, аударт. Қабылдау мектеп бітіргенге дейін аяқталса, әзірге мектеп анықтамасы жарай ма және аттестатты қашан жіберу керек, сұра." }
     },
     {
       "id": "abroad-plan-b",
-      "type": "exam",
+      "type": "documents",
       "when": [
-        { "grade": 11, "from": 4, "to": 4 }
+        { "grade": 11, "from": 4, "to": 4, "days": [10, 25] }
       ],
       "ifMissed": "skip",
       "for": { "goals": ["abroad"] },
       "title": { "en": "Plan B: register for the main UNT", "ru": "План Б: зарегистрируйся на основное ЕНТ", "kk": "Б жоспары: негізгі ҰБТ-ға тіркел" },
       "text": { "en": "Even if your heart is abroad, the UNT keeps the door to a Kazakh university and a grant open. It is a spare option, not a failure.", "ru": "Даже если сердце за границей, ЕНТ оставит открытой дверь в казахстанский вуз и к гранту. Это запасной вариант, а не провал.", "kk": "Жүрегің шетелде болса да, ҰБТ Қазақстандағы университет пен грантқа есікті ашық қалдырады. Бұл - сәтсіздік емес, қосалқы нұсқа." },
       "dated": true,
-      "link": "https://testcenter.kz",
-      "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://app.testcenter.kz"
     },
     {
       "id": "abroad-visa",
@@ -663,7 +663,7 @@
       "ifMissed": "late",
       "for": { "goals": ["abroad"] },
       "title": { "en": "Apply for a student visa", "ru": "Подай на студенческую визу", "kk": "Студенттік визаға өтініш бер" },
-      "text": { "en": "Do it as soon as the admission letter arrives. You usually need proof of money, housing and insurance. The steps for each university are on its card.", "ru": "Делай это сразу, как придёт письмо о зачислении. Обычно нужны подтверждение денег, жильё и страховка. Шаги для каждого вуза есть в его карточке.", "kk": "Қабылдау хаты келген бойда жаса. Әдетте қаражат туралы растама, тұрғын үй және сақтандыру керек. Әр университеттің қадамдары оның бетінде бар." },
+      "text": { "en": "Do it as soon as the admission letter arrives. The consulate sets the dates. You usually need proof of money, housing and insurance. The steps for each university are on its card.", "ru": "Делай это сразу, как придёт письмо о зачислении. Сроки назначает консульство. Обычно нужны подтверждение денег, жильё и страховка. Шаги для каждого вуза есть в его карточке.", "kk": "Қабылдау хаты келген бойда жаса. Мерзімді консулдық белгілейді. Әдетте қаражат туралы растама, тұрғын үй және сақтандыру керек. Әр университеттің қадамдары оның бетінде бар." },
       "dated": true
     },
     {
@@ -699,11 +699,9 @@
       ],
       "ifMissed": "now",
       "for": { "countries": ["TR"], "goals": ["abroad"] },
-      "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
-      "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
-      "dated": true,
-      "link": "https://ielts.org",
-      "demo": { "en": "IELTS 6.0", "ru": "IELTS 6.0", "kk": "IELTS 6.0" }
+      "title": { "en": "Take TOEFL or PTE Academic", "ru": "Сдай TOEFL или PTE Academic", "kk": "TOEFL немесе PTE Academic тапсыр" },
+      "text": { "en": "METU no longer accepts IELTS taken since 24 December 2022. The certificate is not required to apply, but with a good score you skip the year of English. You can also take the university's own test on arrival. Other Turkish universities have their own lists.", "ru": "METU больше не принимает IELTS, сданный с 24 декабря 2022 года. Для заявки сертификат не обязателен, но с хорошим баллом можно пропустить год английского. Ещё можно сдать экзамен самого вуза по приезде. У других вузов Турции свои списки.", "kk": "METU 2022 жылғы 24 желтоқсаннан бастап тапсырылған IELTS-ті қабылдамайды. Өтініш үшін сертификат міндетті емес, бірақ балың жақсы болса, бір жылдық ағылшын тілі курсын өткізіп жібересің. Барған соң университеттің өз емтиханын да тапсыруға болады. Түркияның басқа университеттерінің тізімі бөлек." },
+      "link": "https://iso.metu.edu.tr/en/node/47"
     },
     {
       "id": "language-start-hu",
@@ -728,7 +726,6 @@
       "for": { "countries": ["HU"], "goals": ["abroad"] },
       "title": { "en": "Take IELTS or TOEFL", "ru": "Сдай IELTS или TOEFL", "kk": "IELTS немесе TOEFL тапсыр" },
       "text": { "en": "Do two full practice tests first. The certificate is valid for two years. Leave time for a second try.", "ru": "Сначала пройди два полных пробных теста. Сертификат действует два года. Оставь время на вторую попытку.", "kk": "Алдымен екі толық сынақ тестін тапсыр. Сертификат екі жыл жарамды. Екінші рет тапсыруға уақыт қалдыр." },
-      "dated": true,
       "link": "https://ielts.org",
       "demo": { "en": "IELTS 5.5", "ru": "IELTS 5.5", "kk": "IELTS 5.5" }
     },
@@ -755,7 +752,6 @@
       "for": { "countries": ["KR"], "goals": ["abroad"] },
       "title": { "en": "Take TOPIK", "ru": "Сдай TOPIK", "kk": "TOPIK тапсыр" },
       "text": { "en": "The exam is held only a few times a year, and registration closes early. For programmes in English take IELTS or TOEFL.", "ru": "Экзамен проводят всего несколько раз в год, а регистрация закрывается рано. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Емтихан жылына бірнеше рет қана өтеді, ал тіркеу ерте жабылады. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
-      "dated": true,
       "link": "https://www.topik.go.kr",
       "demo": { "en": "TOPIK level 4", "ru": "TOPIK 4 уровня", "kk": "TOPIK 4-деңгей" }
     },
@@ -782,7 +778,6 @@
       "for": { "countries": ["CZ"], "goals": ["abroad"] },
       "title": { "en": "Take a Czech language exam", "ru": "Сдай экзамен по чешскому", "kk": "Чех тілінен емтихан тапсыр" },
       "text": { "en": "Each faculty decides which certificate it accepts, so check first. If your level is below B2, plan a preparatory year. For programmes in English take IELTS or TOEFL.", "ru": "Каждый факультет сам решает, какой сертификат принимает, поэтому сначала проверь. Если уровень ниже B2, запланируй подготовительный год. Для программ на английском сдавай IELTS или TOEFL.", "kk": "Қай сертификатты қабылдайтынын әр факультет өзі шешеді, сондықтан алдымен тексер. Деңгейің B2-ден төмен болса, дайындық жылын жоспарла. Ағылшын тіліндегі бағдарламаларға IELTS немесе TOEFL тапсыр." },
-      "dated": true,
       "link": "https://ujop.cuni.cz/UJOPEN-1.html",
       "demo": { "en": "Czech B2", "ru": "Чешский B2", "kk": "Чех тілі B2" }
     },
@@ -796,7 +791,7 @@
       "ifMissed": "skip",
       "for": { "countries": ["CN"], "goals": ["abroad"] },
       "title": { "en": "Study Chinese seriously", "ru": "Займись китайским всерьёз", "kk": "Қытай тілімен шындап айналыс" },
-      "text": { "en": "You need characters, listening and speaking, so study 4-5 times a week. A course or a Confucius Institute gives a good start. Keep your English up too: Tsinghua asks for both.", "ru": "Нужны иероглифы, аудирование и речь, поэтому занимайся 4-5 раз в неделю. Хороший старт дадут курсы или Институт Конфуция. Не бросай и английский: Цинхуа просит оба языка.", "kk": "Иероглиф, тыңдалым және сөйлеу керек, сондықтан аптасына 4-5 рет айналыс. Курс немесе Конфуций институты жақсы бастама береді. Ағылшын тілін де тастама: Цинхуа екеуін де сұрайды." }
+      "text": { "en": "You need characters, listening and speaking, so study 4-5 times a week. A course or a Confucius Institute gives a good start. Keep your English up too: Tsinghua asks for it everywhere, and for its programmes taught only in English Chinese is not required.", "ru": "Нужны иероглифы, аудирование и речь, поэтому занимайся 4-5 раз в неделю. Хороший старт дадут курсы или Институт Конфуция. Не бросай и английский: Цинхуа просит его везде, а для программ только на английском китайский не нужен.", "kk": "Иероглиф, тыңдалым және сөйлеу керек, сондықтан аптасына 4-5 рет айналыс. Курс немесе Конфуций институты жақсы бастама береді. Ағылшын тілін де тастама: Цинхуа оны барлық жерде сұрайды, ал тек ағылшын тіліндегі бағдарламаларға қытай тілі керек емес." }
     },
     {
       "id": "language-exam-cn",
@@ -807,11 +802,9 @@
       ],
       "ifMissed": "now",
       "for": { "countries": ["CN"], "goals": ["abroad"] },
-      "title": { "en": "Take HSK and an English exam", "ru": "Сдай HSK и экзамен по английскому", "kk": "HSK және ағылшын тілі емтиханын тапсыр" },
-      "text": { "en": "Register in advance and pass HSK 4 first, then HSK 5. Add IELTS or TOEFL: the university asks for an English certificate even for programmes in Chinese.", "ru": "Записывайся заранее: сначала HSK 4, потом HSK 5. Добавь IELTS или TOEFL: вуз просит сертификат по английскому даже для программ на китайском.", "kk": "Алдын ала тіркел: алдымен HSK 4, кейін HSK 5. IELTS немесе TOEFL қос: қытай тіліндегі бағдарламаларға да университет ағылшын тілі сертификатын сұрайды." },
-      "dated": true,
-      "link": "https://www.chinesetest.cn",
-      "demo": { "en": "HSK 5", "ru": "HSK 5", "kk": "HSK 5" }
+      "title": { "en": "Take an English exam, and HSK if you need it", "ru": "Сдай экзамен по английскому, а HSK - если нужен", "kk": "Ағылшын тілі емтиханын тапсыр, қажет болса HSK де" },
+      "text": { "en": "Tsinghua asks every applicant whose native language is not English for an English certificate, such as IELTS or TOEFL. For programmes taught in Chinese and English you also need HSK 5 with more than 60 in every part. For programmes only in English HSK is not required.", "ru": "Сертификат по английскому, например IELTS или TOEFL, Цинхуа просит у всех, для кого английский не родной. Для программ на китайском и английском нужен ещё HSK 5, больше 60 баллов в каждой части. Для программ только на английском HSK не нужен.", "kk": "Цинхуа ана тілі ағылшын емес талапкерлердің бәрінен IELTS немесе TOEFL сияқты сертификат сұрайды. Қытай және ағылшын тілдеріндегі бағдарламаларға HSK 5 те керек, әр бөлімнен 60-тан жоғары балл. Тек ағылшын тіліндегі бағдарламаларға HSK керек емес." },
+      "link": "https://international.join-tsinghua.edu.cn/info/1024/1023.htm"
     },
     {
       "id": "sat",
@@ -824,7 +817,6 @@
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Take the SAT", "ru": "Сдай SAT", "kk": "SAT тапсыр" },
       "text": { "en": "It tests reading and maths in English. Practise for free in the official Bluebook app. Register early: there are few places in Kazakhstan.", "ru": "Он проверяет чтение и математику на английском. Тренируйся бесплатно в официальном приложении Bluebook. Записывайся рано: мест в Казахстане мало.", "kk": "Ол ағылшын тіліндегі оқу мен математиканы тексереді. Ресми Bluebook қосымшасында тегін жаттық. Ерте тіркел: Қазақстанда орын аз." },
-      "dated": true,
       "link": "https://satsuite.collegeboard.org/sat",
       "demo": { "en": "SAT 1200", "ru": "SAT 1200", "kk": "SAT 1200" }
     },
@@ -839,47 +831,58 @@
       "for": { "goals": ["abroad"], "countries": ["CN"] },
       "title": { "en": "Get a strong exam result, for example SAT", "ru": "Получи сильный результат экзамена, например SAT", "kk": "Мықты емтихан нәтижесін ал, мысалы SAT" },
       "text": { "en": "The university compares applicants by exams such as SAT, A-Level or CSCA and by olympiad diplomas. Check which results it accepts this year.", "ru": "Вуз сравнивает поступающих по экзаменам, например SAT, A-Level или CSCA, и по дипломам олимпиад. Проверь, какие результаты принимают в этом году.", "kk": "Университет талапкерлерді SAT, A-Level немесе CSCA сияқты емтихандар және олимпиада дипломдары бойынша салыстырады. Биыл қай нәтижелер қабылданатынын тексер." },
-      "dated": true,
       "link": "https://international.join-tsinghua.edu.cn/Admission1/Eligibility.htm"
     },
     {
-      "id": "age-check",
+      "id": "age-check-cn",
       "type": "documents",
       "when": [
         { "grade": 10, "from": 9, "to": 9 }
       ],
       "ifMissed": "now",
-      "for": { "goals": ["abroad"], "countries": ["CN", "HU"] },
-      "title": { "en": "Check the age rule: you may need to be 18", "ru": "Проверь возраст: может понадобиться 18 лет", "kk": "Жасыңды тексер: 18 жас керек болуы мүмкін" },
-      "text": { "en": "Tsinghua University and the Hungarian state scholarship ask applicants to be 18 by the end of August or 1 September. If you will be 17, ask about exceptions or plan to apply a year later.", "ru": "Университет Цинхуа и стипендия правительства Венгрии просят, чтобы к концу августа или 1 сентября тебе было 18 лет. Если будет 17, спроси об исключениях или запланируй подачу на год позже.", "kk": "Цинхуа университеті мен Венгрия үкіметінің шәкіртақысы тамыз соңына немесе 1 қыркүйекке дейін 18 жасқа толуды сұрайды. 17-де болсаң, ерекше жағдайлар туралы сұра немесе өтінішті бір жылдан кейінге жоспарла." }
+      "for": { "goals": ["abroad"], "countries": ["CN"] },
+      "title": { "en": "Check the age rule of Tsinghua", "ru": "Проверь правило о возрасте в Цинхуа", "kk": "Цинхуаның жас талабын тексер" },
+      "text": { "en": "You should be 18 by 1 September of the year you start. The 2027 rules also mention applicants under 18: they need a guardian in China and a signed guarantee. If you will be 17, get a written answer from the admissions office before you apply.", "ru": "К 1 сентября года поступления должно быть 18 лет. В правилах 2027 года есть пункт и о тех, кому меньше: им нужен опекун в Китае и его письменное поручительство. Если тебе будет 17, до подачи получи письменный ответ приёмной комиссии.", "kk": "Оқуға түсетін жылдың 1 қыркүйегіне дейін 18 жасқа толуың керек. 2027 жылғы ережеде 18-ге толмағандар туралы да тармақ бар: оларға Қытайдағы қамқоршы және оның жазбаша кепілдігі керек. 17-де болсаң, өтініш бермей тұрып қабылдау комиссиясынан жазбаша жауап ал." },
+      "link": "https://international.join-tsinghua.edu.cn/info/1024/1023.htm"
+    },
+    {
+      "id": "age-check-hu",
+      "type": "documents",
+      "when": [
+        { "grade": 10, "from": 9, "to": 9 }
+      ],
+      "ifMissed": "now",
+      "for": { "goals": ["abroad"], "countries": ["HU"] },
+      "title": { "en": "Check the age rule of the Hungarian scholarship", "ru": "Проверь правило о возрасте для стипендии Венгрии", "kk": "Венгрия шәкіртақысының жас талабын тексер" },
+      "text": { "en": "Stipendium Hungaricum does not accept applicants who are under 18 on 31 August of the year they start. For 2027 this means born after 31 August 2009. The rule is about the scholarship: for paid study ask the university.", "ru": "Stipendium Hungaricum не принимает тех, кому на 31 августа года поступления нет 18 лет. Для 2027 года это рождённые после 31 августа 2009 года. Правило касается стипендии, а про платную учёбу спроси сам вуз.", "kk": "Stipendium Hungaricum оқуға түсетін жылдың 31 тамызында 18-ге толмағандарды қабылдамайды. 2027 жыл үшін бұл - 2009 жылғы 31 тамыздан кейін туғандар. Ереже шәкіртақыға қатысты, ал ақылы оқу туралы университеттен сұра." },
+      "link": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
     },
     {
       "id": "fund-tr",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 1, "to": 2 }
+        { "grade": 11, "from": 1, "to": 2, "days": [10, 20] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Apply for Türkiye Bursları", "ru": "Подай на стипендию Türkiye Bursları", "kk": "Türkiye Bursları шәкіртақысына өтініш бер" },
       "text": { "en": "The Turkish government scholarship can cover tuition, a dormitory and a monthly stipend. You choose programmes and write essays in the online form. There may be an interview.", "ru": "Стипендия правительства Турции может покрыть учёбу, общежитие и ежемесячную выплату. В онлайн-анкете выбирают программы и пишут эссе. Может быть интервью.", "kk": "Түркия үкіметінің шәкіртақысы оқу ақысын, жатақхананы және ай сайынғы төлемді жабуы мүмкін. Онлайн анкетада бағдарлама таңдап, эссе жазасың. Сұхбат болуы мүмкін." },
       "dated": true,
-      "link": "https://www.turkiyeburslari.gov.tr",
-      "demo": { "en": "10 January - 20 February", "ru": "10 января - 20 февраля", "kk": "10 қаңтар - 20 ақпан" }
+      "dates": { "source": "https://www.turkiyeburslari.gov.tr/calendar/", "checked": "2026-12-16" },
+      "link": "https://www.turkiyeburslari.gov.tr"
     },
     {
       "id": "apply-tr",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 5, "to": 6 }
+        { "grade": 11, "from": 6, "to": 7 }
       ],
       "ifMissed": "late",
       "for": { "goals": ["abroad"], "countries": ["TR"] },
       "title": { "en": "Apply to universities in Turkey", "ru": "Подай заявки в вузы Турции", "kk": "Түркия университеттеріне өтініш бер" },
-      "text": { "en": "Fill in the form for international students on each university's website and upload your exam results. Apply to 3-5 universities, not one.", "ru": "Заполни анкету для иностранных студентов на сайте каждого вуза и загрузи результаты экзаменов. Подавай в 3-5 вузов, а не в один.", "kk": "Әр университет сайтында шетелдік студенттерге арналған анкетаны толтырып, емтихан нәтижелерін жүкте. Бір емес, 3-5 университетке өтініш бер." },
+      "text": { "en": "Fill in the form for international students on each university's website and upload your exam results. Apply to 3-5 universities, not one. METU took applications from 1 June to 12 July in 2026, but the next dates can be different.", "ru": "Заполни анкету для иностранных студентов на сайте каждого вуза и загрузи результаты экзаменов. Подавай в 3-5 вузов, а не в один. METU в 2026 году принимал заявки с 1 июня по 12 июля, но следующие даты могут быть другими.", "kk": "Әр университет сайтында шетелдік студенттерге арналған анкетаны толтырып, емтихан нәтижелерін жүкте. Бір емес, 3-5 университетке өтініш бер. METU 2026 жылы өтініштерді 1 маусымнан 12 шілдеге дейін қабылдады, бірақ келесі күндер басқаша болуы мүмкін." },
       "dated": true,
-      "link": "https://iso.metu.edu.tr",
-      "demo": { "en": "15 May - 15 June", "ru": "15 мая - 15 июня", "kk": "15 мамыр - 15 маусым" }
+      "link": "https://iso.metu.edu.tr/en/announcement/application-dates-2026-2027"
     },
     {
       "id": "fund-kr",
@@ -892,22 +895,25 @@
       "title": { "en": "Apply for the Global Korea Scholarship (GKS)", "ru": "Подай на стипендию Global Korea Scholarship (GKS)", "kk": "Global Korea Scholarship (GKS) шәкіртақысына өтініш бер" },
       "text": { "en": "The Korean government grant usually covers flights, tuition, a language year and a stipend. You apply through the embassy or directly through a university, but not both.", "ru": "Грант правительства Кореи обычно покрывает перелёт, учёбу, языковой год и стипендию. Подают через посольство или напрямую через вуз, но не обоими способами.", "kk": "Корея үкіметінің гранты әдетте жол ақысын, оқуды, тіл жылын және шәкіртақыны жабады. Елшілік арқылы немесе тікелей университет арқылы беріледі, бірақ екеуі қатар емес." },
       "dated": true,
-      "link": "https://www.studyinkorea.go.kr",
-      "demo": { "en": "September - October", "ru": "Сентябрь - октябрь", "kk": "Қыркүйек - қазан" }
+      "link": "https://www.studyinkorea.go.kr"
     },
     {
       "id": "apply-kr",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 4, "to": 5 }
+        { "grade": 11, "from": 3, "to": 3, "year": 2027 }
       ],
       "ifMissed": "late",
       "for": { "goals": ["abroad"], "countries": ["KR"] },
       "title": { "en": "Apply to universities in Korea", "ru": "Подай заявки в вузы Кореи", "kk": "Корея университеттеріне өтініш бер" },
       "text": { "en": "Apply on the universities' admission pages for foreigners and pay the fee. If you did not get GKS, ask about university discounts for TOPIK and good grades.", "ru": "Подай на страницах приёма для иностранцев и оплати сбор. Если GKS не досталась, спроси о скидках вуза за TOPIK и хорошие оценки.", "kk": "Университеттердің шетелдіктерге арналған қабылдау бетінде өтініш беріп, алымын төле. GKS бұйырмаса, TOPIK пен жақсы бағаға берілетін жеңілдіктер туралы сұра." },
       "dated": true,
-      "link": "https://www.yonsei.ac.kr",
-      "demo": { "en": "1 April - 15 May", "ru": "1 апреля - 15 мая", "kk": "1 сәуір - 15 мамыр" }
+      "dates": {
+        "source": "https://uic.yonsei.ac.kr/main/admission.php?mid=m04_02_02",
+        "checked": "2026-12-16",
+        "details": { "en": "This is Underwood International College at Yonsei, the programmes in English, start in autumn 2027. The exact day is not announced yet. Paper documents must also arrive in March, so collect them in winter. The interview and the answer are in June. Other Yonsei programmes have no date yet.", "ru": "Это Underwood International College в Ёнсе, программы на английском, старт осенью 2027 года. Точный день пока не объявлен. Бумажные документы тоже должны дойти в марте, поэтому собирай их зимой. Собеседование и ответ в июне. Для других программ Ёнсе пока даты нет.", "kk": "Бұл - Ёнседегі Underwood International College, ағылшын тіліндегі бағдарламалар, оқу 2027 жылдың күзінде басталады. Нақты күні әлі жарияланған жоқ. Қағаз құжаттар да наурызда жетуі керек, сондықтан оларды қыста жина. Сұхбат пен жауап маусымда. Ёнсенің басқа бағдарламаларына әзірге күн белгісіз." }
+      },
+      "link": "https://admission.yonsei.ac.kr/seoul/admission/html/international/notice.asp"
     },
     {
       "id": "apply-cz",
@@ -916,12 +922,65 @@
         { "grade": 11, "from": 11, "to": 2 }
       ],
       "ifMissed": "late",
-      "for": { "goals": ["abroad"], "countries": ["CZ"] },
+      "for": { "goals": ["abroad"], "countries": ["CZ"], "careers": ["teacher", "lawyer", "psychologist", "journalist"] },
       "title": { "en": "Apply to faculties in Czechia", "ru": "Подай заявки на факультеты в Чехии", "kk": "Чехия факультеттеріне өтініш бер" },
       "text": { "en": "In Czechia you apply to a faculty, not to the whole university. Each one has its own form, fee and requirements. You can apply to several.", "ru": "В Чехии подают на факультет, а не в вуз целиком. У каждого своя анкета, сбор и требования. Можно подать на несколько.", "kk": "Чехияда бүкіл университетке емес, факультетке өтініш береді. Әрқайсысының өз анкетасы, алымы және талаптары бар. Бірнешеуіне беруге болады." },
       "dated": true,
-      "link": "https://cuni.cz/UKEN-1.html",
-      "demo": { "en": "Until 28 February", "ru": "До 28 февраля", "kk": "28 ақпанға дейін" }
+      "link": "https://cuni.cz/UKEN-1.html"
+    },
+    {
+      "id": "apply-cz-computer-science",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 12, "to": 4, "days": [null, 30], "year": 2027 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"], "careers": ["programmer"] },
+      "title": { "en": "Charles University: apply for Computer Science", "ru": "Карлов университет: подай на Computer Science", "kk": "Карл университеті: Computer Science-ке өтініш бер" },
+      "text": { "en": "In Czechia you apply to a faculty, not to the whole university. This is the paid programme in English at the Faculty of Mathematics and Physics.", "ru": "В Чехии подают на факультет, а не в вуз целиком. Это платная программа на английском на математико-физическом факультете.", "kk": "Чехияда бүкіл университетке емес, факультетке өтініш береді. Бұл - Математика және физика факультетіндегі ағылшын тіліндегі ақылы бағдарлама." },
+      "dated": true,
+      "dates": {
+        "source": "https://www.mff.cuni.cz/en/admissions/costs-and-dates",
+        "checked": "2026-12-16",
+        "details": { "en": "The faculty advises applicants from outside the EU to apply in winter: the visa can take up to 90 working days. Programmes in Czech and other faculties have their own dates, we have not confirmed them.", "ru": "Абитуриентам не из ЕС факультет советует подавать зимой: виза может занять до 90 рабочих дней. У программ на чешском и у других факультетов свои сроки, их мы не подтвердили.", "kk": "Факультет ЕО-дан тыс талапкерлерге қыста тапсыруға кеңес береді: виза 90 жұмыс күніне дейін созылуы мүмкін. Чех тіліндегі бағдарламалар мен басқа факультеттердің мерзімі бөлек, біз оларды растаған жоқпыз." }
+      },
+      "link": "https://cuni.cz/UKEN-1.html"
+    },
+    {
+      "id": "apply-cz-economics",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 12, "to": 4, "days": [null, 30], "year": 2027 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"], "careers": ["economist"] },
+      "title": { "en": "Charles University: apply for Economics and Finance", "ru": "Карлов университет: подай на Economics and Finance", "kk": "Карл университеті: Economics and Finance-ке өтініш бер" },
+      "text": { "en": "In Czechia you apply to a faculty, not to the whole university. This is the paid programme in English at the Faculty of Social Sciences.", "ru": "В Чехии подают на факультет, а не в вуз целиком. Это платная программа на английском на факультете социальных наук.", "kk": "Чехияда бүкіл университетке емес, факультетке өтініш береді. Бұл - Әлеуметтік ғылымдар факультетіндегі ағылшын тіліндегі ақылы бағдарлама." },
+      "dated": true,
+      "dates": {
+        "source": "https://study.fsv.cuni.cz/study-programs/bachelor-programs/bef",
+        "checked": "2026-12-16",
+        "details": { "en": "There is an early deadline too: 28 February. The early one is safer, because the visa takes a long time. Programmes in Czech and other faculties have their own dates, we have not confirmed them.", "ru": "Есть и ранний срок: 28 февраля. Он надёжнее, потому что визу оформляют долго. У программ на чешском и у других факультетов свои сроки, их мы не подтвердили.", "kk": "Ерте мерзім де бар: 28 ақпан. Ол сенімдірек, өйткені виза ұзақ рәсімделеді. Чех тіліндегі бағдарламалар мен басқа факультеттердің мерзімі бөлек, біз оларды растаған жоқпыз." }
+      },
+      "link": "https://cuni.cz/UKEN-1.html"
+    },
+    {
+      "id": "apply-cz-medicine",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 11, "to": 4, "days": [1, 30], "year": 2027 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["abroad"], "countries": ["CZ"], "careers": ["doctor"] },
+      "title": { "en": "Charles University: apply for General Medicine", "ru": "Карлов университет: подай на General Medicine", "kk": "Карл университеті: General Medicine-ге өтініш бер" },
+      "text": { "en": "In Czechia you apply to a faculty, not to the whole university. This is the paid programme in English at the First Faculty of Medicine. You choose the exam day in the application.", "ru": "В Чехии подают на факультет, а не в вуз целиком. Это платная программа на английском на Первом медицинском факультете. День экзамена выбирают в заявке.", "kk": "Чехияда бүкіл университетке емес, факультетке өтініш береді. Бұл - Бірінші медицина факультетіндегі ағылшын тіліндегі ақылы бағдарлама. Емтихан күнін өтініште таңдайсың." },
+      "dated": true,
+      "dates": {
+        "source": "https://en.lf1.cuni.cz/new-how-to-apply",
+        "checked": "2026-12-16",
+        "details": { "en": "The faculty advises taking the exam by 31 May to leave time for the visa. Programmes in Czech and other faculties have their own dates, we have not confirmed them.", "ru": "Факультет советует сдать экзамен до 31 мая, чтобы хватило времени на визу. У программ на чешском и у других факультетов свои сроки, их мы не подтвердили.", "kk": "Факультет визаға уақыт қалуы үшін емтиханды 31 мамырға дейін тапсыруға кеңес береді. Чех тіліндегі бағдарламалар мен басқа факультеттердің мерзімі бөлек, біз оларды растаған жоқпыз." }
+      },
+      "link": "https://cuni.cz/UKEN-1.html"
     },
     {
       "id": "fund-cz",
@@ -929,11 +988,10 @@
       "when": [
         { "grade": 11, "from": 3, "to": 4 }
       ],
-      "ifMissed": "late",
+      "ifMissed": "now",
       "for": { "goals": ["abroad"], "countries": ["CZ"] },
       "title": { "en": "Plan your living costs in Czechia", "ru": "Рассчитай расходы на жизнь в Чехии", "kk": "Чехиядағы күнделікті шығынды есепте" },
       "text": { "en": "Free study in Czech does not include housing and food. Count the monthly budget, apply for a dormitory and prepare proof of money for the visa.", "ru": "Бесплатная учёба на чешском не включает жильё и еду. Посчитай месячный бюджет, подай на общежитие и подготовь подтверждение денег для визы.", "kk": "Чех тіліндегі тегін оқу тұрғын үй мен тамақты қамтымайды. Айлық бюджетті есептеп, жатақханаға өтініш бер және визаға қаражат туралы растама дайында." },
-      "dated": true,
       "link": "https://cuni.cz/UKEN-1.html",
       "demo": { "en": "About 600-800 EUR a month", "ru": "Около 600-800 € в месяц", "kk": "Айына шамамен 600-800 €" }
     },
@@ -948,8 +1006,7 @@
       "title": { "en": "Pass the faculty entrance exams", "ru": "Сдай вступительные экзамены факультета", "kk": "Факультеттің түсу емтихандарын тапсыр" },
       "text": { "en": "The exam depends on the faculty: a test in subjects, an interview or both. Last years' samples are often on the faculty website.", "ru": "Экзамен зависит от факультета: тест по предметам, собеседование или и то и другое. Примеры прошлых лет часто есть на сайте факультета.", "kk": "Емтихан факультетке байланысты: пәндер бойынша тест, сұхбат немесе екеуі де. Өткен жылдардың үлгілері көбіне факультет сайтында болады." },
       "dated": true,
-      "link": "https://cuni.cz/UKEN-1.html",
-      "demo": { "en": "June", "ru": "Июнь", "kk": "Маусым" }
+      "link": "https://cuni.cz/UKEN-1.html"
     },
     {
       "id": "nostrification",
@@ -962,22 +1019,26 @@
       "title": { "en": "Get your school certificate recognised (nostrification)", "ru": "Пройди признание аттестата (нострификацию)", "kk": "Аттестатты таныту рәсімінен өт (нострификация)" },
       "text": { "en": "Submit the certificate with a translation as soon as you get it. You may have to take extra exams in Czech, so ask the faculty which way of recognition it accepts.", "ru": "Подай аттестат с переводом сразу, как получишь. Могут назначить дополнительные экзамены на чешском, поэтому узнай у факультета, какой способ признания он принимает.", "kk": "Аттестатты алған бойда аудармасымен бірге тапсыр. Чех тілінде қосымша емтихан тағайындалуы мүмкін, сондықтан факультеттен қандай тану тәсілін қабылдайтынын біл." },
       "dated": true,
-      "link": "https://cuni.cz/UKEN-1.html",
-      "demo": { "en": "June - July", "ru": "Июнь - июль", "kk": "Маусым - шілде" }
+      "link": "https://cuni.cz/UKEN-1.html"
     },
     {
       "id": "apply-cn",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 10, "to": 2 }
+        { "grade": 11, "from": 10, "to": 2, "days": [null, 28], "year": 2027 }
       ],
       "ifMissed": "late",
       "for": { "goals": ["abroad"], "countries": ["CN"] },
       "title": { "en": "Apply to universities in China", "ru": "Подай заявки в вузы Китая", "kk": "Қытай университеттеріне өтініш бер" },
       "text": { "en": "Tsinghua has two rounds, in autumn and in winter. Add one or two universities with lower competition. After the form there is an assessment, for example an interview.", "ru": "У Цинхуа два раунда, осенью и зимой. Добавь один-два вуза с конкурсом поменьше. После анкеты бывает отбор, например собеседование.", "kk": "Цинхуада екі кезең бар: күзде және қыста. Бәсекесі төмендеу бір-екі университет қос. Анкетадан кейін іріктеу болады, мысалы сұхбат." },
       "dated": true,
-      "link": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
-      "demo": { "en": "30 September - 28 February", "ru": "30 сентября - 28 февраля", "kk": "30 қыркүйек - 28 ақпан" }
+      "dates": {
+        "source": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm",
+        "checked": "2026-12-16",
+        "time": "14:00",
+        "details": { "en": "This is the second round of Tsinghua, the results come in early May. The first round closed on 20 November 2026, and Design and Fine Arts were open only in it.", "ru": "Это второй раунд Цинхуа, результаты обещают в начале мая. Первый раунд закрылся 20 ноября 2026 года, и Design и Fine Arts принимали только в нём.", "kk": "Бұл - Цинхуаның екінші кезеңі, нәтижесі мамырдың басында шығады. Бірінші кезең 2026 жылғы 20 қарашада жабылды, Design және Fine Arts тек сонда қабылданды." }
+      },
+      "link": "https://international.join-tsinghua.edu.cn/Admission1/Schedule.htm"
     },
     {
       "id": "fund-cn",
@@ -990,22 +1051,26 @@
       "title": { "en": "Apply for the Chinese Government Scholarship", "ru": "Подай на стипендию правительства Китая", "kk": "Қытай үкіметінің шәкіртақысына өтініш бер" },
       "text": { "en": "Apply through the Embassy of China in Kazakhstan. It can cover tuition, a dormitory and a monthly stipend. The embassy sets its own dates, so check them in autumn.", "ru": "Подай через посольство КНР в Казахстане. Стипендия может покрыть учёбу, общежитие и ежемесячную выплату. Сроки назначает посольство, поэтому проверь их осенью.", "kk": "Қазақстандағы ҚХР елшілігі арқылы өтініш бер. Шәкіртақы оқу ақысын, жатақхананы және ай сайынғы төлемді жабуы мүмкін. Мерзімді елшілік белгілейді, сондықтан оны күзде тексер." },
       "dated": true,
-      "link": "https://www.campuschina.org",
-      "demo": { "en": "November - April", "ru": "Ноябрь - апрель", "kk": "Қараша - сәуір" }
+      "link": "https://www.campuschina.org"
     },
     {
       "id": "fund-hu",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 11, "to": 1 }
+        { "grade": 11, "from": 11, "to": 1, "days": [null, 15], "year": 2027 }
       ],
       "ifMissed": "late",
       "for": { "goals": ["abroad"], "countries": ["HU"] },
       "title": { "en": "Apply for Stipendium Hungaricum", "ru": "Подай на Stipendium Hungaricum", "kk": "Stipendium Hungaricum шәкіртақысына өтініш бер" },
       "text": { "en": "The Hungarian scholarship covers tuition and adds a monthly stipend. You choose up to two programmes. You also need to be nominated by the Kazakh side, so follow its announcement too.", "ru": "Стипендия правительства Венгрии покрывает учёбу и даёт ежемесячную выплату. Можно выбрать до двух программ. Нужна и номинация от казахстанской стороны, поэтому следи и за её объявлением.", "kk": "Венгрия үкіметінің шәкіртақысы оқу ақысын жабады және ай сайын төлем береді. Екі бағдарламаға дейін таңдауға болады. Қазақстан тарапының ұсынуы да керек, сондықтан оның хабарландыруын да қадағала." },
       "dated": true,
-      "link": "https://stipendiumhungaricum.hu",
-      "demo": { "en": "November - 15 January", "ru": "Ноябрь - 15 января", "kk": "Қараша - 15 қаңтар" }
+      "dates": {
+        "source": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+        "checked": "2026-12-16",
+        "time": "18:00",
+        "details": { "en": "This is the deadline of the online application. The Kazakh side, the Bolashak centre, may set its own date. There is no date for it yet, so ask now.", "ru": "Это срок онлайн-заявки. Казахстанская сторона, центр «Болашак», может назначить свой срок. Его даты пока нет, поэтому спроси уже сейчас.", "kk": "Бұл - онлайн өтініштің мерзімі. Қазақстан тарапы, «Болашақ» орталығы, өз мерзімін белгілеуі мүмкін. Оның күні әзірге белгісіз, сондықтан қазірден сұра." }
+      },
+      "link": "https://stipendiumhungaricum.hu"
     },
     {
       "id": "exam-hu",
@@ -1018,22 +1083,25 @@
       "title": { "en": "Pass the university entrance exam", "ru": "Сдай вступительный экзамен вуза", "kk": "Университеттің түсу емтиханын тапсыр" },
       "text": { "en": "It is usually online: a test or an interview in English on your profile subjects. Ask the university for a list of topics.", "ru": "Обычно он проходит онлайн: тест или собеседование на английском по профильным предметам. Попроси у вуза список тем.", "kk": "Әдетте онлайн өтеді: бейіндік пәндер бойынша ағылшын тіліндегі тест немесе сұхбат. Университеттен тақырыптар тізімін сұра." },
       "dated": true,
-      "link": "https://edu.unideb.hu",
-      "demo": { "en": "March - May", "ru": "Март - май", "kk": "Наурыз - мамыр" }
+      "link": "https://edu.unideb.hu"
     },
     {
       "id": "apply-hu",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 2, "to": 6 }
+        { "grade": 11, "from": 2, "to": 5, "days": [null, 15], "year": 2027 }
       ],
       "ifMissed": "late",
       "for": { "goals": ["abroad"], "countries": ["HU"] },
-      "title": { "en": "Apply directly as a spare option", "ru": "Подай заявку напрямую как запасной вариант", "kk": "Қосалқы нұсқа ретінде тікелей өтініш бер" },
-      "text": { "en": "If the scholarship does not work out, you can study for a fee. Apply on the university website: the deadline is later.", "ru": "Если со стипендией не получится, можно учиться платно. Подай заявку на сайте вуза: срок там позже.", "kk": "Шәкіртақы бұйырмаса, ақылы оқуға болады. Университет сайтында өтініш бер: оның мерзімі кешірек." },
+      "title": { "en": "Apply to the university directly, in parallel", "ru": "Подай заявку напрямую в вуз, параллельно", "kk": "Қатар университеттің өзіне тікелей өтініш бер" },
+      "text": { "en": "If the scholarship does not work out, you can study for a fee. Do not wait for its results: they may come after the paid application closes.", "ru": "Если со стипендией не получится, можно учиться платно. Не жди её результатов: они могут прийти, когда платный приём уже закроется.", "kk": "Шәкіртақы бұйырмаса, ақылы оқуға болады. Оның нәтижесін күтпе: ол ақылы қабылдау жабылғаннан кейін шығуы мүмкін." },
       "dated": true,
-      "link": "https://edu.unideb.hu",
-      "demo": { "en": "Until 15 June", "ru": "До 15 июня", "kk": "15 маусымға дейін" }
+      "dates": {
+        "source": "https://edu.unideb.hu/p/application-and-admission",
+        "checked": "2026-12-16",
+        "details": { "en": "One date for all programmes of the University of Debrecen that start in September 2027.", "ru": "Один срок для всех программ Дебреценского университета со стартом в сентябре 2027 года.", "kk": "2027 жылғы қыркүйекте басталатын Дебрецен университетінің барлық бағдарламасына ортақ мерзім." }
+      },
+      "link": "https://edu.unideb.hu/p/application-and-admission"
     }
   ],
   "checklist": [
@@ -1097,8 +1165,13 @@
       "text": { "en": "School certificate and grades with a translation", "ru": "Аттестат и оценки с переводом", "kk": "Аттестат пен бағалар, аудармасымен" }
     },
     {
-      "id": "lang-tr-hu",
-      "for": { "goals": ["abroad"], "countries": ["TR", "HU"] },
+      "id": "lang-tr",
+      "for": { "goals": ["abroad"], "countries": ["TR"] },
+      "text": { "en": "TOEFL or PTE Academic certificate, if you have one", "ru": "Сертификат TOEFL или PTE Academic, если есть", "kk": "TOEFL немесе PTE Academic сертификаты, бар болса" }
+    },
+    {
+      "id": "lang-hu",
+      "for": { "goals": ["abroad"], "countries": ["HU"] },
       "text": { "en": "IELTS or TOEFL certificate", "ru": "Сертификат IELTS или TOEFL", "kk": "IELTS немесе TOEFL сертификаты" }
     },
     {
@@ -1114,7 +1187,7 @@
     {
       "id": "lang-cn",
       "for": { "goals": ["abroad"], "countries": ["CN"] },
-      "text": { "en": "HSK certificate and IELTS / TOEFL", "ru": "Сертификат HSK и IELTS / TOEFL", "kk": "HSK және IELTS / TOEFL сертификаттары" }
+      "text": { "en": "IELTS / TOEFL certificate, and HSK if the programme needs it", "ru": "Сертификат IELTS / TOEFL, а HSK - если он нужен программе", "kk": "IELTS / TOEFL сертификаты, бағдарлама талап етсе HSK де" }
     },
     {
       "id": "sat",
