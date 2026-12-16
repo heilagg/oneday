@@ -71,15 +71,36 @@
       "show": "contests"
     },
     {
+      "id": "school-exams-9",
+      "type": "exam",
+      "when": [
+        { "grade": 9, "from": 5, "to": 6, "days": [31, 11], "year": 2027 }
+      ],
+      "ifMissed": "skip",
+      "title": { "en": "Pass the grade 9 final exams", "ru": "Сдай экзамены за 9 класс", "kk": "9-сыныптың қорытынды емтихандарын тапсыр" },
+      "text": { "en": "There are four written exams. Choose the elective subject with your future career in mind: it is a good first test of your profile.", "ru": "Всего четыре письменных экзамена. Предмет по выбору бери с прицелом на профессию: это хорошая первая проверка профиля.", "kk": "Барлығы төрт жазбаша емтихан. Таңдау пәнін болашақ мамандығыңа қарап ал: бұл бейініңді тексерудің жақсы мүмкіндігі." },
+      "dated": true,
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/G26HP000213",
+        "checked": "2026-12-16",
+        "details": { "en": "31 May: algebra. 3 June: subject of your choice. 7 June: language of instruction. 11 June: Kazakh or Russian language and literature, depending on the language of your school.", "ru": "31 мая: алгебра. 3 июня: предмет по выбору. 7 июня: язык обучения. 11 июня: казахский или русский язык и литература, смотря на каком языке учится школа.", "kk": "31 мамыр: алгебра. 3 маусым: таңдау пәні. 7 маусым: оқыту тілі. 11 маусым: мектептің оқыту тіліне қарай қазақ немесе орыс тілі мен әдебиеті." }
+      }
+    },
+    {
       "id": "school-exams",
       "type": "exam",
       "when": [
-        { "grade": 11, "from": 5, "to": 6 }
+        { "grade": 11, "from": 6, "to": 6, "days": [1, 17], "year": 2027 }
       ],
       "ifMissed": "skip",
       "title": { "en": "Pass the final school exams and get your certificate", "ru": "Сдай выпускные экзамены и получи аттестат", "kk": "Мектептің қорытынды емтихандарын тапсырып, аттестат ал" },
       "text": { "en": "Good grades matter: if two people have the same score, the average mark in the certificate can decide who gets the grant. Universities abroad look at grades too.", "ru": "Оценки важны: при равных баллах грант может достаться тому, у кого выше средний балл аттестата. Зарубежные вузы тоже смотрят на оценки.", "kk": "Баға маңызды: балл тең болса, грант аттестатының орташа балы жоғары адамға берілуі мүмкін. Шетелдік университеттер де бағаларға қарайды." },
-      "dated": true
+      "dated": true,
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/G26HP000213",
+        "checked": "2026-12-16",
+        "details": { "en": "1 June: history of Kazakhstan (oral). 4 June: algebra. 9 June: language of instruction. 14 June: subject of your choice. 17 June: Kazakh or Russian language and literature. Do not book the UNT for these days.", "ru": "1 июня: история Казахстана (устно). 4 июня: алгебра и начала анализа. 9 июня: язык обучения. 14 июня: предмет по выбору. 17 июня: казахский или русский язык и литература. Не записывайся на ЕНТ в эти дни.", "kk": "1 маусым: Қазақстан тарихы (ауызша). 4 маусым: алгебра және анализ бастамалары. 9 маусым: оқыту тілі. 14 маусым: таңдау пәні. 17 маусым: қазақ немесе орыс тілі мен әдебиеті. ҰБТ-ны бұл күндерге белгілеме." }
+      }
     },
     {
       "id": "creative-prep-architect",
@@ -111,27 +132,35 @@
       "id": "creative-apply",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 6, "to": 7 }
+        { "grade": 11, "from": 6, "to": 8, "days": [20, 10] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"], "creative": true },
       "title": { "en": "Register for the creative exam", "ru": "Подай заявление на творческий экзамен", "kk": "Шығармашылық емтиханға өтініш бер" },
       "text": { "en": "You apply at the university itself. The grant competition has an earlier deadline than paid study. For a grant, you take part with the results of the university where you took the exam.", "ru": "Заявление подают в сам вуз. Для конкурса на грант срок раньше, чем для платного. На грант ты идёшь с результатом того вуза, где сдаёшь экзамен.", "kk": "Өтініш университеттің өзіне беріледі. Грант конкурсы үшін мерзім ақылы оқуға қарағанда ертерек. Грантқа емтихан тапсырған университетіңнің нәтижесімен қатысасың." },
       "dated": true,
-      "demo": { "en": "Grant: 20 June - 7 July. Paid: until 10 August", "ru": "Грант: 20 июня - 7 июля. Платное: до 10 августа", "kk": "Грант: 20 маусым - 7 шілде. Ақылы: 10 тамызға дейін" }
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/V1800017650",
+        "checked": "2026-12-16",
+        "details": { "en": "For a grant do not wait until August: you need the result before the competition closes on 20 July. The university sets its own days inside this period.", "ru": "Для гранта не жди августа: результат нужен до конца конкурса, то есть до 20 июля. Точные дни внутри этого срока назначает вуз.", "kk": "Грант үшін тамызды күтпе: нәтиже конкурс аяқталатын 20 шілдеге дейін керек. Нақты күндерді осы мерзім ішінде университет белгілейді." }
+      }
     },
     {
       "id": "creative-exam",
       "type": "exam",
       "when": [
-        { "grade": 11, "from": 7, "to": 8 }
+        { "grade": 11, "from": 7, "to": 8, "days": [7, 15] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"], "creative": true },
       "title": { "en": "Take two creative exams", "ru": "Сдай два творческих экзамена", "kk": "Екі шығармашылық емтихан тапсыр" },
       "text": { "en": "Bring your ID and the materials from the university's list. If you want a grant, take the exams in July, before the competition closes.", "ru": "Возьми удостоверение и материалы из списка вуза. Если хочешь на грант, сдавай в июле, до конца приёма на конкурс.", "kk": "Жеке куәлігіңді және университет тізіміндегі құралдарды ал. Грант алғың келсе, конкурсқа қабылдау біткенше, шілдеде тапсыр." },
       "dated": true,
-      "demo": { "en": "Grant: 7-20 July. Paid: until 15 August", "ru": "Грант: 7-20 июля. Платное: до 15 августа", "kk": "Грант: 7-20 шілде. Ақылы: 15 тамызға дейін" }
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/V1800017650",
+        "checked": "2026-12-16",
+        "details": { "en": "For a grant do not wait until August: you need the result before the competition closes on 20 July. The university sets its own days inside this period.", "ru": "Для гранта не жди августа: результат нужен до конца конкурса, то есть до 20 июля. Точные дни внутри этого срока назначает вуз.", "kk": "Грант үшін тамызды күтпе: нәтиже конкурс аяқталатын 20 шілдеге дейін керек. Нақты күндерді осы мерзім ішінде университет белгілейді." }
+      }
     },
     {
       "id": "ent-first-mock",
@@ -206,89 +235,135 @@
       "show": "subjects"
     },
     {
-      "id": "ent-january",
-      "type": "exam",
+      "id": "ent-january-register",
+      "type": "documents",
       "when": [
-        { "grade": 11, "from": 12, "to": 12 }
+        { "grade": 11, "from": 12, "to": 12, "days": [20, 30] }
       ],
       "ifMissed": "skip",
       "for": { "goals": ["grant", "paid"] },
-      "title": { "en": "Register for the January UNT as a rehearsal", "ru": "Запишись на январское ЕНТ как на репетицию", "kk": "Қаңтардағы ҰБТ-ға жаттығу ретінде тіркел" },
+      "title": { "en": "Register for the January UNT", "ru": "Зарегистрируйся на январское ЕНТ", "kk": "Қаңтардағы ҰБТ-ға тіркел" },
+      "text": { "en": "Apply in your account at app.testcenter.kz and choose the day and the place. In some years registration opened a little later, so check the announcement.", "ru": "Подай заявление в кабинете на app.testcenter.kz и выбери день и место. В некоторые годы запись открывали чуть позже, поэтому проверь объявление.", "kk": "app.testcenter.kz сайтындағы кабинетте өтініш беріп, күні мен орнын таңда. Кей жылдары тіркеу сәл кеш ашылған, сондықтан хабарландыруды тексер." },
+      "dated": true,
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://app.testcenter.kz"
+    },
+    {
+      "id": "ent-january",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 1, "to": 2, "days": [10, 10] }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant", "paid"] },
+      "title": { "en": "Take the January UNT as a rehearsal", "ru": "Сдай январское ЕНТ как репетицию", "kk": "Қаңтардағы ҰБТ-ны жаттығу ретінде тапсыр" },
       "text": { "en": "It is the same test in real conditions. The result works for paid study, but not for the state grant: the grant needs the main UNT in May-July.", "ru": "Это тот же тест в настоящих условиях. Результат подходит для платного, но не для гранта: для гранта нужно основное ЕНТ в мае-июле.", "kk": "Бұл - нағыз жағдайдағы сол тест. Нәтижесі ақылы оқуға жарайды, бірақ грантқа жарамайды: грант үшін мамыр-шілдедегі негізгі ҰБТ керек." },
       "dated": true,
-      "link": "https://testcenter.kz",
-      "demo": { "en": "Registration 20-30 December, test from 10 January", "ru": "Регистрация 20-30 декабря, тест с 10 января", "kk": "Тіркеу 20-30 желтоқсан, тест 10 қаңтардан" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://testcenter.kz"
+    },
+    {
+      "id": "ent-march-register",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 2, "to": 2, "days": [15, 25] }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["paid"] },
+      "title": { "en": "Register for the March UNT", "ru": "Зарегистрируйся на мартовское ЕНТ", "kk": "Наурыздағы ҰБТ-ға тіркел" },
+      "text": { "en": "You can apply once in this period. Choose the day and the place in your account.", "ru": "В этот период можно подать заявление один раз. День и место выбирают в личном кабинете.", "kk": "Бұл кезеңде өтініш бір рет беріледі. Күні мен орнын жеке кабинетте таңдайсың." },
+      "dated": true,
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://app.testcenter.kz"
     },
     {
       "id": "ent-march",
       "type": "exam",
       "when": [
-        { "grade": 11, "from": 2, "to": 3 }
+        { "grade": 11, "from": 3, "to": 4, "days": [1, 6] }
       ],
       "ifMissed": "skip",
       "for": { "goals": ["paid"] },
       "title": { "en": "Try the March UNT", "ru": "Попробуй мартовское ЕНТ", "kk": "Наурыздағы ҰБТ-ны тапсырып көр" },
       "text": { "en": "If the score is enough for your university, half the work for paid study is done. If not, you still have the main UNT.", "ru": "Если балла хватит для твоего вуза, половина дела для платного сделана. Если нет, впереди ещё основное ЕНТ.", "kk": "Балың таңдаған университетіңе жетсе, ақылы оқуға қажет істің жартысы бітті. Жетпесе, алда әлі негізгі ҰБТ бар." },
       "dated": true,
-      "link": "https://testcenter.kz",
-      "demo": { "en": "Registration 15-25 February, test in March", "ru": "Регистрация 15-25 февраля, тест в марте", "kk": "Тіркеу 15-25 ақпан, тест наурызда" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://testcenter.kz"
     },
     {
       "id": "ent-register",
-      "type": "exam",
+      "type": "documents",
       "when": [
-        { "grade": 11, "from": 4, "to": 4 }
+        { "grade": 11, "from": 4, "to": 4, "days": [10, 25] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"], "creative": false },
       "title": { "en": "Register for the main UNT", "ru": "Зарегистрируйся на основное ЕНТ", "kk": "Негізгі ҰБТ-ға тіркел" },
       "text": { "en": "Register in your account on testcenter.kz. Check the subject pair twice: it has to match your specialty. Do not leave it to the last day.", "ru": "Регистрация в личном кабинете на testcenter.kz. Дважды проверь пару предметов: она должна подходить к специальности. Не оставляй на последний день.", "kk": "Тіркеу testcenter.kz сайтындағы жеке кабинетте. Пәндер жұбын екі рет тексер: ол мамандығыңа сай болуы керек. Соңғы күнге қалдырма." },
       "dated": true,
-      "link": "https://testcenter.kz",
-      "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://app.testcenter.kz"
     },
     {
       "id": "ent-register-creative",
-      "type": "exam",
+      "type": "documents",
       "when": [
-        { "grade": 11, "from": 4, "to": 4 }
+        { "grade": 11, "from": 4, "to": 4, "days": [10, 25] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"], "creative": true },
       "title": { "en": "Register for the main UNT", "ru": "Зарегистрируйся на основное ЕНТ", "kk": "Негізгі ҰБТ-ға тіркел" },
       "text": { "en": "Register in your account on testcenter.kz and choose the creative track: History of Kazakhstan and Reading literacy. Do not leave it to the last day.", "ru": "Регистрация в личном кабинете на testcenter.kz. Выбери творческое направление: история Казахстана и грамотность чтения. Не оставляй на последний день.", "kk": "Тіркеу testcenter.kz сайтындағы жеке кабинетте. Шығармашылық бағытты таңда: Қазақстан тарихы мен оқу сауаттылығы. Соңғы күнге қалдырма." },
       "dated": true,
-      "link": "https://testcenter.kz",
-      "demo": { "en": "11-25 April", "ru": "11-25 апреля", "kk": "11-25 сәуір" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://app.testcenter.kz"
     },
     {
       "id": "ent-main",
       "type": "exam",
       "when": [
-        { "grade": 11, "from": 5, "to": 7 }
+        { "grade": 11, "from": 5, "to": 7, "days": [10, 10] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"] },
       "title": { "en": "Take the main UNT", "ru": "Сдай основное ЕНТ", "kk": "Негізгі ҰБТ тапсыр" },
       "text": { "en": "This is the result that counts for the grant. Bring your ID, and sleep well the night before. Besides the total, there is a minimum for every subject.", "ru": "Именно этот результат идёт на грант. Возьми удостоверение и выспись накануне. Кроме общего балла, есть минимум по каждому предмету.", "kk": "Грантқа дәл осы нәтиже есептеледі. Жеке куәлігіңді ал және алдын ала жақсы ұйықта. Жалпы балдан бөлек, әр пәннің өз минимумы бар." },
       "dated": true,
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/V1700015173",
+        "checked": "2026-12-16",
+        "details": { "en": "Choose days that do not clash with your school exams in June.", "ru": "Выбирай дни, которые не совпадают со школьными экзаменами в июне.", "kk": "Маусымдағы мектеп емтихандарымен сәйкес келмейтін күндерді таңда." }
+      },
       "link": "https://testcenter.kz",
-      "show": "minScore",
-      "demo": { "en": "10 May - 10 July", "ru": "10 мая - 10 июля", "kk": "10 мамыр - 10 шілде" }
+      "show": "minScore"
+    },
+    {
+      "id": "ent-august-register",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 7, "to": 8, "days": [25, 5] }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["paid"] },
+      "title": { "en": "Register for the August UNT", "ru": "Зарегистрируйся на августовское ЕНТ", "kk": "Тамыздағы ҰБТ-ға тіркел" },
+      "text": { "en": "Registration starts in July, before the test month. You need it only if the main result was not enough.", "ru": "Запись начинается ещё в июле. Нужна, только если основного результата не хватило.", "kk": "Тіркеу шілдеде басталады. Негізгі нәтиже жетпесе ғана керек." },
+      "dated": true,
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://app.testcenter.kz"
     },
     {
       "id": "ent-august",
       "type": "exam",
       "when": [
-        { "grade": 11, "from": 8, "to": 8 }
+        { "grade": 11, "from": 8, "to": 8, "days": [10, 20] }
       ],
       "ifMissed": "skip",
       "for": { "goals": ["paid"] },
       "title": { "en": "August UNT: a spare chance for paid study", "ru": "Августовское ЕНТ: запасной шанс на платное", "kk": "Тамыздағы ҰБТ: ақылы оқуға қосымша мүмкіндік" },
       "text": { "en": "Use it if your main result was not enough. It does not work for the state grant.", "ru": "Пригодится, если основного результата не хватило. Для государственного гранта не подходит.", "kk": "Негізгі нәтижең жетпесе, осыны пайдалан. Мемлекеттік грантқа жарамайды." },
       "dated": true,
-      "link": "https://testcenter.kz",
-      "demo": { "en": "10-20 August", "ru": "10-20 августа", "kk": "10-20 тамыз" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1700015173", "checked": "2026-12-16" },
+      "link": "https://testcenter.kz"
     },
     {
       "id": "special-prep",
@@ -305,14 +380,18 @@
       "id": "special-exam",
       "type": "exam",
       "when": [
-        { "grade": 11, "from": 6, "to": 7 }
+        { "grade": 11, "from": 6, "to": 8, "days": [20, 20] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"], "careers": ["teacher", "doctor", "nurse"] },
       "title": { "en": "Pass the special exam", "ru": "Пройди специальный экзамен", "kk": "Арнайы емтиханнан өт" },
       "text": { "en": "Register at the university. To take part in the grant competition, you need to pass before it closes in July.", "ru": "Запишись в вузе. Чтобы участвовать в конкурсе на грант, экзамен нужно пройти до конца приёма заявлений в июле.", "kk": "Университетте тіркел. Грант конкурсына қатысу үшін емтиханнан шілдеде өтініш қабылдау біткенше өту керек." },
       "dated": true,
-      "demo": { "en": "From 20 June. Grant: until 20 July", "ru": "С 20 июня. Грант: до 20 июля", "kk": "20 маусымнан. Грант: 20 шілдеге дейін" }
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/V1800017650",
+        "checked": "2026-12-16",
+        "details": { "en": "For a grant do not wait until August: you need the result before the competition closes on 20 July. The university sets its own days inside this period.", "ru": "Для гранта не жди августа: результат нужен до конца конкурса, то есть до 20 июля. Точные дни внутри этого срока назначает вуз.", "kk": "Грант үшін тамызды күтпе: нәтиже конкурс аяқталатын 20 шілдеге дейін керек. Нақты күндерді осы мерзім ішінде университет белгілейді." }
+      }
     },
     {
       "id": "nu-track",
@@ -323,8 +402,105 @@
       "ifMissed": "now",
       "for": { "goals": ["grant"], "universities": ["nu"] },
       "title": { "en": "Thinking about Nazarbayev University? It is a separate path", "ru": "Думаешь о Назарбаев Университете? Это отдельный путь", "kk": "Назарбаев Университетін ойлап жүрсің бе? Бұл бөлек жол" },
-      "text": { "en": "NU has its own admission rules and its own grants: you need an English certificate and an exam such as SAT or NUET, and the deadlines are earlier. Decide in advance if you are applying there too.", "ru": "В НУ свои правила приёма и свои гранты: нужен сертификат по английскому и экзамен, например SAT или NUET, а сроки раньше. Заранее реши, будешь ли подавать и туда.", "kk": "НУ-дың өз қабылдау ережесі және өз гранттары бар: ағылшын тілі сертификаты және SAT немесе NUET сияқты емтихан керек, мерзімі де ертерек. Ол жаққа да өтініш беретініңді алдын ала шеш." },
+      "text": { "en": "NU has its own admission rules and its own grants: you need an English certificate and an exam such as SAT or NUET, and the dates are earlier. The application starts in autumn of grade 11, so choose your category in grade 10.", "ru": "В НУ свои правила приёма и свои гранты: нужен сертификат по английскому и экзамен, например SAT или NUET, а сроки раньше. Подача начинается осенью 11 класса, поэтому категорию выбери ещё в 10-м.", "kk": "НУ-дың қабылдау ережесі мен гранттары бөлек: ағылшын тілі сертификаты және SAT немесе NUET сияқты емтихан керек, мерзімдері ертерек. Өтініш 11-сыныптың күзінде басталады, сондықтан санатты 10-сыныпта таңда." },
       "link": "https://nu.edu.kz"
+    },
+    {
+      "id": "nu-apply",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 10, "to": 6, "days": [12, null], "year": 2027 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant", "paid"], "universities": ["nu"] },
+      "title": { "en": "Nazarbayev University: send the main application", "ru": "Назарбаев Университет: подай основную заявку", "kk": "Назарбаев Университеті: негізгі өтінішті бер" },
+      "text": { "en": "First you get an invitation to study, and only then you can ask for financial support. These are two different applications with different dates, so apply early.", "ru": "Сначала получают приглашение на учёбу, и только потом можно просить финансовую поддержку. Это две разные заявки с разными сроками, поэтому подавай заранее.", "kk": "Алдымен оқуға шақыру аласың, содан кейін ғана қаржылық қолдау сұрауға болады. Бұл - мерзімдері бөлек екі өтініш, сондықтан ерте тапсыр." },
+      "dated": true,
+      "dates": { "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/standartnoe-postuplenie/", "checked": "2026-12-16" },
+      "link": "https://admissions.nu.edu.kz"
+    },
+    {
+      "id": "nu-nuet-register",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 10, "to": 12, "days": [null, 15], "year": 2026 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant"], "universities": ["nu"] },
+      "title": { "en": "NU: financial support application with the NUET test", "ru": "НУ: заявка на поддержку с тестом NUET", "kk": "НУ: NUET тестімен қолдауға өтініш" },
+      "text": { "en": "You choose the test city and pay for NUET in the same form. Without the payment the application is not considered.", "ru": "В этой же форме выбирают город теста и оплачивают NUET. Без оплаты заявку не рассматривают.", "kk": "Осы формада тест қаласын таңдап, NUET ақысын төлейсің. Төлемсіз өтініш қаралмайды." },
+      "dated": true,
+      "dates": {
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16",
+        "time": "14:00",
+        "details": { "en": "IELTS or TOEFL results were due by 11 December. Another page of the university gave earlier dates, so check the status in your account.", "ru": "Результаты IELTS или TOEFL принимали до 11 декабря. На другой странице вуза сроки были раньше, поэтому проверь статус в своём кабинете.", "kk": "IELTS немесе TOEFL нәтижелері 11 желтоқсанға дейін қабылданды. Университеттің басқа бетінде мерзім ертерек көрсетілген, сондықтан кабинетіңнен күйін тексер." }
+      },
+      "link": "https://admissions.nu.edu.kz"
+    },
+    {
+      "id": "nu-support-english",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 12, "to": 1, "days": [null, 28], "year": 2027 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant"], "universities": ["nu"] },
+      "title": { "en": "NU: send your IELTS or TOEFL for financial support", "ru": "НУ: отправь IELTS или TOEFL для поддержки", "kk": "НУ: қолдау үшін IELTS немесе TOEFL жібер" },
+      "text": { "en": "This date is for every category except NUET, for example SAT/ACT or olympiad winners. The result must reach the university by then.", "ru": "Этот срок для всех категорий, кроме NUET: например, SAT/ACT или победители олимпиад. К этому дню результат уже должен быть в вузе.", "kk": "Бұл мерзім NUET-тен басқа барлық санатқа арналған: мысалы, SAT/ACT немесе олимпиада жеңімпаздары. Нәтиже осы күнге дейін университетке жетуі керек." },
+      "dated": true,
+      "dates": { "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/", "checked": "2026-12-16", "time": "14:00" },
+      "link": "https://admissions.nu.edu.kz"
+    },
+    {
+      "id": "nu-support",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 12, "to": 2, "days": [null, 2], "year": 2027 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["grant"], "universities": ["nu"] },
+      "title": { "en": "NU: complete the financial support form", "ru": "НУ: заполни форму на финансовую поддержку", "kk": "НУ: қаржылық қолдау формасын толтыр" },
+      "text": { "en": "You need the invitation from the university first. The form is in your account, in the Admission results section. This date is for every category except NUET.", "ru": "Сначала нужно приглашение от вуза. Форма находится в личном кабинете, в разделе Admission results. Этот срок для всех категорий, кроме NUET.", "kk": "Алдымен университеттің шақыруы керек. Форма жеке кабинеттің Admission results бөлімінде. Бұл мерзім NUET-тен басқа барлық санатқа арналған." },
+      "dated": true,
+      "dates": {
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16",
+        "time": "14:00",
+        "details": { "en": "For SAT the last accepted test day was 5 December 2026, for ACT 28 November 2026.", "ru": "Для SAT последний принимаемый день теста был 5 декабря 2026 года, для ACT - 28 ноября 2026 года.", "kk": "SAT үшін соңғы қабылданатын тест күні 2026 жылғы 5 желтоқсан, ACT үшін 28 қараша болды." }
+      },
+      "link": "https://admissions.nu.edu.kz"
+    },
+    {
+      "id": "nu-nuet",
+      "type": "exam",
+      "when": [
+        { "grade": 11, "from": 2, "to": 2, "days": [7, 28], "year": 2027 }
+      ],
+      "ifMissed": "skip",
+      "for": { "goals": ["grant"], "universities": ["nu"] },
+      "title": { "en": "NU: take NUET if you are registered", "ru": "НУ: сдай NUET, если ты в списке", "kk": "НУ: тіркелген болсаң, NUET тапсыр" },
+      "text": { "en": "The time and place come by email about five days before the test. Check the spam folder too.", "ru": "Время и место присылают на почту примерно за пять дней до теста. Проверяй и папку «Спам».", "kk": "Уақыты мен орны тестке шамамен бес күн қалғанда поштаға келеді. «Спам» қалтасын да тексер." },
+      "dated": true,
+      "dates": {
+        "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/finansovaya-podderzhka-i-granty/",
+        "checked": "2026-12-16",
+        "details": { "en": "7 February: Astana, Kostanay, Aktau, Kokshetau, Oskemen. 14 February: Almaty, Shymkent, Kyzylorda, Taraz, Turkistan. 21 February: Almaty, Atyrau, Karaganda, Oral. 28 February: Astana, Pavlodar, Semey, Aktobe.", "ru": "7 февраля: Астана, Костанай, Актау, Кокшетау, Усть-Каменогорск. 14 февраля: Алматы, Шымкент, Кызылорда, Тараз, Туркестан. 21 февраля: Алматы, Атырау, Караганда, Уральск. 28 февраля: Астана, Павлодар, Семей, Актобе.", "kk": "7 ақпан: Астана, Қостанай, Ақтау, Көкшетау, Өскемен. 14 ақпан: Алматы, Шымкент, Қызылорда, Тараз, Түркістан. 21 ақпан: Алматы, Атырау, Қарағанды, Орал. 28 ақпан: Астана, Павлодар, Семей, Ақтөбе." }
+      }
+    },
+    {
+      "id": "nu-english-final",
+      "type": "documents",
+      "when": [
+        { "grade": 11, "from": 3, "to": 6, "days": [null, 1], "year": 2027 }
+      ],
+      "ifMissed": "late",
+      "for": { "goals": ["paid"], "universities": ["nu"] },
+      "title": { "en": "NU: last day for extra IELTS or TOEFL results", "ru": "НУ: последний день, чтобы дослать IELTS или TOEFL", "kk": "НУ: IELTS немесе TOEFL нәтижесін қосымша жіберудің соңғы күні" },
+      "text": { "en": "This is for standard admission without financial support. It is useful if the first result was too low.", "ru": "Это для обычного поступления без финансовой поддержки. Пригодится, если первый результат был ниже нужного.", "kk": "Бұл - қаржылық қолдаусыз қалыпты түсу үшін. Алғашқы нәтиже төмен болса, пайдасы тиеді." },
+      "dated": true,
+      "dates": { "source": "https://nu.edu.kz/postuplenie-2/kak-podat-zayavku/podgotovka-i-bakalavriat/standartnoe-postuplenie/", "checked": "2026-12-16", "time": "14:00" },
+      "link": "https://admissions.nu.edu.kz"
     },
     {
       "id": "documents-kz",
@@ -354,29 +530,29 @@
       "id": "grant-apply",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 7, "to": 7 }
+        { "grade": 11, "from": 7, "to": 7, "days": [13, 20] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant"] },
       "title": { "en": "Apply for the state grant", "ru": "Подай заявление на грант", "kk": "Мемлекеттік грантқа өтініш бер" },
       "text": { "en": "Apply on eGov or at the university admissions office. There is only about a week, so prepare everything before July. Keep the confirmation.", "ru": "Подай на eGov или в приёмной комиссии вуза. На это всего около недели, поэтому подготовь всё до июля. Сохрани подтверждение.", "kk": "eGov арқылы немесе университеттің қабылдау комиссиясында өтініш бер. Бұған бір аптадай ғана уақыт бар, сондықтан бәрін шілдеге дейін дайында. Растаманы сақта." },
       "dated": true,
-      "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon",
-      "demo": { "en": "13-20 July", "ru": "13-20 июля", "kk": "13-20 шілде" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V2000020939", "checked": "2026-12-16" },
+      "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon"
     },
     {
       "id": "grant-result",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 8, "to": 8 }
+        { "grade": 11, "from": 8, "to": 8, "days": [null, 10] }
       ],
       "ifMissed": "skip",
       "for": { "goals": ["grant"] },
       "title": { "en": "Check the grant results", "ru": "Узнай результаты конкурса", "kk": "Конкурс нәтижесін біл" },
       "text": { "en": "If you got the grant, download the certificate. If not, do not panic: ask about university grants, local government (akimat) grants, discounts and paid study.", "ru": "Если грант твой, скачай свидетельство. Если нет, без паники: узнай о грантах самого вуза и акимата, скидках и платном обучении.", "kk": "Грант бұйырса, куәлігін жүктеп ал. Бұйырмаса, үрейленбе: университеттің және әкімдіктің гранттары, жеңілдіктер мен ақылы оқу туралы біл." },
       "dated": true,
-      "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon",
-      "demo": { "en": "Until 10 August", "ru": "До 10 августа", "kk": "10 тамызға дейін" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V2000020939", "checked": "2026-12-16" },
+      "link": "https://egov.kz/cms/ru/services/university_degree/182pass_mon"
     },
     {
       "id": "paid-budget",
@@ -393,27 +569,31 @@
       "id": "paid-apply",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 6, "to": 8 }
+        { "grade": 11, "from": 2, "to": 8, "days": [1, 25] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["paid"] },
       "title": { "en": "Submit documents to the university", "ru": "Подай документы в вуз", "kk": "Құжаттарыңды университетке тапсыр" },
-      "text": { "en": "You can apply to several universities at once. Read the contract before signing: the price, whether it can grow and how refunds work.", "ru": "Можно подать сразу в несколько вузов. Прочитай договор до подписания: цена, может ли она расти и как возвращают деньги.", "kk": "Бірден бірнеше университетке тапсыруға болады. Шартты қол қойғанға дейін оқы: бағасы, оның өсуі мүмкін бе және ақша қалай қайтарылады." },
+      "text": { "en": "A grade 11 student may apply for paid study before getting the school certificate. You can apply to several universities at once. Read the contract before signing: the price, whether it can grow and how refunds work.", "ru": "Ученик 11 класса может подать заявление на платное ещё до аттестата. Можно подать сразу в несколько вузов. Прочитай договор до подписания: цена, может ли она расти и как возвращают деньги.", "kk": "11-сынып оқушысы ақылы оқуға аттестат алмай тұрып-ақ өтініш бере алады. Бірден бірнеше университетке тапсыруға болады. Шартты қол қойғанға дейін оқы: бағасы, оның өсуі мүмкін бе және ақша қалай қайтарылады." },
       "dated": true,
-      "demo": { "en": "20 June - 25 August", "ru": "20 июня - 25 августа", "kk": "20 маусым - 25 тамыз" }
+      "dates": {
+        "source": "https://adilet.zan.kz/rus/docs/V1800017650",
+        "checked": "2026-12-16",
+        "details": { "en": "A university may set a shorter period of its own, so ask its admissions office.", "ru": "Вуз может назначить свой, более короткий срок, поэтому спроси его приёмную комиссию.", "kk": "Университет өзінің қысқарақ мерзімін белгілеуі мүмкін, сондықтан қабылдау комиссиясынан сұра." }
+      }
     },
     {
       "id": "enroll",
       "type": "documents",
       "when": [
-        { "grade": 11, "from": 8, "to": 8 }
+        { "grade": 11, "from": 8, "to": 8, "days": [null, 25] }
       ],
       "ifMissed": "late",
       "for": { "goals": ["grant", "paid"] },
       "title": { "en": "Enrolment: become a student", "ru": "Зачисление: теперь ты студент", "kk": "Қабылдау: енді сен студентсің" },
       "text": { "en": "Bring the originals to the university, sign the contract and ask about the dormitory. Without this step you are not enrolled, even with a grant.", "ru": "Отнеси оригиналы в вуз, подпиши договор и спроси об общежитии. Без этого шага тебя не зачислят, даже с грантом.", "kk": "Түпнұсқаларды университетке апарып, шартқа қол қой және жатақхана туралы сұра. Бұл қадамсыз грантың болса да, оқуға қабылданбайсың." },
       "dated": true,
-      "demo": { "en": "Until 25 August", "ru": "До 25 августа", "kk": "25 тамызға дейін" }
+      "dates": { "source": "https://adilet.zan.kz/rus/docs/V1800017650", "checked": "2026-12-16" }
     },
     {
       "id": "abroad-list",
