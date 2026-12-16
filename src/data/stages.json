@@ -375,8 +375,8 @@
         },
         "details": [
           {
-            "x": 1250,
-            "y": 450,
+            "x": 1360,
+            "y": 540,
             "text": {
               "en": "The basketball hoop. The PE teacher says it has heard more secrets than the staff room.",
               "ru": "Баскетбольное кольцо. Физрук уверяет, что оно слышало больше тайн, чем учительская.",
@@ -384,8 +384,8 @@
             }
           },
           {
-            "x": 300,
-            "y": 480,
+            "x": 170,
+            "y": 560,
             "text": {
               "en": "The apple tree. Pupils planted it many years ago, and now their children eat the apples.",
               "ru": "Яблоня. Её много лет назад посадили ученики, а яблоки теперь едят их дети.",
