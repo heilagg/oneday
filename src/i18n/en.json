@@ -13,7 +13,7 @@
     "careersTitle": "Compare 10 careers",
     "careersText": "What people really do at work and which UNT subjects you need.",
     "universitiesTitle": "Find a university",
-    "universitiesText": "8 universities in Kazakhstan and 5 abroad, with step-by-step admission plans.",
+    "universitiesText": "8 universities in Kazakhstan and 9 abroad, with step-by-step admission plans.",
     "start": "Where to start",
     "testTitle": "Not sure what to become?",
     "testText": "A 15-minute test: interests, real successes, short tasks, values and conditions.",
@@ -49,7 +49,7 @@
     "planText": "Check programme and scholarship dates using the sources above. Requirements may vary by faculty.",
     "scholarship": "Scholarship website",
     "back": "All universities",
-    "countries": { "KZ": "Kazakhstan", "TR": "Turkey", "KR": "South Korea", "CZ": "Czechia", "CN": "China", "HU": "Hungary" },
+    "countries": { "KZ": "Kazakhstan", "TR": "Turkey", "KR": "South Korea", "CZ": "Czechia", "CN": "China", "HU": "Hungary", "RU": "Russia", "US": "USA", "GB": "United Kingdom", "DE": "Germany" },
     "steps": { "language": "Language", "documents": "Documents", "funding": "Grants and scholarships", "apply": "Application", "visa": "Visa and arrival" }
   },
   "roadmap": {

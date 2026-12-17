@@ -487,5 +487,366 @@
         "text": { "en": "With the admission letter, apply for a student residence permit at the Hungarian consulate. Do it as soon as you get the letter, because it can take weeks.", "ru": "С письмом о зачислении подай в консульство Венгрии на студенческий вид на жительство. Сделай это сразу после письма: оформление может занять несколько недель.", "kk": "Қабылдау хатымен Венгрия консулдығына студенттік тұруға рұқсатқа өтініш бер. Мұны хат келген бойда жаса: рәсімдеу бірнеше аптаға созылуы мүмкін." }
       }
     ]
+  },
+  {
+    "id": "tsu",
+    "country": "RU",
+    "website": "https://abiturient.tsu.ru",
+    "name": {
+      "en": "Tomsk State University (TSU)",
+      "ru": "Томский государственный университет (ТГУ)",
+      "kk": "Томск мемлекеттік университеті (ТМУ)"
+    },
+    "city": {
+      "en": "Tomsk",
+      "ru": "Томск",
+      "kk": "Томск"
+    },
+    "about": {
+      "en": "A classical university in Tomsk, a large student city in Siberia. Teaching is in Russian.",
+      "ru": "Классический университет в Томске, большом студенческом городе Сибири. Обучение на русском языке.",
+      "kk": "Сібірдегі үлкен студенттік қала Томскідегі классикалық университет. Оқу орыс тілінде."
+    },
+    "deadlines": [
+      {
+        "label": {
+          "en": "Admission rules for 2027",
+          "ru": "Правила приёма на 2027 год",
+          "kk": "2027 жылғы қабылдау ережесі"
+        },
+        "certainty": "unknown",
+        "step": "apply",
+        "source": "https://info.abiturient.tsu.ru/content/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B"
+      },
+      {
+        "label": {
+          "en": "Russian Government quota for foreigners",
+          "ru": "Квота правительства России для иностранцев",
+          "kk": "Ресей үкіметінің шетелдіктерге арналған квотасы"
+        },
+        "certainty": "unknown",
+        "step": "funding",
+        "source": "https://info.abiturient.tsu.ru/sites/default/files/pravila_priyoma_na_programmy_bazovogo_vysshego_obrazovaniya_bakalavriata_spvo_-_magistratury.pdf"
+      }
+    ],
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": {
+          "en": "Teaching is in Russian. If you apply with the university's exams for foreigners instead of the Russian USE, they include Russian. The university may count a TORFL certificate of at least level 1.",
+          "ru": "Обучение на русском. Если поступаешь не по ЕГЭ, а по экзаменам вуза для иностранцев, среди них есть русский язык. Вуз может засчитать сертификат ТРКИ не ниже первого уровня.",
+          "kk": "Оқу орыс тілінде. ЕГЭ бойынша емес, шетелдіктерге арналған ЖОО емтихандары бойынша түссең, оның ішінде орыс тілі бар. ЖОО бірінші деңгейден төмен емес ТРКИ сертификатын есептей алады."
+        }
+      },
+      {
+        "type": "documents",
+        "text": {
+          "en": "You need a passport and your school certificate. Russia and Kazakhstan are parties to a 1998 agreement on mutual recognition of education documents. Ask admissions whether a separate recognition procedure is needed.",
+          "ru": "Нужны паспорт и аттестат. Россия и Казахстан участвуют в соглашении 1998 года о взаимном признании документов об образовании. Нужна ли отдельная процедура признания, уточни в приёмной комиссии.",
+          "kk": "Паспорт пен аттестат керек. Ресей мен Қазақстан білім туралы құжаттарды өзара тану туралы 1998 жылғы келісімге қатысады. Жеке тану рәсімі керек пе, қабылдау комиссиясынан нақтыла."
+        }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "Foreigners can apply with the Russian USE or with the university's own exams for foreigners. TSU published its 2026 rules on 20 January 2026; expect the 2027 rules early in 2027.",
+          "ru": "Иностранцы могут поступать по ЕГЭ или по вступительным испытаниям вуза для иностранцев. Правила на 2026 год ТГУ опубликовал 20 января 2026 года, правила на 2027 год ожидай в начале 2027 года.",
+          "kk": "Шетелдіктер ЕГЭ бойынша немесе ЖОО-ның шетелдіктерге арналған емтихандары бойынша түсе алады. ТМУ 2026 жылғы ережені 2026 жылғы 20 қаңтарда жариялады, 2027 жылғысын 2027 жылдың басында күт."
+        }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "Foreigners study for free under Russia's international treaties or the Russian Government quota. Ask admissions how to apply for the quota. Everyone else pays.",
+          "ru": "Бесплатно иностранцы учатся по международным договорам России или по квоте правительства России. Как подать на квоту, уточни в приёмной комиссии. Остальные учатся платно.",
+          "kk": "Шетелдіктер Ресейдің халықаралық шарттары немесе Ресей үкіметінің квотасы бойынша тегін оқиды. Квотаға қалай өтінім беруді қабылдау комиссиясынан нақтыла. Қалғандары ақылы оқиды."
+        }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "We have not checked the entry and migration registration rules for Kazakh citizens against an official source. Ask the university and check the website of Russia's Interior Ministry.",
+          "ru": "Правила въезда и миграционного учёта для граждан Казахстана мы не проверили по официальному источнику. Уточни их в вузе и на сайте МВД России.",
+          "kk": "Қазақстан азаматтарының кіру және көші-қон есебіне қою ережесін ресми дереккөзден тексермедік. Оны ЖОО-дан және Ресей ІІМ сайтынан нақтыла."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mit",
+    "country": "US",
+    "website": "https://mitadmissions.org",
+    "scholarshipUrl": "https://sfs.mit.edu/financial-aid-mit",
+    "name": {
+      "en": "Massachusetts Institute of Technology (MIT)",
+      "ru": "Массачусетский технологический институт (MIT)",
+      "kk": "Массачусетс технологиялық институты (MIT)"
+    },
+    "city": {
+      "en": "Cambridge, Massachusetts",
+      "ru": "Кембридж (Массачусетс)",
+      "kk": "Кембридж (Массачусетс)"
+    },
+    "about": {
+      "en": "One of the strongest technical universities in the world. Competition is huge, but MIT ignores family income when selecting and meets all demonstrated financial need, including for international students.",
+      "ru": "Один из самых сильных технических университетов мира. Конкурс огромный, но MIT не смотрит на доходы семьи при отборе и покрывает всю доказанную нужду в деньгах, в том числе для иностранцев.",
+      "kk": "Әлемдегі ең мықты техникалық университеттердің бірі. Бәсеке өте жоғары, бірақ MIT іріктеуде отбасы табысына қарамайды және дәлелденген қаржы қажеттілігін толық жабады, шетелдіктерге де."
+    },
+    "deadlines": [
+      {
+        "label": {
+          "en": "Early Action",
+          "ru": "Раннее рассмотрение (Early Action)",
+          "kk": "Ерте қарау (Early Action)"
+        },
+        "certainty": "annual",
+        "date": {
+          "en": "by 1 November",
+          "ru": "до 1 ноября",
+          "kk": "1 қарашаға дейін"
+        },
+        "step": "apply",
+        "source": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": {
+          "en": "Regular Action",
+          "ru": "Обычное рассмотрение (Regular Action)",
+          "kk": "Әдеттегі қарау (Regular Action)"
+        },
+        "certainty": "annual",
+        "date": {
+          "en": "by 4 January",
+          "ru": "до 4 января",
+          "kk": "4 қаңтарға дейін"
+        },
+        "step": "apply",
+        "source": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": {
+          "en": "Financial aid application (CSS Profile)",
+          "ru": "Заявка на финансовую помощь (CSS Profile)",
+          "kk": "Қаржылай көмекке өтінім (CSS Profile)"
+        },
+        "certainty": "annual",
+        "date": {
+          "en": "30 November for Early Action, 15 February for Regular Action",
+          "ru": "30 ноября для раннего, 15 февраля для обычного",
+          "kk": "ерте қарау үшін 30 қараша, әдеттегі үшін 15 ақпан"
+        },
+        "step": "funding",
+        "source": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+        "checked": "2026-12-17"
+      }
+    ],
+    "admissionSteps": [
+      {
+        "type": "language",
+        "text": {
+          "en": "Teaching is in English. MIT strongly recommends an English test: IELTS 7 at least, 7.5 recommended.",
+          "ru": "Обучение на английском. MIT настоятельно советует сдать тест по английскому: IELTS не ниже 7, рекомендуется 7,5.",
+          "kk": "Оқу ағылшын тілінде. MIT ағылшын тілінен тест тапсыруға қатты кеңес береді: IELTS кемінде 7, ұсынылатыны 7,5."
+        }
+      },
+      {
+        "type": "documents",
+        "text": {
+          "en": "The SAT or ACT is required. You need a school report with grades and two teacher recommendations.",
+          "ru": "SAT или ACT обязательны. Нужны отчёт школы с оценками и две рекомендации учителей.",
+          "kk": "SAT не ACT міндетті. Мектептің бағалар есебі мен екі мұғалімнің ұсынымы керек."
+        }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "Apply on the MIT website; the fee is 75 USD and you can ask for a waiver. Early Action is due 1 November, Regular Action 4 January.",
+          "ru": "Заявка на сайте MIT, сбор 75 USD, можно попросить освобождение. Раннее рассмотрение — до 1 ноября, обычное — до 4 января.",
+          "kk": "Өтінім MIT сайтында, алымы 75 USD, босатуды сұрауға болады. Ерте қарау — 1 қарашаға дейін, әдеттегі — 4 қаңтарға дейін."
+        }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "MIT ignores family income in admissions and meets 100% of demonstrated need, including for international students. You submit the CSS Profile and your parents' income documents.",
+          "ru": "MIT не учитывает доходы семьи при отборе и покрывает 100% доказанной нужды, в том числе для иностранцев. Для этого подаются CSS Profile и документы о доходах родителей.",
+          "kk": "MIT іріктеуде отбасы табысын ескермейді және дәлелденген қажеттіліктің 100%-ын жабады, шетелдіктерге де. Ол үшін CSS Profile мен ата-ананың табыс құжаттары беріледі."
+        }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "For the I-20 form you need proof of funds for a full year's cost. With the I-20 you pay the SEVIS fee and attend an interview at the US embassy.",
+          "ru": "Для формы I-20 нужны документы о деньгах на всю стоимость учёбы за год. С I-20 оплачивают сбор SEVIS и идут на собеседование в посольство США.",
+          "kk": "I-20 формасы үшін бір жылдық оқу құнына жететін қаржы құжаттары керек. I-20 алған соң SEVIS алымын төлеп, АҚШ елшілігінде сұхбаттан өтесің."
+        }
+      }
+    ]
+  },
+  {
+    "id": "qmul",
+    "country": "GB",
+    "website": "https://www.qmul.ac.uk",
+    "name": {
+      "en": "Queen Mary University of London (QMUL)",
+      "ru": "Университет Королевы Марии в Лондоне (QMUL)",
+      "kk": "Лондондағы Мэри патшайым университеті (QMUL)"
+    },
+    "city": {
+      "en": "London",
+      "ru": "Лондон",
+      "kk": "Лондон"
+    },
+    "about": {
+      "en": "A large research university in east London. Teaching is in English.",
+      "ru": "Большой исследовательский университет в восточной части Лондона. Обучение на английском.",
+      "kk": "Лондонның шығысындағы үлкен зерттеу университеті. Оқу ағылшын тілінде."
+    },
+    "deadlines": [
+      {
+        "label": {
+          "en": "UCAS application for 2027",
+          "ru": "Заявка через UCAS на 2027 год",
+          "kk": "2027 жылға UCAS арқылы өтінім"
+        },
+        "certainty": "unknown",
+        "step": "apply",
+        "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/"
+      }
+    ],
+    "admissionSteps": [
+      {
+        "type": "documents",
+        "text": {
+          "en": "QMUL accepts the Kazakh Attestat only for its International Foundation Year: 4.0 overall with at least six grades of 4 and 5. Direct entry to a bachelor's is possible with the NIS Grade 12 Certificate (except medicine and dentistry), A-levels or IB.",
+          "ru": "Казахстанский аттестат QMUL принимает только на подготовительный год (International Foundation Year): средний балл 4.0 и не меньше шести оценок 4 и 5. Сразу на бакалавриат берут с сертификатом NIS Grade 12 (кроме медицины и стоматологии), A-level или IB.",
+          "kk": "QMUL қазақстандық аттестатты тек дайындық жылына (International Foundation Year) қабылдайды: орташа балл 4.0 және кемінде алты 4 пен 5 баға. Бакалавриатқа бірден NIS Grade 12 сертификатымен (медицина мен стоматологиядан басқа), A-level не IB-мен алады."
+        }
+      },
+      {
+        "type": "language",
+        "text": {
+          "en": "The Science and Engineering foundation year needs IELTS UKVI 5.0 in each part. Bachelor's programmes ask for more, depending on the course.",
+          "ru": "Для подготовительного года по науке и инженерии нужен IELTS UKVI от 5.0 в каждой части. Для бакалавриата требования выше и зависят от программы.",
+          "kk": "Ғылым мен инженерия бойынша дайындық жылы үшін әр бөлімнен 5.0-ден IELTS UKVI керек. Бакалавриатта талап жоғары және бағдарламаға байланысты."
+        }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "Applications to UK bachelor's programmes go through UCAS. Check the 2027 deadlines on the UCAS website: we could not open the official page.",
+          "ru": "Заявки на бакалавриат в британские вузы подаются через UCAS. Сроки на 2027 год проверь на сайте UCAS: официальную страницу нам открыть не удалось.",
+          "kk": "Британ ЖОО-ларының бакалавриатына өтінім UCAS арқылы беріледі. 2027 жылғы мерзімді UCAS сайтынан тексер: ресми бетін аша алмадық."
+        }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "Study is paid for international students: Computer Science costs 34,750 pounds a year (2027 entry), 26,750 with a foundation year. QMUL offers strong applicants scholarships of up to 20,000 pounds.",
+          "ru": "Учёба для иностранцев платная: Computer Science — 34 750 фунтов в год (набор 2027), с подготовительным годом — 26 750. Сильным кандидатам QMUL даёт стипендии до 20 000 фунтов.",
+          "kk": "Шетелдіктерге оқу ақылы: Computer Science — жылына 34 750 фунт (2027 жылғы қабылдау), дайындық жылымен — 26 750. Мықты үміткерлерге QMUL 20 000 фунтқа дейін шәкіртақы береді."
+        }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "Student visa: a 558 pound fee and a 776 pound health surcharge per year. You can apply no earlier than 6 months before the course starts.",
+          "ru": "Студенческая виза: сбор 558 фунтов и медицинский сбор 776 фунтов в год. Подать можно не раньше чем за 6 месяцев до начала учёбы.",
+          "kk": "Студенттік виза: алым 558 фунт және медициналық алым жылына 776 фунт. Оқу басталғанға дейін 6 айдан ерте тапсыруға болмайды."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tum",
+    "country": "DE",
+    "website": "https://www.tum.de/en",
+    "name": {
+      "en": "Technical University of Munich (TUM)",
+      "ru": "Технический университет Мюнхена (TUM)",
+      "kk": "Мюнхен техникалық университеті (TUM)"
+    },
+    "city": {
+      "en": "Munich",
+      "ru": "Мюнхен",
+      "kk": "Мюнхен"
+    },
+    "about": {
+      "en": "A technical university in Munich: engineering, computer science, architecture and economics. Students from outside the EU pay tuition.",
+      "ru": "Технический университет в Мюнхене: инженерия, информатика, архитектура, экономика. Студенты не из ЕС платят за обучение.",
+      "kk": "Мюнхендегі техникалық университет: инженерия, информатика, сәулет, экономика. ЕО-дан тыс студенттер оқу ақысын төлейді."
+    },
+    "deadlines": [
+      {
+        "label": {
+          "en": "Studienkolleg application for the winter semester",
+          "ru": "Заявка в Штудиенколлег на зимний семестр",
+          "kk": "Қысқы семестрге Штудиенколлегке өтінім"
+        },
+        "certainty": "annual",
+        "date": {
+          "en": "15 May – 15 July",
+          "ru": "15 мая – 15 июля",
+          "kk": "15 мамыр – 15 шілде"
+        },
+        "step": "apply",
+        "source": "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": {
+          "en": "Bachelor's application, winter 2027/28",
+          "ru": "Заявка на бакалавриат, зима 2027/28",
+          "kk": "Бакалавриатқа өтінім, 2027/28 қыс"
+        },
+        "certainty": "unknown",
+        "step": "apply",
+        "source": "https://www.tum.de/en/studies/application"
+      }
+    ],
+    "admissionSteps": [
+      {
+        "type": "documents",
+        "text": {
+          "en": "First check whether your certificate gives direct access: TUM refers to the DAAD and anabin databases. If not, you start with a Studienkolleg. Under uni-assist rules, translations made in Kazakhstan are certified by a Kazakh notary.",
+          "ru": "Сначала проверь, даёт ли твой аттестат прямой доступ к учёбе: TUM отсылает к базе DAAD и базе anabin. Если нет, сначала идёт Штудиенколлег. По правилам uni-assist переводы, сделанные в Казахстане, заверяет казахстанский нотариус.",
+          "kk": "Алдымен аттестатың оқуға тікелей жол аша ма, тексер: TUM DAAD және anabin базаларына сілтейді. Ашпаса, алдымен Штудиенколлег. uni-assist ережесі бойынша Қазақстанда жасалған аударманы қазақстандық нотариус куәландырады."
+        }
+      },
+      {
+        "type": "language",
+        "text": {
+          "en": "The Studienkolleg is taught in German: two semesters, then the Feststellungsprüfung exam. To get in you need an invitation from a university and an entrance exam.",
+          "ru": "Штудиенколлег идёт на немецком: два семестра, затем экзамен Feststellungsprüfung. Чтобы туда попасть, нужно приглашение от вуза и вступительный экзамен.",
+          "kk": "Штудиенколлег неміс тілінде: екі семестр, содан кейін Feststellungsprüfung емтиханы. Оған түсу үшін ЖОО шақыруы мен қабылдау емтиханы керек."
+        }
+      },
+      {
+        "type": "apply",
+        "text": {
+          "en": "You apply to TUM through TUMonline. Studienkolleg applications for the winter semester run from 15 May to 15 July. Bachelor's deadlines are on each programme's page.",
+          "ru": "В TUM подают через TUMonline. Заявка в Штудиенколлег на зимний семестр — с 15 мая по 15 июля. Сроки бакалавриата смотри на странице своей программы.",
+          "kk": "TUM-ға TUMonline арқылы тапсырады. Қысқы семестрге Штудиенколлегке өтінім — 15 мамырдан 15 шілдеге дейін. Бакалавриат мерзімін өз бағдарламаңның бетінен қара."
+        }
+      },
+      {
+        "type": "funding",
+        "text": {
+          "en": "From winter 2027/28 non-EU students pay 2,300 or 3,400 euros per semester plus the semester fee (97 euros in summer 2026). TUM estimates living in Munich at 1,300–2,000 euros a month.",
+          "ru": "С зимнего семестра 2027/28 студенты не из ЕС платят 2 300 или 3 400 евро за семестр, плюс семестровый взнос (97 евро летом 2026 года). Жизнь в Мюнхене TUM оценивает в 1 300–2 000 евро в месяц.",
+          "kk": "2027/28 қысқы семестрден бастап ЕО-дан тыс студенттер семестріне 2 300 не 3 400 евро төлейді, оған қоса семестрлік жарна (2026 жылы жазда 97 евро). TUM Мюнхендегі тұрмысты айына 1 300–2 000 евро деп бағалайды."
+        }
+      },
+      {
+        "type": "visa",
+        "text": {
+          "en": "For the visa you usually open a blocked account. The German embassy sets the amount, so check it on the embassy website before applying.",
+          "ru": "Для визы обычно открывают блокированный счёт. Его сумму называет посольство Германии, поэтому проверь её на сайте посольства перед подачей.",
+          "kk": "Виза үшін әдетте бұғатталған шот ашады. Оның сомасын Германия елшілігі белгілейді, сондықтан тапсырар алдында елшілік сайтынан тексер."
+        }
+      }
+    ]
   }
 ]

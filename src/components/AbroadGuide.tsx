@@ -97,7 +97,9 @@ function Country({ lang, country, name, school, state, update }: {
     const parts = Object.entries(m).filter(([, v]) => v).map(([c, v]) => `${format(v as number)} ${c}`);
     return parts.length ? parts.join(" + ") : "0";
   };
-  const programme = school.programmes.find((p) => p.id === state.programme) ?? school.programmes[0];
+  // Without a known fee the country has its own tuition line, where the student enters the price.
+  const ownTuition = country.costs.some((c) => c.id === "tuition");
+  const programme = ownTuition ? undefined : school.programmes.find((p) => p.id === state.programme) ?? school.programmes[0];
   const tuition = !state.free && programme?.perYear ? { currency: programme.currency, amount: programme.perYear } : null;
   // Amounts are saved per country, except the costs in Kazakhstan, which are the same for every country.
   const keyOf = (id: string) => kzCosts.some((c) => c.id === id) ? `kz:${id}` : `${country.code}:${id}`;
@@ -138,7 +140,7 @@ function Country({ lang, country, name, school, state, update }: {
         <h2 id="budget" className="text-2xl font-bold">{t.budget}</h2>
         <p className="mt-2 text-muted">{t.budgetLead}</p>
         <div className="mt-5 grid gap-4 sm:grid-cols-3">
-          <label className="block sm:col-span-3">
+          {programme && <label className="block sm:col-span-3">
             <span className="mb-1 block font-semibold">{t.programme}</span>
             <select className="min-h-11 w-full rounded-xl border border-line bg-white px-3" value={programme?.id ?? ""}
               onChange={(e) => update({ programme: e.target.value })}>
@@ -146,11 +148,11 @@ function Country({ lang, country, name, school, state, update }: {
                 {p.name}{p.perYear ? ` · ${format(p.perYear)} ${p.currency} ${t.perYear}` : ""}
               </option>)}
             </select>
-          </label>
-          <label className="flex items-center gap-3 sm:col-span-3">
+          </label>}
+          {programme && <label className="flex items-center gap-3 sm:col-span-3">
             <input type="checkbox" className="size-5" checked={state.free} onChange={(e) => update({ free: e.target.checked })} />
             <span>{t.free}</span>
-          </label>
+          </label>}
           <label className="block">
             <span className="mb-1 block font-semibold">{t.years}</span>
             <input type="number" inputMode="numeric" min={1} max={8} className="min-h-11 w-full rounded-xl border border-line px-3" value={state.years}
@@ -164,11 +166,11 @@ function Country({ lang, country, name, school, state, update }: {
         </div>
 
         <ul className="mt-6 divide-y divide-line border-y border-line">
-          <li className="flex flex-wrap items-baseline justify-between gap-2 py-3">
+          {programme && <li className="flex flex-wrap items-baseline justify-between gap-2 py-3">
             <span className="font-semibold">{t.tuition}</span>
-            <span>{tuition ? `${format(tuition.amount)} ${tuition.currency} ${t.perYear}` : "0"}
+            <span>{tuition ? `${format(tuition.amount)} ${tuition.currency} ${t.perYear}` : state.free ? "0" : <span className="text-exam">{t.noFigure}</span>}
               {tuition && <span className="block text-right text-sm text-muted">{t.overStudy}: {format(tuition.amount * result.years)} {tuition.currency}</span>}</span>
-          </li>
+          </li>}
           {result.lines.map(({ item, amount, total }) => (
             <li key={item.id} className="grid gap-2 py-3 sm:grid-cols-[1fr_auto] sm:gap-6">
               <div>

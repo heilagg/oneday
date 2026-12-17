@@ -41,6 +41,13 @@ export const sources = {
   hu3: "https://edu.unideb.hu/page.php?id=tuition-fee-application-entrance-fee",
   deb: "https://edu.unideb.hu/p/computer-science-bsc",
   sh: "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+  tsuR: "https://info.abiturient.tsu.ru/sites/default/files/pravila_priyoma_na_programmy_bazovogo_vysshego_obrazovaniya_bakalavriata_spvo_-_magistratury.pdf",
+  tsuP: "https://prep.tsu.ru/programs",
+  mitc: "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+  mita: "https://sfs.mit.edu/financial-aid-mit",
+  qm: "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/",
+  qmk: "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/kazakhstan/",
+  tumt: "https://www.tum.de/en/studies/fees/tuition",
 } as const;
 
 type Source = keyof typeof sources;
@@ -73,7 +80,7 @@ export type Programme = {
   rural?: number;
 };
 export type Intake = {
-  currency: "KZT" | "USD" | "EUR" | "KRW" | "CNY";
+  currency: "KZT" | "USD" | "EUR" | "KRW" | "CNY" | "RUB" | "GBP";
   period: "year" | "semester" | "credit";
   feeRef?: Reference;
   scoreRef?: Reference;
@@ -293,6 +300,46 @@ export const admissions: Record<string, Intake> = {
       { programmeIds: ["computer-science-bsc"], source: "deb", year: null, text: label("Computer Science — английский B2 и письменный и устный экзамен по математике.", "Computer Science — ағылшын тілі B2 және математикадан жазбаша және ауызша емтихан.", "Computer Science requires B2 English and written and oral mathematics exams.") },
       { programmeIds: ["nursing-bsc"], source: "hu3", year: 2027, text: label("Nursing — письменная биология и интервью на английском.", "Nursing — биологиядан жазбаша емтихан және ағылшынша сұхбат.", "Nursing requires written biology and an interview in English.") },
       { source: "sh", year: 2027, text: label("Stipendium Hungaricum — отдельный конкурс. Проверь условия номинации Казахстана.", "Stipendium Hungaricum — бөлек конкурс. Қазақстанның ұсыну шарттарын тексер.", "Stipendium Hungaricum is a separate competition. Check nomination rules for Kazakhstan.") },
+    ],
+  },
+  tsu: {
+    currency: "RUB", period: "year",
+    programmes: [
+      { id: "bachelor", profile: "separate", name: label("Бакалавриат для иностранцев, цена не найдена", "Шетелдіктерге бакалавриат, бағасы табылмады", "Bachelor's for foreigners, price not found") },
+    ],
+    notes: [
+      { source: "tsuR", year: 2026, text: label("Цену бакалавриата для иностранцев мы не нашли: спроси в приёмной комиссии. Бесплатно иностранцы учатся по договорам России или по квоте правительства.", "Шетелдіктерге бакалавриат бағасын таппадық: қабылдау комиссиясынан сұра. Шетелдіктер Ресей шарттары не үкімет квотасы бойынша тегін оқиды.", "We did not find the bachelor's price for foreigners: ask admissions. Foreigners study for free under Russia's treaties or the government quota.") },
+      { source: "tsuP", year: 2026, text: label("Подготовительный курс русского для будущих бакалавров на 2026/27 стоит 245 000 ₽.", "Болашақ бакалаврларға арналған 2026/27 орыс тілі дайындық курсы 245 000 ₽ тұрады.", "The 2026/27 Russian preparatory course for future bachelor's students costs 245,000 roubles.") },
+    ],
+  },
+  mit: {
+    currency: "USD", period: "year", feeRef: { year: 2026, source: "mitc" },
+    programmes: [
+      { id: "undergraduate", profile: "separate", name: label("Бакалавриат, все направления", "Бакалавриат, барлық бағыттар", "Undergraduate, all majors"), fee: 66720 },
+    ],
+    notes: [
+      { source: "mitc", year: 2026, text: label("Полная смета на 2026–27 год с жильём, питанием и расходами — 92 760 USD.", "Тұрғын үй, тамақ және шығындармен 2026–27 жылғы толық смета — 92 760 USD.", "The full 2026–27 budget with housing, food and expenses is 92,760 USD.") },
+      { source: "mita", year: null, text: label("Для иностранцев MIT покрывает всю доказанную нужду в деньгах, многие платят намного меньше полной цены.", "MIT шетелдіктердің дәлелденген қаржы қажеттілігін толық жабады, көбі толық бағадан әлдеқайда аз төлейді.", "MIT meets full demonstrated need for international students; many pay far less than the full price.") },
+    ],
+  },
+  qmul: {
+    currency: "GBP", period: "year", feeRef: { year: 2027, source: "qm" },
+    programmes: [
+      { id: "computer-science", profile: "separate", name: "Computer Science BSc", fee: 34750 },
+      { id: "computer-science-foundation", profile: "separate", name: "Computer Science with Foundation BSc", fee: 26750 },
+    ],
+    notes: [
+      { source: "qmk", year: null, text: label("Аттестат Казахстана QMUL принимает только на подготовительный год. Цену подготовительного года мы не нашли.", "QMUL Қазақстан аттестатын тек дайындық жылына қабылдайды. Дайындық жылының бағасын таппадық.", "QMUL accepts the Kazakh Attestat only for its foundation year. We did not find the foundation year fee.") },
+    ],
+  },
+  tum: {
+    currency: "EUR", period: "semester", feeRef: { year: 2027, source: "tumt" },
+    programmes: [
+      { id: "fee-2300", profile: "separate", name: label("Бакалавриат, ставка 2 300 € за семестр", "Бакалавриат, семестріне 2 300 € ставка", "Bachelor's, 2,300 € per semester rate"), fee: 2300 },
+      { id: "fee-3400", profile: "separate", name: label("Бакалавриат, ставка 3 400 € за семестр", "Бакалавриат, семестріне 3 400 € ставка", "Bachelor's, 3,400 € per semester rate"), fee: 3400 },
+    ],
+    notes: [
+      { source: "tumt", year: 2027, text: label("С зимы 2027/28 студенты не из ЕС платят 2 300 или 3 400 евро за семестр. Какая ставка у программы, указано на её странице.", "2027/28 қысынан бастап ЕО-дан тыс студенттер семестріне 2 300 не 3 400 евро төлейді. Бағдарламаның ставкасы оның бетінде көрсетілген.", "From winter 2027/28 non-EU students pay 2,300 or 3,400 euros per semester. Each programme's page shows its rate.") },
     ],
   },
 };

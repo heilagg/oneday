@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { abroadCountries, abroadSources, kzCosts, kzSteps } from "../src/data/abroad.ts";
+import { admissions } from "../src/data/admissions.ts";
 import { abroadStateSchema, budget, emptyAbroad, inTenge, tuitionPerYear } from "../src/lib/abroad.ts";
+import universities from "../src/data/universities.json" with { type: "json" };
 
 const country = (code) => abroadCountries.find((c) => c.code === code);
 
@@ -51,6 +53,24 @@ test("semester fees double and tenge needs every rate", () => {
 
 test("stored state is validated", () => {
   assert.ok(abroadStateSchema.safeParse(emptyAbroad()).success);
-  assert.ok(!abroadStateSchema.safeParse({ ...emptyAbroad(), country: "US" }).success);
+  assert.ok(abroadStateSchema.safeParse({ ...emptyAbroad(), country: "US" }).success);
+  assert.ok(!abroadStateSchema.safeParse({ ...emptyAbroad(), country: "FR" }).success);
   assert.ok(!abroadStateSchema.safeParse({ ...emptyAbroad(), rates: { USD: -1 } }).success);
+});
+
+test("every country points to a university of that country with fee data", () => {
+  for (const c of abroadCountries) {
+    const u = universities.find((x) => x.id === c.university);
+    assert.equal(u?.country, c.code, c.university);
+    assert.ok(admissions[c.university], c.university);
+  }
+});
+
+test("MIT budget matches its official cost of attendance", () => {
+  const mit = country("US");
+  const tuition = { currency: "USD", amount: admissions.mit.programmes[0].fee };
+  const result = budget(mit, [], { tuition, years: 1, months: 12, amounts: {} });
+  // 2026-27: tuition 66,720 + fee 420 + housing 14,090 + food 8,104 + books 930 + personal 2,496, plus the 75 USD application
+  assert.equal(result.total.USD, 92760 + 75);
+  assert.deepEqual(result.missing, ["visa"]);
 });

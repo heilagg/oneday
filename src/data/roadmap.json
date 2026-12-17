@@ -810,7 +810,7 @@
         { "grade": 11, "from": 9, "to": 12 }
       ],
       "ifMissed": "now",
-      "for": { "goals": ["abroad"], "countries": ["TR"] },
+      "for": { "goals": ["abroad"], "countries": ["TR", "US"] },
       "title": { "en": "Take the SAT", "ru": "Сдай SAT", "kk": "SAT тапсыр" },
       "text": { "en": "It tests reading and maths in English. Practise for free in the official Bluebook app. Register early: there are few places in Kazakhstan.", "ru": "Он проверяет чтение и математику на английском. Тренируйся бесплатно в официальном приложении Bluebook. Записывайся рано: мест в Казахстане мало.", "kk": "Ол ағылшын тіліндегі оқу мен математиканы тексереді. Ресми Bluebook қосымшасында тегін жаттық. Ерте тіркел: Қазақстанда орын аз." },
       "link": "https://satsuite.collegeboard.org/sat"
@@ -1108,6 +1108,452 @@
         "details": { "en": "One date for all programmes of the University of Debrecen that start in September 2027.", "ru": "Один срок для всех программ Дебреценского университета со стартом в сентябре 2027 года.", "kk": "2027 жылғы қыркүйекте басталатын Дебрецен университетінің барлық бағдарламасына ортақ мерзім." }
       },
       "link": "https://edu.unideb.hu/p/application-and-admission"
+    },
+    {
+      "id": "ru-rules",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "ifMissed": "now",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "RU"
+        ]
+      },
+      "title": {
+        "en": "Read the admission rules for your year",
+        "ru": "Прочитай правила приёма на свой год",
+        "kk": "Өз жылыңның қабылдау ережесін оқы"
+      },
+      "text": {
+        "en": "Russian universities publish their rules early in the year: TSU released its 2026 rules on 20 January. Find the section for foreign citizens: exams, deadlines, documents.",
+        "ru": "Российские вузы публикуют правила в начале года: ТГУ выпустил правила на 2026 год 20 января. Найди раздел для иностранных граждан: экзамены, сроки, документы.",
+        "kk": "Ресей ЖОО-лары ережені жыл басында жариялайды: ТМУ 2026 жылғы ережені 20 қаңтарда шығарды. Шетел азаматтарына арналған бөлімді тап: емтихандар, мерзімдер, құжаттар."
+      },
+      "link": "https://info.abiturient.tsu.ru/content/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B"
+    },
+    {
+      "id": "ru-quota",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 9,
+          "to": 12
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "RU"
+        ]
+      },
+      "title": {
+        "en": "Find out about the Russian Government quota",
+        "ru": "Узнай про квоту правительства России",
+        "kk": "Ресей үкіметінің квотасын біл"
+      },
+      "text": {
+        "en": "Under the Russian Government quota foreigners study for free. We have not confirmed how and when to apply for 2027, so ask admissions in the autumn.",
+        "ru": "По квоте правительства России иностранцы учатся бесплатно. Как и когда подавать заявку на 2027 год, мы не подтвердили, поэтому спроси приёмную комиссию уже осенью.",
+        "kk": "Ресей үкіметінің квотасы бойынша шетелдіктер тегін оқиды. 2027 жылға өтінімді қалай және қашан беру керегін растаған жоқпыз, сондықтан күзде-ақ қабылдау комиссиясынан сұра."
+      },
+      "link": "https://info.abiturient.tsu.ru/sites/default/files/pravila_priyoma_na_programmy_bazovogo_vysshego_obrazovaniya_bakalavriata_spvo_-_magistratury.pdf"
+    },
+    {
+      "id": "ru-exams",
+      "type": "exam",
+      "when": [
+        {
+          "grade": 11,
+          "from": 6,
+          "to": 7
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "RU"
+        ]
+      },
+      "title": {
+        "en": "Apply and take the university exams",
+        "ru": "Подай документы и сдай экзамены вуза",
+        "kk": "Құжат тапсырып, ЖОО емтихандарын тапсыр"
+      },
+      "text": {
+        "en": "Foreigners apply with the Russian USE or with the university's exams for foreigners, which usually include Russian. Check the dates in your university's applicant calendar.",
+        "ru": "Иностранцы поступают по ЕГЭ или по экзаменам вуза для иностранцев, где обычно есть русский язык. Даты приёма смотри в календаре абитуриента своего вуза.",
+        "kk": "Шетелдіктер ЕГЭ бойынша немесе ЖОО-ның шетелдіктерге арналған емтихандары бойынша түседі, әдетте орыс тілі бар. Қабылдау күндерін өз ЖОО-ңның талапкер күнтізбесінен қара."
+      },
+      "link": "https://info.abiturient.tsu.ru/content/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B"
+    },
+    {
+      "id": "language-exam-us",
+      "type": "exam",
+      "when": [
+        {
+          "grade": 10,
+          "from": 4,
+          "to": 6
+        },
+        {
+          "grade": 11,
+          "from": 9,
+          "to": 11
+        }
+      ],
+      "ifMissed": "now",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "US"
+        ]
+      },
+      "title": {
+        "en": "Take IELTS or TOEFL",
+        "ru": "Сдай IELTS или TOEFL",
+        "kk": "IELTS немесе TOEFL тапсыр"
+      },
+      "text": {
+        "en": "MIT strongly recommends an English test: IELTS 7 at least, 7.5 recommended. Take it before you apply.",
+        "ru": "MIT настоятельно советует тест по английскому: IELTS не ниже 7, рекомендуется 7,5. Сдай его до подачи заявки.",
+        "kk": "MIT ағылшын тілінен тест тапсыруға қатты кеңес береді: IELTS кемінде 7, ұсынылатыны 7,5. Оны өтінім бергенге дейін тапсыр."
+      },
+      "link": "https://mitadmissions.org/apply/firstyear/tests-scores/"
+    },
+    {
+      "id": "apply-us",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 9,
+          "to": 1,
+          "days": [
+            null,
+            4
+          ]
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "US"
+        ]
+      },
+      "title": {
+        "en": "Apply to MIT",
+        "ru": "Подай заявку в MIT",
+        "kk": "MIT-ке өтінім бер"
+      },
+      "text": {
+        "en": "Early Action is due 1 November, Regular Action 4 January. You need the SAT or ACT, a school report with grades and two teacher recommendations. Ask your teachers 1–2 months ahead.",
+        "ru": "Раннее рассмотрение — до 1 ноября, обычное — до 4 января. Нужны SAT или ACT, отчёт школы с оценками и две рекомендации учителей. Попроси учителей заранее, за 1–2 месяца.",
+        "kk": "Ерте қарау — 1 қарашаға дейін, әдеттегі — 4 қаңтарға дейін. SAT не ACT, мектептің бағалар есебі және екі мұғалімнің ұсынымы керек. Мұғалімдерден 1–2 ай бұрын сұра."
+      },
+      "dated": true,
+      "dates": {
+        "source": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+        "checked": "2026-12-17"
+      },
+      "link": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+    },
+    {
+      "id": "fund-us",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 10,
+          "to": 2,
+          "days": [
+            null,
+            15
+          ]
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "US"
+        ]
+      },
+      "title": {
+        "en": "Apply for financial aid",
+        "ru": "Подай на финансовую помощь",
+        "kk": "Қаржылай көмекке өтінім бер"
+      },
+      "text": {
+        "en": "MIT meets full demonstrated need for international students too. Fill in the CSS Profile and upload your parents' income documents: by 30 November for Early Action, by 15 February for Regular Action.",
+        "ru": "MIT покрывает всю доказанную нужду и для иностранцев. Заполни CSS Profile и загрузи документы о доходах родителей: до 30 ноября для раннего рассмотрения, до 15 февраля для обычного.",
+        "kk": "MIT дәлелденген қажеттілікті шетелдіктерге де толық жабады. CSS Profile толтырып, ата-ананың табыс құжаттарын жүкте: ерте қарау үшін 30 қарашаға дейін, әдеттегі үшін 15 ақпанға дейін."
+      },
+      "dated": true,
+      "dates": {
+        "source": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+        "checked": "2026-12-17"
+      },
+      "link": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/"
+    },
+    {
+      "id": "foundation-gb",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 10,
+          "from": 9,
+          "to": 10
+        }
+      ],
+      "ifMissed": "now",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "GB"
+        ]
+      },
+      "title": {
+        "en": "Choose your route to a UK university",
+        "ru": "Выбери путь в британский вуз",
+        "kk": "Британ ЖОО-на жолды таңда"
+      },
+      "text": {
+        "en": "With a standard Attestat QMUL admits you only to the foundation year. Direct bachelor's entry needs the NIS Grade 12 Certificate, A-levels or IB. Decide now which route is yours.",
+        "ru": "С обычным аттестатом в QMUL берут только на подготовительный год. Прямо на бакалавриат — с сертификатом NIS Grade 12, A-level или IB. Реши сейчас, какой путь твой.",
+        "kk": "Қарапайым аттестатпен QMUL тек дайындық жылына алады. Бакалавриатқа бірден — NIS Grade 12 сертификатымен, A-level не IB-мен. Қай жол сенікі екенін қазір шеш."
+      },
+      "link": "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/kazakhstan/"
+    },
+    {
+      "id": "language-exam-gb",
+      "type": "exam",
+      "when": [
+        {
+          "grade": 10,
+          "from": 4,
+          "to": 6
+        },
+        {
+          "grade": 11,
+          "from": 9,
+          "to": 11
+        }
+      ],
+      "ifMissed": "now",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "GB"
+        ]
+      },
+      "title": {
+        "en": "Take IELTS UKVI",
+        "ru": "Сдай IELTS UKVI",
+        "kk": "IELTS UKVI тапсыр"
+      },
+      "text": {
+        "en": "The QMUL Science and Engineering foundation year needs IELTS UKVI 5.0 in each part. Bachelor's programmes ask for more.",
+        "ru": "Для подготовительного года QMUL по науке и инженерии нужен IELTS UKVI от 5.0 в каждой части. Для бакалавриата требования выше.",
+        "kk": "QMUL-дің ғылым мен инженерия бойынша дайындық жылы үшін әр бөлімнен 5.0-ден IELTS UKVI керек. Бакалавриатта талап жоғары."
+      },
+      "link": "https://www.qmul.ac.uk/international-students/pathway-programmes/ify/ify-entry-requirements/"
+    },
+    {
+      "id": "apply-gb",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 9,
+          "to": 1
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "GB"
+        ]
+      },
+      "title": {
+        "en": "Apply through UCAS",
+        "ru": "Подай заявку через UCAS",
+        "kk": "UCAS арқылы өтінім бер"
+      },
+      "text": {
+        "en": "UK bachelor's applications go through UCAS. We could not open the official 2027 deadlines, so check them on the UCAS website early.",
+        "ru": "Заявки на бакалавриат в Великобритании идут через UCAS. Официальные сроки на 2027 год мы открыть не смогли, поэтому проверь их на сайте UCAS заранее.",
+        "kk": "Ұлыбританияда бакалавриатқа өтінім UCAS арқылы беріледі. 2027 жылғы ресми мерзімдерді аша алмадық, сондықтан оларды UCAS сайтынан алдын ала тексер."
+      },
+      "dated": true,
+      "link": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/"
+    },
+    {
+      "id": "language-start-de",
+      "type": "study",
+      "when": [
+        {
+          "grade": 9,
+          "from": 10,
+          "to": 5
+        },
+        {
+          "grade": 10,
+          "from": 9,
+          "to": 3
+        }
+      ],
+      "ifMissed": "skip",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "DE"
+        ]
+      },
+      "title": {
+        "en": "Start learning German",
+        "ru": "Начни учить немецкий",
+        "kk": "Неміс тілін үйрене баста"
+      },
+      "text": {
+        "en": "The Studienkolleg and many programmes are taught in German. Start early: few people learn it from zero in a year.",
+        "ru": "Штудиенколлег и многие программы идут на немецком. Начни заранее: язык за год с нуля учат немногие.",
+        "kk": "Штудиенколлег пен көп бағдарлама неміс тілінде. Ерте баста: тілді нөлден бір жылда аз адам үйренеді."
+      },
+      "link": "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg"
+    },
+    {
+      "id": "check-de",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 10,
+          "from": 9,
+          "to": 10
+        }
+      ],
+      "ifMissed": "now",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "DE"
+        ]
+      },
+      "title": {
+        "en": "Check your access to study in Germany",
+        "ru": "Проверь доступ к учёбе в Германии",
+        "kk": "Германияда оқуға жолыңды тексер"
+      },
+      "text": {
+        "en": "Open the DAAD database, choose Kazakhstan and your certificate. It shows whether you can start a bachelor's directly or need a Studienkolleg first. The result is not binding; the university decides.",
+        "ru": "Открой базу DAAD, выбери Казахстан и свой аттестат. Она покажет, можно ли сразу на бакалавриат или сначала нужен Штудиенколлег. Результат не окончательный, решает вуз.",
+        "kk": "DAAD базасын ашып, Қазақстан мен аттестатыңды таңда. Ол бакалавриатқа бірден бола ма, әлде алдымен Штудиенколлег керек пе, көрсетеді. Нәтиже түпкілікті емес, ЖОО шешеді."
+      },
+      "link": "https://www.daad.de/en/studying-in-germany/requirements/admission-database/"
+    },
+    {
+      "id": "apply-de",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 5,
+          "to": 7,
+          "days": [
+            15,
+            15
+          ]
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "DE"
+        ]
+      },
+      "title": {
+        "en": "Apply to a Studienkolleg",
+        "ru": "Подай заявку в Штудиенколлег",
+        "kk": "Штудиенколлегке өтінім бер"
+      },
+      "text": {
+        "en": "TUM takes Studienkolleg applications for the winter semester from 15 May to 15 July, followed by an invitation to the entrance exam. If your certificate gives direct access, apply to the programme instead.",
+        "ru": "В TUM заявка на зимний семестр принимается с 15 мая по 15 июля. Затем приглашение на вступительный экзамен. Если твой аттестат даёт прямой доступ, подавай сразу на программу.",
+        "kk": "TUM-да қысқы семестрге өтінім 15 мамырдан 15 шілдеге дейін қабылданады. Содан кейін қабылдау емтиханына шақыру. Аттестатың тікелей жол ашса, бірден бағдарламаға тапсыр."
+      },
+      "dated": true,
+      "dates": {
+        "source": "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg",
+        "checked": "2026-12-17"
+      },
+      "link": "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg"
+    },
+    {
+      "id": "fund-de",
+      "type": "documents",
+      "when": [
+        {
+          "grade": 11,
+          "from": 6,
+          "to": 8
+        }
+      ],
+      "ifMissed": "late",
+      "for": {
+        "goals": [
+          "abroad"
+        ],
+        "countries": [
+          "DE"
+        ]
+      },
+      "title": {
+        "en": "Open a blocked account",
+        "ru": "Открой блокированный счёт",
+        "kk": "Бұғатталған шот аш"
+      },
+      "text": {
+        "en": "A German visa usually needs a blocked account, from which you can withdraw only a limited sum each month. The German embassy sets the amount; check it on its website.",
+        "ru": "Для визы в Германию обычно нужен блокированный счёт: снимать с него можно только ограниченную сумму в месяц. Сумму называет посольство Германии, проверь её на его сайте.",
+        "kk": "Германия визасы үшін әдетте бұғатталған шот керек: одан айына тек шектеулі сома алуға болады. Соманы Германия елшілігі белгілейді, оны сайтынан тексер."
+      },
+      "link": "https://www.auswaertiges-amt.de/en/sperrkonto/388600"
     }
   ],
   "checklist": [

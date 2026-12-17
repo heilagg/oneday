@@ -36,10 +36,33 @@ export const abroadSources = {
   ielts: "https://kazakhstan.britishcouncil.org/exam/ielts/dates-fees-locations",
   child: "https://egov.kz/cms/ru/articles/child/vuezd_rebenka",
   rates: "https://nationalbank.kz/ru/exchangerates/ezhednevnye-oficialnye-rynochnye-kursy-valyut",
+  tsuRules: "https://info.abiturient.tsu.ru/sites/default/files/pravila_priyoma_na_programmy_bazovogo_vysshego_obrazovaniya_bakalavriata_spvo_-_magistratury.pdf",
+  tsuPrep: "https://prep.tsu.ru/programs",
+  eaeuEducation: "https://eec.eaeunion.org/upload/medialibrary/27e/prava_obrazovanie.pdf",
+  mitDeadlines: "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+  mitTests: "https://mitadmissions.org/apply/firstyear/tests-scores/",
+  mitInternational: "https://mitadmissions.org/apply/firstyear/international/",
+  mitCost: "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
+  mitAid: "https://sfs.mit.edu/financial-aid-mit",
+  mitAidDeadlines: "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+  mitI20: "https://iso.mit.edu/getting-started/requesting-an-i-20-or-ds-2019/financial-documentation-requirements/",
+  mitVisa: "https://iso.mit.edu/getting-started/obtaining-a-visa/",
+  qmKazakhstan: "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/kazakhstan/",
+  qmFoundation: "https://www.qmul.ac.uk/international-students/pathway-programmes/ify/ify-entry-requirements/",
+  qmHalls: "https://www.qmul.ac.uk/study/accommodation/",
+  ukMoney: "https://www.gov.uk/student-visa/money",
+  ukVisa: "https://www.gov.uk/student-visa",
+  ukHealth: "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+  tumStudienkolleg: "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg",
+  tumFees: "https://www.tum.de/en/studies/fees",
+  tumApply: "https://www.tum.de/en/studies/application",
+  daadAdmission: "https://www.daad.de/en/studying-in-germany/requirements/admission-database/",
+  uniAssistKz: "https://uni-assist.de/en/tools/info-country-by-country/details-country/country/kz",
+  blockedAccount: "https://www.auswaertiges-amt.de/en/sperrkonto/388600",
 } as const;
 export type AbroadSource = keyof typeof abroadSources;
 
-export const currencies = ["KZT", "USD", "EUR", "KRW", "CNY", "TRY", "CZK", "HUF"] as const;
+export const currencies = ["KZT", "USD", "EUR", "KRW", "CNY", "TRY", "CZK", "HUF", "RUB", "GBP"] as const;
 export type Currency = (typeof currencies)[number];
 
 export type CostItem = {
@@ -57,7 +80,7 @@ export type Verdict = "yes" | "conditional" | "ask";
 export type Point = { text: Localized; source?: AbroadSource };
 
 export type AbroadCountry = {
-  code: "TR" | "KR" | "CZ" | "CN" | "HU";
+  code: "TR" | "KR" | "CZ" | "CN" | "HU" | "RU" | "US" | "GB" | "DE";
   university: string;
   school: { verdict: Verdict; summary: Localized; points: Point[] };
   living: CostItem;
@@ -305,6 +328,136 @@ export const abroadCountries: AbroadCountry[] = [
       { text: l("Аттестат или оценки за 2–3 года с прогнозом, перевод на английский.", "Аттестат не болжаммен 2–3 жылдың бағалары, ағылшынша аударма.", "Certificate or 2–3 years of grades with predictions, translated into English."), source: "debAdmission" },
       { text: l("Сертификат английского B2.", "Ағылшын B2 сертификаты.", "B2 English certificate."), source: "debAdmission" },
       { text: l("Для стипендии: медицинская справка по образцу.", "Шәкіртақы үшін: үлгі бойынша медициналық анықтама.", "For the scholarship: medical certificate on the template."), source: "shCall" },
+    ],
+  },
+  {
+    code: "RU",
+    university: "tsu",
+    school: {
+      verdict: "conditional",
+      summary: l(
+        "Скорее подходит, но поступление идёт по ЕГЭ или по экзаменам вуза для иностранцев. Нужно ли признавать аттестат отдельно, уточни в приёмной комиссии.",
+        "Жарауы ықтимал, бірақ түсу ЕГЭ немесе ЖОО-ның шетелдіктерге арналған емтихандары бойынша. Аттестатты бөлек тану керек пе, қабылдау комиссиясынан нақтыла.",
+        "Likely fits, but admission is by the Russian USE or the university's exams for foreigners. Ask admissions whether the certificate needs separate recognition.",
+      ),
+      points: [
+        { text: l("Россия и Казахстан — участники соглашения 1998 года о взаимном признании и эквивалентности документов об образовании.", "Ресей мен Қазақстан білім туралы құжаттарды өзара тану және баламалылығы туралы 1998 жылғы келісімге қатысады.", "Russia and Kazakhstan are parties to a 1998 agreement on mutual recognition and equivalence of education documents."), source: "eaeuEducation" },
+        { text: l("Без ЕГЭ иностранцы сдают экзамены вуза. Если программа на русском, среди них есть русский язык; вуз может засчитать сертификат ТРКИ не ниже первого уровня.", "ЕГЭ болмаса, шетелдіктер ЖОО емтихандарын тапсырады. Бағдарлама орыс тілінде болса, оның ішінде орыс тілі бар; ЖОО бірінші деңгейден төмен емес ТРКИ сертификатын есептей алады.", "Without the USE, foreigners take the university's exams. For programmes in Russian these include Russian; the university may count a TORFL certificate of level 1 or higher."), source: "tsuRules" },
+        { text: l("Бесплатно иностранцы учатся по международным договорам России, федеральным законам или по квоте правительства России. Остальные — платно.", "Шетелдіктер Ресейдің халықаралық шарттары, федералдық заңдар немесе Ресей үкіметінің квотасы бойынша тегін оқиды. Қалғандары — ақылы.", "Foreigners study for free under Russia's international treaties, federal laws or the Russian Government quota. Everyone else pays."), source: "tsuRules" },
+      ],
+    },
+    living: { id: "living", label: l("Жизнь в Томске", "Томскідегі тұрмыс", "Living in Tomsk"), currency: "RUB", amount: null, per: "month",
+      note: l("Официальной оценки вуза мы не нашли. Впиши свою сумму.", "ЖОО-ның ресми бағасын таппадық. Өз сомаңды жаз.", "We found no official estimate from the university. Enter your own figure.") },
+    costs: [
+      { id: "tuition", label: l("Учёба в год", "Жылдық оқу ақысы", "Tuition per year"), currency: "RUB", amount: null, per: "year",
+        note: l("Цену бакалавриата для иностранцев мы не нашли. Спроси в приёмной комиссии. Если учишься бесплатно, впиши 0.", "Шетелдіктерге бакалавриат бағасын таппадық. Қабылдау комиссиясынан сұра. Тегін оқысаң, 0 жаз.", "We did not find the bachelor's price for foreigners. Ask admissions. If you study for free, enter 0.") },
+      { id: "prep", label: l("Подготовительный курс русского", "Орыс тілі дайындық курсы", "Russian preparatory course"), currency: "RUB", amount: 0, per: "once", source: "tsuPrep",
+        note: l("Нужен, только если русский слабый. Курс 2026/27 для будущих бакалавров стоит 245 000 ₽ — тогда впиши эту сумму.", "Тек орыс тілің әлсіз болса керек. Болашақ бакалаврларға 2026/27 курсы 245 000 ₽ тұрады — онда осы соманы жаз.", "Only if your Russian is weak. The 2026/27 course for future bachelor's students costs 245,000 roubles; enter that figure then.") },
+    ],
+    funds: { text: l("Правила въезда, регистрации и денег для граждан Казахстана мы не проверили по официальному источнику. Спроси в международном отделе вуза.", "Қазақстан азаматтарының кіру, тіркелу және қаражат ережесін ресми дереккөзден тексермедік. ЖОО-ның халықаралық бөлімінен сұра.", "We have not checked entry, registration and money rules for Kazakh citizens against an official source. Ask the university's international office.") },
+    docs: [
+      { text: l("Паспорт и аттестат. Нужен ли перевод и признание, уточни в приёмной комиссии.", "Паспорт пен аттестат. Аударма мен тану керек пе, қабылдау комиссиясынан нақтыла.", "Passport and school certificate. Ask admissions whether a translation and recognition are needed."), source: "tsuRules" },
+      { text: l("Результаты ЕГЭ или запись на экзамены вуза для иностранцев.", "ЕГЭ нәтижесі немесе ЖОО-ның шетелдіктерге арналған емтихандарына жазылу.", "USE results or registration for the university's exams for foreigners."), source: "tsuRules" },
+      { text: l("Для бесплатного места по договору или квоте — документ, который подтверждает это право.", "Шарт не квота бойынша тегін орын үшін — осы құқықты растайтын құжат.", "For a free place under a treaty or quota, a document that proves this right."), source: "tsuRules" },
+    ],
+  },
+  {
+    code: "US",
+    university: "mit",
+    school: {
+      verdict: "conditional",
+      summary: l(
+        "Аттестат подходит: MIT смотрит на оценки школы, SAT или ACT и рекомендации. Конкурс очень высокий, поэтому подавай и в другие вузы.",
+        "Аттестат жарайды: MIT мектеп бағаларына, SAT не ACT нәтижесіне және ұсынымдарға қарайды. Бәсеке өте жоғары, сондықтан басқа ЖОО-ларға да тапсыр.",
+        "Your certificate fits: MIT looks at school grades, the SAT or ACT and recommendations. Competition is very high, so apply to other universities too.",
+      ),
+      points: [
+        { text: l("SAT или ACT обязательны, проходного балла нет.", "SAT не ACT міндетті, өту балы жоқ.", "The SAT or ACT is required; there is no cutoff score."), source: "mitTests" },
+        { text: l("Тест по английскому настоятельно рекомендуют: IELTS не ниже 7, лучше 7,5.", "Ағылшын тілінен тест қатты ұсынылады: IELTS кемінде 7, жақсысы 7,5.", "An English test is strongly recommended: IELTS 7 at least, 7.5 recommended."), source: "mitTests" },
+        { text: l("Для иностранцев MIT не смотрит на доходы семьи при отборе и покрывает всю доказанную нужду в деньгах.", "Шетелдіктер үшін MIT іріктеуде отбасы табысына қарамайды және дәлелденген қаржы қажеттілігін толық жабады.", "For international students MIT ignores family income in admissions and meets full demonstrated need."), source: "mitInternational" },
+        { text: l("Раннее рассмотрение — до 1 ноября, обычное — до 4 января.", "Ерте қарау — 1 қарашаға дейін, әдеттегі — 4 қаңтарға дейін.", "Early Action is due 1 November, Regular Action 4 January."), source: "mitDeadlines" },
+      ],
+    },
+    living: { id: "living", label: l("Общежитие и питание", "Жатақхана мен тамақ", "Housing and food"), currency: "USD", amount: 22194, per: "year", source: "mitCost",
+      note: l("Смета MIT на 2026–27: жильё 14 090 и питание 8 104 USD за год.", "MIT-тің 2026–27 сметасы: тұрғын үй 14 090 және тамақ 8 104 USD жылына.", "MIT's 2026–27 budget: housing 14,090 and food 8,104 USD a year.") },
+    costs: [
+      { id: "application", label: l("Сбор за заявку", "Өтінім алымы", "Application fee"), currency: "USD", amount: 75, per: "once", source: "mitDeadlines",
+        note: l("Можно попросить освобождение от сбора.", "Алымнан босатуды сұрауға болады.", "You can ask for a fee waiver.") },
+      { id: "student-life", label: l("Студенческий сбор", "Студенттік алым", "Student life fee"), currency: "USD", amount: 420, per: "year", source: "mitCost" },
+      { id: "books", label: l("Книги и материалы", "Кітаптар мен құралдар", "Books and supplies"), currency: "USD", amount: 930, per: "year", source: "mitCost" },
+      { id: "personal", label: l("Личные расходы", "Жеке шығындар", "Personal expenses"), currency: "USD", amount: 2496, per: "year", source: "mitCost" },
+      { id: "visa", label: l("Виза F-1 и сбор SEVIS", "F-1 визасы және SEVIS алымы", "F-1 visa and SEVIS fee"), currency: "USD", amount: null, per: "once", source: "mitVisa",
+        note: l("Официальную цену мы не открыли. Посмотри её на сайте посольства США и впиши.", "Ресми бағасын аша алмадық. АҚШ елшілігінің сайтынан қарап, жаз.", "We could not open the official price. Check it on the US embassy website and enter it.") },
+    ],
+    funds: { text: l("Для формы I-20 нужны документы о деньгах на полную стоимость учёбы: обучение, жизнь, страховка и сборы, на 12 месяцев или на всю программу. Документы не старше 1–2 месяцев. Криптовалюту, кредитные лимиты и будущую зарплату не принимают.", "I-20 формасы үшін оқудың толық құнына жететін қаржы құжаттары керек: оқу ақысы, тұрмыс, сақтандыру және алымдар, 12 айға немесе бүкіл бағдарламаға. Құжаттар 1–2 айдан ескі болмауы керек. Криптовалюта, несие лимиті және болашақ жалақы қабылданбайды.", "For the I-20 form you need proof of funds for the full cost: tuition, living, insurance and fees, for 12 months or the whole programme. Documents must be at most 1–2 months old. Crypto, credit limits and future salary are not accepted."), source: "mitI20" },
+    docs: [
+      { text: l("Результаты SAT или ACT.", "SAT не ACT нәтижесі.", "SAT or ACT scores."), source: "mitTests" },
+      { text: l("Отчёт школы с оценками и две рекомендации учителей.", "Мектептің бағалар есебі және екі мұғалімнің ұсынымы.", "A school report with grades and two teacher recommendations."), source: "mitDeadlines" },
+      { text: l("Для финансовой помощи: CSS Profile и документы о доходах родителей.", "Қаржылай көмек үшін: CSS Profile және ата-ананың табыс құжаттары.", "For financial aid: the CSS Profile and your parents' income documents."), source: "mitAidDeadlines" },
+      { text: l("Для I-20: банковские документы или письмо спонсора на английском.", "I-20 үшін: ағылшынша банк құжаттары немесе демеушінің хаты.", "For the I-20: bank documents or a sponsor letter in English."), source: "mitI20" },
+    ],
+  },
+  {
+    code: "GB",
+    university: "qmul",
+    school: {
+      verdict: "conditional",
+      summary: l(
+        "С обычным аттестатом — только через подготовительный год. Сразу на бакалавриат берут с сертификатом NIS Grade 12, A-level или IB.",
+        "Қарапайым аттестатпен — тек дайындық жылы арқылы. Бакалавриатқа бірден NIS Grade 12 сертификатымен, A-level не IB-мен алады.",
+        "With a standard Attestat, only through a foundation year. Direct bachelor's entry needs the NIS Grade 12 Certificate, A-levels or IB.",
+      ),
+      points: [
+        { text: l("Подготовительный год (International Foundation Year): аттестат со средним 4.0 и не меньше шести оценок 4 и 5. Для науки и инженерии — от 4.0 по нужным предметам.", "Дайындық жылы (International Foundation Year): орташа 4.0 және кемінде алты 4 пен 5 бағасы бар аттестат. Ғылым мен инженерия үшін қажетті пәндерден 4.0-ден.", "International Foundation Year: an Attestat averaging 4.0 with at least six grades of 4 and 5. For science and engineering, 4.0 or more in the required subjects."), source: "qmFoundation" },
+        { text: l("Сертификат NIS Grade 12 даёт прямой вход, кроме медицины и стоматологии.", "NIS Grade 12 сертификаты медицина мен стоматологиядан басқа бағдарламаларға тікелей жол ашады.", "The NIS Grade 12 Certificate gives direct entry, except medicine and dentistry."), source: "qmKazakhstan" },
+        { text: l("Для подготовительного года нужно быть не младше 17 лет на 1 сентября и сдать IELTS UKVI (для науки и инженерии — от 5.0 в каждой части).", "Дайындық жылына 1 қыркүйекте кемінде 17 жаста болу және IELTS UKVI тапсыру керек (ғылым мен инженерияға әр бөлімнен 5.0-ден).", "For the foundation year you must be at least 17 on 1 September and take IELTS UKVI (5.0 in each part for science and engineering)."), source: "qmFoundation" },
+      ],
+    },
+    living: { id: "living", label: l("Жизнь в Лондоне", "Лондондағы тұрмыс", "Living in London"), currency: "GBP", amount: 1570, per: "month", source: "ukMoney",
+      note: l("Столько виза требует показать на месяц жизни в Лондоне. Реальные траты могут быть выше: общежитие QMUL — от 170 £ в неделю.", "Виза Лондондағы бір айлық тұрмысқа осынша қаражат көрсетуді талап етеді. Нақты шығын көбірек болуы мүмкін: QMUL жатақханасы аптасына 170 £-тан.", "This is what the visa requires you to show per month in London. Real costs can be higher: QMUL halls start at about 170 pounds a week.") },
+    costs: [
+      { id: "visa", label: l("Студенческая виза", "Студенттік виза", "Student visa"), currency: "GBP", amount: 558, per: "once", source: "ukVisa" },
+      { id: "health", label: l("Медицинский сбор (IHS)", "Медициналық алым (IHS)", "Immigration Health Surcharge"), currency: "GBP", amount: 776, per: "year", source: "ukHealth" },
+      { id: "ucas", label: l("Сбор UCAS за заявку", "UCAS өтінім алымы", "UCAS application fee"), currency: "GBP", amount: null, per: "once",
+        note: l("Официальную страницу UCAS мы не открыли. Посмотри цену на сайте UCAS и впиши.", "UCAS ресми бетін аша алмадық. Бағасын UCAS сайтынан қарап, жаз.", "We could not open the official UCAS page. Check the fee on the UCAS website and enter it.") },
+    ],
+    funds: { text: l("Для визы показывают деньги на жизнь: 1 570 £ в месяц в Лондоне (1 203 £ вне Лондона), максимум за 9 месяцев. Деньги должны пролежать на счёте 28 дней. Казахстан в списке стран, где доказательства могут не запросить, но их вправе потребовать.", "Виза үшін тұрмысқа қаражат көрсетіледі: Лондонда айына 1 570 £ (Лондоннан тыс 1 203 £), ең көбі 9 айға. Ақша шотта 28 күн тұруы керек. Қазақстан дәлел сұралмауы мүмкін елдер тізімінде, бірақ оны талап етуге құқылы.", "For the visa you show money for living: 1,570 pounds a month in London (1,203 outside London), for up to 9 months. The money must stay in the account for 28 days. Kazakhstan is on the list where evidence may not be asked for, but it can be requested."), source: "ukMoney" },
+    docs: [
+      { text: l("Аттестат или выписка оценок с предметами последнего класса.", "Аттестат немесе соңғы сыныптың пәндері бар бағалар үзіндісі.", "Your Attestat or a transcript showing final-year subjects."), source: "qmFoundation" },
+      { text: l("Сертификат IELTS UKVI (Academic).", "IELTS UKVI (Academic) сертификаты.", "An IELTS UKVI (Academic) certificate."), source: "qmFoundation" },
+      { text: l("Мотивационное письмо на 300 слов и страница паспорта с фото.", "300 сөздік уәждеме хат және паспорттың фотосы бар беті.", "A 300-word personal statement and your passport photo page."), source: "qmFoundation" },
+      { text: l("Выписка со счёта: деньги на нём 28 дней подряд.", "Шоттан үзінді: ақша онда 28 күн қатарынан тұрған.", "A bank statement showing the money held for 28 days in a row."), source: "ukMoney" },
+    ],
+  },
+  {
+    code: "DE",
+    university: "tum",
+    school: {
+      verdict: "ask",
+      summary: l(
+        "Сразу ли можно на бакалавриат, зависит от аттестата: проверь в базе DAAD. Если нет — сначала Штудиенколлег на немецком (два семестра) и экзамен Feststellungsprüfung.",
+        "Бакалавриатқа бірден бола ма, аттестатқа байланысты: DAAD базасынан тексер. Болмаса — алдымен неміс тіліндегі Штудиенколлег (екі семестр) және Feststellungsprüfung емтиханы.",
+        "Whether you can start a bachelor's directly depends on your certificate: check the DAAD database. If not, you first do a Studienkolleg in German (two semesters) and the Feststellungsprüfung exam.",
+      ),
+      points: [
+        { text: l("Не все иностранные аттестаты дают прямой доступ к учёбе в Германии. TUM советует проверять это в базе DAAD и в базе anabin.", "Шетелдік аттестаттардың бәрі Германияда оқуға тікелей жол ашпайды. TUM мұны DAAD және anabin базаларынан тексеруге кеңес береді.", "Not every foreign school certificate gives direct access to German universities. TUM advises checking the DAAD and anabin databases."), source: "tumStudienkolleg" },
+        { text: l("В Штудиенколлег поступают по приглашению вуза и вступительному экзамену. Для технических и экономических курсов есть ещё тест по математике.", "Штудиенколлегке ЖОО шақыруы және қабылдау емтиханы арқылы түседі. Техникалық және экономикалық курстарға математикадан тест те бар.", "You enter a Studienkolleg with an invitation from a university and an entrance exam. Technical and economics courses also have a maths test."), source: "tumStudienkolleg" },
+        { text: l("Документы подают на языке оригинала с переводом на немецкий или английский. Переводы, сделанные в Казахстане, заверяет казахстанский нотариус.", "Құжаттар түпнұсқа тілінде неміс не ағылшын тіліне аудармасымен беріледі. Қазақстанда жасалған аударманы қазақстандық нотариус куәландырады.", "Documents go in the original language with a German or English translation. Translations made in Kazakhstan are certified by a Kazakh notary."), source: "uniAssistKz" },
+        { text: l("С зимы 2027/28 студенты не из ЕС платят в TUM 2 300 или 3 400 евро за семестр.", "2027/28 қысынан бастап ЕО-дан тыс студенттер TUM-да семестріне 2 300 не 3 400 евро төлейді.", "From winter 2027/28 non-EU students pay TUM 2,300 or 3,400 euros per semester."), source: "tumFees" },
+      ],
+    },
+    living: { id: "living", label: l("Жизнь в Мюнхене", "Мюнхендегі тұрмыс", "Living in Munich"), currency: "EUR", amount: 1300, per: "month", source: "tumFees",
+      note: l("TUM оценивает жизнь в Мюнхене в 1 300–2 000 евро в месяц. Здесь нижняя граница.", "TUM Мюнхендегі тұрмысты айына 1 300–2 000 евро деп бағалайды. Мұнда төменгі шегі.", "TUM estimates living in Munich at 1,300–2,000 euros a month. This is the lower end.") },
+    costs: [
+      { id: "semester-fee", label: l("Семестровый взнос", "Семестрлік жарна", "Semester fee"), currency: "EUR", amount: 194, per: "year", source: "tumFees",
+        note: l("97 евро за семестр (лето 2026), два семестра в год.", "Семестріне 97 евро (2026 жылғы жаз), жылына екі семестр.", "97 euros per semester (summer 2026), two semesters a year.") },
+    ],
+    funds: { text: l("Для визы обычно открывают блокированный счёт. Его сумму называет Германия и уточняет посольство, поэтому проверь её на сайте посольства перед подачей.", "Виза үшін әдетте бұғатталған шот ашады. Оның сомасын Германия белгілейді, елшілік нақтылайды, сондықтан тапсырар алдында елшілік сайтынан тексер.", "For the visa you usually open a blocked account. Germany sets the amount and the embassy confirms it, so check it on the embassy website before you apply."), source: "blockedAccount" },
+    docs: [
+      { text: l("Результат проверки аттестата в базе DAAD.", "DAAD базасындағы аттестатты тексеру нәтижесі.", "The result of checking your certificate in the DAAD database."), source: "daadAdmission" },
+      { text: l("Аттестат и оценки с переводом на немецкий или английский, заверенным нотариусом.", "Нотариус куәландырған неміс не ағылшын тіліне аудармасы бар аттестат пен бағалар.", "Certificate and grades with a notarised German or English translation."), source: "uniAssistKz" },
+      { text: l("Сертификат немецкого для Штудиенколлега. Нужный уровень смотри на его странице.", "Штудиенколлег үшін неміс тілі сертификаты. Қажетті деңгейді оның бетінен қара.", "A German certificate for the Studienkolleg. Check the required level on its page."), source: "tumStudienkolleg" },
+      { text: l("Заявка в TUMonline.", "TUMonline-да өтінім.", "An application in TUMonline."), source: "tumApply" },
     ],
   },
 ];

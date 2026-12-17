@@ -43,7 +43,7 @@
       { "en": "Discuss with the team what to build next", "ru": "Обсуждать с командой, что делать дальше", "kk": "Әрі қарай не жасау керегін командамен талқылау" }
     ],
     "entSubjects": ["math", "informatics"],
-    "universityIds": ["kbtu", "aitu", "nu", "kaznu", "enu", "satbayev", "metu", "yonsei", "charles", "tsinghua", "debrecen"]
+    "universityIds": ["kbtu", "aitu", "nu", "kaznu", "enu", "satbayev", "metu", "yonsei", "charles", "tsinghua", "debrecen", "tsu", "mit", "qmul", "tum"]
   },
   {
     "id": "civil-engineer",
@@ -66,7 +66,7 @@
       { "en": "Agree on deadlines and budget with contractors", "ru": "Согласовывать сроки и бюджет с подрядчиками", "kk": "Мердігерлермен мерзім мен бюджетті келісу" }
     ],
     "entSubjects": ["math", "physics"],
-    "universityIds": ["satbayev", "enu", "nu", "metu", "yonsei", "tsinghua", "debrecen"]
+    "universityIds": ["satbayev", "enu", "nu", "metu", "yonsei", "tsinghua", "debrecen", "mit", "tum"]
   },
   {
     "id": "teacher",
@@ -117,7 +117,7 @@
       { "en": "Represent clients in talks or in court", "ru": "Представлять клиентов на переговорах или в суде", "kk": "Келіссөзде немесе сотта клиенттің мүддесін қорғау" }
     ],
     "entSubjects": ["world-history", "law-basics"],
-    "universityIds": ["kaznu", "enu", "aitu", "charles"]
+    "universityIds": ["kaznu", "enu", "aitu", "charles", "tsu"]
   },
   {
     "id": "economist",
@@ -140,7 +140,7 @@
       { "en": "Present conclusions in simple words", "ru": "Простыми словами представлять выводы", "kk": "Қорытындыны қарапайым тілмен таныстыру" }
     ],
     "entSubjects": ["math", "geography"],
-    "universityIds": ["kbtu", "kaznu", "enu", "nu", "metu", "yonsei", "charles", "tsinghua"]
+    "universityIds": ["kbtu", "kaznu", "enu", "nu", "metu", "yonsei", "charles", "tsinghua", "tsu", "mit", "tum"]
   },
   {
     "id": "architect",
@@ -156,7 +156,7 @@
     ],
     "entSubjects": [],
     "entNote": { "en": "Creative exams are taken at the university. For architecture they usually test drawing and spatial thinking, so check the programme of the university you choose.", "ru": "Творческие экзамены сдают в самом вузе. На архитектуре обычно проверяют рисунок и пространственное мышление, поэтому посмотри программу экзамена своего вуза.", "kk": "Шығармашылық емтихандар университеттің өзінде тапсырылады. Сәулетке түсерде әдетте сурет салу мен кеңістікті ойлау тексеріледі, сондықтан таңдаған университетіңнің емтихан бағдарламасын қара." },
-    "universityIds": ["enu", "satbayev", "metu", "yonsei", "tsinghua"]
+    "universityIds": ["enu", "satbayev", "metu", "yonsei", "tsinghua", "mit", "tum"]
   },
   {
     "id": "psychologist",
@@ -171,7 +171,7 @@
       { "en": "Keep records and protect people's privacy", "ru": "Вести записи и хранить тайну клиентов", "kk": "Жазба жүргізіп, адамдардың құпиясын сақтау" }
     ],
     "entSubjects": ["biology", "geography"],
-    "universityIds": ["kaznu", "enu", "kaznpu", "metu", "yonsei", "charles", "debrecen"]
+    "universityIds": ["kaznu", "enu", "kaznpu", "metu", "yonsei", "charles", "debrecen", "tsu"]
   },
   {
     "id": "nurse",
@@ -202,6 +202,6 @@
     ],
     "entSubjects": [],
     "entNote": { "en": "Creative exams are taken at the university. For journalism this is usually a written work and an interview, so check the programme of the university you choose.", "ru": "Творческие экзамены сдают в самом вузе. На журналистике это обычно письменная работа и собеседование, поэтому посмотри программу экзамена своего вуза.", "kk": "Шығармашылық емтихандар университеттің өзінде тапсырылады. Журналистикада бұл әдетте жазба жұмысы мен сұхбат, сондықтан таңдаған университетіңнің емтихан бағдарламасын қара." },
-    "universityIds": ["kaznu", "enu", "aitu", "yonsei", "tsinghua", "charles"]
+    "universityIds": ["kaznu", "enu", "aitu", "yonsei", "tsinghua", "charles", "tsu"]
   }
 ]

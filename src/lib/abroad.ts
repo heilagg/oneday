@@ -70,7 +70,7 @@ export const usedCurrencies = (money: Money) =>
 
 const amount = z.number().finite().min(0).max(1e10).nullable();
 export const abroadStateSchema = z.object({
-  country: z.enum(["TR", "KR", "CZ", "CN", "HU"]).nullable(),
+  country: z.enum(["TR", "KR", "CZ", "CN", "HU", "RU", "US", "GB", "DE"]).nullable(),
   programme: z.string().max(80).nullable(),
   free: z.boolean(),
   years: z.number().int().min(1).max(8),

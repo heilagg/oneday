@@ -6,7 +6,7 @@ import admissionRulesJson from "@/data/admission-rules.json";
 import universitiesJson from "@/data/universities.json";
 
 export type SubjectId = keyof typeof subjectsJson;
-export type Country = "KZ" | "TR" | "KR" | "CZ" | "CN" | "HU";
+export type Country = "KZ" | "TR" | "KR" | "CZ" | "CN" | "HU" | "RU" | "US" | "GB" | "DE";
 export type StepType = "language" | "documents" | "funding" | "apply" | "visa";
 
 export type Career = {
