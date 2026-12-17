@@ -88,7 +88,7 @@ export function Filters({ state, detail = false }: { state: State; detail?: bool
   const { t, lang, matches, visible, options, programme, profile, update } = state;
   const target = profile || (programme ? visible[0]?.p.profile : "");
   const plan = programme && visible[0] ? "&plan=" + encodeURIComponent(keyOf(visible[0])) : "";
-  const css = "mt-1.5 min-h-12 w-full truncate rounded-xl border border-line bg-white px-3 font-medium text-ink";
+  const css = "mt-1.5 min-h-12 w-full truncate rounded-xl border border-line bg-white px-3 text-base font-medium text-ink";
   return (
     <div className="mb-5 rounded-2xl bg-mist p-4 sm:p-5">
       <div className="flex flex-wrap items-end gap-3">

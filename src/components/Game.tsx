@@ -287,7 +287,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
               <h2 ref={focusOnMount} tabIndex={-1} className="font-bold outline-none sm:text-lg">
                 {scene.card ? t[scene.card.look === "page" ? "tapLine" : "tapCard"] : task ? t.task : t.choose}
               </h2>
-              <button onClick={() => setProgress({ ...START, tried })} className="shrink-0 cursor-pointer text-sm font-semibold text-brand underline">
+              <button onClick={() => setProgress({ ...START, tried })} className="-my-3 shrink-0 cursor-pointer py-3 text-sm font-semibold text-brand underline">
                 {t.remind}
               </button>
             </div>
@@ -300,7 +300,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
                     key={item.text}
                     onClick={() => choose(i)}
                     disabled={tried.includes(i)}
-                    className="cursor-pointer rounded-xl border-2 border-ink bg-white px-3.5 py-2 text-left font-medium leading-snug hover:bg-sun disabled:cursor-default disabled:line-through disabled:opacity-50 max-sm:px-3 max-sm:py-1.5 max-sm:text-[0.94rem] max-sm:leading-tight landscape:short:py-1.5 landscape:short:text-sm"
+                    className="min-h-11 cursor-pointer rounded-xl border-2 border-ink bg-white px-3.5 py-2 text-left font-medium leading-snug hover:bg-sun disabled:cursor-default disabled:line-through disabled:opacity-50 max-sm:px-3 max-sm:py-1.5 max-sm:text-[0.94rem] max-sm:leading-tight landscape:short:py-1.5 landscape:short:text-sm"
                   >
                     {item.text}
                   </button>

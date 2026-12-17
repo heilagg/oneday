@@ -129,7 +129,7 @@ function Main({ lang }: { lang: Lang }) {
           <p className="mt-3 text-sm font-semibold">{total ? fill(t.accuracy, { right, total }) : t.notYet}
             {last && <> · {t.mock}: {last.score}/{last.max}</>}</p>
           <label className="mt-4 block text-sm font-semibold">{t.topic}
-            <select className="mt-1 block min-h-11 w-full rounded-xl border border-line bg-white px-2" value={topic[s]}
+            <select className="mt-1 block min-h-11 w-full rounded-xl border border-line bg-white px-2 text-base" value={topic[s]}
               onChange={(e) => setTopic({ ...topic, [s]: e.target.value })}>
               <option value="">{t.allTopics}</option>
               {Object.entries(topics[s]).map(([id, name]) => <option key={id} value={id}>{name[lang]}</option>)}
