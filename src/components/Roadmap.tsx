@@ -19,6 +19,7 @@ import { CertaintyTag } from "./CertaintyTag";
 import { studentText } from "@/i18n/student";
 import { savePlan, progress, toggle, type SavedPlan, type Score } from "@/lib/student";
 import { primary, useStudent } from "./Student";
+import { OPEN_ROADMAP_FOR_JUDGING } from "@/lib/judging";
 import { Checklist } from "./Checklist";
 import { DateSource } from "./DateSource";
 import { AbroadLink } from "./AbroadLink";
@@ -218,7 +219,8 @@ function Plan({ t, careerId, targetProgramme, programmeIntro, choice, today, tas
         </ul>
       </section>}
 
-      <div className="mt-5 rounded-2xl border border-line p-5">
+      {!account && !loading && OPEN_ROADMAP_FOR_JUDGING && <p role="note" className="mt-5 rounded-2xl bg-sun-soft p-4">{copy.judging}</p>}
+      {account ? <div className="mt-5 rounded-2xl border border-line p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <strong>{copy.progress} · {stats.done} / {stats.total} · {stats.percent}%</strong>
           <button className={primary} disabled={busy || loading || (!!saved && !changed)}
@@ -226,7 +228,9 @@ function Plan({ t, careerId, targetProgramme, programmeIntro, choice, today, tas
           <Link href={`/${lang}/account`} className="font-bold text-brand-dark">{copy.title} →</Link>
         </div>
         <progress className="mt-3 block h-3 w-full accent-brand" max={100} value={stats.percent} />
-      </div>
+      </div> : !loading && <p className="mt-5 rounded-2xl border border-line p-5">
+        {copy.guestPlan} <Link href={`/${lang}/account`} className="font-bold text-brand-dark hover:underline">{copy.login} →</Link>
+      </p>}
       <ul className="mt-6 flex flex-wrap gap-2">
         {(Object.keys(TYPE_STYLE) as TaskType[]).map((type) => (
           <li key={type}>

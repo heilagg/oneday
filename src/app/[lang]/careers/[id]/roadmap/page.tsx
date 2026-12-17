@@ -9,6 +9,7 @@ import { careers, getCareer } from "@/lib/data";
 import { getRoadmap } from "@/lib/roadmap";
 import { PlanGate } from "@/components/PlanGate";
 import { signedIn } from "@/lib/session";
+import { OPEN_ROADMAP_FOR_JUDGING } from "@/lib/judging";
 
 type Props = PageProps<"/[lang]/careers/[id]/roadmap">;
 
@@ -30,8 +31,8 @@ export default async function RoadmapPage({ params }: Props) {
   const { lang, t } = getI18n(langParam);
   const career = getCareer(id);
   if (!career) notFound();
-  // The plan needs an account: guests get the sign-in form and no plan data.
-  const state = await signedIn();
+  // The plan needs an account: guests get the sign-in form and no plan data (open during judging).
+  const state = OPEN_ROADMAP_FOR_JUDGING ? "yes" : await signedIn();
 
   return (
     <>

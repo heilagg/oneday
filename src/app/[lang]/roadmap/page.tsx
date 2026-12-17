@@ -6,6 +6,7 @@ import { getI18n } from "@/i18n";
 import { studentText } from "@/i18n/student";
 import { PlanGate } from "@/components/PlanGate";
 import { signedIn } from "@/lib/session";
+import { OPEN_ROADMAP_FOR_JUDGING } from "@/lib/judging";
 
 type Props = PageProps<"/[lang]/roadmap">;
 
@@ -16,8 +17,8 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function RoadmapPage({ params }: Props) {
   const { lang, t } = getI18n((await params).lang);
-  // The plan needs an account: guests get the sign-in form and no plan data.
-  const state = await signedIn();
+  // The plan needs an account: guests get the sign-in form and no plan data (open during judging).
+  const state = OPEN_ROADMAP_FOR_JUDGING ? "yes" : await signedIn();
   if (state !== "yes") return <><PageTitle title={t.roadmap.title} lead={t.roadmap.intro} /><PlanGate server={state} /></>;
   return (
     <>

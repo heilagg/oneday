@@ -14,6 +14,8 @@ Copy each section into the matching Devpost field. Lines in [square brackets] ar
 
 **Links:** [working demo link or public repository] · [YouTube or Vimeo video, up to 3 minutes]
 
+**Note for judges (put it in the testing instructions or at the top of the description):** For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. Saving a plan and ticking off steps still need an account. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
+
 ---
 
 ## Inspiration
@@ -40,7 +42,7 @@ Accessibility was the starting point, not an add-on:
 - **Three languages.** Everything is available in Kazakh, Russian and English. Most career resources exist in only one of them.
 - **Built for phones.** Pages are designed for a narrow screen first.
 - **Free and instant.** Nothing is generated at runtime, so there are no API costs, no waiting and the same quality for every student.
-- **No account needed for most of it.** Career days, the test, the trainer, the calculator and the university catalogue work for guests. An account is only needed to keep a roadmap and saved lists.
+- **No account needed for most of it.** Career days, the test, the trainer, the calculator and the university catalogue work for guests. An account is only needed to keep a roadmap and saved lists. (During judging, the roadmap itself is open to guests too.)
 - **Honest data.** A figure is shown as real only when it has an official source. Where nothing official exists, the site says so and lets the student enter their own number instead of guessing.
 
 ## How we built it

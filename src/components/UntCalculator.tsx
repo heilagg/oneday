@@ -3,6 +3,7 @@
 import { addScore, type Score } from "@/lib/student";
 import { useStudent, primary } from "./Student";
 import { PlanGate } from "./PlanGate";
+import { OPEN_ROADMAP_FOR_JUDGING } from "@/lib/judging";
 import { studentText } from "@/i18n/student";
 import dynamic from "next/dynamic";
 import type { Dictionary } from "@/i18n";
@@ -178,7 +179,7 @@ function ScoreForm({ catalogue, state, initial }: {
             href={`${plan.school.href}?programme=${plan.p.id}&profile=${profile}#admissions`}>
             {plan.school.name} · {plan.p.code} {nameOf(plan.p, lang)} ↗
           </Link>
-          {!ready ? <p className="my-6 text-muted">{copy.prompt}</p> : loading ? null : !account ? <PlanGate /> :
+          {!ready ? <p className="my-6 text-muted">{copy.prompt}</p> : loading ? null : !account && !OPEN_ROADMAP_FOR_JUDGING ? <PlanGate /> :
             <ProgrammePlan snapshot={snapshot} choice={plan} lang={lang} scores={scores} detailed={detailed}
               t={catalogue.roadmapLabels} sectionName={sectionName} />}
         </section>
