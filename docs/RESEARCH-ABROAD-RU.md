@@ -51,21 +51,26 @@
 | Дебрецен: сбор за заявку и экзамен | 150 USD + 350 USD | [Дебрецен, fees](https://edu.unideb.hu/p/tuition-fee-application-entrance-fee) |
 | Дебрецен: жизнь | около 800 USD в месяц, включая жильё на несколько человек | [Дебрецен, cost of living](https://edu.unideb.hu/p/cost-of-living) |
 | Дебрецен: страховка | входит в плату за обучение | [Дебрецен, fees](https://edu.unideb.hu/p/tuition-fee-application-entrance-fee) |
-| ТГУ: бакалавриат для иностранцев | цену не нашли | — |
+| ТГУ: бакалавриат 2026/27, 1 курс, очно, на русском | для граждан ближнего зарубежья 211 000–435 000 ₽ в год (математика и экономика 237 000, программная инженерия 277 000, право и журналистика 247 000); для граждан РФ дешевле, для дальнего зарубежья дороже. Что Казахстан относится к «ближнему зарубежью», в приказе не сказано — уточнить. Есть ещё приказ № 791/ОД о снижении цены для поступающих в 2026 году, его мы не читали | [приказ ТГУ № 760/ОД от 28.05.2026](https://www.tsu.ru/upload/medialibrary/6ef/jq8krby1uuzjxytrwty7i3ufc9804cdz/760-OD-Ustanovlenie-stoimosti-na-2026_27-gg-dlya-studentov-1-kura.pdf) |
 | ТГУ: подготовительный курс русского 2026/27 | 245 000 ₽ (для будущих бакалавров) | [ТГУ, программы](https://prep.tsu.ru/programs) |
 | ТГУ: жизнь в Томске | официальной цифры вуза не нашли | — |
 | MIT: обучение 2026–27 | 66 720 USD в год | [MIT, cost of attendance](https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/) |
 | MIT: сбор, жильё, питание, книги, личные | 420 + 14 090 + 8 104 + 930 + 2 496 USD в год; вся смета 92 760 USD | там же |
 | MIT: сбор за заявку | 75 USD, можно попросить освобождение | [MIT, требования](https://mitadmissions.org/apply/firstyear/deadlines-requirements/) |
-| США: виза F-1 и SEVIS | официальную страницу не открыли; по данным Бостонского университета 185 USD + 350 USD и, возможно, новый сбор 250 USD — в калькулятор не подставляем | — |
-| QMUL: Computer Science, набор 2027 | 34 750 GBP в год; с подготовительным годом 26 750 GBP | [QMUL, Computer Science](https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/) |
+| США: визовый сбор F-1 | 185 USD. Страница Госдепа отвечает нашему боту 403, цифра взята из её текста в поисковой выдаче | [travel.state.gov, student visa](https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html) |
+| США: сбор SEVIS I-901 | 350 USD | [ICE, I-901 FAQ](https://www.ice.gov/sevis/i901/faq) |
+| США: visa integrity fee | 250 USD, по сообщениям вузов берут после одобрения визы; официально не подтвердили, в калькулятор не входит | — |
+| QMUL: Computer Science, набор 2027 | 34 750 GBP в год (у версии «with Foundation» на странице указано 26 750 GBP без пояснения, за какой год — в калькулятор не берём) | [QMUL, Computer Science](https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/) |
 | QMUL: общежитие | от ~170 GBP в неделю | [QMUL, accommodation](https://www.qmul.ac.uk/study/accommodation/) |
-| QMUL: подготовительный год (IFY) | цену не нашли | — |
+| QMUL: подготовительный год (IFY), набор 2027 | 26 750 GBP, 1 год | [QMUL, IFY Economics and Finance](https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-foundation-year-in-economics-and-finance-september-start/), [IFY Science and Engineering](https://www.qmul.ac.uk/international-students/pathway-programmes/ify/science-and-engineering/index.html) |
 | Великобритания: виза | 558 GBP; подать не раньше чем за 6 месяцев | [gov.uk, student visa](https://www.gov.uk/student-visa) |
 | Великобритания: медицинский сбор IHS | 776 GBP в год | [gov.uk, IHS](https://www.gov.uk/healthcare-immigration-application/how-much-pay) |
-| UCAS: сбор и сроки на 2027 | страницы UCAS не открылись | — |
+| UCAS: сбор на 2027 | 34,50 GBP за заявку до пяти вузов | [UCAS FAQ](https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle) |
+| UCAS: срок равного рассмотрения | 13 января 2027 (время не указано); срок 15 октября для Оксфорда, Кембриджа и медицины на этой странице не нашли | [UCAS 2027 cycle toolkit](https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit) |
 | TUM: обучение для не-ЕС | с зимы 2027/28 — 2 300 или 3 400 EUR за семестр | [TUM, tuition](https://www.tum.de/en/studies/fees/tuition) |
 | TUM: семестровый взнос | 97 EUR (лето 2026) | [TUM, fees](https://www.tum.de/en/studies/fees) |
+| TUM: Informatics B.Sc. | на немецком, 3 400 EUR за семестр для не-ЕС, приём на зимний семестр 15.05–15.07, отбор по оценкам и, возможно, тест; с иностранным аттестатом VPD от uni-assist до 15.07 | [TUM, Informatics](https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc), [TUM, заявка](https://tum.de/en/studies/application/bachelor/application-bachelor) |
+| Германия: визовый сбор и вид на жительство | 75 EUR (в местной валюте); вид на жительство до 100 EUR | [Make it in Germany, «Visum Studieren», январь 2026](https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_DE/Visum_Studieren_DE.pdf) |
 | TUM: жизнь в Мюнхене | 1 300–2 000 EUR в месяц (в калькуляторе нижняя граница) | там же |
 
 ### Сколько показать для визы
@@ -79,8 +84,8 @@
 | Турция (METU) | Сумму не нашли. Нужна медстраховка. | [METU, residence permit](https://iso.metu.edu.tr/en/residence-permit) |
 | Великобритания | 1 570 GBP в месяц в Лондоне, 1 203 GBP вне Лондона, до 9 месяцев (в Лондоне до 14 130 GBP, расчёт наш); деньги лежат 28 дней. Казахстан в списке стран, где доказательства могут не запросить. | [gov.uk, money](https://www.gov.uk/student-visa/money) |
 | США (MIT) | Для I-20: документы на полную стоимость учёбы на 12 месяцев или на всю программу, не старше 1–2 месяцев; не принимают криптовалюту, кредитные лимиты, будущую зарплату. | [MIT ISO](https://iso.mit.edu/getting-started/requesting-an-i-20-or-ds-2019/financial-documentation-requirements/) |
-| Германия | Блокированный счёт; сумму уточнять у посольства. Цифра 992 EUR в месяц встречается только во вторичных источниках. | [Auswärtiges Amt, Sperrkonto](https://www.auswaertiges-amt.de/en/sperrkonto/388600) |
-| Россия | Правила въезда и регистрации для граждан Казахстана по официальному источнику не проверили. | — |
+| Германия | Блокированный счёт не меньше 11 904 EUR на 2026 год (992 EUR в месяц, расчёт наш) или стипендия. | [Make it in Germany, «Visum Studieren», январь 2026](https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_DE/Visum_Studieren_DE.pdf) |
+| Россия | Виза не нужна. До 30 дней без регистрации, дольше — учёт по месту пребывания в УВМ МВД (памятка консульства РК в Санкт-Петербурге, 06.11.2025). Студенты указывают в миграционной карте цель «учёба» (консульство РК в Омске, 10.08.2023). Требования к деньгам в памятках нет. | [консульство РК в Санкт-Петербурге](https://www.gov.kz/memleket/entities/mfa-s-petersburg/press/article/details/217400?lang=ru), [консульство РК в Омске](https://www.gov.kz/memleket/entities/mfa-omsk/press/article/details/131518) |
 
 ### Стипендия Stipendium Hungaricum (Венгрия)
 
@@ -116,7 +121,7 @@
 - Цены SAT, TOEFL, TOPIK, HSK в Казахстане.
 - Сбор METU за заявку на 2027–2028.
 - Пошлина и срок загранпаспорта на официальной странице.
-- Россия: цена бакалавриата ТГУ для иностранцев, общежитие, как подать на квоту в 2027 году, нужно ли отдельное признание аттестата, правила регистрации.
-- США: официальные суммы визового сбора, SEVIS и нового сбора за визу; где подаются граждане Казахстана.
-- Великобритания: сбор и сроки UCAS на 2027 год, цена подготовительного года QMUL.
-- Германия: прямой доступ для аттестата Казахстана (база DAAD не читается автоматически), сумма блокированного счёта, сроки бакалавриата TUM на 2027/28, требуемый уровень немецкого.
+- Россия: как подать на квоту в 2027 году (страница квоты на education-in-russia.com отдаёт 404), нужно ли отдельное признание аттестата, относится ли Казахстан к «ближнему зарубежью» в ценах ТГУ, цены ТГУ на 2027/28, общежитие и жизнь в Томске.
+- США: visa integrity fee 250 USD (официально не подтверждён); где подаются граждане Казахстана (сайт посольства отдаёт 403).
+- Великобритания: срок 15 октября для Оксфорда, Кембриджа и медицины на 2027 год.
+- Германия: даёт ли аттестат Казахстана прямой доступ (база DAAD и anabin не читаются автоматически, университеты Гамбурга и Констанца Казахстан не разбирают), памятки посольства Германии в Казахстане (ссылки отдают 404), требуемый уровень немецкого.

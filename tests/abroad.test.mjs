@@ -70,9 +70,10 @@ test("MIT budget matches its official cost of attendance", () => {
   const mit = country("US");
   const tuition = { currency: "USD", amount: admissions.mit.programmes[0].fee };
   const result = budget(mit, [], { tuition, years: 1, months: 12, amounts: {} });
-  // 2026-27: tuition 66,720 + fee 420 + housing 14,090 + food 8,104 + books 930 + personal 2,496, plus the 75 USD application
-  assert.equal(result.total.USD, 92760 + 75);
-  assert.deepEqual(result.missing, ["visa"]);
+  // 2026-27: tuition 66,720 + fee 420 + housing 14,090 + food 8,104 + books 930 + personal 2,496,
+  // plus the 75 USD application, the 185 USD visa fee and the 350 USD SEVIS fee
+  assert.equal(result.total.USD, 92760 + 75 + 185 + 350);
+  assert.deepEqual(result.missing, []);
 });
 
 test("review dates are real days and not later than the research", () => {
@@ -82,4 +83,8 @@ test("review dates are real days and not later than the research", () => {
     assert.ok(intake.reviewed <= abroadChecked, id);
   }
   for (const id of ["tsu", "mit", "qmul", "tum"]) assert.equal(admissions[id].reviewed, "2026-12-17", id);
+});
+
+test("German blocked account is twelve monthly amounts", () => {
+  assert.equal(country("DE").funds.amount.value, 992 * 12);
 });

@@ -92,7 +92,7 @@ function Country({ lang, country, name, school, state, update }: {
   state: AbroadState; update: (next: Partial<AbroadState>) => void;
 }) {
   const t = abroadText[lang];
-  const format = (value: number) => new Intl.NumberFormat(locale[lang], { maximumFractionDigits: 0 }).format(value);
+  const format = (value: number) => new Intl.NumberFormat(locale[lang], { maximumFractionDigits: 2 }).format(value);
   const money = (m: Money) => {
     const parts = Object.entries(m).filter(([, v]) => v).map(([c, v]) => `${format(v as number)} ${c}`);
     return parts.length ? parts.join(" + ") : "0";

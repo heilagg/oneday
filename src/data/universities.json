@@ -557,17 +557,17 @@
       {
         "type": "funding",
         "text": {
-          "en": "Foreigners study for free under Russia's international treaties or the Russian Government quota. Ask admissions how to apply for the quota. Everyone else pays.",
-          "ru": "Бесплатно иностранцы учатся по международным договорам России или по квоте правительства России. Как подать на квоту, уточни в приёмной комиссии. Остальные учатся платно.",
-          "kk": "Шетелдіктер Ресейдің халықаралық шарттары немесе Ресей үкіметінің квотасы бойынша тегін оқиды. Квотаға қалай өтінім беруді қабылдау комиссиясынан нақтыла. Қалғандары ақылы оқиды."
+          "en": "Foreigners study for free under Russia's international treaties or the Russian Government quota. In 2026/27, paying students from neighbouring countries paid 211,000 to 435,000 roubles a year, 237,000–277,000 on most programmes.",
+          "ru": "Бесплатно иностранцы учатся по международным договорам России или по квоте правительства России. Платно граждане ближнего зарубежья платили в 2026/27 году от 211 000 до 435 000 ₽ в год, на большинстве программ 237 000–277 000 ₽.",
+          "kk": "Шетелдіктер Ресейдің халықаралық шарттары немесе Ресей үкіметінің квотасы бойынша тегін оқиды. 2026/27 жылы жақын шетел азаматтары ақылы оқуға жылына 211 000-нан 435 000 ₽-ге дейін төледі, көп бағдарламада 237 000–277 000 ₽."
         }
       },
       {
         "type": "visa",
         "text": {
-          "en": "We have not checked the entry and migration registration rules for Kazakh citizens against an official source. Ask the university and check the website of Russia's Interior Ministry.",
-          "ru": "Правила въезда и миграционного учёта для граждан Казахстана мы не проверили по официальному источнику. Уточни их в вузе и на сайте МВД России.",
-          "kk": "Қазақстан азаматтарының кіру және көші-қон есебіне қою ережесін ресми дереккөзден тексермедік. Оны ЖОО-дан және Ресей ІІМ сайтынан нақтыла."
+          "en": "Kazakh citizens enter Russia without a visa. You can stay up to 30 days without registration; for longer you must register your place of stay with the Interior Ministry. On the migration card, give study as the purpose.",
+          "ru": "Граждане Казахстана въезжают в Россию без визы. Без регистрации можно находиться до 30 дней, дольше — нужно встать на учёт по месту пребывания в МВД. В миграционной карте укажи цель «учёба».",
+          "kk": "Қазақстан азаматтары Ресейге визасыз кіреді. Тіркеусіз 30 күнге дейін болуға болады, одан ұзақ болса ІІМ-де болатын жері бойынша есепке тұру керек. Көші-қон картасында сапар мақсатын «оқу» деп көрсет."
         }
       }
     ]
@@ -707,13 +707,19 @@
     "deadlines": [
       {
         "label": {
-          "en": "UCAS application for 2027",
-          "ru": "Заявка через UCAS на 2027 год",
-          "kk": "2027 жылға UCAS арқылы өтінім"
+          "en": "UCAS application: equal consideration date",
+          "ru": "Заявка через UCAS: равное рассмотрение",
+          "kk": "UCAS арқылы өтінім: тең қарау"
         },
-        "certainty": "unknown",
+        "certainty": "confirmed",
+        "date": {
+          "en": "by 13 January 2027",
+          "ru": "до 13 января 2027",
+          "kk": "2027 жылғы 13 қаңтарға дейін"
+        },
         "step": "apply",
-        "source": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/"
+        "source": "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit",
+        "checked": "2026-12-17"
       }
     ],
     "admissionSteps": [
@@ -736,17 +742,17 @@
       {
         "type": "apply",
         "text": {
-          "en": "Applications to UK bachelor's programmes go through UCAS. Check the 2027 deadlines on the UCAS website: we could not open the official page.",
-          "ru": "Заявки на бакалавриат в британские вузы подаются через UCAS. Сроки на 2027 год проверь на сайте UCAS: официальную страницу нам открыть не удалось.",
-          "kk": "Британ ЖОО-ларының бакалавриатына өтінім UCAS арқылы беріледі. 2027 жылғы мерзімді UCAS сайтынан тексер: ресми бетін аша алмадық."
+          "en": "Applications to UK bachelor's programmes go through UCAS. The 2027 fee is 34.50 pounds for up to five choices. The equal consideration date is 13 January 2027.",
+          "ru": "Заявки на бакалавриат в британские вузы подаются через UCAS. Сбор на 2027 год — 34,50 £ за заявку до пяти вузов. Срок равного рассмотрения — 13 января 2027 года.",
+          "kk": "Британ ЖОО-ларының бакалавриатына өтінім UCAS арқылы беріледі. 2027 жылғы алым — бес ЖОО-ға дейінгі өтінімге 34,50 £. Тең қарау мерзімі — 2027 жылғы 13 қаңтар."
         }
       },
       {
         "type": "funding",
         "text": {
-          "en": "Study is paid for international students: Computer Science costs 34,750 pounds a year (2027 entry), 26,750 with a foundation year. QMUL offers strong applicants scholarships of up to 20,000 pounds.",
-          "ru": "Учёба для иностранцев платная: Computer Science — 34 750 фунтов в год (набор 2027), с подготовительным годом — 26 750. Сильным кандидатам QMUL даёт стипендии до 20 000 фунтов.",
-          "kk": "Шетелдіктерге оқу ақылы: Computer Science — жылына 34 750 фунт (2027 жылғы қабылдау), дайындық жылымен — 26 750. Мықты үміткерлерге QMUL 20 000 фунтқа дейін шәкіртақы береді."
+          "en": "Study is paid for international students: the foundation year costs 26,750 pounds and Computer Science 34,750 pounds a year (2027 entry). QMUL offers strong applicants scholarships of up to 20,000 pounds.",
+          "ru": "Учёба для иностранцев платная: подготовительный год стоит 26 750 £, Computer Science — 34 750 £ в год (набор 2027). Сильным кандидатам QMUL даёт стипендии до 20 000 £.",
+          "kk": "Шетелдіктерге оқу ақылы: дайындық жылы 26 750 £, Computer Science — жылына 34 750 £ (2027 жылғы қабылдау). Мықты үміткерлерге QMUL 20 000 £-ға дейін шәкіртақы береді."
         }
       },
       {
@@ -797,13 +803,19 @@
       },
       {
         "label": {
-          "en": "Bachelor's application, winter 2027/28",
-          "ru": "Заявка на бакалавриат, зима 2027/28",
-          "kk": "Бакалавриатқа өтінім, 2027/28 қыс"
+          "en": "Informatics B.Sc. application, winter semester",
+          "ru": "Заявка на Informatics B.Sc., зимний семестр",
+          "kk": "Informatics B.Sc. өтінімі, қысқы семестр"
         },
-        "certainty": "unknown",
+        "certainty": "annual",
         "step": "apply",
-        "source": "https://www.tum.de/en/studies/application"
+        "source": "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
+        "date": {
+          "en": "15 May – 15 July",
+          "ru": "15 мая – 15 июля",
+          "kk": "15 мамыр – 15 шілде"
+        },
+        "checked": "2026-12-17"
       }
     ],
     "admissionSteps": [
@@ -826,9 +838,9 @@
       {
         "type": "apply",
         "text": {
-          "en": "You apply to TUM through TUMonline. Studienkolleg applications for the winter semester run from 15 May to 15 July. Bachelor's deadlines are on each programme's page.",
-          "ru": "В TUM подают через TUMonline. Заявка в Штудиенколлег на зимний семестр — с 15 мая по 15 июля. Сроки бакалавриата смотри на странице своей программы.",
-          "kk": "TUM-ға TUMonline арқылы тапсырады. Қысқы семестрге Штудиенколлегке өтінім — 15 мамырдан 15 шілдеге дейін. Бакалавриат мерзімін өз бағдарламаңның бетінен қара."
+          "en": "You apply to TUM through TUMonline. With a foreign certificate you need a uni-assist preliminary documentation (VPD): for the winter semester apply for it before 15 July. Informatics B.Sc. takes applications from 15 May to 15 July, then selects by grades and possibly a written test.",
+          "ru": "В TUM подают через TUMonline. С иностранным аттестатом нужна предварительная проверка документов uni-assist (VPD): на зимний семестр подай на неё до 15 июля. На Informatics B.Sc. приём с 15 мая по 15 июля, затем отбор по оценкам и, возможно, письменный тест.",
+          "kk": "TUM-ға TUMonline арқылы тапсырады. Шетелдік аттестатпен uni-assist құжаттарды алдын ала тексеруі (VPD) керек: қысқы семестрге оған 15 шілдеге дейін өтінім бер. Informatics B.Sc. қабылдауы 15 мамырдан 15 шілдеге дейін, содан кейін бағалар бойынша іріктеу және мүмкін жазбаша тест."
         }
       },
       {
@@ -842,9 +854,9 @@
       {
         "type": "visa",
         "text": {
-          "en": "For the visa you usually open a blocked account. The German embassy sets the amount, so check it on the embassy website before applying.",
-          "ru": "Для визы обычно открывают блокированный счёт. Его сумму называет посольство Германии, поэтому проверь её на сайте посольства перед подачей.",
-          "kk": "Виза үшін әдетте бұғатталған шот ашады. Оның сомасын Германия елшілігі белгілейді, сондықтан тапсырар алдында елшілік сайтынан тексер."
+          "en": "A student visa needs a blocked account of at least 11,904 euros for 2026 or a scholarship. The visa fee is 75 euros in local currency.",
+          "ru": "Для студенческой визы нужен блокированный счёт не меньше 11 904 € на 2026 год или стипендия. Визовый сбор — 75 € в местной валюте.",
+          "kk": "Студенттік виза үшін 2026 жылға кемінде 11 904 € бұғатталған шот немесе шәкіртақы керек. Виза алымы — жергілікті валютамен 75 €."
         }
       }
     ]

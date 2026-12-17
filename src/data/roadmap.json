@@ -1196,9 +1196,9 @@
         "kk": "Құжат тапсырып, ЖОО емтихандарын тапсыр"
       },
       "text": {
-        "en": "Foreigners apply with the Russian USE or with the university's exams for foreigners, which usually include Russian. Check the dates in your university's applicant calendar.",
-        "ru": "Иностранцы поступают по ЕГЭ или по экзаменам вуза для иностранцев, где обычно есть русский язык. Даты приёма смотри в календаре абитуриента своего вуза.",
-        "kk": "Шетелдіктер ЕГЭ бойынша немесе ЖОО-ның шетелдіктерге арналған емтихандары бойынша түседі, әдетте орыс тілі бар. Қабылдау күндерін өз ЖОО-ңның талапкер күнтізбесінен қара."
+        "en": "Foreigners apply with the Russian USE or with the university's exams for foreigners, which usually include Russian. Check the dates in your university's rules. When you enter, give study as the purpose on the migration card.",
+        "ru": "Иностранцы поступают по ЕГЭ или по экзаменам вуза для иностранцев, где обычно есть русский язык. Даты приёма смотри в правилах своего вуза. При въезде в миграционной карте укажи цель «учёба».",
+        "kk": "Шетелдіктер ЕГЭ бойынша немесе ЖОО-ның шетелдіктерге арналған емтихандары бойынша түседі, әдетте орыс тілі бар. Қабылдау күндерін өз ЖОО-ңның ережесінен қара. Кірген кезде көші-қон картасында «оқу» мақсатын көрсет."
       },
       "link": "https://info.abiturient.tsu.ru/content/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B"
     },
@@ -1392,7 +1392,12 @@
         {
           "grade": 11,
           "from": 9,
-          "to": 1
+          "to": 1,
+          "days": [
+            null,
+            13
+          ],
+          "year": 2027
         }
       ],
       "ifMissed": "late",
@@ -1410,12 +1415,16 @@
         "kk": "UCAS арқылы өтінім бер"
       },
       "text": {
-        "en": "UK bachelor's applications go through UCAS. We could not open the official 2027 deadlines, so check them on the UCAS website early.",
-        "ru": "Заявки на бакалавриат в Великобритании идут через UCAS. Официальные сроки на 2027 год мы открыть не смогли, поэтому проверь их на сайте UCAS заранее.",
-        "kk": "Ұлыбританияда бакалавриатқа өтінім UCAS арқылы беріледі. 2027 жылғы ресми мерзімдерді аша алмадық, сондықтан оларды UCAS сайтынан алдын ала тексер."
+        "en": "UK bachelor's applications go through UCAS, with a 34.50 pound fee for up to five choices. The 2027 equal consideration date is 13 January. Oxford, Cambridge and medicine usually close earlier, so check their dates separately.",
+        "ru": "Заявки на бакалавриат в Великобритании идут через UCAS: сбор 34,50 £ за до пяти вузов. Срок равного рассмотрения на 2027 год — 13 января. Оксфорд, Кембридж и медицина обычно принимают раньше, проверь их сроки отдельно.",
+        "kk": "Ұлыбританияда бакалавриатқа өтінім UCAS арқылы беріледі: бес ЖОО-ға дейін 34,50 £ алым. 2027 жылғы тең қарау мерзімі — 13 қаңтар. Оксфорд, Кембридж және медицина әдетте ертерек қабылдайды, олардың мерзімін бөлек тексер."
       },
       "dated": true,
-      "link": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/"
+      "link": "https://www.ucas.com/faqs/what-is-the-application-fee-for-the-2027-cycle",
+      "dates": {
+        "source": "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit",
+        "checked": "2026-12-17"
+      }
     },
     {
       "id": "language-start-de",
@@ -1513,16 +1522,16 @@
         "kk": "Штудиенколлегке өтінім бер"
       },
       "text": {
-        "en": "TUM takes Studienkolleg applications for the winter semester from 15 May to 15 July, followed by an invitation to the entrance exam. If your certificate gives direct access, apply to the programme instead.",
-        "ru": "В TUM заявка на зимний семестр принимается с 15 мая по 15 июля. Затем приглашение на вступительный экзамен. Если твой аттестат даёт прямой доступ, подавай сразу на программу.",
-        "kk": "TUM-да қысқы семестрге өтінім 15 мамырдан 15 шілдеге дейін қабылданады. Содан кейін қабылдау емтиханына шақыру. Аттестатың тікелей жол ашса, бірден бағдарламаға тапсыр."
+        "en": "TUM takes winter semester applications from 15 May to 15 July, both for the Studienkolleg and for Informatics B.Sc. With a foreign certificate, also apply for the uni-assist document check (VPD) by 15 July.",
+        "ru": "В TUM приём на зимний семестр идёт с 15 мая по 15 июля — и в Штудиенколлег, и на Informatics B.Sc. С иностранным аттестатом до 15 июля подай и на проверку документов в uni-assist (VPD).",
+        "kk": "TUM-да қысқы семестрге қабылдау 15 мамырдан 15 шілдеге дейін — Штудиенколлегке де, Informatics B.Sc.-ге де. Шетелдік аттестатпен 15 шілдеге дейін uni-assist-ке құжат тексеруге (VPD) де өтінім бер."
       },
       "dated": true,
       "dates": {
         "source": "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg",
         "checked": "2026-12-17"
       },
-      "link": "https://www.tum.de/en/studies/application/other-forms-of-study/preparatory-study-at-the-studienkolleg"
+      "link": "https://tum.de/en/studies/application/bachelor/application-bachelor"
     },
     {
       "id": "fund-de",
@@ -1549,11 +1558,11 @@
         "kk": "Бұғатталған шот аш"
       },
       "text": {
-        "en": "A German visa usually needs a blocked account, from which you can withdraw only a limited sum each month. The German embassy sets the amount; check it on its website.",
-        "ru": "Для визы в Германию обычно нужен блокированный счёт: снимать с него можно только ограниченную сумму в месяц. Сумму называет посольство Германии, проверь её на его сайте.",
-        "kk": "Германия визасы үшін әдетте бұғатталған шот керек: одан айына тек шектеулі сома алуға болады. Соманы Германия елшілігі белгілейді, оны сайтынан тексер."
+        "en": "A student visa needs a blocked account of at least 11,904 euros for 2026 (992 a month) or a scholarship. The amount is reviewed every year, so check it again before you open the account.",
+        "ru": "Для студенческой визы нужен блокированный счёт не меньше 11 904 € на 2026 год (992 € в месяц) или стипендия. Сумму каждый год пересматривают, поэтому перед открытием проверь её снова.",
+        "kk": "Студенттік виза үшін 2026 жылға кемінде 11 904 € (айына 992 €) бұғатталған шот немесе шәкіртақы керек. Сома жыл сайын қайта қаралады, сондықтан ашар алдында қайта тексер."
       },
-      "link": "https://www.auswaertiges-amt.de/en/sperrkonto/388600"
+      "link": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_DE/Visum_Studieren_DE.pdf"
     }
   ],
   "checklist": [

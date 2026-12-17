@@ -41,11 +41,14 @@ export const sources = {
   hu3: "https://edu.unideb.hu/page.php?id=tuition-fee-application-entrance-fee",
   deb: "https://edu.unideb.hu/p/computer-science-bsc",
   sh: "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+  tsuF: "https://www.tsu.ru/upload/medialibrary/6ef/jq8krby1uuzjxytrwty7i3ufc9804cdz/760-OD-Ustanovlenie-stoimosti-na-2026_27-gg-dlya-studentov-1-kura.pdf",
   tsuR: "https://info.abiturient.tsu.ru/sites/default/files/pravila_priyoma_na_programmy_bazovogo_vysshego_obrazovaniya_bakalavriata_spvo_-_magistratury.pdf",
   tsuP: "https://prep.tsu.ru/programs",
   mitc: "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
   mita: "https://sfs.mit.edu/financial-aid-mit",
   qm: "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/computer-science/",
+  qmf: "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/international-foundation-year-in-economics-and-finance-september-start/",
+  tumi: "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
   qmk: "https://www.qmul.ac.uk/international-students/regions/turkiye-caucasus-and-central-asia/entry-requirements/kazakhstan/",
   tumt: "https://www.tum.de/en/studies/fees/tuition",
 } as const;
@@ -306,12 +309,19 @@ export const admissions: Record<string, Intake> = {
   },
   tsu: {
     reviewed: "2026-12-17",
-    currency: "RUB", period: "year",
+    currency: "RUB", period: "year", feeRef: { year: 2026, source: "tsuF" },
+    // Full-time, taught in Russian, column for citizens of neighbouring countries (ближнее зарубежье).
     programmes: [
-      { id: "bachelor", profile: "separate", name: label("Бакалавриат для иностранцев, цена не найдена", "Шетелдіктерге бакалавриат, бағасы табылмады", "Bachelor's for foreigners, price not found") },
+      { id: "applied-math-informatics", profile: "separate", name: label("Прикладная математика и информатика", "Қолданбалы математика және информатика", "Applied Mathematics and Informatics"), fee: 237000 },
+      { id: "software-engineering", profile: "separate", name: label("Программная инженерия", "Бағдарламалық инженерия", "Software Engineering"), fee: 277000 },
+      { id: "economics", profile: "separate", name: label("Экономика", "Экономика", "Economics"), fee: 237000 },
+      { id: "psychology", profile: "separate", name: label("Психология", "Психология", "Psychology"), fee: 237000 },
+      { id: "law", profile: "separate", name: label("Юриспруденция", "Құқықтану", "Law"), fee: 247000 },
+      { id: "journalism", profile: "separate", name: label("Журналистика", "Журналистика", "Journalism"), fee: 247000 },
     ],
     notes: [
-      { source: "tsuR", year: 2026, text: label("Цену бакалавриата для иностранцев мы не нашли: спроси в приёмной комиссии. Бесплатно иностранцы учатся по договорам России или по квоте правительства.", "Шетелдіктерге бакалавриат бағасын таппадық: қабылдау комиссиясынан сұра. Шетелдіктер Ресей шарттары не үкімет квотасы бойынша тегін оқиды.", "We did not find the bachelor's price for foreigners: ask admissions. Foreigners study for free under Russia's treaties or the government quota.") },
+      { source: "tsuF", year: 2026, text: label("Цены первого курса 2026/27, очно, на русском, для граждан ближнего зарубежья. Для граждан России дешевле, для дальнего зарубежья дороже. Казахстан обычно относят к ближнему зарубежью — уточни в приёмной комиссии. Цены на 2027/28 ещё не утверждены.", "2026/27 бірінші курс бағасы, күндізгі, орыс тілінде, жақын шетел азаматтары үшін. Ресей азаматтарына арзанырақ, алыс шетелге қымбатырақ. Қазақстанды әдетте жақын шетелге жатқызады — қабылдау комиссиясынан нақтыла. 2027/28 бағасы әлі бекітілмеген.", "First-year prices for 2026/27, full-time, taught in Russian, for citizens of neighbouring countries. Russian citizens pay less, other foreigners more. Kazakhstan is usually counted as a neighbouring country; confirm with admissions. 2027/28 prices are not approved yet.") },
+      { source: "tsuR", year: 2026, text: label("Бесплатно иностранцы учатся по договорам России или по квоте правительства.", "Шетелдіктер Ресей шарттары не үкімет квотасы бойынша тегін оқиды.", "Foreigners study for free under Russia's treaties or the government quota.") },
       { source: "tsuP", year: 2026, text: label("Подготовительный курс русского для будущих бакалавров на 2026/27 стоит 245 000 ₽.", "Болашақ бакалаврларға арналған 2026/27 орыс тілі дайындық курсы 245 000 ₽ тұрады.", "The 2026/27 Russian preparatory course for future bachelor's students costs 245,000 roubles.") },
     ],
   },
@@ -331,16 +341,16 @@ export const admissions: Record<string, Intake> = {
     currency: "GBP", period: "year", feeRef: { year: 2027, source: "qm" },
     programmes: [
       { id: "computer-science", profile: "separate", name: "Computer Science BSc", fee: 34750 },
-      { id: "computer-science-foundation", profile: "separate", name: "Computer Science with Foundation BSc", fee: 26750 },
     ],
     notes: [
-      { source: "qmk", year: null, text: label("Аттестат Казахстана QMUL принимает только на подготовительный год. Цену подготовительного года мы не нашли.", "QMUL Қазақстан аттестатын тек дайындық жылына қабылдайды. Дайындық жылының бағасын таппадық.", "QMUL accepts the Kazakh Attestat only for its foundation year. We did not find the foundation year fee.") },
+      { source: "qmf", year: 2027, text: label("Аттестат Казахстана QMUL принимает только на подготовительный год. Он длится 1 год и стоит 26 750 £, потом идёт бакалавриат по своей цене.", "QMUL Қазақстан аттестатын тек дайындық жылына қабылдайды. Ол 1 жылға созылады және 26 750 £ тұрады, содан кейін бакалавриат өз бағасымен.", "QMUL accepts the Kazakh Attestat only for its foundation year. It lasts one year and costs 26,750 pounds; the bachelor's then has its own fee.") },
     ],
   },
   tum: {
     reviewed: "2026-12-17",
     currency: "EUR", period: "semester", feeRef: { year: 2027, source: "tumt" },
     programmes: [
+      { id: "informatics-bsc", profile: "separate", name: label("Informatics B.Sc. (на немецком)", "Informatics B.Sc. (неміс тілінде)", "Informatics B.Sc. (taught in German)"), fee: 3400, feeRef: { year: 2027, source: "tumi" } },
       { id: "fee-2300", profile: "separate", name: label("Бакалавриат, ставка 2 300 € за семестр", "Бакалавриат, семестріне 2 300 € ставка", "Bachelor's, 2,300 € per semester rate"), fee: 2300 },
       { id: "fee-3400", profile: "separate", name: label("Бакалавриат, ставка 3 400 € за семестр", "Бакалавриат, семестріне 3 400 € ставка", "Bachelor's, 3,400 € per semester rate"), fee: 3400 },
     ],
