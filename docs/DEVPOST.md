@@ -22,7 +22,7 @@ Everything below is ready to paste into the Devpost form, section by section. On
 
 ## Note for judges
 
-For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. The online demo is a static copy without the account server, so sign-in and saving a plan are switched off there; everything else works. Accounts run in the full version and are shown in the video. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
+For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. The online demo is a static copy without the account server, so sign-in and saving a plan are switched off there; everything else works. Accounts run in the full version, which needs a server and a database. The video was also recorded without signing in. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
 
 ## Inspiration
 
