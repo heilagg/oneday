@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import type { Lang } from "@/i18n";
 import { studentText } from "@/i18n/student";
@@ -95,7 +96,25 @@ export function announceAuth() {
   channel.close();
 }
 
-export function AuthForm({ token, message, onLogin }: { token?: string; message?: string; onLogin?: () => void }) {
+type AuthProps = { token?: string; message?: string; onLogin?: () => void };
+
+export function AuthForm(props: AuthProps) {
+  return isStatic ? <DemoNotice /> : <SignInForm {...props} />;
+}
+
+/** The static build has no account server: a form there would look broken and could not work. */
+function DemoNotice() {
+  const { lang } = useStudent();
+  const t = studentText[lang];
+  return <div className="mx-auto max-w-md space-y-4">
+    <h2 className="text-2xl font-bold">{t.demo}</h2>
+    <p className="leading-relaxed">{t.demoText}</p>
+    <Link href={`/${lang}/roadmap`} className={primary + " w-full text-center"}
+      onClick={event => event.currentTarget.closest("dialog")?.close()}>{t.demoLink} →</Link>
+  </div>;
+}
+
+function SignInForm({ token, message, onLogin }: AuthProps) {
   const { lang, refresh, unavailable } = useStudent();
   const t = studentText[lang];
   const [mode, setMode] = useState<"login" | "signup" | "send" | "reset">(token ? "reset" : "login");
@@ -139,7 +158,7 @@ export function AuthForm({ token, message, onLogin }: { token?: string; message?
     {mode !== "reset" && <label className="block">Email<input className={field} type="email" autoComplete="email" name="email" required maxLength={254} /></label>}
     {mode !== "send" && <label className="block">{t.password}<input className={field} type="password" name="password" required minLength={MIN_PASSWORD} maxLength={MAX_PASSWORD} autoComplete={mode === "login" ? "current-password" : "new-password"} />
       {mode !== "login" && <span className="text-sm text-muted">{t.hint}</span>}</label>}
-    <button className={primary + " w-full"} disabled={pending || isStatic}>{pending ? t.loading : t[mode]}</button>
+    <button className={primary + " w-full"} disabled={pending}>{pending ? t.loading : t[mode]}</button>
     <div className="flex flex-wrap justify-between gap-2">
       {(["login","signup","send"] as const).filter(m => m !== mode).map(m => <button key={m} type="button" disabled={pending} className={secondary}
         onClick={() => { setMode(m); setNotice(""); }}>{m === "send" ? t.forgot : t[m]}</button>)}

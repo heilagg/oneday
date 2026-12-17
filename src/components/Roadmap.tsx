@@ -20,6 +20,7 @@ import { studentText } from "@/i18n/student";
 import { savePlan, progress, toggle, type SavedPlan, type Score } from "@/lib/student";
 import { primary, useStudent } from "./Student";
 import { OPEN_ROADMAP_FOR_JUDGING } from "@/lib/judging";
+import { isStatic } from "@/lib/site";
 import { Checklist } from "./Checklist";
 import { DateSource } from "./DateSource";
 import { AbroadLink } from "./AbroadLink";
@@ -228,7 +229,7 @@ function Plan({ t, careerId, targetProgramme, programmeIntro, choice, today, tas
           <Link href={`/${lang}/account`} className="font-bold text-brand-dark">{copy.title} →</Link>
         </div>
         <progress className="mt-3 block h-3 w-full accent-brand" max={100} value={stats.percent} />
-      </div> : !loading && <p className="mt-5 rounded-2xl border border-line p-5">
+      </div> : !loading && !isStatic && <p className="mt-5 rounded-2xl border border-line p-5">
         {copy.guestPlan} <Link href={`/${lang}/account`} className="font-bold text-brand-dark hover:underline">{copy.login} →</Link>
       </p>}
       <ul className="mt-6 flex flex-wrap gap-2">

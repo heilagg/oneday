@@ -47,7 +47,7 @@ The database runs independently of Next.js. Use `npm run db:stop` to shut it dow
 
 ## Static hosting without accounts
 
-For hosting that only serves files (shared hosting, FTP), run `npm run build:static`, or `npm run build:static -- /folder` when the site opens at `domain/folder/`. Upload everything inside `out/` and nothing else: no source code, `node_modules`, `.next`, `.env.local` or `.oneday`. Everything works except accounts: the sign-in form is switched off, because there is no server.
+For hosting that only serves files (shared hosting, FTP), run `npm run build:static`, or `npm run build:static -- /folder` when the site opens at `domain/folder/`. Upload everything inside `out/` and nothing else: no source code, `node_modules`, `.next`, `.env.local` or `.oneday`. Everything works except accounts: there is no server, so a short note about the demo replaces the sign-in form.
 
 ## Production setup
 
