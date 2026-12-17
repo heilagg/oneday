@@ -4,7 +4,7 @@ A career and university guide for students in grades 9-11 in Kazakhstan, in Engl
 Built for **Ryze Hacks 2026**, Accessible Education track.
 
 > **2027/28 admissions.** University cards show selected programmes and groups for school leavers from Kazakhstan. Each fee or score links to its source. Earlier intakes and undated figures are for reference only. Grant eligibility and historical cutoffs are separate fields.
-> **Dates are real only when they have a source link.** They were compared with official pages on 16 December 2026 for students who finish school in 2027. Where nothing is announced, the site says "No date yet".
+> **Dates are real only when they have a source link.** They were compared with official pages on 16 December 2026 for students who finish school in 2027; the universities added later (Tomsk State University, MIT, Queen Mary University of London and TUM) were compared on 17 December 2026. Where nothing is announced, the site says "No date yet".
 > University names, career descriptions, UNT profile subject pairs and the general admission steps are based on real information, but rules change every year: always check official websites.
 
 ## The problem
