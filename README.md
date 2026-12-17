@@ -45,6 +45,10 @@ Open http://localhost:3000/ru/account. Local registration and password reset wri
 
 The database runs independently of Next.js. Use `npm run db:stop` to shut it down and `npm run db:start` after a reboot. The private cluster uses a Unix socket in .oneday, SCRAM and a separate database operator role. For updates run `npm run db:migrate`. Run `node --test tests/*.test.mjs` for unit tests. With the local server running, `node --env-file=.env.local tests/account.mjs` checks signup, verification, account isolation, conflicts, recovery and sign-out with temporary records. Repeated runs share local rate limits.
 
+## Static hosting without accounts
+
+For hosting that only serves files (shared hosting, FTP), run `npm run build:static`, or `npm run build:static -- /folder` when the site opens at `domain/folder/`. Upload everything inside `out/` and nothing else: no source code, `node_modules`, `.next`, `.env.local` or `.oneday`. Everything works except accounts: the sign-in form is switched off, because there is no server.
+
 ## Production setup
 
 1. Provision a dedicated PostgreSQL database, encrypted backups and a non-owner login named `oneday_app` without administrative privileges. Run `npm run db:migrate` in a migration job with `MIGRATION_DATABASE_URL` set to the schema owner connection with TLS certificate validation. Keep the migration credentials out of the app environment.

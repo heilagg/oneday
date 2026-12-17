@@ -8,6 +8,7 @@ import type { Lang } from "@/i18n";
 import { calculator } from "@/i18n/calculator";
 import { labels } from "@/i18n/programmes";
 import type { Pair, School } from "@/lib/programmes";
+import { basePath } from "@/lib/site";
 
 export type Catalogue = { lang: Lang; schools: School[]; pairs: Pair[] };
 export type Choice = { school: School; p: Programme };
@@ -186,10 +187,10 @@ export function Comparison({ state, detail = false }: { state: State; detail?: b
       href,
       onNavigate(event: { preventDefault(): void }) {
         dialog.current?.close();
-        if (window.location.pathname !== c.school.href) return;
+        if (window.location.pathname.replace(/\/$/, "") !== basePath + c.school.href) return;
         // Query-only navigation keeps this component mounted. Notify both selectors immediately.
         event.preventDefault();
-        window.history.pushState(null, "", href);
+        window.history.pushState(null, "", href.slice(href.indexOf("?")));
         window.dispatchEvent(new Event(change));
         requestAnimationFrame(() => document.getElementById(section)?.scrollIntoView());
       },

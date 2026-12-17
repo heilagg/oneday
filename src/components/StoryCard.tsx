@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { Dictionary } from "@/i18n";
 import type { Card } from "@/lib/simulator";
+import { basePath } from "@/lib/site";
 
 type Props = {
   t: Dictionary["sim"];
@@ -25,7 +26,7 @@ function Face({ id, className }: { id: string; className: string }) {
       aria-hidden
       className={`pixelated block rounded-xl bg-sun-soft bg-no-repeat ${className}`}
       style={{
-        backgroundImage: `url(/stage/${id}.webp)`,
+        backgroundImage: `url(${basePath}/stage/${id}.webp)`,
         backgroundSize: `${(sheet.width / head.size) * 100}% ${(sheet.height / head.size) * 100}%`,
         backgroundPosition: position.map((part) => `${part * 100}%`).join(" "),
       }}

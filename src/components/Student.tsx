@@ -5,6 +5,7 @@ import type { Lang } from "@/i18n";
 import { studentText } from "@/i18n/student";
 import { emptyStudent, toggle, type Student } from "@/lib/student";
 import { checkPassword, MAX_PASSWORD, MIN_PASSWORD } from "@/lib/password";
+import { isStatic } from "@/lib/site";
 
 type Account = { id: string; name: string; email: string; revision: number; data: Student };
 type Context = {
@@ -33,6 +34,7 @@ export function StudentProvider({ children, lang }: { children: ReactNode; lang:
   const refresh = useCallback(async () => {
     const ticket = ++generation.current;
     try {
+      if (isStatic) throw Error();
       const res = await fetch("/api/student", { cache: "no-store" });
       if (!res.ok && res.status !== 401) throw Error();
       const next = res.ok ? await res.json() : null;
@@ -137,7 +139,7 @@ export function AuthForm({ token, message, onLogin }: { token?: string; message?
     {mode !== "reset" && <label className="block">Email<input className={field} type="email" autoComplete="email" name="email" required maxLength={254} /></label>}
     {mode !== "send" && <label className="block">{t.password}<input className={field} type="password" name="password" required minLength={MIN_PASSWORD} maxLength={MAX_PASSWORD} autoComplete={mode === "login" ? "current-password" : "new-password"} />
       {mode !== "login" && <span className="text-sm text-muted">{t.hint}</span>}</label>}
-    <button className={primary + " w-full"} disabled={pending}>{pending ? t.loading : t[mode]}</button>
+    <button className={primary + " w-full"} disabled={pending || isStatic}>{pending ? t.loading : t[mode]}</button>
     <div className="flex flex-wrap justify-between gap-2">
       {(["login","signup","send"] as const).filter(m => m !== mode).map(m => <button key={m} type="button" disabled={pending} className={secondary}
         onClick={() => { setMode(m); setNotice(""); }}>{m === "send" ? t.forgot : t[m]}</button>)}

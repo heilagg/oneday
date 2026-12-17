@@ -4,6 +4,8 @@
  *
  * Every sheet has 2 rows of 4 sprites of the same size (see scripts/generate-stage.mjs).
  */
+import { basePath } from "./site";
+
 const CELL = { width: 448, height: 480, foot: 476 };
 const WORLD = { width: 1536, height: 1024 };
 /** The line where feet stand. */
@@ -50,7 +52,7 @@ export type StageView = {
 const images = new Map<string, Promise<HTMLImageElement>>();
 
 function loadImage(career: string, id: string): Promise<HTMLImageElement> {
-  const src = `/stage/${career}/${id}.webp`;
+  const src = `${basePath}/stage/${career}/${id}.webp`;
   let image = images.get(src);
   if (!image) {
     image = new Promise((resolve, reject) => {
