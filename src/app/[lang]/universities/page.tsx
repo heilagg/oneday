@@ -1,5 +1,6 @@
 import { getPairs, getSchools } from "@/lib/programmes";
 import type { Metadata } from "next";
+import { AbroadLink } from "@/components/AbroadLink";
 import { PageTitle } from "@/components/PageTitle";
 import { UniversityList } from "@/components/UniversityList";
 import { getI18n } from "@/i18n";
@@ -19,6 +20,7 @@ export default async function UniversitiesPage({ params }: Props) {
   return (
     <>
       <PageTitle title={t.universities.title} lead={t.universities.lead} />
+      <AbroadLink lang={lang} className="mb-8 max-w-2xl" />
       <UniversityList
         labels={{ all, kz, abroad }}
         lang={lang}

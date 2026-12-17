@@ -1,6 +1,7 @@
 import { getPairs, getSchools } from "@/lib/programmes";
 import { Admissions, ForProgrammes } from "@/components/Admissions";
 import type { Metadata } from "next";
+import { AbroadLink } from "@/components/AbroadLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getI18n } from "@/i18n";
@@ -95,6 +96,7 @@ export default async function UniversityPage({ params }: Props) {
           <section className="mt-12 max-w-3xl">
             <h2 className="text-2xl font-bold">{labels.plan}</h2>
             <p className="mt-2 text-muted">{labels.planText}</p>
+            {university.country !== "KZ" && <AbroadLink lang={lang} country={university.country} className="mt-4" />}
             <ol className="mt-6">
               {university.admissionSteps.map((step, i) => (
                 <li key={step.type} className="relative flex gap-4 pb-8 last:pb-0">

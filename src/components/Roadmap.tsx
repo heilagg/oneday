@@ -21,6 +21,7 @@ import { savePlan, progress, toggle, type SavedPlan, type Score } from "@/lib/st
 import { primary, useStudent } from "./Student";
 import { Checklist } from "./Checklist";
 import { DateSource } from "./DateSource";
+import { AbroadLink } from "./AbroadLink";
 
 type Labels = Dictionary["roadmap"];
 type Props = {
@@ -94,6 +95,7 @@ export function Roadmap({ t, countryNames, careerId, targetProgramme, programmeI
   const today = useSyncExternalStore(subscribe, getToday, () => null);
   const countries = [...new Set(universities.map((u) => u.country))].filter((code) => code !== "KZ");
   const { grade, goal, country } = useChoice(countries);
+  const { lang } = useStudent();
   const ready = grade && goal && (!programmeIntro || goal !== "abroad") && (goal !== "abroad" || country);
 
   return (
@@ -120,6 +122,7 @@ export function Roadmap({ t, countryNames, careerId, targetProgramme, programmeI
           />
         )}
       </div>
+      {!programmeIntro && goal === "abroad" && <AbroadLink lang={lang} country={country} className="mt-6 max-w-2xl" />}
 
       {today === null || !ready ? (
         <p className="mt-10 text-center text-lg text-muted">{t.choose}</p>

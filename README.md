@@ -18,6 +18,7 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 - **One day in a career.** Pick one of 10 careers and live through a working day. Short stories have 5-6 situations and take about 5 minutes. Every career also has a long day: 35 situations, small tasks and decisions that come back later, about 30 minutes, with progress saved in the browser. The day is a small pixel-art game on one screen, with no scrolling: people talk in speech bubbles and answer your choices, patient cards and documents can be picked up and read, and objects in the room can be examined. Every choice shows what happened next and an honest detail about the job. At the end you see your strengths, whether the career suits you, and what to read or improve.
 - **Career compass.** A 15-minute test that combines five signals instead of only asking what you like: interests (RIASEC), evidence of success (school marks, achievements, what others ask you for help with), eight short ability tasks, forced-choice work values and practical conditions (study length, shifts, UNT subjects). Results show the top careers with reasons and concerns, and link to the career day and the roadmap. Answers stay in the browser. Research notes: `docs/RESEARCH-CAREER-TEST-RU.md`.
 - **UNT trainer.** Practice for the three compulsory UNT subjects: mathematical literacy (generated tasks for all 10 topics of the specification, checked by independent solvers in the tests), reading literacy (6 texts of three sizes) and history of Kazakhstan (70 questions based on the national testing centre's list of key dates, including contextual tasks). Practice by topic with an explanation after every answer, mock tests in the official format (number of tasks, time, pass threshold), spaced review of mistakes and weak topics. Progress stays in the browser. Research notes and resources: `docs/RESEARCH-UNT-RU.md`.
+- **Applying abroad.** For each of the five foreign universities: whether a Kazakh school certificate (11 years) is enough, with the exact rule and source; a budget calculator for the whole study (tuition from the university card, living costs, application and exam fees, apostille, passport, insurance) in each currency, converted to tenge with rates the student enters; how much money the visa requires; and a document checklist split into steps done in Kazakhstan (passport, grades, apostille on eGov, translation) and steps for the chosen country. Where no official figure exists, the student enters their own. Research notes: `docs/RESEARCH-ABROAD-RU.md`.
 - **Personal admission roadmap** (requires an account). Pick your grade (9, 10 or 11) and goal (state grant, paid study or study abroad) and get a month-by-month timeline from today to enrolment: subjects to improve, olympiads, exams, applications, scholarships and a document checklist. Every date says how certain it is and links to its source. Missed tasks move to "catch up now", and missed deadlines get a warning. The plan is shareable by link.
 - **Career catalog.** 10 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
 - **University cards.** 8 universities in Kazakhstan and 5 abroad (Turkey, South Korea, Czechia, China, Hungary). Foreign universities include a step-by-step admission plan for citizens of Kazakhstan: language exam, documents, scholarships, deadlines and visa.
@@ -107,11 +108,11 @@ To update the dates for a new year, open the source, change `days`, `year` and `
 
 ```
 src/
-  app/[lang]/          pages: home, careers, roadmap, universities, simulator, calculator, test, trainer, account
+  app/[lang]/          pages: home, careers, roadmap, universities, simulator, calculator, test, trainer, abroad, account
   components/          UI components
   data/                careers, stories, traits, stages, subjects, universities, admission rules and roadmap tasks (JSON)
   i18n/                interface texts in three languages
-  lib/                 data access, roadmap rules, simulator logic, stage engine, compass scoring, trainer and password rules
+  lib/                 data access, roadmap rules, simulator logic, stage engine, compass scoring, trainer, abroad budget and password rules
 public/stage/          pixel-art characters and places
 scripts/               one-time drawing of the pictures
 ```

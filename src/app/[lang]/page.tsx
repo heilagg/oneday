@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { abroadText } from "@/i18n/abroad";
 import { CareerGrid } from "@/components/CareerGrid";
 import { getI18n } from "@/i18n";
 
@@ -8,6 +9,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
     { href: `/${lang}/test`, icon: "🧭", title: t.home.testTitle, text: t.home.testText },
     { href: `/${lang}/trainer`, icon: "📝", title: t.home.trainerTitle, text: t.home.trainerText },
     { href: `/${lang}/calculator`, icon: "🎯", title: t.home.calcTitle, text: t.home.calcText },
+    { href: `/${lang}/abroad`, icon: "✈️", title: abroadText[lang].title, text: abroadText[lang].promoText },
   ];
   const links = [
     { href: `/${lang}/careers`, title: t.home.careersTitle, text: t.home.careersText },
@@ -23,7 +25,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
 
       <section className="mt-10">
         <h2 className="mb-5 text-2xl font-bold sm:text-3xl">{t.home.start}</h2>
-        <ul className="grid gap-3 sm:grid-cols-3">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {start.map(({ href, icon, title, text }) => (
             <li key={href}>
               <Link href={href} className="flex h-full flex-col rounded-2xl border border-line p-5 transition-colors hover:border-brand hover:bg-mist">
