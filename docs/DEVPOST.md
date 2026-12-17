@@ -1,6 +1,6 @@
 # Devpost submission text
 
-Copy each section into the matching Devpost field. Lines in [square brackets] are for you to fill in or check before submitting; delete them afterwards.
+Everything below is ready to paste into the Devpost form, section by section. Only two things are not in this file, because they exist only in your own accounts: the Submission ID from your Ryze registration and the links to the demo and the video.
 
 ---
 
@@ -10,13 +10,17 @@ Copy each section into the matching Devpost field. Lines in [square brackets] ar
 
 **Track:** Accessible Education. Opt in to: Best Accessible Education Project, Best Design.
 
-**Submission ID:** [RYZE-XXXXXX from the Ryze registration]
+**Team:** solo entry.
 
-**Links:** [working demo link or public repository] · [YouTube or Vimeo video, up to 3 minutes]
+**Submission ID:** paste the RYZE-XXXXXX code from your Ryze registration.
 
-**Note for judges (put it in the testing instructions or at the top of the description):** For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. Saving a plan and ticking off steps still need an account. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
+**Links ("Try it out"):** the working demo or the public repository, and the YouTube or Vimeo video (up to 3 minutes).
 
 ---
+
+## Note for judges
+
+For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. Saving a plan and ticking off steps still need an account. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
 
 ## Inspiration
 
@@ -45,7 +49,7 @@ Accessibility was the starting point, not an add-on:
 - **No account needed for most of it.** Career days, the test, the trainer, the calculator and the university catalogue work for guests. An account is only needed to keep a roadmap and saved lists. (During judging, the roadmap itself is open to guests too.)
 - **Honest data.** A figure is shown as real only when it has an official source. Where nothing official exists, the site says so and lets the student enter their own number instead of guessing.
 
-## How we built it
+## How I built it
 
 - **Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4.** Content pages are generated in advance.
 - **Career days run on a small stage engine on an HTML canvas.** Stories are data files with conditions, so a decision in the morning can change what happens in the afternoon.
@@ -53,19 +57,19 @@ Accessibility was the starting point, not an add-on:
 - **Accounts use Better Auth and PostgreSQL.** They have email verification, rate limiting and a password check that refuses common, predictable and personal passwords. Stored data is validated with zod on the server.
 - **All research is written up with sources.** Admission rules, fees and dates were collected from official university and government pages, and the research notes are in the repository. 41 unit tests check the data and logic, including that every abroad figure has a source and that the budget math matches official totals (for example, MIT's 92,760 USD cost of attendance).
 
-## Challenges we ran into
+## Challenges I ran into
 
-- **Official information is hard to reach.** Some official pages block automated reading. Some PDFs are scanned, and some prices exist only in university orders. Tomsk State University's prices, for example, were inside a 2026 tuition order with separate columns for Russian citizens, neighbouring countries and other foreigners. When a fact could not be confirmed, we marked it as unknown rather than publish a number from a blog.
+- **Official information is hard to reach.** Some official pages block automated reading. Some PDFs are scanned, and some prices exist only in university orders. Tomsk State University's prices, for example, were inside a 2026 tuition order with separate columns for Russian citizens, neighbouring countries and other foreigners. When a fact could not be confirmed, I marked it as unknown rather than publish a number from a blog.
 - **Rules change every year.** A date from 2026 is not a date for 2027. Every date therefore carries its certainty level and the day it was checked.
 - **Three languages and one source of truth.** Every text, from career descriptions to visa rules, exists in three languages. Tests fail if a translation is missing.
 
-## Accomplishments that we're proud of
+## Accomplishments that I'm proud of
 
 - **The whole path in one place.** A student can go from choosing a career to a dated admission plan, including studying abroad.
 - **Career days that feel like a day, not a quiz.** They also show the less glamorous parts of each job.
 - **Honesty.** Every number is either sourced or clearly marked as unknown.
 
-## What we learned
+## What I learned
 
 - **How admission really works.** It differs across nine countries, and an "11-year vs 12-year school" rule can decide everything for a student from Kazakhstan.
 - **A deadline is not a fact unless it has a year and a source.**
@@ -74,8 +78,8 @@ Accessibility was the starting point, not an add-on:
 ## What's next
 
 - **Review by native speakers.** The Kazakh translations should be checked by a native speaker.
-- **Testing with real students.** We want to test the career days with students in grades 9-11 in different regions.
-- **More careers and universities.** We also want to update the data for the 2027/28 admission rules as they are published.
+- **Testing with real students.** I want to test the career days with students in grades 9-11 in different regions.
+- **More careers and universities.** I also want to update the data for the 2027/28 admission rules as they are published.
 - **School counsellor view.** It would let a school counsellor follow a class's plans.
 
 ## Built with
@@ -84,9 +88,8 @@ nextjs · react · typescript · tailwindcss · canvas · better-auth · postgre
 
 ## How AI was used
 
-[Check every line here and change anything that is not exactly how you worked. The rules ask for an honest description.]
-
-- **Coding assistant.** An AI coding assistant (Claude Code) helped write and test the code, and helped collect and cross-check official sources for admission rules, fees and dates. [Describe your own part: the idea, the product decisions, what you reviewed and tested yourself.]
+- **My part.** The idea, the audience and the product decisions are mine: which careers, countries and features to build and in what order, the rules for data (every fact needs an official source, and anything unconfirmed is marked as unknown), the security rules (no secrets in the code, no AI calls while the site runs) and the three languages. I tested the site myself and asked for fixes where something was wrong or unclear.
+- **Coding assistant.** Claude Code, an AI coding assistant, wrote most of the code and the tests under my direction. It also helped find official sources for admission rules, fees and dates and cross-check them.
 - **Kazakh translation.** The Kazakh texts are AI-assisted translations and are marked as such on the site. They still need review by a native speaker.
-- **Pictures.** [How the pixel-art scenes for the career days were made: drawn by you, made with an image tool, or both.]
+- **Pictures.** The pixel-art people and places in the career days were generated with AI image models from written descriptions (`scripts/stage-prompts.json`). Scripts in the repository then cut out the backgrounds and line up the poses. They are not hand-drawn.
 - **No AI while the site runs.** OneDay does not call any AI service. All stories, results and plans are written in advance.
