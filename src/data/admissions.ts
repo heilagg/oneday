@@ -80,6 +80,8 @@ export type Programme = {
   rural?: number;
 };
 export type Intake = {
+  /** The day this card was compared with its sources, YYYY-MM-DD, when it differs from `reviewedOn`. */
+  reviewed?: string;
   currency: "KZT" | "USD" | "EUR" | "KRW" | "CNY" | "RUB" | "GBP";
   period: "year" | "semester" | "credit";
   feeRef?: Reference;
@@ -303,6 +305,7 @@ export const admissions: Record<string, Intake> = {
     ],
   },
   tsu: {
+    reviewed: "2026-12-17",
     currency: "RUB", period: "year",
     programmes: [
       { id: "bachelor", profile: "separate", name: label("Бакалавриат для иностранцев, цена не найдена", "Шетелдіктерге бакалавриат, бағасы табылмады", "Bachelor's for foreigners, price not found") },
@@ -313,6 +316,7 @@ export const admissions: Record<string, Intake> = {
     ],
   },
   mit: {
+    reviewed: "2026-12-17",
     currency: "USD", period: "year", feeRef: { year: 2026, source: "mitc" },
     programmes: [
       { id: "undergraduate", profile: "separate", name: label("Бакалавриат, все направления", "Бакалавриат, барлық бағыттар", "Undergraduate, all majors"), fee: 66720 },
@@ -323,6 +327,7 @@ export const admissions: Record<string, Intake> = {
     ],
   },
   qmul: {
+    reviewed: "2026-12-17",
     currency: "GBP", period: "year", feeRef: { year: 2027, source: "qm" },
     programmes: [
       { id: "computer-science", profile: "separate", name: "Computer Science BSc", fee: 34750 },
@@ -333,6 +338,7 @@ export const admissions: Record<string, Intake> = {
     ],
   },
   tum: {
+    reviewed: "2026-12-17",
     currency: "EUR", period: "semester", feeRef: { year: 2027, source: "tumt" },
     programmes: [
       { id: "fee-2300", profile: "separate", name: label("Бакалавриат, ставка 2 300 € за семестр", "Бакалавриат, семестріне 2 300 € ставка", "Bachelor's, 2,300 € per semester rate"), fee: 2300 },

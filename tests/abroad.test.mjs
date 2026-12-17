@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { abroadCountries, abroadSources, kzCosts, kzSteps } from "../src/data/abroad.ts";
+import { abroadChecked, abroadCountries, abroadSources, kzCosts, kzSteps } from "../src/data/abroad.ts";
 import { admissions } from "../src/data/admissions.ts";
 import { abroadStateSchema, budget, emptyAbroad, inTenge, tuitionPerYear } from "../src/lib/abroad.ts";
 import universities from "../src/data/universities.json" with { type: "json" };
@@ -73,4 +73,13 @@ test("MIT budget matches its official cost of attendance", () => {
   // 2026-27: tuition 66,720 + fee 420 + housing 14,090 + food 8,104 + books 930 + personal 2,496, plus the 75 USD application
   assert.equal(result.total.USD, 92760 + 75);
   assert.deepEqual(result.missing, ["visa"]);
+});
+
+test("review dates are real days and not later than the research", () => {
+  for (const [id, intake] of Object.entries(admissions)) {
+    if (!intake.reviewed) continue;
+    assert.match(intake.reviewed, /^\d{4}-\d{2}-\d{2}$/, id);
+    assert.ok(intake.reviewed <= abroadChecked, id);
+  }
+  for (const id of ["tsu", "mit", "qmul", "tum"]) assert.equal(admissions[id].reviewed, "2026-12-17", id);
 });

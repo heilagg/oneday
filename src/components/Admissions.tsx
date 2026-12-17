@@ -28,7 +28,7 @@ export function Admissions({ id, children, ...catalogue }: Catalogue & { id: str
   return (
     <SelectedProgramme.Provider value={state.programme}>
       <section className="mt-8 scroll-mt-4" id="admissions">
-        <p className="text-sm font-semibold text-brand-dark">2027/28 · {t.check} {reviewedOn.split("-").reverse().join(".")}</p>
+        <p className="text-sm font-semibold text-brand-dark">2027/28 · {t.check} {(admissions[id].reviewed ?? reviewedOn).split("-").reverse().join(".")}</p>
         <h2 className="mt-1 text-2xl font-bold">{t.heading}</h2>
         <p className="mt-2 mb-4 max-w-3xl text-muted">{t.intro}</p>
         <Favorite id={id} label={catalogue.schools.find(s => s.id === id)!.name} />
