@@ -1,6 +1,6 @@
 # Devpost submission text
 
-Everything below is ready to paste into the Devpost form, section by section. Only two things are not in this file, because they exist only in your own accounts: the Submission ID from your Hackathon registration and the links to the demo and the video.
+Everything below is ready to paste into the Devpost form, section by section. Only two things are not in this file, because they exist only in your own accounts: the Submission ID from your Hackathon registration and the link to the video.
 
 ---
 
@@ -14,13 +14,15 @@ Everything below is ready to paste into the Devpost form, section by section. On
 
 **Submission ID:** paste the code from your Hackathon registration.
 
-**Links ("Try it out"):** the working demo or the public repository, and the YouTube or Vimeo video (up to 3 minutes).
+**Link ("Try it out"):** https://azhakenov.kz/malika/
+
+**Video:** paste the YouTube or Vimeo link (up to 3 minutes).
 
 ---
 
 ## Note for judges
 
-For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. Saving a plan and ticking off steps still need an account. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
+For judging, the personal admission roadmap is open without an account, so you can try every feature without registering. The online demo is a static copy without the account server, so sign-in and saving a plan are switched off there; everything else works. Accounts run in the full version and are shown in the video. In the released app the roadmap is only available after signing in, to keep each student's plan and progress private to them.
 
 ## Inspiration
 
