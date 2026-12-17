@@ -1,0 +1,90 @@
+# Devpost submission text
+
+Copy each section into the matching Devpost field. Lines in [square brackets] are for you to fill in or check before submitting; delete them afterwards.
+
+---
+
+**Project name:** OneDay
+
+**Tagline (under 200 characters):** Try a career for a day, then leave with a real admission plan. A free guide for students in Kazakhstan, in Kazakh, Russian and English.
+
+**Track:** Accessible Education. Opt in to: Best Accessible Education Project, Best Design.
+
+**Submission ID:** [RYZE-XXXXXX from the Ryze registration]
+
+**Links:** [working demo link or public repository] · [YouTube or Vimeo video, up to 3 minutes]
+
+---
+
+## Inspiration
+
+In Kazakhstan you choose your future at 15 or 16. In grade 10 you pick two profile subjects for the UNT, the national entrance test, and that pair decides which majors stay open. Most students make the choice without ever seeing what the job is like.
+
+The information that should help is scattered: university rules on dozens of websites, admission dates that change every year, scholarship rules in one language only. For studying abroad it is harder still. According to DAAD's 2026 data sheet on Kazakhstan, 75,396 students from Kazakhstan study abroad, about 12% of all students, and the top destinations are Russia, Turkey, Czechia, Kyrgyzstan and the USA. Yet a school leaver has to find out alone whether an 11-year Kazakh school certificate is even accepted, what the full cost is and which documents to start preparing a year ahead.
+
+Families who can pay for an education agency get this help. OneDay gives it to everyone, for free, in the language they read best.
+
+## What it does
+
+OneDay follows one student from "I don't know what I want" to "this is my plan":
+
+- **Career compass.** A 15-minute test that combines five signals instead of only asking what you like: interests, real school results and achievements, eight short ability tasks, work values and practical conditions such as shifts or study length. It shows the best-fitting careers with reasons and possible concerns.
+- **One day in a career.** 10 careers, each playable as a small pixel-art game: people talk in speech bubbles, you make decisions, and every choice shows what happened next and an honest detail about the job. Short days take about 5 minutes; every career also has a long day of 35 situations where earlier decisions come back.
+- **UNT trainer.** The three compulsory subjects: mathematical literacy (generated tasks for all 10 topics of the specification), reading literacy and history of Kazakhstan, with an explanation after every answer, mock tests in the official format and spaced review of mistakes.
+- **Score calculator.** Compares a UNT score with programme thresholds at 8 universities in Kazakhstan. Every fee and score shows its year and links to its official source.
+- **Applying abroad.** For 9 universities in Turkey, South Korea, Czechia, China, Hungary, Russia, the USA, the UK and Germany: whether a Kazakh school certificate is enough (with the exact rule), a budget for the whole study converted to tenge (tuition, living, visa, apostille, exams), how much money the visa requires and a document checklist split into steps done in Kazakhstan and steps for the chosen country.
+- **Personal admission roadmap.** Pick a career, grade and goal (state grant, paid study or abroad) and get a month-by-month plan from today to enrolment, built from 93 tasks. Every date says how certain it is: confirmed for this year, set by annual rules, or not announced yet.
+
+Accessibility was the starting point, not an add-on:
+
+- **Three languages.** Everything is available in Kazakh, Russian and English. Most career resources exist in only one of them.
+- **Built for phones.** Pages are designed for a narrow screen first.
+- **Free and instant.** Nothing is generated at runtime, so there are no API costs, no waiting and the same quality for every student.
+- **No account needed for most of it.** Career days, the test, the trainer, the calculator and the university catalogue work for guests. An account is only needed to keep a roadmap and saved lists.
+- **Honest data.** A figure is shown as real only when it has an official source. Where nothing official exists, the site says so and lets the student enter their own number instead of guessing.
+
+## How we built it
+
+- **Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4.** Content pages are generated in advance.
+- **Career days run on a small stage engine on an HTML canvas.** Stories are data files with conditions, so a decision in the morning can change what happens in the afternoon.
+- **The roadmap is rule-based.** Each task knows its grades, months, days when known, and conditions such as goal, country, career or subject. The browser places the tasks on a timeline from today. Missed tasks move to "catch up now", and missed deadlines get a warning.
+- **Accounts use Better Auth and PostgreSQL.** They have email verification, rate limiting and a password check that refuses common, predictable and personal passwords. Stored data is validated with zod on the server.
+- **All research is written up with sources.** Admission rules, fees and dates were collected from official university and government pages, and the research notes are in the repository. 41 unit tests check the data and logic, including that every abroad figure has a source and that the budget math matches official totals (for example, MIT's 92,760 USD cost of attendance).
+
+## Challenges we ran into
+
+- **Official information is hard to reach.** Some official pages block automated reading. Some PDFs are scanned, and some prices exist only in university orders. Tomsk State University's prices, for example, were inside a 2026 tuition order with separate columns for Russian citizens, neighbouring countries and other foreigners. When a fact could not be confirmed, we marked it as unknown rather than publish a number from a blog.
+- **Rules change every year.** A date from 2026 is not a date for 2027. Every date therefore carries its certainty level and the day it was checked.
+- **Three languages and one source of truth.** Every text, from career descriptions to visa rules, exists in three languages. Tests fail if a translation is missing.
+
+## Accomplishments that we're proud of
+
+- **The whole path in one place.** A student can go from choosing a career to a dated admission plan, including studying abroad.
+- **Career days that feel like a day, not a quiz.** They also show the less glamorous parts of each job.
+- **Honesty.** Every number is either sourced or clearly marked as unknown.
+
+## What we learned
+
+- **How admission really works.** It differs across nine countries, and an "11-year vs 12-year school" rule can decide everything for a student from Kazakhstan.
+- **A deadline is not a fact unless it has a year and a source.**
+- **Trust comes from showing uncertainty.** Hiding it does not build trust.
+
+## What's next
+
+- **Review by native speakers.** The Kazakh translations should be checked by a native speaker.
+- **Testing with real students.** We want to test the career days with students in grades 9-11 in different regions.
+- **More careers and universities.** We also want to update the data for the 2027/28 admission rules as they are published.
+- **School counsellor view.** It would let a school counsellor follow a class's plans.
+
+## Built with
+
+nextjs · react · typescript · tailwindcss · canvas · better-auth · postgresql · zod · node.js
+
+## How AI was used
+
+[Check every line here and change anything that is not exactly how you worked. The rules ask for an honest description.]
+
+- **Coding assistant.** An AI coding assistant (Claude Code) helped write and test the code, and helped collect and cross-check official sources for admission rules, fees and dates. [Describe your own part: the idea, the product decisions, what you reviewed and tested yourself.]
+- **Kazakh translation.** The Kazakh texts are AI-assisted translations and are marked as such on the site. They still need review by a native speaker.
+- **Pictures.** [How the pixel-art scenes for the career days were made: drawn by you, made with an image tool, or both.]
+- **No AI while the site runs.** OneDay does not call any AI service. All stories, results and plans are written in advance.

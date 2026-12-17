@@ -55,7 +55,7 @@ The database runs independently of Next.js. Use `npm run db:stop` to shut it dow
 
 The roadmap is rule-based: the same answers on the same day always give the same plan, instantly.
 
-1. `src/data/roadmap.json` holds about 80 tasks. Each has a type (study, exam, documents), the grades, months and, if known, days when it is relevant, and conditions: goal, country, career, subject or creative programme.
+1. `src/data/roadmap.json` holds about 90 tasks. Each has a type (study, exam, documents), the grades, months and, if known, days when it is relevant, and conditions: goal, country, career, subject or creative programme.
 2. `src/lib/roadmap.ts` picks the tasks for a career when the page is built.
 3. `src/lib/timeline.ts` applies the grade, goal and country in the browser and places tasks on the timeline from today.
 
