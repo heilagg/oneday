@@ -1,6 +1,6 @@
 # Devpost submission text
 
-Everything below is ready to paste into the Devpost form, section by section. Only two things are not in this file, because they exist only in your own accounts: the Submission ID from your Ryze registration and the links to the demo and the video.
+Everything below is ready to paste into the Devpost form, section by section. Only two things are not in this file, because they exist only in your own accounts: the Submission ID from your Hackathon registration and the links to the demo and the video.
 
 ---
 
@@ -12,7 +12,7 @@ Everything below is ready to paste into the Devpost form, section by section. On
 
 **Team:** solo entry.
 
-**Submission ID:** paste the RYZE-XXXXXX code from your Ryze registration.
+**Submission ID:** paste the code from your Hackathon registration.
 
 **Links ("Try it out"):** the working demo or the public repository, and the YouTube or Vimeo video (up to 3 minutes).
 
