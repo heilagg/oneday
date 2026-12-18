@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { abroadText } from "@/i18n/abroad";
 import { CareerGrid } from "@/components/CareerGrid";
+import { OfflinePack } from "@/components/Offline";
 import { getI18n } from "@/i18n";
 
 export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const { lang, t } = getI18n((await params).lang);
   const start = [
-    { href: `/${lang}/test`, icon: "🧭", title: t.home.testTitle, text: t.home.testText },
     { href: `/${lang}/trainer`, icon: "📝", title: t.home.trainerTitle, text: t.home.trainerText },
+    { href: `/${lang}/test`, icon: "🧭", title: t.home.testTitle, text: t.home.testText },
     { href: `/${lang}/calculator`, icon: "🎯", title: t.home.calcTitle, text: t.home.calcText },
     { href: `/${lang}/abroad`, icon: "✈️", title: abroadText[lang].title, text: abroadText[lang].promoText },
   ];
@@ -42,6 +43,8 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
         <h2 className="mb-5 text-2xl font-bold sm:text-3xl">{t.home.pick}</h2>
         <CareerGrid lang={lang} section="simulator" />
       </section>
+
+      <OfflinePack lang={lang} />
 
       <section className="mt-12 grid gap-x-10 border-t border-line sm:grid-cols-2">
         {links.map(({ href, title, text }) => (

@@ -26,7 +26,7 @@ export function TypedText({ text, instant, onDone }: Props) {
   return (
     <>
       <span className="sr-only">{text}</span>
-      <span aria-hidden>
+      <span aria-hidden data-spoken>
         {isDone ? text : text.slice(0, length)}
         {!isDone && <span className="invisible">{text.slice(length)}</span>}
       </span>

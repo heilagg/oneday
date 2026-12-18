@@ -4,12 +4,13 @@ import { compassText } from "@/i18n/compass";
 import { trainerText } from "@/i18n/trainer";
 import Link from "next/link";
 import type { Dictionary, Lang } from "@/i18n";
+import { Comfort } from "./Comfort";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
 export function Header({ lang, t }: { lang: Lang; t: Dictionary }) {
   return (
     <header className="border-b border-line">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-8 px-4 py-2 sm:px-6">
+      <div className="relative mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-8 px-4 py-2 sm:px-6">
         <Link href={`/${lang}`} className="font-display py-2 text-lg font-bold">
           One<span className="rounded-md bg-sun px-1">Day</span>
         </Link>
@@ -29,7 +30,10 @@ export function Header({ lang, t }: { lang: Lang; t: Dictionary }) {
             </Link>
           ))}
         </nav>
-        <LanguageSwitcher lang={lang} label={t.nav.language} />
+        <div className="flex items-center gap-2">
+          <LanguageSwitcher lang={lang} label={t.nav.language} />
+          <Comfort lang={lang} />
+        </div>
       </div>
       <p className="bg-sun-soft px-4 py-2 text-center text-sm font-medium">{t.intakeNotice}</p>
     </header>

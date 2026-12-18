@@ -53,15 +53,15 @@ export function SpeechBubble({ who, name, thought = false, children }: Props) {
         }}
       >
         {thought ? (
-          <g fill="#fff" stroke="#17203d" strokeWidth="7">
+          <g fill="var(--color-white)" stroke="var(--color-ink)" strokeWidth="7">
             <circle cx="56" cy="42" r="20" />
             <circle cx="36" cy="92" r="13" />
           </g>
         ) : (
           <>
-            <path d={tail} fill="#fff" stroke="#17203d" strokeWidth="7" strokeLinejoin="round" />
+            <path d={tail} fill="var(--color-white)" stroke="var(--color-ink)" strokeWidth="7" strokeLinejoin="round" />
             {/* Hides the border between the tail and the bubble. */}
-            <path d={isHero ? "M36 -2 H84" : "M16 -2 H64"} stroke="#fff" strokeWidth="14" />
+            <path d={isHero ? "M36 -2 H84" : "M16 -2 H64"} stroke="var(--color-white)" strokeWidth="14" />
           </>
         )}
       </svg>

@@ -3,7 +3,8 @@
 /* With "landscape" this means a phone held sideways. */
 @custom-variant short (@media (max-height: 500px));
 
-@theme inline {
+/* Not inline: the colours below change together with the reading settings. */
+@theme {
   --color-ink: #17203d;
   --color-muted: #56607f;
   --color-line: #dde4f3;
@@ -19,6 +20,9 @@
   --color-exam-soft: #ffe8e1;
   --color-documents: #0b6b4a;
   --color-documents-soft: #dcf5ea;
+}
+
+@theme inline {
   --font-sans: var(--font-onest);
   --font-display: var(--font-unbounded);
 }
@@ -28,7 +32,7 @@
 }
 
 body {
-  background: #fff;
+  background: var(--color-white);
   color: var(--color-ink);
   font-family: var(--font-onest), system-ui, sans-serif;
 }
@@ -46,6 +50,60 @@ h3 {
 
 /* Headings get focus only to guide screen readers: there is nothing to press. */
 [tabindex="-1"]:focus-visible { outline: none; }
+
+/* Reading settings, see src/lib/comfort.ts. Sizes are in rem, so the whole page grows with the text. */
+html[data-size="115"] { font-size: 115%; }
+html[data-size="130"] { font-size: 130%; }
+html[data-size="150"] { font-size: 150%; }
+
+/* On a phone large words must still fit: headings grow less, and only a word longer than its line is broken. */
+html:is([data-size], [data-wide]) main :is(h1, h2, h3, h4, li, summary) { overflow-wrap: anywhere; hyphens: auto; }
+@media (max-width: 640px) {
+  html:is([data-size], [data-wide]) main h1 { font-size: min(2.25rem, 8.5vw); }
+  html:is([data-size], [data-wide]) main h2 { font-size: min(1.5rem, 7vw); }
+}
+
+/* The distances of WCAG 1.4.12. Wide spacing helps dyslexic readers more than a special font does. */
+html[data-wide] body { letter-spacing: 0.12em; word-spacing: 0.16em; }
+html[data-wide] :is(h1, h2, h3) { letter-spacing: 0.04em; }
+html[data-wide] main :is(p, li, dd) { line-height: 1.8; max-width: 65ch; }
+html[data-wide] main ul > li:has(> a, > button) { max-width: none; }
+
+html[data-theme="cream"] {
+  --color-white: #fdf4dc;
+  --color-mist: #f4e8c6;
+  --color-line: #d9c99c;
+  --color-muted: #574f3a;
+  --color-ink: #2a2415;
+  --color-sun-soft: #ffe9a8;
+  --color-study-soft: #e3e3dc;
+  --color-exam-soft: #fbdcc6;
+  --color-documents-soft: #dcebc8;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-white: #000;
+  --color-ink: #fff;
+  --color-muted: #d6dae6;
+  --color-line: #8b93a8;
+  --color-mist: #1b1e29;
+  --color-brand: #8fb3ff;
+  --color-brand-dark: #b5ccff;
+  --color-sun: #6b5000;
+  --color-sun-soft: #352a00;
+  --color-study: #b5ccff;
+  --color-study-soft: #16264f;
+  --color-exam: #ffab99;
+  --color-exam-soft: #47160b;
+  --color-documents: #7fe3b8;
+  --color-documents-soft: #06341f;
+}
+html[data-theme="dark"] :is(.sky-sunrise, .sky-day, .sky-dusk) { background: var(--color-mist); }
+
+/* Reading aloud, see src/lib/speech.ts. */
+::highlight(spoken-sentence) { background-color: #fff0b3; color: #17203d; }
+::highlight(spoken-word) { background-color: #ffcf4a; color: #17203d; }
 
 /* The page behind an open game must not scroll. */
 html:has(dialog[open]) { overflow: hidden; }

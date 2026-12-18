@@ -2,10 +2,13 @@
 
 import { useCallback, useRef, useState, type SyntheticEvent } from "react";
 import type { Dictionary, Lang } from "@/i18n";
+import { comfortText } from "@/i18n/comfort";
+import { useComfort } from "@/lib/comfort";
 import { splitPages } from "@/lib/pages";
 import { DAY_TIMES, FEELINGS, getPath, holds, isTask, type Feeling, type Option, type Scene, type Story } from "@/lib/simulator";
 import type { Detail, Stage as StageInfo } from "@/lib/stages";
 import { useReducedMotion } from "@/lib/use-reduced-motion";
+import { Listen, useAutoRead } from "./Listen";
 import { SpeechBubble } from "./SpeechBubble";
 import { atX, atY, Stage } from "./Stage";
 import { StoryCard } from "./StoryCard";
@@ -71,6 +74,8 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
   const [progress, setProgress] = useState(START);
   const [found, setFound] = useState<Detail[]>([]);
   const clockRef = useRef<HTMLParagraphElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const { auto } = useComfort();
   const reducedMotion = useReducedMotion();
 
   const { beat: beatIndex, typed, skipped, picked, tried, side, detail } = progress;
@@ -106,6 +111,13 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
     onChoice(tried.length > 0 ? scene.options[tried[0]] : option!);
   }
 
+  // What can be heard now: the note, or the words of this step and then the answers.
+  const toRead = () => {
+    const find = (name: string) => dialogRef.current?.querySelector(`[data-read="${name}"]`);
+    return detail ? [find("detail")] : [visitorSpeaks || !choosing ? dialogRef.current?.querySelector("[data-spoken]") : null, find("answers"), find("card")];
+  };
+  useAutoRead(lang, `${sceneIndex} ${picked} ${tried.length} ${beatIndex} ${choosing} ${detail?.text.en ?? ""}`, toRead);
+
   const choose = (index: number) => setProgress({ ...START, picked: index, tried });
 
   function chooseItem(item: number) {
@@ -132,7 +144,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
     <TypedText
       key={`${sceneIndex} ${picked} ${tried.length} ${beatIndex}`}
       text={beat.text}
-      instant={reducedMotion || skipped || choosing}
+      instant={reducedMotion || skipped || choosing || auto}
       onDone={finishTyping}
     />
   );
@@ -145,7 +157,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
 
   return (
     <dialog
-      ref={openOnMount}
+      ref={(element) => { dialogRef.current = element; openOnMount(element); }}
       onCancel={cancel}
       onClose={onExit}
       aria-label={story.title}
@@ -155,6 +167,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
         <button onClick={onExit} aria-label={t.exit} title={t.exit} className={hudButton}>
           ✕
         </button>
+        <Listen lang={lang} icon label={comfortText[lang].listen} read={toRead} prepare={() => update({ skipped: true })} className={hudButton} />
         <p ref={clockRef} className="bg-sun px-2 font-mono text-lg font-bold tabular-nums text-ink">
           {scene?.time ?? path.at(-1)?.time}
         </p>
@@ -187,11 +200,11 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
       >
         {scene && !showsCard && (
           <div onClick={(event) => event.stopPropagation()}>
-            {place.details.map((item) => (
+            {place.details.map((item, i) => (
               <button
                 key={item.text.en}
                 onClick={() => openDetail(item)}
-                aria-label={t.look}
+                aria-label={`${t.look}: ${i + 1} ${t.of} ${place.details.length}`}
                 className="group absolute grid size-11 -translate-1/2 cursor-pointer place-items-center"
                 style={{ left: atX(item.x), top: atY(item.y) }}
               >
@@ -225,7 +238,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
         )}
 
         {scene?.card && showsCard && (
-          <div className="pointer-events-none absolute inset-0 grid place-items-center p-3 landscape:pb-32 landscape:short:pb-14">
+          <div data-read="card" className="pointer-events-none absolute inset-0 grid place-items-center p-3 landscape:pb-32 landscape:short:pb-14">
             <StoryCard
               key={`${sceneIndex} ${tried.length}`}
               t={t}
@@ -245,7 +258,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
             className="absolute inset-0 grid place-items-center bg-ink/40 p-4 landscape:pb-32 landscape:short:pb-14"
           >
             <div className="deal w-full max-w-sm rounded-2xl border-3 border-ink bg-sun-soft p-4 text-center sm:text-lg">
-              <p ref={focusOnMount} tabIndex={-1} className="leading-snug outline-none">
+              <p ref={focusOnMount} tabIndex={-1} data-read="detail" className="leading-snug outline-none">
                 <span aria-hidden className="mb-1 block text-3xl">🔎</span>
                 {detail.text[lang]}
               </p>
@@ -265,7 +278,7 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
         } ${beat?.isFact ? "bg-sun-soft" : "bg-white"}`}
       >
         {!scene && (
-          <div className="text-center">
+          <div data-read="answers" className="text-center">
             <p>{t.dayOver}</p>
             <h2 ref={focusOnMount} tabIndex={-1} className="text-xl font-extrabold outline-none sm:text-2xl">
               {t.feel}
@@ -282,12 +295,12 @@ export function Game({ lang, t, careerId, stage, story, choices, onChoice, onFee
         )}
 
         {scene && choosing && (
-          <div key={`choose ${sceneIndex} ${tried.length}`} className="rise">
+          <div key={`choose ${sceneIndex} ${tried.length}`} data-read="answers" className="rise">
             <div className="flex items-center justify-between gap-3">
               <h2 ref={focusOnMount} tabIndex={-1} className="font-bold outline-none sm:text-lg">
                 {scene.card ? t[scene.card.look === "page" ? "tapLine" : "tapCard"] : task ? t.task : t.choose}
               </h2>
-              <button onClick={() => setProgress({ ...START, tried })} className="-my-3 shrink-0 cursor-pointer py-3 text-sm font-semibold text-brand underline">
+              <button onClick={() => setProgress({ ...START, tried })} data-silent className="-my-3 shrink-0 cursor-pointer py-3 text-sm font-semibold text-brand underline">
                 {t.remind}
               </button>
             </div>

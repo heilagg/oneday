@@ -1,0 +1,30 @@
+{
+  "id": "kk/",
+  "name": "OneDay: мамандықты бір күн байқап көр",
+  "short_name": "OneDay",
+  "description": "Қазақстан оқушыларына арналған ҰБТ тренажері бар мамандықтар мен ЖОО-лар бойынша нұсқаулық.",
+  "lang": "kk",
+  "start_url": "kk/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#17203d",
+  "icons": [
+    {
+      "src": "app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

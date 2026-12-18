@@ -1,14 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useId, useRef, useState, useSyncExternalStore, type KeyboardEvent } from "react";
 import type { Lang } from "@/i18n";
+import { comfortText } from "@/i18n/comfort";
 import { trainerResources, trainerText } from "@/i18n/trainer";
+import { setComfort, useComfort } from "@/lib/comfort";
 import type { Figure } from "@/lib/numeracy";
 import {
   dueMistakes, emptyProgress, getQuestion, mockKeys, newSeed, order, practiceKeys, progressSchema, record,
   SUBJECTS, subjectIds, topics, weakTopics, type Progress, type Question, type Subject,
 } from "@/lib/trainer";
+import { Switch } from "./Comfort";
+import { Listen, useAutoRead } from "./Listen";
 import { primary, secondary } from "./Student";
 
 const KEY = "oneday-trainer-v1";
@@ -43,6 +47,7 @@ const fill = (s: string, values: Record<string, string | number>) =>
 
 function Main({ lang }: { lang: Lang }) {
   const t = trainerText[lang];
+  const { extraTime } = useComfort();
   const [progress, setProgress] = useState(load);
   const [view, setView] = useState<View>({ kind: "home" });
   const [now, setNow] = useState(() => Date.now());
@@ -139,13 +144,14 @@ function Main({ lang }: { lang: Lang }) {
             <button className={primary} onClick={() => show({ kind: "practice", subject: s, topic: topic[s] || null,
               keys: practiceKeys(s, topic[s] || null, newSeed()), i: 0, picked: null, review: false })}>{t.practice}</button>
             <button className="inline-flex min-h-11 cursor-pointer items-center rounded-xl border border-brand px-4 font-bold text-brand-dark hover:bg-study-soft"
-              onClick={() => { const keys = mockKeys(s, newSeed()); show({ kind: "mock", subject: s, keys, answers: keys.map(() => null), i: 0, deadline: Date.now() + spec.minutes * 60_000 }); }}>
+              onClick={() => { const keys = mockKeys(s, newSeed()); show({ kind: "mock", subject: s, keys, answers: keys.map(() => null), i: 0, deadline: Date.now() + spec.minutes * (extraTime ? 1.5 : 1) * 60_000 }); }}>
               ⏱ {t.mock}
             </button>
           </div>
         </article>;
       })}
     </section>
+    <Switch checked={extraTime} onChange={(value) => setComfort({ extraTime: value })} text={comfortText[lang].extraTimeText}>{comfortText[lang].extraTime}</Switch>
     {lang === "en" && <p className="rounded-xl bg-sun-soft p-3 text-sm">{t.langNote}</p>}
 
     <section className="grid gap-6 sm:grid-cols-2">
@@ -221,6 +227,7 @@ function Mock({ lang, view, setView, finish }: {
     </div>
     <nav className="mt-3 flex flex-wrap gap-1" aria-label={t.mock}>
       {view.keys.map((k, i) => <button key={k} onClick={() => go(i)} aria-current={i === view.i || undefined}
+        aria-label={fill(t.question, { n: i + 1, total: view.keys.length }) + (view.answers[i] === null ? `, ${t.none}` : "")}
         className={`size-9 cursor-pointer rounded-lg border text-sm font-bold aria-current:ring-2 aria-current:ring-ink ${view.answers[i] !== null ? "border-brand bg-study-soft" : "border-line"}`}>{i + 1}</button>)}
     </nav>
     <p id="trainer" tabIndex={-1} className="mt-4 text-sm font-bold text-muted">{fill(t.question, { n: view.i + 1, total: view.keys.length })}</p>
@@ -242,34 +249,71 @@ function Card({ q, lang, picked, reveal, onPick, compact }: {
   const t = trainerText[lang];
   const shown = order(q.key);
   const [open, setOpen] = useState(true);
+  const c = comfortText[lang];
+  const promptId = useId();
+  const textRef = useRef<HTMLParagraphElement>(null);
+  const questionRef = useRef<HTMLDivElement>(null);
+  const whyRef = useRef<HTMLDivElement>(null);
+
+  // Read at once: a new text with its question, the next question on the same text, then the explanation.
+  const textRead = useRef<string | null>(null);
+  useAutoRead(lang, onPick ? `${q.key} ${reveal}` : null, () => {
+    if (reveal) return [whyRef.current];
+    const isNew = q.context && textRead.current !== q.context.id;
+    textRead.current = q.context?.id ?? null;
+    return [isNew ? textRef.current : null, questionRef.current];
+  });
+
+  /** The arrows move between the answers, and the letters A to D or the numbers 1 to 4 choose one. */
+  function onKey(event: KeyboardEvent<HTMLDivElement>) {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const buttons = [...event.currentTarget.querySelectorAll("button")];
+    const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+    const named = /^(Key|Digit)(.)$/.exec(event.code)?.[2] ?? "";
+    const index = Math.max("ABCD".indexOf(named || "-"), "1234".indexOf(named || "-"));
+    if (step) buttons[(buttons.indexOf(document.activeElement as HTMLButtonElement) + step + buttons.length) % buttons.length].focus();
+    else if (index >= 0) { buttons[index].focus(); pick(index); }
+    else return;
+    event.preventDefault();
+  }
+  function pick(i: number) { if (onPick && !reveal) onPick(i); }
+
   return <div className="mt-3">
     {q.context && !compact && <div className="mb-4 rounded-2xl bg-mist p-4">
       <div className="flex items-center justify-between gap-3">
         <p className="font-bold">{t.text}: {q.context.title[lang]}</p>
         <button className={secondary} onClick={() => setOpen(!open)}>{open ? t.hide : t.show}</button>
       </div>
-      {open && <p className="mt-2 leading-relaxed whitespace-pre-line">{q.context.text[lang]}</p>}
+      <div hidden={!open}>
+        <p ref={textRef} className="mt-2 leading-relaxed whitespace-pre-line">{q.context.text[lang]}</p>
+        <Listen lang={lang} label={c.listenText} read={() => [textRef.current]} className="mt-3 bg-white" />
+      </div>
     </div>}
+    <div ref={questionRef}>
     {q.figure && <FigureView figure={q.figure} lang={lang} />}
-    <p className="text-lg font-semibold">{q.prompt[lang]}</p>
-    <div className="mt-3 grid gap-2" role="radiogroup">
+    <p id={promptId} className="text-lg font-semibold">{q.prompt[lang]}</p>
+    <div className="mt-3 grid gap-2" role="group" aria-labelledby={promptId} onKeyDown={onKey}>
       {shown.map((original, i) => {
         const right = original === 0, chosen = picked === i;
         const tone = reveal && right ? "border-documents bg-documents-soft" : reveal && chosen ? "border-exam bg-exam-soft" : chosen ? "border-brand bg-study-soft" : "border-line";
-        return <button key={i} role="radio" aria-checked={chosen} disabled={!onPick || (reveal && picked !== null)}
-          onClick={() => onPick?.(i)}
-          className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border-2 px-3 py-2 text-left disabled:cursor-default ${tone}`}>
+        // Not `disabled`: a button that switches itself off would throw keyboard users back to the top of the page.
+        return <button key={i} aria-pressed={chosen} aria-disabled={!onPick || reveal} onClick={() => pick(i)}
+          className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border-2 px-3 py-2 text-left aria-disabled:cursor-default ${tone}`}>
           <span className="font-bold text-muted">{"ABCD"[i]})</span> {q.options[original][lang]}
-          {reveal && right && <span className="ml-auto font-bold text-documents">✓</span>}
-          {reveal && chosen && !right && <span className="ml-auto font-bold text-exam">✗</span>}
+          {reveal && right && <span className="ml-auto font-bold text-documents"><span aria-hidden>✓</span><span className="sr-only">{t.answer}</span></span>}
+          {reveal && chosen && !right && <span className="ml-auto font-bold text-exam"><span aria-hidden>✗</span><span className="sr-only">{t.wrong}</span></span>}
         </button>;
       })}
     </div>
-    {reveal && <div aria-live="polite" className="mt-4 rounded-2xl border border-line p-4">
+    </div>
+    {!reveal && <Listen lang={lang} label={c.listenQuestion} read={() => [questionRef.current]} className="mt-3" />}
+    {/* Always on the page, because screen readers only announce what changes inside a live region. */}
+    <div aria-live={onPick ? "polite" : undefined}>{reveal && <div ref={whyRef} className="mt-4 rounded-2xl border border-line p-4">
       <p className="font-bold">{picked === null ? `${t.yours}: ${t.none}` : shown[picked] === 0 ? t.correct : t.wrong}
         {picked !== null && shown[picked] !== 0 && <> {t.answer}: {q.options[0][lang]}</>}</p>
       <p className="mt-1"><strong>{t.why}:</strong> {q.why[lang]}</p>
-    </div>}
+    </div>}</div>
+    {reveal && <Listen lang={lang} label={c.listenWhy} read={() => [whyRef.current]} className="mt-3" />}
   </div>;
 }
 

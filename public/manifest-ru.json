@@ -1,0 +1,30 @@
+{
+  "id": "ru/",
+  "name": "OneDay: попробуй профессию на один день",
+  "short_name": "OneDay",
+  "description": "Гид по профессиям и вузам с тренажёром ЕНТ для школьников Казахстана.",
+  "lang": "ru",
+  "start_url": "ru/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#17203d",
+  "icons": [
+    {
+      "src": "app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

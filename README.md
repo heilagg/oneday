@@ -1,9 +1,22 @@
-# OneDay: try a career for a day
+# OneDay: prepare for the UNT and try a career for a day
 
-A career and university guide for students in grades 9-11 in Kazakhstan, in English, Russian and Kazakh.
+Free exam practice, career days and admission plans for students in grades 9-11 in Kazakhstan: in Kazakh, Russian and English, readable aloud, adjustable for dyslexia and low vision, and usable without internet.
 Built for a **Hackathon**, Accessible Education track.
 
 **Live demo:** https://azhakenov.kz/malika/ (static version, accounts are switched off)
+
+## Accessible by design
+
+| Barrier | What OneDay does |
+|---|---|
+| **Reading is hard** (dyslexia, tired eyes) | Reads questions, answers, explanations, career days and whole pages aloud and marks each sentence and word. Wider spacing, larger text, a cream background and a reading ruler. |
+| **Low vision** | Text up to 150%, high contrast on black, both on every page. |
+| **No mouse or no screen** | Answers can be chosen with arrows, letters or numbers. Results are announced to screen readers. Canvas pictures are decoration: the text tells the whole story. |
+| **Weak or no internet** | One button saves the site to the phone: about 11 MB with pictures, 2 MB without. The trainer, career test, career days, universities and the plan then open offline. |
+| **More time needed** | Mock tests can run one and a half times longer. |
+| **Language and money** | Everything is in three languages and free, with no account for most features. |
+
+**Known limits.** Reading aloud uses the voices of the device. Many devices have no Kazakh voice: the site then says so and never reads Kazakh with a Russian voice. The word being read is marked only when the voice reports it, otherwise the whole sentence is. The reading ruler does not work inside career days. The trainer has been tested with a keyboard in Chrome. There has been no full screen reader pass and no testing with blind or dyslexic students yet.
 
 > **2027/28 admissions.** University cards show selected programmes and groups for school leavers from Kazakhstan. Each fee or score links to its source. Earlier intakes and undated figures are for reference only. Grant eligibility and historical cutoffs are separate fields.
 > **Dates are real only when they have a source link.** They were compared with official pages on 16 December 2026 for students who finish school in 2027; the universities added later (Tomsk State University, MIT, Queen Mary University of London and TUM) were compared on 17 December 2026. Where nothing is announced, the site says "No date yet".
@@ -16,11 +29,11 @@ Students in Kazakhstan choose a major at 15-17, often without knowing what the j
 
 ## Features
 
+- **UNT trainer.** Practice for the three compulsory UNT subjects: mathematical literacy (generated tasks for all 10 topics of the specification, checked by independent solvers in the tests), reading literacy (6 texts of three sizes) and history of Kazakhstan (70 questions based on the national testing centre's list of key dates, including contextual tasks). Practice by topic with an explanation after every answer, mock tests in the official format (number of tasks, time, pass threshold), spaced review of mistakes and weak topics. Progress stays in the browser. Research notes and resources: `docs/RESEARCH-UNT-RU.md`.
 - **Student account.** Register with a nickname and email, verify the address and sign in. Passwords are 8-128 characters; common passwords, simple sequences and passwords that contain the nickname or email are refused, and sign-in attempts are rate-limited. Save universities, programmes, the last 100 distinct consecutive UNT results and up to 60 career or programme roadmaps. Check off preparation tasks and documents. A saved programme plan keeps its own score snapshot until explicitly updated. The separate comparison list and guest document checklists remain browser-local.
 
 - **One day in a career.** Pick one of 10 careers and live through a working day. Short stories have 5-6 situations and take about 5 minutes. Every career also has a long day: 35 situations, small tasks and decisions that come back later, about 30 minutes, with progress saved in the browser. The day is a small pixel-art game on one screen, with no scrolling: people talk in speech bubbles and answer your choices, patient cards and documents can be picked up and read, and objects in the room can be examined. Every choice shows what happened next and an honest detail about the job. At the end you see your strengths, whether the career suits you, and what to read or improve.
 - **Career compass.** A 15-minute test that combines five signals instead of only asking what you like: interests (RIASEC), evidence of success (school marks, achievements, what others ask you for help with), eight short ability tasks, forced-choice work values and practical conditions (study length, shifts, UNT subjects). Results show the top careers with reasons and concerns, and link to the career day and the roadmap. Answers stay in the browser. Research notes: `docs/RESEARCH-CAREER-TEST-RU.md`.
-- **UNT trainer.** Practice for the three compulsory UNT subjects: mathematical literacy (generated tasks for all 10 topics of the specification, checked by independent solvers in the tests), reading literacy (6 texts of three sizes) and history of Kazakhstan (70 questions based on the national testing centre's list of key dates, including contextual tasks). Practice by topic with an explanation after every answer, mock tests in the official format (number of tasks, time, pass threshold), spaced review of mistakes and weak topics. Progress stays in the browser. Research notes and resources: `docs/RESEARCH-UNT-RU.md`.
 - **Applying abroad.** For each of the nine foreign universities: whether a Kazakh school certificate (11 years) is enough, with the exact rule and source; a budget calculator for the whole study (tuition from the university card, living costs, application and exam fees, apostille, passport, insurance) in each currency, converted to tenge with rates the student enters; how much money the visa requires; and a document checklist split into steps done in Kazakhstan (passport, grades, apostille on eGov, translation) and steps for the chosen country. Where no official figure exists, the student enters their own. Research notes: `docs/RESEARCH-ABROAD-RU.md`.
 - **Personal admission roadmap** (requires an account; open to guests during Hackathon judging). Pick your grade (9, 10 or 11) and goal (state grant, paid study or study abroad) and get a month-by-month timeline from today to enrolment: subjects to improve, olympiads, exams, applications, scholarships and a document checklist. Every date says how certain it is and links to its source. Missed tasks move to "catch up now", and missed deadlines get a warning. The plan is shareable by link.
 - **Career catalog.** 10 careers in plain words: what the specialist does, typical tasks, the UNT subject pair and where to study.
@@ -46,6 +59,12 @@ npm run dev
 Open http://localhost:3000/ru/account. Local registration and password reset write a private test message to `.oneday/mail/`. Open the link from the latest matching text file in your browser. Verification links expire in an hour and reset links after 15 minutes. Keep that directory, logs and .env.local private. Do not use real student data in development.
 
 The database runs independently of Next.js. Use `npm run db:stop` to shut it down and `npm run db:start` after a reboot. The private cluster uses a Unix socket in .oneday, SCRAM and a separate database operator role. For updates run `npm run db:migrate`. Run `node --test tests/*.test.mjs` for unit tests. With the local server running, `node --env-file=.env.local tests/account.mjs` checks signup, verification, account isolation, conflicts, recovery and sign-out with temporary records. Repeated runs share local rate limits.
+
+## How reading aloud and offline work
+
+- `src/lib/comfort.ts` keeps the reading settings in the browser. They are attributes of `<html>`, and `globals.css` changes sizes, spacing and colours. A short inline script sets them before the first paint.
+- `src/lib/speech.ts` reads elements of the page with the Web Speech API and marks words with the CSS Custom Highlight API, so the page itself does not change. `src/lib/spoken.ts` turns signs such as `×` or `₸` into words.
+- `scripts/sw.js` is the service worker. `npm run build:static` adds it together with `offline.json`, the list of files to save. Pages come from the network first, so dates and fees stay fresh; the saved copy opens when there is no connection or it takes longer than 4 seconds. Offline work exists only in the static build and needs HTTPS.
 
 ## Static hosting without accounts
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageTitle } from "@/components/PageTitle";
+import { OfflinePack } from "@/components/Offline";
 import { Trainer } from "@/components/Trainer";
 import { getI18n } from "@/i18n";
 import { trainerText } from "@/i18n/trainer";
@@ -17,6 +18,7 @@ export default async function TrainerPage({ params }: Props) {
     <>
       <PageTitle title={trainerText[lang].title} lead={trainerText[lang].lead} />
       <Trainer lang={lang} />
+      <OfflinePack lang={lang} />
     </>
   );
 }
