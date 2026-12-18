@@ -16,7 +16,8 @@ type Props = {
 };
 
 const KEY = "oneday-abroad-v1";
-const locale = { ru: "ru-RU", kk: "kk-KZ", en: "en-US" } as const;
+// Chrome has no Kazakh number format and would show English commas. Russian numbers look the same as Kazakh ones.
+const locale = { ru: "ru-RU", kk: "ru-RU", en: "en-US" } as const;
 
 function load(): AbroadState {
   try {

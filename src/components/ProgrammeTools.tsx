@@ -145,7 +145,8 @@ export function Value({ choice: { school, p }, field, lang }: { choice: Choice; 
   const data = admissions[school.id];
   const t = labels[lang];
   if (field === "fee") {
-    const prices = new Intl.NumberFormat(lang);
+    // Chrome has no Kazakh number format and would show English commas. Russian numbers look the same as Kazakh ones.
+    const prices = new Intl.NumberFormat(lang === "kk" ? "ru" : lang);
     return p.fee ? <>
       {prices.format(p.fee)} {data.currency} · {p.laterFee ? t.first : t[data.period]}{" "}
       <Reference item={p.feeRef ?? data.feeRef} lang={lang} />
